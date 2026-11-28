@@ -156,7 +156,7 @@
    "sym": "AMZN",
    "date": "2027-02-04",
    "hour": "amc",
-   "estimated": false,
+   "estimated": true,
    "eps_est": 2.49111,
    "rev_est": 244980536200,
    "eps_act": null,
@@ -301,5 +301,5 @@
   "sig": "0eacfbfb138816",
   "generated_at": "2026-11-28T16:08:33Z"
  },
- "updated_at": "2026-11-28T10:08:41Z"
+ "updated_at": "2026-11-28T16:13:23Z"
 }
