@@ -285,21 +285,29 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido informe de Nvidia a pesar de las dudas por la salida de su CEO. El mercado ha reaccionado con cautela y el Nasdaq se ha movido presionado por la incertidumbre regulatoria y de China.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con Nvidia superando expectativas en un momento clave de transición, lo que ha generado movimientos importantes pero cierta cautela en el Nasdaq 100. Los inversores vigilan de cerca la evolución del sector ante las próximas presentaciones.",
   "puntos": [
    {
-    "fecha": "17 nov",
+    "fecha": "27 nov",
+    "empresa": "AMD",
+    "titulo": "Resultados y subida en bolsa",
+    "resumen": "AMD presentó un sólido beneficio por acción superando las previsiones del mercado, impulsando la cotización de las acciones de la compañía.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "19 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados sólidos y cambio de era",
-    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.47, pero la acción reflejó incertidumbre por la salida de Jensen Huang.",
+    "titulo": "Primeros resultados sin Jensen Huang",
+    "resumen": "Nvidia superó las previsiones de beneficio en su primer informe tras la salida de Jensen Huang, aunque el mercado reaccionó con cautela y dudas sobre el futuro.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 de dic, seguidos por COST el 10 de dic.",
-  "que_vigilar": "Vigilar la evolución de los riesgos en China y las dudas de sucesión en los gigantes tecnológicos.",
-  "sig": "3ebf2606dff39e",
-  "generated_at": "2026-11-28T19:12:51Z"
+  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la capacidad de las tecnológicas para mantener el crecimiento de beneficios en la transición de liderazgo y su impacto directo en la volatilidad del Nasdaq.",
+  "sig": "98248ca39620e4",
+  "generated_at": "2026-11-28T22:21:51Z"
  },
  "updated_at": "2026-11-28T22:17:07Z"
 }
