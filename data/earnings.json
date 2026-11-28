@@ -285,53 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los resultados de las grandes tecnológicas han sido mixtos, destacando el sólido crecimiento de Nvidia a pesar de los cambios directivos, lo que ha generado cautela en el Nasdaq. Mientras algunas compañías superaron las expectativas con solidez, otras mostraron debilidad en sus beneficios, marcando una etapa de alta volatilidad para los índices.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas tanto positivas como negativas en beneficios. Nvidia logró batir expectativas con un BPA de 2.68, aunque el mercado reaccionó con cautela y cierta presión general en el Nasdaq 100.",
   "puntos": [
    {
-    "fecha": "18 nov",
+    "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas sin Huang",
-    "resumen": "Presentó un BPA de 2.68 superando el 2.47 estimado y duplicó ingresos, pero la acción reaccionó con cautela ante la incertidumbre por la salida de su CEO.",
+    "titulo": "Sólidos resultados sin Jensen Huang",
+    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.47, mostrando solidez a pesar de la incertidumbre por la salida del CEO y generando movimientos mixtos en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "27 nov",
-    "empresa": "Microsoft",
-    "titulo": "Caída tras resultados",
-    "resumen": "A pesar de reportar un BPA de 4.89 frente a los 4.72 estimados, la acción acumula una caída del 7.6% desde su último informe de ganancias.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "25 nov",
-    "empresa": "Apple",
-    "titulo": "Aumento de posiciones cortas",
-    "resumen": "Reportó un sólido BPA de 2.1 frente al 1.98 estimado, aunque el interés en posiciones cortas ha subido tras la incertidumbre en sus últimas cuentas.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "27 nov",
-    "empresa": "Palantir",
-    "titulo": "Eleva perspectiva",
-    "resumen": "La compañía elevó su perspectiva de crecimiento para 2026 al 91%, impulsada por un sólido BPA real de 0.44 frente a los 0.40 estimados.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "27 nov",
-    "empresa": "AMD",
-    "titulo": "Sube tras ganancias",
-    "resumen": "Las acciones de la compañía repuntaron tras reportar un BPA real de 2.09, superando el 1.94 estimado por el mercado.",
-    "resultado": "Supera",
-    "impacto": "Medio"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre de 2026.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos futuros y las reacciones del mercado ante la transición directiva en líderes del sector como Nvidia.",
-  "sig": "7a7eaa61d0f5f2",
-  "generated_at": "2026-11-28T13:08:32Z"
+  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la evolución de los beneficios y las previsiones en el sector de semiconductores e inteligencia artificial en las próximas presentaciones de diciembre.",
+  "sig": "0eacfbfb138816",
+  "generated_at": "2026-11-28T16:08:33Z"
  },
  "updated_at": "2026-11-28T10:08:41Z"
 }
