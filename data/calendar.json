@@ -225,6 +225,90 @@
    "type": "Festivo"
   },
   {
+   "id": "d62c2c88de8e1f",
+   "title": "Vacantes de empleo JOLTS",
+   "title_en": "JOLTS Job Openings",
+   "date": "2026-12-01T15:00:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Empleo",
+   "forecast": "7.49M",
+   "previous": "7.52M",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Empleo"
+  },
+  {
+   "id": "dbadcbf2ab8b4c",
+   "title": "Salario medio por hora m/m",
+   "title_en": "Average Hourly Earnings m/m",
+   "date": "2026-12-04T13:30:00Z",
+   "impact": "Alto",
+   "key": false,
+   "category": "Inflación",
+   "forecast": "0.3%",
+   "previous": "0.4%",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Empleo"
+  },
+  {
+   "id": "8ddcaba6961ebb",
+   "title": "Nóminas no agrícolas (NFP)",
+   "title_en": "Non-Farm Employment Change",
+   "date": "2026-12-04T13:30:00Z",
+   "impact": "Alto",
+   "key": true,
+   "category": "Empleo",
+   "forecast": "92K",
+   "previous": "165K",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Empleo"
+  },
+  {
+   "id": "b9bf7acfeeaf83",
+   "title": "Tasa de desempleo",
+   "title_en": "Unemployment Rate",
+   "date": "2026-12-04T13:30:00Z",
+   "impact": "Alto",
+   "key": false,
+   "category": "Empleo",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Empleo"
+  },
+  {
+   "id": "2ec09b85519e78",
+   "title": "Confianza del consumidor Michigan (prelim.)",
+   "title_en": "Prelim UoM Consumer Sentiment",
+   "date": "2026-12-04T15:00:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Crecimiento",
+   "forecast": "53.1",
+   "previous": "51.0",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Encuestas de consumidores"
+  },
+  {
+   "id": "3d5594004c79b2",
+   "title": "Expectativas de inflación Michigan (prelim.)",
+   "title_en": "Prelim UoM Inflation Expectations",
+   "date": "2026-12-04T15:00:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Inflación",
+   "forecast": "",
+   "previous": "4.3%",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Encuestas de consumidores"
+  },
+  {
    "id": "34180240a25c2d",
    "title": "Decisión de tipos de la Fed (programada)",
    "title_en": "FOMC Rate Decision (scheduled)",
@@ -239,7 +323,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-11-29T05:30:07Z",
+ "fetched_at": "2026-11-29T05:58:24Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,

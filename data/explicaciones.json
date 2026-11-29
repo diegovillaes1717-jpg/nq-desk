@@ -144,7 +144,57 @@
     }
    ],
    "tries": 0
+  },
+  "2026-11-30": {
+   "sig": "c155778863d628",
+   "generated_at": "2026-11-29T05:58:35Z",
+   "resumen": "Esta semana arranca con las vacantes de empleo el martes y culmina el viernes con el informe clave de empleo de EE. UU. y la confianza del consumidor. Los datos laborales marcarán el ritmo del mercado, dictando si la economía se desacelera lo suficiente como para relajar los tipos de interés.",
+   "items": [
+    {
+     "id": "d62c2c88de8e1f",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide las ofertas de trabajo disponibles; si sale más alto de lo previsto, mostraría un mercado laboral demasiado fuerte que podría asustar a los inversores.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "dbadcbf2ab8b4c",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide cuánto suben los sueldos por hora; si el dato es menor al 0.3% previsto, reduciría el miedo a la inflación y daría tranquilidad a los mercados.",
+     "efecto_nq": "Positivo"
+    },
+    {
+     "id": "8ddcaba6961ebb",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide la creación de nuevos empleos; si sale muy por debajo de los 92K previstos, podría interpretarse como una economía enfriándose demasiado rápido.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "b9bf7acfeeaf83",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide el porcentaje de personas sin trabajo; si sube por encima del 4.1% esperado, aumentaría la presión para que bajen los tipos de interés.",
+     "efecto_nq": "Positivo"
+    },
+    {
+     "id": "2ec09b85519e78",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide el optimismo de los ciudadanos sobre la economía; si supera los 53.1 puntos esperados, reflejaría un consumo fuerte que beneficia a las empresas tecnológicas.",
+     "efecto_nq": "Positivo"
+    },
+    {
+     "id": "3d5594004c79b2",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide qué inflación espera la gente a futuro; si se publica y resulta ser alta, podría generar nerviosismo en los inversores por una subida de precios persistente.",
+     "efecto_nq": "Negativo"
+    }
+   ],
+   "tries": 0
   }
  },
- "updated_at": "2026-11-29T05:53:52Z"
+ "updated_at": "2026-11-29T05:58:35Z"
 }
