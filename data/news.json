@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T22:27:27Z",
+ "updated_at": "2026-11-29T22:32:17Z",
  "items": [
   {
    "id": "bd9cbbb50f2777",
@@ -29,6 +29,16 @@
    "source": "Bloomberg",
    "date": "2026-11-29T22:03:00Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "3d0842dc20e843",
+   "title": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM3MwUWFFazZjczFic3plTktISXRacFVidzFpa245U255YjUtMk5PcWc1UTZSR2VsNXRwZDFCZzk2UW5LeXBBdC1peDh0ZFp1aVlLdVZvbUNkcGFwcmtLVFFuMzBhTERTUGlGY0hERWY1aXE4cU80RnE0S0xvekRBNjRjdER3akFCLUJSSVZvaW5UcWw3NDVjNWw4ZjZuRWZRdG9qaW5xbXdESFM1VVhDY3g3V29ZSGx5cWQ0MjVDWHlWWjBYSk13a09MQ3hoRzh6MWRfWVdiZUVDdnY1a05tcDNIY3FiRmFsb1VETnJzaGtmcUE?oc=5",
+   "source": "Foreign Policy Journal",
+   "date": "2026-11-29T22:03:00Z",
+   "score": 9,
    "category": "Tecnológicas"
   },
   {
@@ -192,16 +202,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "be7fb2524ba528",
-   "title": "Nvidia’s Board Said It “Does Not Intend to Reinstate Jensen” Days Before It Did. Here’s the Lawsuit Risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSHhMbWFpa2w0WVJ0cEp2R0VCX3c0ZnVwdEg2eXlQLTFYOWFsZzJhMzNEVzRnTVg0QXQ2X19PbXdHQ3dkOHZPS0l2Y3FOOGFUTFZXZnctNGY5NkhCWDc5TW8ybjh6RUFYb19FbmMxTEJMTmNuSkgyUEJseTZsZmlIQUx1ZWF2aXNBa09RODBfd1lKSUp1QnIwM3YzNERjeWRhc1AyMXN2ZnYzemd6WmRLRjBja3M4alVFTzhTUjFBSDItVHlldTR5cnRzSTRBTDl5REt4aA?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-11-29T20:15:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "332bdb1b667513",
    "title": "Nvidia stock shows strong 5-year growth potential amid risks and CEO drama.",
    "summary": "",
@@ -242,16 +242,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "33f035cad498b1",
-   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-11-29T19:40:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "a03776028b1b69",
    "title": "Futures: Does New Rally Have Legs? Jensen Huang Hearings Ahead",
    "summary": "",
@@ -260,6 +250,16 @@
    "date": "2026-11-29T19:40:00Z",
    "score": 4,
    "category": "Mercado"
+  },
+  {
+   "id": "33f035cad498b1",
+   "title": "Dow Jones Futures: Does Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-11-29T19:40:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "82443373d9f2ab",
@@ -622,6 +622,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "be7fb2524ba528",
+   "title": "Nvidia’s Board Said It “Does Not Intend to Reinstate Jensen” Days Before It Did. Here’s the Lawsuit Risk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZExUbTREcFJjdS1GbVNHaE0yeHpITWdiSExBTC1NOUxDWlo5SEZZeVUwaGs5U2R5VHlsNTIxRHFWdGhuTnhTemNwU2dPUzVxRHFDdVk3TnMzVWpvSE5PTF9PaDJselFuM3pVT2l5bU9vT1NZVWVoNmx6QlZTN2lnbWoxaFl0cEJHQXZEYTMxWGlpWFhQT1RBNHRqYzVTVkp0RXNYZkhyLWFBMExPUDU2aFdKakVQeGE4WjQwTGdKRlZocHBKcmtubU5sWEtNSVNCMnpubnpZRkIwcnRwVHBOZ0tMc2pvSnZxa0J6RzNHWktvRUJLMEIwY1ZB?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-11-29T17:33:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "63f05eb9a67d3a",
    "title": "Nvidia’s Jensen Huang returns as CEO, sparking a sharp market rebound",
    "summary": "",
@@ -772,6 +782,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "dc2839e3a463e1",
+   "title": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5",
+   "source": "Stocks Down Under",
+   "date": "2026-11-29T16:30:27Z",
+   "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "bb62ad2b613a7d",
    "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November",
    "summary": "",
@@ -820,16 +840,6 @@
    "date": "2026-11-29T16:19:00Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "dc2839e3a463e1",
-   "title": "US Stock Market Faces Major Test This Week as Nvidia CEO Heads to Congress and Fed Rate Hike Fears Mount",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5",
-   "source": "Stocks Down Under",
-   "date": "2026-11-29T16:18:40Z",
-   "score": 9,
-   "category": "Fed y tipos"
   },
   {
    "id": "6b58a7885bdc5e",
@@ -942,6 +952,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "4991f14a78da76",
+   "title": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN2x5blhORHd1ZV81VC16SDJiVEthUzFRTVhmX1c3X2NVbWVIUUZBcmdkMmh5MmJSMXVBeE9rR19RTmRUZHZHMTFiMDhGUkg3cEI5ZDRxUFhjMGxTc3VCMWNEc05qeGNaQmtEam9YZnpkNDI1bHZSekVSZzd0TmxaeFE1NnhZd1FiVnB6dGhxY092Q0Js?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-29T15:30:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7e5576c6abf9d6",
    "title": "Nvidia's $130 Billion Quarter Hinges on Deliveries, Not Demand - ad-hoc-news.de",
    "summary": "",
@@ -960,16 +980,6 @@
    "date": "2026-11-29T15:13:01Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "4991f14a78da76",
-   "title": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTW5BTFlVYUN2clpxbHp0MDRFNU1nNlBJT29pWUNHNEVyN1B3SFQ4dk5qMmFVQkU4bmpwU25IUmRKcGYxMVJzRGVXdmZPRVpnVUVIWEpxd1RpUjczcThDelJZY0l3R2ZxcXloVjFsZ1I0WHR4cnowNEZaWkFoNlVLN3hjMnhLQTE3QUdJV3pQREFpdnBCTUxTTV9oajZyVWljczN6TkQzUVRva3RuVWwybFE2ZzNfM1o1OUpoNTh2THdmdm5acVFKa19oOHQ1WlFlRDdQVm5iSlJISjlrZk1zaW5HZlc2bXJyVlJJQ2c5dVVUSzZ4YS1HU1BRNUttd19n?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-11-29T15:10:02Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "12fb588342966f",
@@ -1148,16 +1158,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFgxVXNGN1kydkYwbmVuQTlHV0g1elZKMWNYenhJdjZjUVJLSkM2b1hzZHBCcWEtcWtLR0xraDBmSVJSRDlwWUI1U1JPcDltblNwRnZPOXduYW1pbUk1U3ZkanFfU3BQYjdDY3ZPMHZYZWh1cE44QWVOS04zVFJRSmt3M1pCaVJmZkh2dkZaZ2g?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-11-29T14:05:56Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d2d4ff07acbc2b",
-   "title": "Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2hzRERVTTVJbnZnTnZydU5hTXlhQUJlT212WUFhS2FYNzBOb1VMX21qTHY4RG43ZHlyNUNGOEVmbXV2YlNpd0dYNE0wVkpUbjd3MUl6WVlGbjR2UnFHYXlNMUxtdTNxdWd6U2dxMXQzT2xJVDJYV2JpWkhNd19FY1ptZmtGMlh1M05Ka1Z2dlNPZ3g1amNJ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-29T14:02:01Z",
    "score": 3,
    "category": "Tecnológicas"
   },
