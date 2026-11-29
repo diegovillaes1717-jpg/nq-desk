@@ -285,45 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han tenido un tono mixto con gran protagonismo de Nvidia, cuyos sólidos números no lograron calmar del todo a un mercado preocupado por riesgos y bajadas generales. El Nasdaq se ha movido con cautela pendiente de la evolución de la inteligencia artificial y de las próximas citas.",
+  "resumen": "Los resultados de las grandes tecnológicas han sido mixtos, destacando el sólido informe de Nvidia que superó las expectativas con un BPA de 2.68. A pesar de estas buenas cifras, el mercado reaccionó con cautela debido a dudas sobre la demanda y riesgos regulatorios, generando presión bajista en el Nasdaq.",
   "puntos": [
    {
-    "fecha": "20 nov",
-    "empresa": "Tesla",
-    "titulo": "Tesla busca rebote",
-    "resumen": "Presentó un BPA real de 0.48 superando el estimado de 0.45, pero la acción se ha mantenido bajo presión tras el reporte.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "19 nov",
-    "empresa": "Netflix",
-    "titulo": "Netflix ante su examen",
-    "resumen": "Reportó un BPA real de 0.87 frente a los 0.82 estimados, aunque la acción ha afrontado dudas recientes en el mercado.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "19 nov",
-    "empresa": "AMD",
-    "titulo": "AMD y el efecto IA",
-    "resumen": "Registró un BPA de 2.09 batiendo la estimación de 1.94, impulsada por el optimismo y la comparación con el sector.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "18 nov",
+    "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Bloqueo de Nvidia",
-    "resumen": "Presentó un BPA real de 2.68 superando lo esperado y batió récords de ingresos, provocando reacciones mixtas en bolsa por dudas de sucesión.",
+    "titulo": "Resultados sólidos pero con dudas",
+    "resumen": "Presentó un BPA de 2.68 superando lo estimado, pero el mercado reaccionó con cautela y caídas generales por dudas sobre China y la nueva etapa sin Jensen Huang.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 9 de diciembre y Costco el 10 de diciembre de 2026.",
-  "que_vigilar": "Vigilar las guías de ingresos y los riesgos regulatorios o de cadena de suministro en el sector tecnológico de cara a la temporada de enero y febrero.",
-  "sig": "c0ca31e14afd64",
-  "generated_at": "2026-11-29T07:43:10Z"
+  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la evolución de los márgenes de IA, las tensiones geopolíticas con China y la reacción del Nasdaq ante las próximas directrices de los gigantes tecnológicos.",
+  "sig": "615d80dbec00c4",
+  "generated_at": "2026-11-29T10:47:33Z"
  },
  "updated_at": "2026-11-29T10:23:57Z"
 }
