@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T12:36:03Z",
+ "updated_at": "2026-11-29T12:40:46Z",
  "items": [
   {
    "id": "ffb89bb62f963e",
@@ -323,55 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal mantiene su enfoque en la estabilidad de precios y el análisis de los datos económicos globales y nacionales recientes. Las comunicaciones se han centrado en discursos institucionales y la revisión rutinaria de actas sin anunciar cambios inmediatos en los tipos de interés.",
+  "resumen": "La Reserva Federal mantiene su enfoque en la estabilidad de precios y el empleo analizando datos económicos recientes y la evolución global. Los recientes discursos y actas abordan tanto la supervisión bancaria como los retos macroeconómicos internacionales.",
   "tono": "Neutral",
-  "tono_explicacion": "neutral significa que no hay señales claras de recortes ni de subidas inminentes, manteniendo al NQ a la espera de los próximos datos macroeconómicos.",
+  "tono_explicacion": "Un tono neutral indica que la Fed evalúa los datos sin comprometerse claramente a subidas o recortes drásticos, manteniendo la expectativa a la espera de próximos indicadores.",
   "puntos": [
    {
     "fecha": "25 nov",
     "quien": "Bowman",
     "titulo": "Modernización de la supervisión bancaria",
-    "resumen": "La vicepresidenta de supervisión discutió en Brasil sobre la necesidad de marcos regulatorios bancarios más avanzados y preventivos.",
+    "resumen": "La vicepresidenta de supervisión destacó la necesidad de que los marcos regulatorios anticipen riesgos futuros y actúen con eficacia.",
     "impacto": "Bajo"
    },
    {
     "fecha": "24 nov",
     "quien": "FOMC",
     "titulo": "Actas de tipos de descuento",
-    "resumen": "Se publicaron las actas de las reuniones del Consejo sobre las ventanillas de descuento de octubre, un proceso independiente del tipo de interés principal.",
+    "resumen": "Se publicaron las actas de las reuniones del consejo sobre los tipos de descuento aplicados a las instituciones depositarias.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
-    "titulo": "La economía de EE. UU. en un contexto global",
-    "resumen": "La gobernadora señaló cómo los shocks geopolíticos y globales de energía y comercio impactan en la inflación y la economía interna.",
-    "impacto": "Bajo"
+    "titulo": "La economía estadounidense en contexto global",
+    "resumen": "Se abordó cómo los choques geopolíticos y comerciales internacionales influyen en la inflación y en la economía interna de EE. UU.",
+    "impacto": "Medio"
    },
    {
     "fecha": "20 nov",
     "quien": "Waller",
     "titulo": "Comentarios en el College Fed Challenge",
-    "resumen": "Destacó la importancia de una comunicación clara y transparente por parte de la Fed para influir de forma adecuada en las condiciones financieras.",
+    "resumen": "Se destacó la importancia de la comunicación clara de la política monetaria y el uso de las herramientas del banco central.",
     "impacto": "Bajo"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
-    "titulo": "Política monetaria ante shocks complejos",
-    "resumen": "El vicepresidente analizó los retos de fijar objetivos de inflación en un entorno internacional marcado por cambios frecuentes.",
-    "impacto": "Bajo"
+    "titulo": "Política monetaria ante shocks frecuentes",
+    "resumen": "Se discutió la gestión de la política monetaria en un entorno de choques complejos y metas de inflación.",
+    "impacto": "Medio"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
-    "titulo": "Actas del FOMC de octubre",
-    "resumen": "Se publicaron los detalles de la reunión de política monetaria previa, evaluando la trayectoria de la economía hacia el doble mandato.",
-    "impacto": "Medio"
+    "titulo": "Actas del FOMC",
+    "resumen": "Se publicaron las actas de la reunión del Comité Federal de Mercado Abierto de finales de octubre.",
+    "impacto": "Alto"
    }
   ],
-  "que_vigilar": "Próxima cita clave: Wed 09 a las 20:00 con la decisión de tipos de la Fed.",
+  "que_vigilar": "Próxima cita a vigilar: la decisión de tipos de la Fed el 09 de diciembre a las 20:00.",
   "sig": "5a62876453179b",
-  "generated_at": "2026-11-28T12:40:08Z"
+  "generated_at": "2026-11-29T12:40:49Z"
  }
 }
