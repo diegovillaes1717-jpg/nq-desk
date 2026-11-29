@@ -285,21 +285,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia, aunque el mercado ha reaccionado con cautela y descensos en general debido a dudas sobre riesgos geopolíticos y valoraciones. Esto ha generado cierta presión a la baja en el Nasdaq 100 a pesar de los sólidos beneficios presentados por los líderes del sector.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han tenido un tono mixto con gran protagonismo de Nvidia, cuyos sólidos números no lograron calmar del todo a un mercado preocupado por riesgos y bajadas generales. El Nasdaq se ha movido con cautela pendiente de la evolución de la inteligencia artificial y de las próximas citas.",
   "puntos": [
    {
-    "fecha": "17 nov",
+    "fecha": "20 nov",
+    "empresa": "Tesla",
+    "titulo": "Tesla busca rebote",
+    "resumen": "Presentó un BPA real de 0.48 superando el estimado de 0.45, pero la acción se ha mantenido bajo presión tras el reporte.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "19 nov",
+    "empresa": "Netflix",
+    "titulo": "Netflix ante su examen",
+    "resumen": "Reportó un BPA real de 0.87 frente a los 0.82 estimados, aunque la acción ha afrontado dudas recientes en el mercado.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "19 nov",
+    "empresa": "AMD",
+    "titulo": "AMD y el efecto IA",
+    "resumen": "Registró un BPA de 2.09 batiendo la estimación de 1.94, impulsada por el optimismo y la comparación con el sector.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "18 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados récord con dudas",
-    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 esperado, superando estimaciones en un 8.4%. La acción reaccionó con saltos iniciales, pero el mercado mostró nerviosismo por la sucesión y los riesgos en China.",
+    "titulo": "Bloqueo de Nvidia",
+    "resumen": "Presentó un BPA real de 2.68 superando lo esperado y batió récords de ingresos, provocando reacciones mixtas en bolsa por dudas de sucesión.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron Technology el 17 de diciembre de 2026.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos futuros, los riesgos regulatorios y de exposición a China, y cómo reacciona el Nasdaq ante los próximos informes de semiconductores y software.",
-  "sig": "8c96815022c7a0",
-  "generated_at": "2026-11-29T04:38:25Z"
+  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 9 de diciembre y Costco el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar las guías de ingresos y los riesgos regulatorios o de cadena de suministro en el sector tecnológico de cara a la temporada de enero y febrero.",
+  "sig": "c0ca31e14afd64",
+  "generated_at": "2026-11-29T07:43:10Z"
  },
  "updated_at": "2026-11-29T04:19:31Z"
 }
