@@ -285,29 +285,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con Nvidia superando expectativas en un momento clave de transición, lo que ha generado movimientos importantes pero cierta cautela en el Nasdaq 100. Los inversores vigilan de cerca la evolución del sector ante las próximas presentaciones.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido informe de Nvidia que batió expectativas a pesar de la incertidumbre directiva. El mercado ha reaccionado con cautela y descensos generales en los futuros del Nasdaq debido a dudas sobre la sostenibilidad del rally de la inteligencia artificial.",
   "puntos": [
    {
-    "fecha": "27 nov",
-    "empresa": "AMD",
-    "titulo": "Resultados y subida en bolsa",
-    "resumen": "AMD presentó un sólido beneficio por acción superando las previsiones del mercado, impulsando la cotización de las acciones de la compañía.",
+    "fecha": "17 nov",
+    "empresa": "Nvidia",
+    "titulo": "Nvidia supera expectativas",
+    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 estimado y duplicó ingresos, pero el mercado reaccionó con cautela e incertidumbre por la salida del CEO Jensen Huang.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
-    "fecha": "19 nov",
-    "empresa": "Nvidia",
-    "titulo": "Primeros resultados sin Jensen Huang",
-    "resumen": "Nvidia superó las previsiones de beneficio en su primer informe tras la salida de Jensen Huang, aunque el mercado reaccionó con cautela y dudas sobre el futuro.",
+    "fecha": "18 nov",
+    "empresa": "Apple",
+    "titulo": "Sube el interés corto",
+    "resumen": "Tras sus resultados del cuarto trimestre con un BPA real de 2.1 frente a 1.98 estimado, la acción experimentó un incremento en su interés corto por parte de los inversores.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "27 nov",
+    "empresa": "Palantir",
+    "titulo": "Perspectivas elevadas",
+    "resumen": "La compañía elevó su previsión de crecimiento para 2026 al 91% tras un trimestre con un BPA de 0.44 frente a 0.40 estimado, impulsando el optimismo en el valor.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "27 nov",
+    "empresa": "AMD",
+    "titulo": "Sube tras resultados",
+    "resumen": "Presentó un sólido BPA real de 2.09 frente al 1.94 estimado, registrando una sorpresa positiva del 7.4% que hizo surgir compras en la acción.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre de 2026.",
-  "que_vigilar": "Vigilar la capacidad de las tecnológicas para mantener el crecimiento de beneficios en la transición de liderazgo y su impacto directo en la volatilidad del Nasdaq.",
-  "sig": "98248ca39620e4",
-  "generated_at": "2026-11-28T22:21:51Z"
+  "proximos": "Los próximos resultados importantes corresponden a Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron Technology el 17 de diciembre.",
+  "que_vigilar": "Vigilar de cerca la evolución del sector de semiconductores y las expectativas sobre la IA ante la falta del liderazgo histórico en Nvidia.",
+  "sig": "1d4c773b1fb3ed",
+  "generated_at": "2026-11-29T01:34:15Z"
  },
  "updated_at": "2026-11-28T22:17:07Z"
 }
