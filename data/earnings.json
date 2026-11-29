@@ -285,45 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido informe de Nvidia que batió expectativas a pesar de la incertidumbre directiva. El mercado ha reaccionado con cautela y descensos generales en los futuros del Nasdaq debido a dudas sobre la sostenibilidad del rally de la inteligencia artificial.",
+  "resumen": "Los resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia, aunque el mercado ha reaccionado con cautela y descensos en general debido a dudas sobre riesgos geopolíticos y valoraciones. Esto ha generado cierta presión a la baja en el Nasdaq 100 a pesar de los sólidos beneficios presentados por los líderes del sector.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia supera expectativas",
-    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 estimado y duplicó ingresos, pero el mercado reaccionó con cautela e incertidumbre por la salida del CEO Jensen Huang.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "18 nov",
-    "empresa": "Apple",
-    "titulo": "Sube el interés corto",
-    "resumen": "Tras sus resultados del cuarto trimestre con un BPA real de 2.1 frente a 1.98 estimado, la acción experimentó un incremento en su interés corto por parte de los inversores.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "27 nov",
-    "empresa": "Palantir",
-    "titulo": "Perspectivas elevadas",
-    "resumen": "La compañía elevó su previsión de crecimiento para 2026 al 91% tras un trimestre con un BPA de 0.44 frente a 0.40 estimado, impulsando el optimismo en el valor.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "27 nov",
-    "empresa": "AMD",
-    "titulo": "Sube tras resultados",
-    "resumen": "Presentó un sólido BPA real de 2.09 frente al 1.94 estimado, registrando una sorpresa positiva del 7.4% que hizo surgir compras en la acción.",
+    "titulo": "Resultados récord con dudas",
+    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 esperado, superando estimaciones en un 8.4%. La acción reaccionó con saltos iniciales, pero el mercado mostró nerviosismo por la sucesión y los riesgos en China.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron Technology el 17 de diciembre.",
-  "que_vigilar": "Vigilar de cerca la evolución del sector de semiconductores y las expectativas sobre la IA ante la falta del liderazgo histórico en Nvidia.",
-  "sig": "1d4c773b1fb3ed",
-  "generated_at": "2026-11-29T01:34:15Z"
+  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron Technology el 17 de diciembre de 2026.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos futuros, los riesgos regulatorios y de exposición a China, y cómo reacciona el Nasdaq ante los próximos informes de semiconductores y software.",
+  "sig": "8c96815022c7a0",
+  "generated_at": "2026-11-29T04:38:25Z"
  },
  "updated_at": "2026-11-29T04:19:31Z"
 }
