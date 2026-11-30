@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-11-30T04:41:14Z",
+ "updated_at": "2026-11-30T04:45:56Z",
  "items": [
   {
    "id": "723f48287bc23b",
    "title": "Cover Story: Beyond the AI hype, bonds quietly pay up",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04OHg0SEl2UjRCRzNLY0lIallkZEExNXFLbU5ZcDM1UE42dEt5LVlNR3JhcE9ia3RwMU9WVE54M290aUVIUGVhc0JBUzlKdXZX?oc=5",
-   "source": "The Edge Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWZVOW5wR2gwX2JKUTFOX1V2bnd2YnV2TUlJNDNQX00tWDhIYVc1NmFjY0hmX0xuWlJkVnhFTWFwN0JHRU15MmloeTJCQ0hReXVpMWxiZlJqQkF0Q0ZYeXlvcTF5UHZxVHNxbWpISDBvcVZJSVlqUHNCUmxoU09YTXd6eTg2ZjlYcE4tblBVbXNKbXdnVVhqM3h1c3pudlZpUjJZ?oc=5",
+   "source": "KLSE Screener",
    "date": "2026-11-30T04:30:00Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -112,16 +112,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "e23cd75291f6d6",
-   "title": "GLOBAL MARKETS-Asia Shares Build a Bounce, Nvidia in Focus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yYnlWVW96ZnRFSHdxT25UNm9lVFhhbjhDQml0SUtUT2d2OFFLZmZCQXJpcWZLNjV2T2F4QkxUbmZwbTlpZHpUWWJkN3A3VmxISlpxZ1FHS1dQNUIwSmNicXJNTWRuVmM?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-30T03:01:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "cb2290b2cd2e6d",
    "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
    "summary": "",
@@ -130,6 +120,16 @@
    "date": "2026-11-30T03:01:00Z",
    "score": 8,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "e23cd75291f6d6",
+   "title": "GLOBAL MARKETS-Asia Shares Build a Bounce, Nvidia in Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yYnlWVW96ZnRFSHdxT25UNm9lVFhhbjhDQml0SUtUT2d2OFFLZmZCQXJpcWZLNjV2T2F4QkxUbmZwbTlpZHpUWWJkN3A3VmxISlpxZ1FHS1dQNUIwSmNicXJNTWRuVmM?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-30T03:01:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "fc5775197cd8a0",
@@ -155,8 +155,8 @@
    "id": "d3377c43c7f4a6",
    "title": "Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQd1Bta25oY19IVlp3azNuLWRBdElOVkU1TDB4Q3dUbUY5Q1JlMXFZRk16cVdqRHR4aHdYTlFIb3pVaWU5cDRCWkllX2NoMjlzVVRyT3BYamZuOTFBc3Bhc2VZTV9ENms5OEJUZkVpZmV1UUE3bWJfRGhlOE1hUEZYSHZFRDVhNURLVVpKMVYwLTctVkwxUkZ3N1lnMnB1d3gtQUQzWXJmRUFYdHlDcVFDSVNnX3pjeG0yaEwtbVRoUFJFbktmLXNoakxDc3RyaGdKOWJKVnhncTdQWHFNUnowOHgwUFpUN0RMU25xNGhfMjFZRFpMdnJGSTR1ZlMwTnVERDhFcFA3d0t4eERXQ1cwR1JPVGJMdw?oc=5",
-   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVDFMNlM3cjhLMXNjMFVFSTMtTmxNOEpHUUotdF83NEVNLVVIR3BabWpaSkYzblVHMGZQX1pXSEJxLTZEMkxDUDd5SEVjVGstajlZemtLem9OSVJHZ0Vvd05weUNRT2VjS0J4M0VuWkc0bkRuSVBMcmREQk1kaTlWclhBNVlYWGxBc2ZOMEpvS0NZbGFvNmQzdUFUYzdOUQ?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-11-30T02:47:00Z",
    "score": 4,
    "category": "Tecnológicas"
@@ -376,7 +376,7 @@
    "title": "Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets Wrap",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "date": "2026-11-30T01:45:00Z",
    "score": 9,
    "category": "Tecnológicas"
