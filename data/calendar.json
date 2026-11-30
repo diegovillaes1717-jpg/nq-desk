@@ -260,7 +260,7 @@
    "impact": "Alto",
    "key": true,
    "category": "Empleo",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K",
    "actual": "",
    "source": "Forex Factory",
@@ -288,7 +288,7 @@
    "impact": "Medio",
    "key": false,
    "category": "Crecimiento",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0",
    "actual": "",
    "source": "Forex Factory",
@@ -323,7 +323,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-11-30T20:39:46Z",
+ "fetched_at": "2026-11-30T21:08:28Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
