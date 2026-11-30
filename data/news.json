@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T06:30:16Z",
+ "updated_at": "2026-11-30T06:35:00Z",
  "items": [
   {
    "id": "86df4a4ec5f6f3",
@@ -255,7 +255,7 @@
    "id": "723f48287bc23b",
    "title": "Cover Story: Beyond the AI hype, bonds quietly pay up",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlplYnFVMk9VMzFoU2VHU00ySW5TRUp3U2RMdk1JS2V2OVl4LWU0UHNTcFZhTndOTnhfNDlUQ3RnRWlXcHYtX19TZHNabnE4bktfbk9FY1ZKTDRvQmUxa3AwNmV2Y2xkY2dEdWhIc3B3NW4yVFdXUDVDVWxvUEVYX0JZLWQ3WHdaZ09jNHVPbTlBRmZXNmZVWXhFRDYxZk1JUVhv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWZVOW5wR2gwX2JKUTFOX1V2bnd2YnV2TUlJNDNQX00tWDhIYVc1NmFjY0hmX0xuWlJkVnhFTWFwN0JHRU15MmloeTJCQ0hReXVpMWxiZlJqQkF0Q0ZYeXlvcTF5UHZxVHNxbWpISDBvcVZJSVlqUHNCUmxoU09YTXd6eTg2ZjlYcE4tblBVbXNKbXdnVVhqM3h1c3pudlZpUjJZ?oc=5",
    "source": "KLSE Screener",
    "date": "2026-11-30T04:30:00Z",
    "score": 3,
@@ -692,16 +692,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "754a17bbad302d",
-   "title": "Asian Stocks Build on Rebound as Nvidia Drama and US Payrolls Test the Rally",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16a2QzSzJsN05JaFN1UnF0MkgtWjFaMkJ2SEpCR0plSVg5X1N2Ql8za29uRHljeVRTcG9Pdy1fU0xGQnZ4VC1FOHdKT2Z4b0x0allHWkU3ekFYMFpCdEw5bnZia0xoNkEyMUtmYjFGaDZJcm9uQWc?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-11-30T01:45:00Z",
-   "score": 10,
-   "category": "Macro"
-  },
-  {
    "id": "321eefdbd0de78",
    "title": "Nasdaq Plunges 20% on AI Bubble Debate: Is the Tech Correction Nearing Its End?",
    "summary": "",
@@ -710,6 +700,16 @@
    "date": "2026-11-30T01:45:00Z",
    "score": 7,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "754a17bbad302d",
+   "title": "Asian Stocks Build on Rebound as Nvidia Drama and US Payrolls Test the Rally",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16a2QzSzJsN05JaFN1UnF0MkgtWjFaMkJ2SEpCR0plSVg5X1N2Ql8za29uRHljeVRTcG9Pdy1fU0xGQnZ4VC1FOHdKT2Z4b0x0allHWkU3ekFYMFpCdEw5bnZia0xoNkEyMUtmYjFGaDZJcm9uQWc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-11-30T01:45:00Z",
+   "score": 10,
+   "category": "Macro"
   },
   {
    "id": "bed190e0c03f25",
@@ -912,16 +912,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "47b912ea640849",
-   "title": "Asia shares bounce, Nvidia under the microscope",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
-   "source": "Reuters",
-   "date": "2026-11-30T00:59:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "07b614b0fe72a4",
    "title": "U.S. Tech Stocks Face Congressional Test as Jensen Huang Heads to Capitol Hill",
    "summary": "",
@@ -1012,6 +1002,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "47b912ea640849",
+   "title": "Asia shares bounce, Nvidia under the microscope",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xbHdPclpYdWRCV2ZGY2VZUGdvcXBPdldtWGpucG8xV29HSGJHYzBRRkdJX1h5YmJJZWlscGN6V3JLb3hpc0k3SDQydndTem8w?oc=5",
+   "source": "The Edge Malaysia",
+   "date": "2026-11-30T00:07:45Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "19af0e49843043",
    "title": "Asian shares build a bounce, Nvidia in focus",
    "summary": "",
@@ -1040,6 +1040,16 @@
    "date": "2026-11-30T00:02:05Z",
    "score": 9,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "21c56adf19415e",
+   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEluZXVlMHpMdGhKZi1uOWE3dlV2c3p6bnZSRng3VnJvMXhJb3NwSFkxRnVWNHZwNFJIa1hpUkVSTFpib2k2V1VEVnpFZFZ3MnlyRkZHTzlWckZvMVdreG5LYlVGQzlPZnI4NkpEU0YzNHNST0JpaFRJdVRrN05pYUkzSzBzRm9rOEMweHF0Y2FBQUZhOVpjUkFfT29OU2c5b3VXTHdYcGM1ZjI1YlVHaWhfeU1PUFgzN3NQakV6cmFEcE0wd1ZKR0hndlBQS0UwdWc?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-11-30T00:01:46Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "16cb5a1be9cd76",
@@ -1090,16 +1100,6 @@
    "date": "2026-11-29T23:43:02Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "21c56adf19415e",
-   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakFvS1NiQnFhdEc4dFZOczFIQi1paDZsYWQ2eWhfU09jT0t2bzhEcy1ZdzMwck1KZE53Wm91VExQa2tVTV9ibVdTOFRYeFd5aS1NSy1ETG9HMWRadTQ5cnFsUzIyNGxGeGFYNUpwWGFTVUc2Sm16aWxtTUt1SWlYcVkxY2FBZ2lNSzRIY3FkSEptMWxiU2lOSmJPZmNfWjU2QXVuMzFjbTY4c05sNU51Z3gyNkY1azdIa1cwaDVLTE1jTWx1emdsQlptTzdhQQ?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-11-29T23:39:34Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
   },
   {
    "id": "4d7f60b3fc91de",
