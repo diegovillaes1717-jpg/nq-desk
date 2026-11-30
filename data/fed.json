@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-11-30T21:56:26Z",
+ "updated_at": "2026-11-30T22:01:12Z",
  "items": [
+  {
+   "id": "8d6c251f99f01b",
+   "title": "Bowman, Supervision and Regulation",
+   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+   "source": "Fed · Testimonios",
+   "date": "2026-11-30T22:00:00Z"
+  },
   {
    "id": "ffb89bb62f963e",
    "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
@@ -312,59 +320,44 @@
    "link": "https://www.federalreserve.gov/newsevents/testimony/barr20240515a.htm",
    "source": "Fed · Testimonios",
    "date": "2024-05-15T14:00:00Z"
-  },
-  {
-   "id": "4cb7564f81738a",
-   "title": "Powell, Semiannual Monetary Policy Report to the Congress",
-   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives",
-   "link": "https://www.federalreserve.gov/newsevents/testimony/powell20240306a.htm",
-   "source": "Fed · Testimonios",
-   "date": "2024-03-06T13:30:00Z"
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal mantiene su atención en evaluar las condiciones económicas globales y nacionales para cumplir con su doble mandato de estabilidad de precios y empleo. Las comunicaciones recientes se han centrado en la supervisión bancaria, la economía global y la revisión de actas técnicas sin ofrecer grandes cambios en la postura de tipos de interés.",
+  "resumen": "La Reserva Federal se centra actualmente en la supervisión bancaria, la modernización de las pruebas de estrés y la evaluación de riesgos financieros globales, sin novedades recientes directas sobre cambios en los tipos de interés. Las comunicaciones se han limitado a aspectos regulatorios y discursos sobre el contexto económico internacional.",
   "tono": "Neutral",
-  "tono_explicacion": "un tono neutral significa que la Fed no da pistas claras sobre subidas o recortes inminentes, manteniendo al NQ a la espera de próximos datos macroeconómicos.",
+  "tono_explicacion": "un tono neutral significa que la Fed no da pistas claras sobre los tipos, manteniendo a la expectativa al NQ sin un sesgo claro de subidas o recortes.",
   "puntos": [
+   {
+    "fecha": "30 nov",
+    "quien": "Bowman",
+    "titulo": "Actualización sobre supervisión y regulación bancaria",
+    "resumen": "Michelle W. Bowman presentó ante el Congreso los avances en la modernización de la regulación bancaria, normas de pruebas de estrés y apoyo a la banca comunitaria.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "25 nov",
+    "quien": "Bowman",
+    "titulo": "Modernización de la supervisión bancaria en las Américas",
+    "resumen": "Discurso sobre cómo los supervisores deben aprender de fallos pasados y adoptar marcos regulatorios orientados a anticipar riesgos futuros en el sistema financiero.",
+    "impacto": "Bajo"
+   },
    {
     "fecha": "24 nov",
     "quien": "FOMC",
-    "titulo": "Actas de tipos de descuento",
-    "resumen": "Publicación de las actas de las reuniones sobre las tasas de descuento de octubre para las instituciones depositarias.",
+    "titulo": "Actas de las reuniones del tipo de descuento",
+    "resumen": "Se publicaron las actas de las reuniones de octubre de la Junta sobre las tasas de descuento aplicadas a las instituciones depositarias.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
-    "quien": "Lisa D. Cook",
-    "titulo": "La economía estadounidense en contexto global",
-    "resumen": "Discurso sobre cómo los choques geopolíticos y comerciales globales afectan a la economía de Estados Unidos.",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "20 nov",
-    "quien": "Christopher J. Waller",
-    "titulo": "Comentarios en el College Fed Challenge",
-    "resumen": "Reflexiones sobre la evolución de la política monetaria y la importancia de la comunicación clara de la Fed.",
+    "quien": "Cook",
+    "titulo": "La economía de EE. UU. en el contexto global",
+    "resumen": "Lisa D. Cook analizó cómo los shocks geopolíticos, energéticos y comerciales globales impactan en la estabilidad y en el mandato interno de la Reserva Federal.",
     "impacto": "Bajo"
-   },
-   {
-    "fecha": "19 nov",
-    "quien": "Philip N. Jefferson",
-    "titulo": "Política monetaria y choques complejos",
-    "resumen": "Participación en conferencia internacional sobre metas de inflación y gestión de choques económicos frecuentes.",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "18 nov",
-    "quien": "FOMC",
-    "titulo": "Actas del FOMC",
-    "resumen": "Publicación de las actas de la reunión del Comité Federal de Mercado Abierto celebrada a finales de octubre.",
-    "impacto": "Alto"
    }
   ],
-  "que_vigilar": "Próxima cita clave: la decisión de tipos de la Fed programada para el miércoles 9 de diciembre.",
-  "sig": "5a62876453179b",
-  "generated_at": "2026-11-30T12:43:42Z"
+  "que_vigilar": "Próxima cita a vigilar: Decisión de tipos de la Fed el Wed 09 a las 20:00.",
+  "sig": "8daa3104042a46",
+  "generated_at": "2026-11-30T22:01:15Z"
  }
 }
