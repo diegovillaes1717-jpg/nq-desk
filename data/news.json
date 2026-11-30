@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-11-30T03:06:53Z",
+ "updated_at": "2026-11-30T03:11:35Z",
  "items": [
+  {
+   "id": "a03503d4365883",
+   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+   "source": "CNBC",
+   "date": "2026-11-30T03:10:17Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
+   "id": "65f602be5022e5",
+   "title": "Fed's December rate hike viewed as stubbornness, not credibility",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkprYWhFYXVTTU9rUExwS2tvYlMwZjVSWGJUYThWLVJad3hhYl81bzAwdUFhcXVYck91bnJBZkFGeVUya0RMTmFCaGw1YVZjcTNfcGpPMktldmlBeV9pQktiUTlXZFFuVDVydHlpVTk3c0JMVENCRklGbjVUYldZbXBKZlJYTDJBd05XS1RpRjNZZ1l6MXY2blJlYw?oc=5",
+   "source": "KuCoin",
+   "date": "2026-11-30T03:07:36Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
   {
    "id": "afd02f01c9f5dd",
    "title": "China's factory activity contracts for a second month in November as economy falters",
@@ -40,6 +60,16 @@
    "date": "2026-11-30T02:42:04Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "9922e8bf9aa0f4",
+   "title": "US Fed enters quiet period as policymakers see inflation broadening",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
+   "source": "The National",
+   "date": "2026-11-30T02:37:30Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "d94bcc1fb105ed",
@@ -172,16 +202,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a03503d4365883",
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "source": "CNBC",
-   "date": "2026-11-30T01:56:07Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
    "id": "04bf13849463af",
    "title": "Nebius, CoreWeave Risk Being Booted Out Of Nasdaq-100 As Neocloud Selloff Deepens",
    "summary": "",
@@ -209,16 +229,6 @@
    "source": "Bloomberg.com",
    "date": "2026-11-30T01:45:00Z",
    "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "41459d52a7f6da",
-   "title": "Asia shares extend rally, Nvidia remains a risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHl3VnZqOENYaWNiNGJDam5rS1doMFpPS0llWTJXT29YZ3Y2QmFLQkRlYVZjdWprMzcyUm9JTWVIY1hseEt6X1JLbVE2T0ozcS1jM1Jibi1ac0dORlNYRnZTYUVjbm1tbmhkSVI5TVNfYTVjb1RDNWVFTEJXSVkyWV9XaTV5SS1ydV81RA?oc=5",
-   "source": "The Straits Times",
-   "date": "2026-11-30T01:45:00Z",
-   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -322,6 +332,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "41459d52a7f6da",
+   "title": "Asia shares extend rally, Nvidia remains a risk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXNVaWtRWUx1YWdIM0t4eUI4c3hvX05qVzdoVUI1bk02d3RaVzVlLWV2RWVWZWFLUFV2WDROOXlyZUktaWlxcEhSQ1B2Yk52aDJTeGIzWlhERGQ1TkdqVGtrbTJicy1OZ3NIcnR3WFo3OXBwVEtRaXpEZ2duY3cyMVRHbzlrcG81Q0IzU2hfZEx3emU3aU5HNElObU55RWJvYzU0RVZjTFQtaUxYSXc?oc=5",
+   "source": "Free Malaysia Today",
+   "date": "2026-11-30T01:29:51Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "612cec761f3446",
    "title": "Asian stocks, Nasdaq futures rise as AI rebounds",
    "summary": "",
@@ -329,6 +349,16 @@
    "source": "The Business Times",
    "date": "2026-11-30T01:29:00Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "437c031da70c67",
+   "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmdpTVpQS3RzT25RZ01sMFdzYnRCTmpJcW1JbW5lTFBNVV9vZk5Mcm8zcml6dUo3WW1BM1g1M2htSWNhNUhHZTl1cHhHZDBzNmlwNmdKeU9YQng2eDFQUHlBcVI5VnNRUC03YXVYYWUyUUEtbldSYVdzSmo5aFRGaXBnRFdRbUlacUF2U2MyOVpTRWNEeW9TVENYZ3RlODg?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-30T01:20:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -370,16 +400,6 @@
    "date": "2026-11-30T01:08:33Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "437c031da70c67",
-   "title": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmpEWWxEYnpGbnYzaEcyZHhUbVlmSlpVX21rLUtUYVV0Q0dzUG9RUE02d0h2OFJpaVV0WmNZZzAzMml6RzlHMDlJcUx0ZVdwMl9qNFpPb1Nac09lUFlIQTRRajRNcFVFOFdKQlBnZzExSURRUzNnZ0RyNHlpTUlJNkRFMEhQU2hqMFZLdmpkMTJYWGhjU1kycGQyaW9KbGxFSWNlSHJBQm1kSzBlckZTelpxeUFZaWNtQ0sydmhvR3E1ZVBIR0VR?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-11-30T01:00:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "07b614b0fe72a4",
@@ -482,16 +502,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "21c56adf19415e",
-   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEluZXVlMHpMdGhKZi1uOWE3dlV2c3p6bnZSRng3VnJvMXhJb3NwSFkxRnVWNHZwNFJIa1hpUkVSTFpib2k2V1VEVnpFZFZ3MnlyRkZHTzlWckZvMVdreG5LYlVGQzlPZnI4NkpEU0YzNHNST0JpaFRJdVRrN05pYUkzSzBzRm9rOEMweHF0Y2FBQUZhOVpjUkFfT29OU2c5b3VXTHdYcGM1ZjI1YlVHaWhfeU1PUFgzN3NQakV6cmFEcE0wd1ZKR0hndlBQS0UwdWc?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-11-30T00:01:46Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
    "id": "16cb5a1be9cd76",
    "title": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage",
    "summary": "",
@@ -515,7 +525,7 @@
    "id": "e11bd0b4cca40c",
    "title": "iM Securities sees Huang testimony and Fed meeting shaping year-end stocks",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ0gGUAUFVX3lxTE9JX3Z1ajY0TDFZUUtJbklyR2Riak43WXJwbENUVXB5eFhMT1lkdDFKaWI2V1ZPa3dYdWFHd0N3S0JGTTd5TWJaT0h3eDVhVHNMbUZHcTBhenZ0WHhSN1lHNVhJcG5VVVEzNlctclB4dTUySlBTUHFrb24weGdUWnFFazNKaGhZT2FXUkxwR2ZDd0FyYVA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWZvcFZZWk1wbUF3cGFrMExGRDVUV2pUMW5HUUV2cTROQ2x3YXY0SWZuUnNibDJmRUp1al9vYTJSVkRqaWloN2JzZU52UktBcFpqNHBmOFg3SWxqcHo3LXRIUkIxOTFfX3FoU2xlNnNUMlhvaVhra1FlanYwNjJaVdIBlAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ?oc=5",
    "source": "Chosunbiz",
    "date": "2026-11-29T23:50:00Z",
    "score": 6,
@@ -530,6 +540,16 @@
    "date": "2026-11-29T23:43:02Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "21c56adf19415e",
+   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakFvS1NiQnFhdEc4dFZOczFIQi1paDZsYWQ2eWhfU09jT0t2bzhEcy1ZdzMwck1KZE53Wm91VExQa2tVTV9ibVdTOFRYeFd5aS1NSy1ETG9HMWRadTQ5cnFsUzIyNGxGeGFYNUpwWGFTVUc2Sm16aWxtTUt1SWlYcVkxY2FBZ2lNSzRIY3FkSEptMWxiU2lOSmJPZmNfWjU2QXVuMzFjbTY4c05sNU51Z3gyNkY1azdIa1cwaDVLTE1jTWx1emdsQlptTzdhQQ?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-11-29T23:39:34Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "5846a12771daee",
@@ -733,11 +753,11 @@
   },
   {
    "id": "3dd5aff0101bb3",
-   "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+   "title": "Gene Munster Says AI Stock Owners \"Will Be More Than Rewarded a Year From Now\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1dpZURvTFVSM2pUVnNyLUJKbVF6aTJfa0FZYy1xNElHNjkxQ2w4WW1UcW5UUTNnN05vRl9nRFUwOEpUeVR2aWgtY3ppUElLSXdHNXFFQXVtWXltN0oxRGstckh4R0RYZks3Ymt5TUhsN19MdUNiSmN3aGJNM2hyWGUwV0VKNGtETGtvVDJ4Vy1vTkF4bmc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-29T22:17:16Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHB1eGxDN1VoUWJsUXEyYzdVNDItOGROTnlLcGQtalFHT2FPSUpHUy0zak81dkVzWDRUVmM2TlhTRHlsb1hjMG5HdkRHM1NaM1RxMXhSWnpfcURQcjhfak1rZTFqdTQ2QjVHTnVCYXprSDlpUTFsN013STllYzUyWERxUnI0aVR4VGtWUW1CdS1CdHdzTFhaeWJrVGlZUjROdnYwNVhVNktuMFR5UkFkQ2ZkSWV6UEptZHdHbw?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-11-29T22:17:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -875,9 +895,9 @@
    "id": "069691488cc3ea",
    "title": "Bitcoin vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDlSQVBDeDd5VTNIZFFmSjVNM01OcmFFVlFuQTRqVE93TkhnTFNXaW5sMFp6dW9oWC1IcnhKaUx0ZndCNlhVaVQxbW01VEFTdU05c3ItVlNwUjR5RUlPUGxYRUZiYmhVS281TEZhdFRiTHBXaWhaZ0R1Q3RZc2QtVXdXVWJSeVhEcGV4dFNfRmNTc19GN0xWT3hoeGt0aGdYQnkxUUh2bmpwdVJXRTY2OHpOYkZNZk43Y2xfcjhqcWRkY1I1?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-11-29T21:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVY5c2tQQ0lGOEVZdHdKdzJrRjVabnMyV1huLW5GbnlVWTljYVh1TTJkX094LUl2N241M0VnS3BTQlI1S1NBallhZ2NjQjJocHJ3X1JYOXd5QjRaZmhFb1RJbTJEZkwwX0tNSWFRc3I3aTdBV3NfWV9hNzFjLUtrVTBmVndVTjc3Xy0ycG9EamkzZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-29T21:07:11Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1179,26 +1199,6 @@
    "source": "MarketWatch",
    "date": "2026-11-29T19:00:00Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2b7a253bfd231a",
-   "title": "Nasdaq and NYSE Arca prepare for 23-hour stock trading starting December 6, 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmwxRUFCYzZlTk1TN2NKNjFGNlZtN3VNaHFwREgxUGlhZG9LTWw0LUlZRUVDNDhadDE3QVVDaXRkaDJSWEI0bnRya0k5eGMwOFZNQ2lpaEhlVGlaejhqREl3d185akhXVW1OOXFCOW9ENnhGZ2p5SzQ3WVhXU2k2NDFPRmFMWTlKX2RMclBDRGZISDJDWU1Hd0VzN3YtX21aSU5wQzdtc2F5ekFPUXZOM240R2hnSEsydHd5cXBEZDhpRTlPejhJ?oc=5",
-   "source": "Business Upturn",
-   "date": "2026-11-29T18:57:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7ccbeb2df31742",
-   "title": "Apple (NASDAQ: AAPL) Hits Its 30th Record Close Of 2026, But A Retiree's $1 Million Stake Comes With A $183,000 Tax Trap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNF8yQ2twOUZudkgwN1R1UDFXUXk0bmNiVGRQLVZySU1BRmE2dlJQT2VfUlhvdlhZV1FvaFpTWmx1bFI4Sm05bUJGNmxoZUdPNEItZHJiNUxtRXJhM3cxZjVwanVoU1FnT2tVZlNrQnZuRUlXRHFINHV1UDBkWjJkNlFlZXkzejFBWEFrcTlkcFY2bTBkTUFZQ201R2sxNDhRRkdHbnhzdVc2dGRXV3F3ZVVPbkFZYmZ2OFFlZnpFc3pVbXlTVDZNSEF3UE92YUFTOXVEZlpCZERvQ1paeEhFdUItVktIel90dWlFS1ZwQ2xuUW8?oc=5",
-   "source": "Foreign Policy Journal",
-   "date": "2026-11-29T18:56:00Z",
-   "score": 6,
    "category": "Tecnológicas"
   }
  ]
