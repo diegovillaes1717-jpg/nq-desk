@@ -285,21 +285,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales de las grandes tecnológicas han sido mixtos, destacando el sólido crecimiento en beneficios de Nvidia que, sin embargo, no logró calmar del todo los nervios del mercado. El Nasdaq ha reaccionado con cautela ante la incertidumbre generalizada y la disparidad entre los gigantes del sector.",
+  "resumen": "Los resultados recientes de Nvidia mostraron un beneficio mejor de lo esperado, aunque no lograron calmar los nervios del mercado ante dudas de gobernanza y restricciones. El Nasdaq ha reaccionado con cautela y movimientos mixtos en las grandes tecnológicas.",
   "puntos": [
    {
-    "fecha": "17 nov",
+    "fecha": "18 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados sólidos pero con dudas",
-    "resumen": "Presentó un beneficio por acción de 2.68 superando lo estimado, pero el mercado reaccionó con cautela y caídas bursátiles ante la incertidumbre por el cambio de liderazgo.",
+    "titulo": "Resultados sólidos pero nervios en el mercado",
+    "resumen": "Presentó un BPA de 2.68 superando lo estimado, en medio de la salida del ex-CEO y dudas de inversores, provocando caídas y movimientos mixtos en el índice.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "18 nov",
+    "empresa": "Apple",
+    "titulo": "Aumento del interés bajista",
+    "resumen": "Tras sus resultados previos de Q3 con un BPA de 2.1, el interés corto en la acción subió mientras el mercado evalúa su crecimiento futuro.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "18 nov",
+    "empresa": "Netflix",
+    "titulo": "Acción bajo presión",
+    "resumen": "Con un BPA previo de 0.87, la acción tocó mínimos recientes cerca de 59 dólares cotizando a múltiplos más bajos tras los movimientos del sector.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "27 nov",
+    "empresa": "Palantir",
+    "titulo": "Mejora de perspectivas",
+    "resumen": "Tras presentar un BPA de 0.44 superando estimaciones, la compañía elevó su perspectiva de crecimiento anual impulsando el optimismo en IA.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "27 nov",
+    "empresa": "AMD",
+    "titulo": "Impulso por IA",
+    "resumen": "Reportó un BPA de 2.09 batiendo previsiones, lo que generó un fuerte repunte en la acción gracias a catalizadores de crecimiento en centros de datos.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre.",
-  "que_vigilar": "Vigilar de cerca la capacidad de los gigantes de mantener sus ritmos de crecimiento y el impacto de los cambios directivos en el sector.",
-  "sig": "0d3aa7e7475640",
-  "generated_at": "2026-11-30T11:23:05Z"
+  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la evolución de la demanda en inteligencia artificial y la reacción del Nasdaq ante las próximas presentaciones de diciembre.",
+  "sig": "c272ab477b7892",
+  "generated_at": "2026-11-30T14:23:12Z"
  },
  "updated_at": "2026-11-30T10:35:55Z"
 }
