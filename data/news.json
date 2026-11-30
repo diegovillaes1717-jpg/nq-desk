@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T23:13:26Z",
+ "updated_at": "2026-11-30T23:18:09Z",
  "items": [
   {
    "id": "41ccfc8a35d197",
@@ -9,6 +9,16 @@
    "source": "Reuters",
    "date": "2026-11-30T23:04:07Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ceb1e3a4af7629",
+   "title": "CNBC's The China Connection newsletter: World after Nvidia",
+   "summary": "China's artificial intelligence companies now have greater urgency to adhere to Beijing's self-sufficiency push.",
+   "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-11-30T23:00:01Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -100,16 +110,6 @@
    "date": "2026-11-30T22:21:53Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "aaebaaa0a25da8",
-   "title": "Nasdaq Rallies as Fear Gives Way to Greed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemgwX0pUOW9ZODV4YVNXOFZHVVZDWndiZmFsUjRoQlpoaHdFSVhKZ1F0bjYyZ2haZHJfZXBsZm00em9jLW05bmVWV0xrbHRpRkNjbDFyRXhJMTdqRVFDSHNIcjJUbzRVRGlXTXZ3dWo2XzltXzVpQ041Ml9faS1kQzNXZnJ6c3Z3S1ZjTTNkb0M1QQ?oc=5",
-   "source": "FOREX.com",
-   "date": "2026-11-30T22:08:35Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "0a99179ee3e24f",
@@ -802,6 +802,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c94d4f6fe4fcb3",
+   "title": "What a wobbling stock market means for Fed rate hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+   "source": "Axios",
+   "date": "2026-11-30T18:26:31Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "b7e6d54fe9c966",
    "title": "Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar",
    "summary": "",
@@ -810,6 +820,16 @@
    "date": "2026-11-30T18:25:27Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "4e87bad7aba043",
+   "title": "Week Ahead: Non-Farm Payrolls, EZ inflation, Australia GDP and AI in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2NHa0NsTEhsV2dXSDJ6b2NtYXc5ZFI3VVdla25KR212X0VmdWxaTW9RcWVQM0FwX0pLemIyRlBsWnRqZFoxXzFUN3JkelFHQnhMZTBaTUZOTkR6NnNxNV9NR2RNRzVlc3pmVDhNZWl6dG5oM3ZTaEhTc2djaFc1T2pTWnpBWEU3eUtKdHVLa0FwdGpjN01XV1llVjB0aVF0OHc?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-11-30T18:24:30Z",
+   "score": 12,
+   "category": "Macro"
   },
   {
    "id": "fb80fc5e14546e",
@@ -900,16 +920,6 @@
    "date": "2026-11-30T18:00:06Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "c94d4f6fe4fcb3",
-   "title": "What a wobbling stock market means for Fed rate hikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
-   "source": "Axios",
-   "date": "2026-11-30T17:57:06Z",
-   "score": 6,
-   "category": "Fed y tipos"
   },
   {
    "id": "b5a932b9e70b90",
@@ -1189,16 +1199,6 @@
    "source": "StoneX",
    "date": "2026-11-30T16:52:08Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4bf2b568820b71",
-   "title": "Fed Expected To Continue Raising Rates, Shining Spotlight On Xtrackers’ T-Bill ETF TRSY",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTWtuSnAxcjhPazJCdGN4XzZBZnRMSDNXV0I4blhISTdnbUttdnB0Zkx6WnZFTUpGS2FOTFFFZmZjZVZrLTdveWdPdWJGRUtGUEtJNENkcWY5TFg2OUFsV0VYWnBybXAyejVfaHdjM01ZMzZ4N0lZdFJOX2p3elo1clhjZFpFenZfSTByTWxOdlNXV2RzQkJGaDdDeWtKMEUybUxvTEwwaFJLSEE4WGRpbFF0c2dOTzJZbUF6R2FYcWxPbU14R1RmazdhajRiT2U0OVk0SFhGbDlILVVfazZlRg?oc=5",
-   "source": "Benzinga",
-   "date": "2026-11-30T16:49:44Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
