@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T02:00:36Z",
+ "updated_at": "2026-11-30T02:05:28Z",
  "items": [
   {
    "id": "04bf13849463af",
@@ -9,6 +9,26 @@
    "source": "Stocktwits",
    "date": "2026-11-30T01:58:42Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "41320ae0e46fa6",
+   "title": "Crocs Stock Beats Bitcoin, Nvidia and Gold With an 89% Rally",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UTkIwQ1RaLV90Y0FmenlTQTFIUGU5aFNtYkVneDhDVEZOdWU0YXRyOEtIX3ZhUTVBbk5rOWR0X3gyWk84bENLQUtlZWJkeDRpRkY2enFJTnBLY2d3RHhMTXUwNUVCQnVmTl9wVEdB?oc=5",
+   "source": "BeInCrypto",
+   "date": "2026-11-30T01:57:42Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "2c1c11730c0d62",
+   "title": "NVIDIA CEO Jensen Huang to Testify Before U.S. Congress Amid Regulatory Shifts in the AI Industry",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVEwbWVwY2ZFUWNvTFloVk5RMnE1NF9SSkpEajNwX3BORDJ5RG1NR0MtaXUybjhSWGFQeHhyRUNsd2g3aDhtQTJ2NFJZNllzWEdoMllzNUFqdkNGVGItbWZkd2drcUNlWk1QSDFUVkhBYi1YRTVSLU5iOXhmS1RaSng2LVVVSmZmU1pIMzktS2RicS1qYUcyR0M3WldJeHNIUmFIOWZjR3ZFTFpGSVI4Uzl2dmpYUENKenJBdGdHZw?oc=5",
+   "source": "KuCoin",
+   "date": "2026-11-30T01:57:10Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -40,6 +60,16 @@
    "date": "2026-11-30T01:51:00Z",
    "score": 14,
    "category": "Macro"
+  },
+  {
+   "id": "bed190e0c03f25",
+   "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-11-30T01:45:00Z",
+   "score": 9,
+   "category": "Tecnológicas"
   },
   {
    "id": "41459d52a7f6da",
@@ -285,11 +315,21 @@
    "id": "7727e7c9b8e7ba",
    "title": "Asian stocks, Nasdaq futures rise with AI in focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanZHZDdmZHlocDRxSjNTaU9YZHYzZjB1Q3hZUUxBdXlTbll3aEdMTjQ1ZVp1TkZWd0dGTDkxcWMtbFBUbHdGU0Z2WmpLWjBmYzZPanNSOHFJUVRwbFBVaE5MVnFLZlExQVJpbDJ4b19GVDd4Z1ZXUFV2TUNRZVRlOHVBb2ctdWw5eFpXWHBpZXFCU0hyWG1yOFJn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0g0UUE4RnRLTEE4MHZTYm9Xbm5lRkJpYk1RQnd3SVlzOHBFVjBXX0QwV04yNDRiUWdYcUc3VjNCS2owcWo0QlRJY0N2ZHBxdUxuRTdvS1lrY3ZYUmlzNTdrTTRaRGtsQW5oTDF0T3FFZFBrUUJoQW8wdXQ5OU0tc0hRamlyR3pQbExvdnp4YTRXMHprcWFuYmpxMTY1eU0?oc=5",
    "source": "The Edge Singapore",
    "date": "2026-11-30T00:02:05Z",
    "score": 9,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "21c56adf19415e",
+   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEluZXVlMHpMdGhKZi1uOWE3dlV2c3p6bnZSRng3VnJvMXhJb3NwSFkxRnVWNHZwNFJIa1hpUkVSTFpib2k2V1VEVnpFZFZ3MnlyRkZHTzlWckZvMVdreG5LYlVGQzlPZnI4NkpEU0YzNHNST0JpaFRJdVRrN05pYUkzSzBzRm9rOEMweHF0Y2FBQUZhOVpjUkFfT29OU2c5b3VXTHdYcGM1ZjI1YlVHaWhfeU1PUFgzN3NQakV6cmFEcE0wd1ZKR0hndlBQS0UwdWc?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-11-30T00:01:46Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "16cb5a1be9cd76",
@@ -315,7 +355,7 @@
    "id": "e11bd0b4cca40c",
    "title": "iM Securities sees Huang testimony and Fed meeting shaping year-end stocks",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ0gGUAUFVX3lxTE9JX3Z1ajY0TDFZUUtJbklyR2Riak43WXJwbENUVXB5eFhMT1lkdDFKaWI2V1ZPa3dYdWFHd0N3S0JGTTd5TWJaT0h3eDVhVHNMbUZHcTBhenZ0WHhSN1lHNVhJcG5VVVEzNlctclB4dTUySlBTUHFrb24weGdUWnFFazNKaGhZT2FXUkxwR2ZDd0FyYVA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWZvcFZZWk1wbUF3cGFrMExGRDVUV2pUMW5HUUV2cTROQ2x3YXY0SWZuUnNibDJmRUp1al9vYTJSVkRqaWloN2JzZU52UktBcFpqNHBmOFg3SWxqcHo3LXRIUkIxOTFfX3FoU2xlNnNUMlhvaVhra1FlanYwNjJaVdIBlAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ?oc=5",
    "source": "Chosunbiz",
    "date": "2026-11-29T23:50:00Z",
    "score": 6,
@@ -330,16 +370,6 @@
    "date": "2026-11-29T23:43:02Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "21c56adf19415e",
-   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakFvS1NiQnFhdEc4dFZOczFIQi1paDZsYWQ2eWhfU09jT0t2bzhEcy1ZdzMwck1KZE53Wm91VExQa2tVTV9ibVdTOFRYeFd5aS1NSy1ETG9HMWRadTQ5cnFsUzIyNGxGeGFYNUpwWGFTVUc2Sm16aWxtTUt1SWlYcVkxY2FBZ2lNSzRIY3FkSEptMWxiU2lOSmJPZmNfWjU2QXVuMzFjbTY4c05sNU51Z3gyNkY1azdIa1cwaDVLTE1jTWx1emdsQlptTzdhQQ?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-11-29T23:39:34Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
   },
   {
    "id": "5846a12771daee",
@@ -523,11 +553,11 @@
   },
   {
    "id": "3dd5aff0101bb3",
-   "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+   "title": "Gene Munster Says AI Stock Owners \"Will Be More Than Rewarded a Year From Now\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1dpZURvTFVSM2pUVnNyLUJKbVF6aTJfa0FZYy1xNElHNjkxQ2w4WW1UcW5UUTNnN05vRl9nRFUwOEpUeVR2aWgtY3ppUElLSXdHNXFFQXVtWXltN0oxRGstckh4R0RYZks3Ymt5TUhsN19MdUNiSmN3aGJNM2hyWGUwV0VKNGtETGtvVDJ4Vy1vTkF4bmc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-29T22:17:16Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHB1eGxDN1VoUWJsUXEyYzdVNDItOGROTnlLcGQtalFHT2FPSUpHUy0zak81dkVzWDRUVmM2TlhTRHlsb1hjMG5HdkRHM1NaM1RxMXhSWnpfcURQcjhfak1rZTFqdTQ2QjVHTnVCYXprSDlpUTFsN013STllYzUyWERxUnI0aVR4VGtWUW1CdS1CdHdzTFhaeWJrVGlZUjROdnYwNVhVNktuMFR5UkFkQ2ZkSWV6UEptZHdHbw?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-11-29T22:17:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -552,16 +582,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "0af9249a110b86",
-   "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-11-29T22:03:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "3d0842dc20e843",
    "title": "Nvidia's (NASDAQ: NVDA) AI Supply Chain Surges As Five Linked Stocks Post Double-Digit Gains On A Single Trading Day",
    "summary": "",
@@ -569,6 +589,16 @@
    "source": "Foreign Policy Journal",
    "date": "2026-11-29T22:03:00Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0af9249a110b86",
+   "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-11-29T22:03:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1170,36 +1200,6 @@
    "date": "2026-11-29T17:58:46Z",
    "score": 3,
    "category": "Macro"
-  },
-  {
-   "id": "e32bddba9cddf1",
-   "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUtxNHF6ZUw5ZnFxdUNOcUhTSWFxNHdlcXltel9vM1VOWGpmTHRYbEZETUFxYTlOQ0lHVENmMUc4ZmN0OVQ5LVlDeHRtSjd0bUN3bi1xeGFsWWRhOTNjVHM1X29fa25ieUNpU3pyN1FKbV91TGttaVBrVzRnd3JicUxEOHByQlHSAYwBQVVfeXFMTWdGUjBLWUVVMk9HOHRpdEZjaklQWkFmZnF4Q09sUC1qUVNYSHBwOWpCcDlMZDZkS3g0VEtpa1JwOXRoZGJpZ3B1SVl2Ym9JR0FudGw3cDBGWkRWam5BOGN6d2VmclBlTnVta0s4LVN1VmJBM1g3S2MwbDZLc3pwZmdfbFhXS0s1aExZNTY?oc=5",
-   "source": "The Hill",
-   "date": "2026-11-29T17:55:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "66b331f1fc24e0",
-   "title": "Fed Rate Hike Fears Pressure S&P 500 and Nasdaq",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ldi1UMC1XeWZ2MVdtWENtSEp6TThUVHR3V282aWVWWkpKb0Jkem9CRUlEM0lhUjNhRVVSTjdfbnREQ0YwR2RpNzdUcV9zNWtTOTlTSnEweEhIWEFhSjJrRUtyTHFFYnJsX09vag?oc=5",
-   "source": "cwibc.co.id",
-   "date": "2026-11-29T17:49:00Z",
-   "score": 10,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4250bc36894f20",
-   "title": "Retail Bought $4.4B of Nvidia, Anthropic; Sold $1.4B of Rest",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWdRTDNPZ1kxYUpjTUxlV2sxZGtBMU5LeEFXNXR3T3NrcUdLM3gyYnVCQXhRRGQyQjJpdDVJNlFqT0NsOUkwNUoxRThiNFlVVzNiNWRhXzJZY1dGUjZwWE5GaWo2ZE51VDFKWDFneTFjTWhjZGpISllMbWhsQVZYVnpFbEpNTUZla3daSg?oc=5",
-   "source": "FourWeekMBA",
-   "date": "2026-11-29T17:48:09Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
