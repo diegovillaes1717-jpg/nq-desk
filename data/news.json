@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-11-30T17:52:34Z",
+ "updated_at": "2026-11-30T17:57:20Z",
  "items": [
+  {
+   "id": "247efec3a637cf",
+   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+   "summary": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+   "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "source": "CNBC",
+   "date": "2026-11-30T17:56:47Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "9200b9fa81cdfb",
    "title": "Australian Dollar flirts with 0.6600 as Fed tightening bets mount",
@@ -242,6 +252,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "5db8b9ad6b8fc5",
+   "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
+   "source": "Reuters",
+   "date": "2026-11-30T16:44:48Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "4c993af393072c",
    "title": "This is how the AI boom could end badly",
    "summary": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
@@ -462,16 +482,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "97ba86fddce7ec",
-   "title": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjNRNzA4cVZNNU1XNkE4ai1wcEdQQ1ZrbVhKcWkxV0I5S2Q1U2lJZlJfWG5HZ1FZQkdhUGhMOUdmVU9hUlV2NnIzeXoyN1BiZmh2OVFhNlVzZnlJSXNjZkp3SUNDUG5Ral9LSkkwaDBsWGR1UUN3bF8ybURRUWVzWkphRVBqRmVON3ZuM1dWdFBGV3g5Tncxd3FES25XSlA0TkZPbWdLTEFzdXlrUUZCMXZLQWQ?oc=5",
-   "source": "FOREX.com",
-   "date": "2026-11-30T15:56:28Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c4f299d5be7061",
    "title": "Rising tech stocks help Wall Street trim its big loss for November",
    "summary": "",
@@ -609,16 +619,6 @@
    "source": "BBN Times",
    "date": "2026-11-30T15:34:16Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5e641c352164a2",
-   "title": "Nasdaq Holds Key Level Before Nvidia Events",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LQTJUZ1dlaUxEa0dUSlhXS2xPOVhkZzFGTjFNOWVxVnVFdGt1dXB6YXJJS3p4UnlwbTdZY3NQbjJKbnYyeWVvN2xwOXE0Um9vZDVIbm5IOThhMFpPb1FUU1ZQYnUwczJsbUV4OTlxblFZcHE1?oc=5",
-   "source": "TradeStation",
-   "date": "2026-11-30T15:33:45Z",
-   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -982,6 +982,26 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "5e641c352164a2",
+   "title": "Nasdaq Holds Key Level Before Nvidia Events",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jNW1PaUIzbHU0cHR3Zi1zUE9WclZaZG5pTi1oREVQb09fY2w2aVh5aXQ5dlhVeS1kNHUtWXNjdGktUkF4blhaX193UHNFQWtKLUdWODRBZ0JZYndjbGs2SHZJRzNNakJWaVNBT3lHdkFxLVU?oc=5",
+   "source": "TradeStation",
+   "date": "2026-11-30T14:37:01Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "97ba86fddce7ec",
+   "title": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdm1HeUlYdHFNbnBVSHNrM1NnVTZxOTVHbXB0MDZvRE1hWGxnWU5CZm11cmplMzFZc3ZJeS1ldGhFMHFOalNJellxVWM0clkxVW05dy0tb0JRbDJNUkpUcV9UZ2hQb2lyeDRIMHJXa2xLRkd5ZmhiSFplb2JVMjBLZEJBNUluUE5xb2RBdkVKQXM5UnRZZEM4MHgwVE9UemhJYVlRSUxsSDRtWHZVT0pkcA?oc=5",
+   "source": "FOREX.com",
+   "date": "2026-11-30T14:35:57Z",
+   "score": 8,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "ac14e784b40f39",
    "title": "Nebius and CoreWeave May Be Removed from the Nasdaq-100 Index — GuruFocus",
    "summary": "",
@@ -989,16 +1009,6 @@
    "source": "Oninvest",
    "date": "2026-11-30T14:34:39Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5db8b9ad6b8fc5",
-   "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
-   "source": "Reuters",
-   "date": "2026-11-30T14:34:25Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1012,22 +1022,22 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "ef541c18184ebf",
-   "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
-   "source": "Reuters",
-   "date": "2026-11-30T14:33:48Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "360a6201459d1d",
    "title": "Nvidia Gets the Attention. This Stock Could Get the Orders.",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYnZXYkFXUzdHTkpvSFdxNll3c0Fha1c4eXE4WDc0dEdUZ2ZkY0lnR09mU0ozSFFyajJMdGJxaEx5UE0tM3dEVllLRTN4YlAwWE9SV25ZMmdQVmVrTkZEWVhzZjl6ZEV0ZGxUWmRxYjFwaWpWeTlHMGp2emNsZVJ2T2x0NXRYVlp2bXRrWnNTM1VSYmQwQjdNQUZaVmxKdU94bmw0?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-11-30T14:33:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ef541c18184ebf",
+   "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGVZM09zZmw2dGc3MHdVRUxnX2FKYmc3WWNmNU5RSG9sbG85Vm56M3BEZ1lma3dwMjJVc2FRY1dJT2ltZWFNTHdCS3phME5zVmdtVV81dy1kdnJfYjhheUk5YXVxdG1WTnA4MnBlR1lISENjWDVsbkpYNDVkRk5WUnRvS0t3VnRYY2FwTEs3NUx6QmczdF9uWllKaXlkdw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-30T14:32:14Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1190,16 +1200,6 @@
    "date": "2026-11-30T13:57:09Z",
    "score": 9,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "4df1bac7684c11",
-   "title": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY09aTkNRQm9nVG9qYUMyNEtJLXZ2YmhVczJ0Qm9Dd0ZNTG83cEExbGxmTVFKN0RwaHhfdnJwQ0xXNnpsWlA5dE9XZ0JodzM5NFZLXzFvUG5kWDM0U081N2pjM0FHTHB6Q3VkRnlGbDZiZEM5aHRIUjBBelEwcDlwVFd1eWlZM3hhNzhpeQ?oc=5",
-   "source": "GoldSeek",
-   "date": "2026-11-30T13:54:23Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
