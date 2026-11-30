@@ -1,15 +1,25 @@
 {
- "updated_at": "2026-11-30T03:16:18Z",
+ "updated_at": "2026-11-30T03:21:00Z",
  "items": [
   {
    "id": "a03503d4365883",
    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025.",
+   "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
    "source": "CNBC",
-   "date": "2026-11-30T03:10:17Z",
-   "score": 4,
+   "date": "2026-11-30T03:20:02Z",
+   "score": 6.0,
    "category": "Macro"
+  },
+  {
+   "id": "fe8bb826d2dd5b",
+   "title": "Lawmakers Question Trump's Role in Nvidia CEO Jensen Huang's Return - NVIDIA (NASDAQ:NVDA)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcUgzTlFMcVBtUEpMblcwckR3ZFIyR1FIS3lkN0E4WFZFbDRKWXBNN0JvS1FOU0trc2M2RUlHR3g5cTZnNEw1SDRHa1NmN2owSGZZRUlvNlNLNnRRZTRwLUhoRXpxd0xqbUVkOFVNQnRyb3dPQTlZekhwUURydWg2aVBBczlGa3pxdmhXdlAydGZENTNFc2FQZ0pxUGM3aU5OR2U1SDVESENSM3pNUHdvZV8wSHhIOGFJaWRuOVFDMk1jX0Q2OGdWeUdmVm1mUFNqMTA2OEV5ZEN6VnVMMEZvVTdzeFRydllXZHJ6X3lIdkY?oc=5",
+   "source": "Benzinga",
+   "date": "2026-11-30T03:14:48Z",
+   "score": 8,
+   "category": "Tecnológicas"
   },
   {
    "id": "65f602be5022e5",
@@ -20,6 +30,26 @@
    "date": "2026-11-30T03:07:36Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "cb2290b2cd2e6d",
+   "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJacWUyTkFRbkh5d2djVGRPMEd1VHRfT2pNM3FvclVKZGhVbWxXY0ZlNGExOUdQaEVWV1U4UzNWM2o2UUdkWEFrSXR4aE5tRFVTYWlQT29Lcnp1blFFT3Q3ekhMdkhleTlhZjJ6M3dBV05NemxCUDFpSkZEZlc2R2h0M2NVc2psY29uQjVmM0t1WGJyMXR0bDF3UTh2a05LUkVHNGdJLVBYZE1jbi1STHQ5a2w1cF9KV2FncA?oc=5",
+   "source": "FXEmpire",
+   "date": "2026-11-30T03:01:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "fc5775197cd8a0",
+   "title": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJBM2cxYTg0bWwzdThlX0J0RzNCVkNVQUhIaC03RHZDR2thcDRxeGs5NlAtLTlfVkliM2VtcXNoR2VLb0M1ZDh4QTZlejAxMTFfRUZPZENLbC1qMVBQWUpfRGpjMnlrbGRxUW11Vm1JMkFfOTdhUEp6SGttV1dZenVXam1mLVM1NExFOHd3MVpZUHBibnBNd3hHT0xrRGdlRUVXd0dWY29ZcGhIc2V0SmtjUEVrejhmeW5ZeUNYN1U?oc=5",
+   "source": "investingLive",
+   "date": "2026-11-30T03:00:23Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "afd02f01c9f5dd",
@@ -107,7 +137,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFlzWGpTYl9sdHFFMEVQUzVYcHY5YlMtWndkRHhEX0t0cmVTY0V2NmczUm1YUkNhODB3LVBITC1Ga3Ftb2pzaXc3ZFFfd2dxVzFqcTNITGZRckhwZ0FCa2l3dVNBdm1ua01JWFNuS2ZNZ2Nud0F0WGNVN0NWTVRQLXFuWXlrcDd5RlNhN0VVT09oSXRZMDNRM1JrbGhvdmlkOXZZ?oc=5",
    "source": "investingLive",
-   "date": "2026-11-30T02:33:15Z",
+   "date": "2026-11-30T02:33:20Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -452,16 +482,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "cb2290b2cd2e6d",
-   "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlJacWUyTkFRbkh5d2djVGRPMEd1VHRfT2pNM3FvclVKZGhVbWxXY0ZlNGExOUdQaEVWV1U4UzNWM2o2UUdkWEFrSXR4aE5tRFVTYWlQT29Lcnp1blFFT3Q3ekhMdkhleTlhZjJ6M3dBV05NemxCUDFpSkZEZlc2R2h0M2NVc2psY29uQjVmM0t1WGJyMXR0bDF3UTh2a05LUkVHNGdJLVBYZE1jbi1STHQ5a2w1cF9KV2FncA?oc=5",
-   "source": "FXEmpire",
-   "date": "2026-11-30T00:18:51Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "bd33a3f62f34f3",
    "title": "Steady jobs to keep Fed focused on inflation",
    "summary": "",
@@ -502,16 +522,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "21c56adf19415e",
-   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOEluZXVlMHpMdGhKZi1uOWE3dlV2c3p6bnZSRng3VnJvMXhJb3NwSFkxRnVWNHZwNFJIa1hpUkVSTFpib2k2V1VEVnpFZFZ3MnlyRkZHTzlWckZvMVdreG5LYlVGQzlPZnI4NkpEU0YzNHNST0JpaFRJdVRrN05pYUkzSzBzRm9rOEMweHF0Y2FBQUZhOVpjUkFfT29OU2c5b3VXTHdYcGM1ZjI1YlVHaWhfeU1PUFgzN3NQakV6cmFEcE0wd1ZKR0hndlBQS0UwdWc?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-11-30T00:01:46Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
    "id": "16cb5a1be9cd76",
    "title": "AI Stocks Look Cheap, But Skeptics Say It’s a Mirage",
    "summary": "",
@@ -535,7 +545,7 @@
    "id": "e11bd0b4cca40c",
    "title": "iM Securities sees Huang testimony and Fed meeting shaping year-end stocks",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ0gGUAUFVX3lxTE9JX3Z1ajY0TDFZUUtJbklyR2Riak43WXJwbENUVXB5eFhMT1lkdDFKaWI2V1ZPa3dYdWFHd0N3S0JGTTd5TWJaT0h3eDVhVHNMbUZHcTBhenZ0WHhSN1lHNVhJcG5VVVEzNlctclB4dTUySlBTUHFrb24weGdUWnFFazNKaGhZT2FXUkxwR2ZDd0FyYVA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWZvcFZZWk1wbUF3cGFrMExGRDVUV2pUMW5HUUV2cTROQ2x3YXY0SWZuUnNibDJmRUp1al9vYTJSVkRqaWloN2JzZU52UktBcFpqNHBmOFg3SWxqcHo3LXRIUkIxOTFfX3FoU2xlNnNUMlhvaVhra1FlanYwNjJaVdIBlAFBVV95cUxPSV92dWo2NEwxWVFLSW5JckdkYmpON1lycGxDVFVweXhYTE9ZZHQxSmliNldWT2t3WHVhR3dDd0tCRk03eU1iWk9Id3g1YVRzTG1GR3EwYXp2dFh4UjdZRzVYSXBuVVVRMzZXLXJQeHU1MkpQU1Bxa29uMHhnVFpxRWszSmhoWU9hV1JMcEdmQ3dBcmFQ?oc=5",
    "source": "Chosunbiz",
    "date": "2026-11-29T23:50:00Z",
    "score": 6,
@@ -550,6 +560,16 @@
    "date": "2026-11-29T23:43:02Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "21c56adf19415e",
+   "title": "Australian Dollar holds losses below 0.6650 ahead of China's PMI data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQakFvS1NiQnFhdEc4dFZOczFIQi1paDZsYWQ2eWhfU09jT0t2bzhEcy1ZdzMwck1KZE53Wm91VExQa2tVTV9ibVdTOFRYeFd5aS1NSy1ETG9HMWRadTQ5cnFsUzIyNGxGeGFYNUpwWGFTVUc2Sm16aWxtTUt1SWlYcVkxY2FBZ2lNSzRIY3FkSEptMWxiU2lOSmJPZmNfWjU2QXVuMzFjbTY4c05sNU51Z3gyNkY1azdIa1cwaDVLTE1jTWx1emdsQlptTzdhQQ?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-11-29T23:39:34Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "5846a12771daee",
@@ -753,11 +773,11 @@
   },
   {
    "id": "3dd5aff0101bb3",
-   "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+   "title": "Gene Munster Says AI Stock Owners \"Will Be More Than Rewarded a Year From Now\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1dpZURvTFVSM2pUVnNyLUJKbVF6aTJfa0FZYy1xNElHNjkxQ2w4WW1UcW5UUTNnN05vRl9nRFUwOEpUeVR2aWgtY3ppUElLSXdHNXFFQXVtWXltN0oxRGstckh4R0RYZks3Ymt5TUhsN19MdUNiSmN3aGJNM2hyWGUwV0VKNGtETGtvVDJ4Vy1vTkF4bmc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-29T22:17:16Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUHB1eGxDN1VoUWJsUXEyYzdVNDItOGROTnlLcGQtalFHT2FPSUpHUy0zak81dkVzWDRUVmM2TlhTRHlsb1hjMG5HdkRHM1NaM1RxMXhSWnpfcURQcjhfak1rZTFqdTQ2QjVHTnVCYXprSDlpUTFsN013STllYzUyWERxUnI0aVR4VGtWUW1CdS1CdHdzTFhaeWJrVGlZUjROdnYwNVhVNktuMFR5UkFkQ2ZkSWV6UEptZHdHbw?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-11-29T22:17:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -818,6 +838,16 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVm9ubWdGUjBmak13V3l2TElCRzVpZzZDRUJTeGF3dm9tZmdfLUpld3R1d3VYV3Jxb1VyVG1UVXNfNHhRWHd4NVF2Q3ZuVGpzS0FmZ3dhUjlUNWhQVzlLOF9nU25TMzYtZ0xoTFJzR3RHbDlJN2JRWnRiYmZzLS11a0EyX3h5dnVMWlZXYm9BV28yVUVEcjdNMFM2YVQ0YTNsZkE?oc=5",
    "source": "FOREX.com",
    "date": "2026-11-29T22:00:15Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "fddf1fa39cf696",
+   "title": "Vance joins Trump for a rare round of golf in Florida ahead of a week focused on Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOUJYajhIUkluWllsVFhzWWgwZ0I1RFNrUlRSQWpyczk0UHZsY0NKM0RVSW9DNzFrOWh4SmpQMG9RT0I1XzBYSVFjdEhvVW5PcEROQlJPeHJlY2xyVXZYVDd1ZHhSQTZ6NVhvYXRNYUNyQU9YbEtIRUlOUXloVDQyWGFpNA?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-11-29T21:58:25Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -895,9 +925,9 @@
    "id": "069691488cc3ea",
    "title": "Bitcoin vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDlSQVBDeDd5VTNIZFFmSjVNM01OcmFFVlFuQTRqVE93TkhnTFNXaW5sMFp6dW9oWC1IcnhKaUx0ZndCNlhVaVQxbW01VEFTdU05c3ItVlNwUjR5RUlPUGxYRUZiYmhVS281TEZhdFRiTHBXaWhaZ0R1Q3RZc2QtVXdXVWJSeVhEcGV4dFNfRmNTc19GN0xWT3hoeGt0aGdYQnkxUUh2bmpwdVJXRTY2OHpOYkZNZk43Y2xfcjhqcWRkY1I1?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-11-29T21:07:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVY5c2tQQ0lGOEVZdHdKdzJrRjVabnMyV1huLW5GbnlVWTljYVh1TTJkX094LUl2N241M0VnS3BTQlI1S1NBallhZ2NjQjJocHJ3X1JYOXd5QjRaZmhFb1RJbTJEZkwwX0tNSWFRc3I3aTdBV3NfWV9hNzFjLUtrVTBmVndVTjc3Xy0ycG9EamkzZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-11-29T21:07:11Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1169,36 +1199,6 @@
    "source": "Stocks Down Under",
    "date": "2026-11-29T19:12:09Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f3d89a923ae08c",
-   "title": "Nvidia halts Southeast Asia orders amid US export controls: Semafor",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0N4Y3NCUjR3YzVpbTNzUE1jYmlyOGF4VjBrZmUzQjEwejg1Wi1pZ3k3ZGJYTVN6d3I5ODJxOEdKRmNGYlJTMTc5anhIQ3gxNVAzcnlHc1YxdUIxZ25ya1BCb09MT0lOdG5GcFdyeTVYQndyOVY2M2xlY2IxMW5qdjJDMmxmdzdzMjFWd191RW9yal83ZnBmS2VR?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-11-29T19:06:19Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ee5089ced3183b",
-   "title": "US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUkZzUGVxLVNNYUdDZk9kRExzUWh2Q0JrNFNoQUlwSy1TQTVrdi1yVDd1S0ZHRUNSSlVEYmU0cUVkNUo2UWRmcXhuUENjeTZvamtpY1JUVkZkaE5nbkVDN1ozRHdaQ2FlTkxROHhzMmZwWmZkZUpBbml3WlFwWGRZdHRmcV94Y0NtOE5XLVVjeURQWEotUHlSTnpXaXJ2S0ZUOWl3STRyeTA5UWM4SHZPUnhDMHFhbG5pQ0V0b1VHam5zMGQ2NjNMRVJYMlpXMFJITzVzeHdhVkRiMjkyQ2dsV2lraUlWcndqUzMtYUZ1RWdXVVnSAfgBQVVfeXFMTmtQSDktaDB6ZTN0ZV9tU21LSDFOV2RtMEd2M0piZGFQN1FfWTRsVkVYVkxSUXVCMGdzLXNFSmsxeXBKYkk0N2lrZGVnQWw2X2FzeHBPQWZjLV81dkd0S3VQb2w0bEFjNkpNaVJhcUdpWmFrVDFOdnh5TkFibmp2NFlGVnd4dmFTWTgtWWNpZzE2LWljdnM3M0ZLajJjR0IzVF8wTWxYeEJFeVlqNVJrcE9tSnpKZDM2R293ekdRNVBDak9SRHRqTHFDQ1pCTlpLd1N2YW5VTHpvdGliMlVNNzF3aWw5UWFOcm53T3FCLXJ3LUZfeGthZ1o?oc=5",
-   "source": "Hindustan Times",
-   "date": "2026-11-29T19:05:14Z",
-   "score": 12,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "c8a0ee9d9df1cc",
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-11-29T19:00:00Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
