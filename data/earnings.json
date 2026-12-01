@@ -8,7 +8,7 @@
    "hour": "amc",
    "estimated": false,
    "eps_est": 6.32884,
-   "rev_est": 6830593430,
+   "rev_est": 6830578620,
    "eps_act": null,
    "rev_act": null
   },
@@ -107,8 +107,8 @@
    "date": "2027-02-01",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 0.52023,
-   "rev_est": 2671797880,
+   "eps_est": 0.52291,
+   "rev_est": 2674889040,
    "eps_act": null,
    "rev_act": null
   },
@@ -301,5 +301,5 @@
   "sig": "37209ffe41e028",
   "generated_at": "2026-12-01T14:36:58Z"
  },
- "updated_at": "2026-12-01T10:40:09Z"
+ "updated_at": "2026-12-01T16:41:03Z"
 }
