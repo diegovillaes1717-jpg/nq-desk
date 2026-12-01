@@ -285,45 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han tenido un comportamiento mixto con un claro protagonismo de Nvidia, cuyos sólidos datos generaron un fuerte movimiento en el mercado. A pesar de las buenas cifras generales, el impacto en el Nasdaq ha estado condicionado por la incertidumbre en torno a algunos gigantes.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido desempeño de Nvidia que superó expectativas y lideró el sentimiento del sector. A pesar de algunas decepciones puntuales como en Meta y Google, la fortaleza en semiconductores y IA ha mantenido al Nasdaq con soporte.",
   "puntos": [
    {
-    "fecha": "18 nov",
-    "empresa": "Apple",
-    "titulo": "Sube el interés corto",
-    "resumen": "El interés corto en Apple aumentó tras sus resultados del cuarto trimestre, reflejando cautela entre los inversores.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "18 nov",
-    "empresa": "AMD",
-    "titulo": "Reacción mixta",
-    "resumen": "Las acciones de AMD se mostraron mixtas tras el informe de beneficios de Nvidia, aunque mantiene expectativas de aceleración en ingresos.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "18 nov",
+    "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "BPA superior al esperado",
-    "resumen": "Nvidia presentó un BPA real de 2.68 frente a los 2.47 estimados, superando expectativas en su primera llamada desde la salida de su CEO.",
+    "titulo": "Supera expectativas",
+    "resumen": "Presentó un BPA real de 2.68 superando el 2.47 estimado, lo que impulsó fuertemente el optimismo en el sector tecnológico y de IA.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "19 nov",
-    "empresa": "Netflix",
-    "titulo": "Descenso tras resultados",
-    "resumen": "Netflix registró caídas desde su último reporte de beneficios, situándose cerca de mínimos anuales.",
-    "resultado": "Supera",
-    "impacto": "Medio"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre.",
-  "que_vigilar": "Vigilar la evolución de los próximos reportes de semiconductores y software en diciembre para medir la fortaleza del sector tecnológico.",
-  "sig": "4a84a9b79427ad",
-  "generated_at": "2026-12-01T05:32:19Z"
+  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y las cadenas de suministro en los próximos informes de semiconductores.",
+  "sig": "0b054373668242",
+  "generated_at": "2026-12-01T08:36:47Z"
  },
  "updated_at": "2026-12-01T04:40:00Z"
 }
