@@ -285,21 +285,61 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido desempeño de Nvidia que superó expectativas y lideró el sentimiento del sector. A pesar de algunas decepciones puntuales como en Meta y Google, la fortaleza en semiconductores y IA ha mantenido al Nasdaq con soporte.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidos beats en gigantes como Nvidia, superando las estimaciones y apoyando al Nasdaq. El mercado ha reaccionado de forma selectiva, premiando los fuertes crecimientos en IA y penalizando aquellas sorpresas negativas importantes.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas",
-    "resumen": "Presentó un BPA real de 2.68 superando el 2.47 estimado, lo que impulsó fuertemente el optimismo en el sector tecnológico y de IA.",
+    "titulo": "Sólido beat de Nvidia",
+    "resumen": "Presentó un BPA real de 2.68 frente a los 2.47 estimados, superando por 8.4% y generando gran optimismo en el sector.",
     "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Microsoft",
+    "titulo": "Microsoft cumple expectativas",
+    "resumen": "Reportó un BPA real de 4.89 superando el estimado de 4.72, manteniendo la estabilidad en el índice.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Apple",
+    "titulo": "Apple bate estimaciones",
+    "resumen": "Registró un BPA real de 2.10 frente a los 1.98 estimados, con una sorpresa positiva del 5.8%.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Amazon",
+    "titulo": "Amazon decepciona en beneficio",
+    "resumen": "Obtuvo un BPA real de 1.89 frente a los 1.96 estimados, quedando ligeramente por debajo de lo previsto.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Meta",
+    "titulo": "Fuerte tropiezo de Meta",
+    "resumen": "Presentó un BPA real de 3.83 que quedó muy por debajo de los 5.42 estimados, marcando una caída del 29.3%.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Alphabet",
+    "titulo": "Alphabet defrauda al mercado",
+    "resumen": "Reportó un BPA real de 2.12 frente a los 3.01 esperados, decepcionando fuertemente a los inversores.",
+    "resultado": "Decepciona",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y las cadenas de suministro en los próximos informes de semiconductores.",
-  "sig": "0b054373668242",
-  "generated_at": "2026-12-01T08:36:47Z"
+  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 9 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la evolución de la demanda en centros de datos y semiconductores en las próximas presentaciones de diciembre.",
+  "sig": "259f4c6a23ba1c",
+  "generated_at": "2026-12-01T11:36:55Z"
  },
  "updated_at": "2026-12-01T10:40:09Z"
 }
