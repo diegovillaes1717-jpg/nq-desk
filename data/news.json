@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-01T15:33:48Z",
+ "updated_at": "2026-12-01T15:38:34Z",
  "items": [
+  {
+   "id": "faeaf0cb3d0536",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "source": "CNBC",
+   "date": "2026-12-01T15:37:08Z",
+   "score": 3.5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "6c22c7a7bfb666",
+   "title": "Apollo’s Slok Says Fed Risks ‘Big Mistake’ with December Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-01T15:31:10Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ae6c6ae50f2e19",
+   "title": "US Federal Reserve Rate Outlook Becomes a Major Global Macro Focus as Investors Reassess 2027 Risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkJiVXp1ZHlMNzB6OFFKcUZyU0J4WG43M2ZyWFk4ZGdCWEhvWlUyTG92bEJBR0JxbXhRQ2IwQl9lWS1ka1lid3lZeUNfOG9icjJvM2pseS11TzRvaHZBZmx0elR0ZGp6SFJwOW9zV0EzZjlhcnRuWGY4Ynd4RzlJcEQzWEZ2RDNVdHRRQ2RQcHhUelM0aDhsdXpLUzNaX0sxWHFhOTAtbHNWOGdkNWhwNGFXcWlGWE9NWlZQWnA5cXh1S3lFcHZpSTlFUGdfdGExdWlj?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-01T15:31:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "8c521c95366097",
+   "title": "US Treasury Yields and Fiscal Risk Becomes a Major Global Macro Focus as Investors Reassess 2027 Risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcW1hTFNhTks5OWh5OGhUYVVfT05BQk5GN3RRVkFEVFFmN05penFKUnFEYk5ramtqUXFMNFdnd2IteXBOU0ZQMVV4OHNxVXFPLUF0RVBfZ0VWcFUyMm9ucWZmTTJXdzlkd0d2RGhJOEZfbVdrTUd0M1JXazdBMTdGVGt5S1loZ3p2TG05X3VrTHpIXzE4dmY5NDl3b1pWb200ZnlXdmpkSkFwUlpfMVQ2c0hIRkZqZ0RUWWU5WnRuMEhTT1daZUp1aVZEZlJjRWg5LU4wSXRpcw?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-01T15:31:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
   {
    "id": "e8f5b9b2e547f0",
    "title": "Market Framework Launches Live Tool Showing Whether Profitable Prop Traders Are Long or Short Nasdaq Futures",
@@ -12,16 +52,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "faeaf0cb3d0536",
-   "title": "China restricts exports of humanoid robots — and underlying tech",
-   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-   "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-   "source": "CNBC",
-   "date": "2026-12-01T15:25:29Z",
-   "score": 3.5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "b58353998caf17",
    "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
    "summary": "Shares of the chip maker remain well below their IPO price.",
@@ -29,16 +59,6 @@
    "source": "MarketWatch",
    "date": "2026-12-01T15:24:00Z",
    "score": 4.0,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d6802cd7558a5d",
-   "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLUI2RlQ5bmswejFzQ25BemZwU2UzM1J1X0VhZXlKWVZ2T0g0aExkMFRsa1dDLUtxWDN6MFlONkhiZW9OU1EyNy1HWmRKdVFPSEJya3lJMEd3Yk9yamg0bnJSSEE3RGxwbUR5bElGUkx6cGxkeENTaE1vVVdaYTg5NFprTS14NTdQYTFnTjJJVlJRSmh0OXpLdk5ZQUtDZVhXNHl5SlJoY2ZnR05yR1MzclFmWE14S0Y3VGc4NjVDYlFRSlMzbEJlZHRsSGFReHV2NmFnZUJjd3I2aXl2ZVctblZ6Yw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-01T15:21:32Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1042,6 +1062,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "d6802cd7558a5d",
+   "title": "NVIDIA Falls 19% YTD: Why Investors Should Hold NVDA Stock for Now",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT0tmRDV1VFJlM1hkNXRBLWREVUNrZlBzTDBXY1paRHFJODZZU2N6eE9HMUh0elR6dEd3UmQ3T1pnN0M5WFFZOWhCT18tbmpEX3B3QUtaM3QteUt0Rnh6Rm5UQWtPb0dSV0s2ZU5GdDFWMkpnZEVWSHlVWWZDZ3dJb0t0UmxVX25MMUx3VHVLeFZxSDk1OExJUEIyWVYtT2hPXzY0UE9LVWlqU180VzlzZmxabWlFZHFXWll0UA?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-01T12:58:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "49f8259e0d1ce3",
    "title": "Nvidia debuts space-based AI server for orbital data centers designed with SpaceX",
    "summary": "",
@@ -1169,36 +1199,6 @@
    "source": "Axios",
    "date": "2026-12-01T12:30:19Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "41d66422c179f0",
-   "title": "CBRS Stock Jumps On Nvidia Deal: Chipmaker Also Unveils SpaceX Space Computer At GTC Washington",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1UtTzl1M184RDAzZVVWVElFNmhvUXYyN3cyS2dDRVVBaHp2eFR6MVpnYy05VHNFc2RNS0tCNk1PbGxBYnZyZHFDZkpkSUtER0NxV09PdklSVDRZOGJZZUo2WUJHWXM0aEJiYjY5V3Q4V1B0NU1CMGRyWHp1WjA2Y1V3YXdpdHdaTmhwSmZ0M3o0SEVrSDRJ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-01T12:29:49Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "73a745cf2d500a",
-   "title": "S&P 500 Futures Hold 0.5% Gain as Nasdaq Futures Rise 0.8%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOZzlGUDRNRkFYOXhFYVV4VGtfTlp0NG5xN0t3TXJfaXU4MkREbFJ1NEVnenhIMnI3RHhMS1RoNG12ZkYzN0FhWUZia0VLbGZRRGdWUnFIXzRVQQ?oc=5",
-   "source": "TOKENPOST",
-   "date": "2026-12-01T12:23:37Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9de308376b9263",
-   "title": "Nvidia’s New Compliance Chief Will Report to Jensen Huang",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXNHQVlsX1NySkR3NjhSMkY1WTVuSGs2ZjBUeDZyRjlYSjVNMlZQNHkwYl9jWDlVX0Y0c1RVRDBMa1hCTDE3RWljeWdZNDBqSHZFZHk4OElhTHZvUmZaLTdLak90N0kxdXJady1QbzhqUV85Z2RBRXNwYlVJZEFlaW52UzNZbDhVYjVpR3FLR2xjZk9WcG91TzFBT3EyQ2c3eTNqYg?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-01T12:22:48Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]

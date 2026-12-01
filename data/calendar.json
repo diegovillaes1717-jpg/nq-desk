@@ -234,11 +234,12 @@
    "category": "Empleo",
    "forecast": "7.44M",
    "previous": "7.52M",
-   "actual": "",
+   "actual": "7.74M",
    "source": "Forex Factory",
    "type": "Empleo",
-   "_tries": 1,
-   "_tried_at": "2026-12-01T15:14:40Z"
+   "_tries": 2,
+   "_tried_at": "2026-12-01T15:38:21Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "dbadcbf2ab8b4c",
@@ -325,7 +326,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-12-01T15:09:55Z",
+ "fetched_at": "2026-12-01T15:38:21Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
