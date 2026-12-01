@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T12:19:26Z",
+ "updated_at": "2026-12-01T12:24:09Z",
  "items": [
   {
    "id": "44c31259db0650",
@@ -49,6 +49,16 @@
    "source": "Bloomberg.com",
    "date": "2026-12-01T12:00:00Z",
    "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3d40cbc9663931",
+   "title": "Former New York Fed President Dudley Backs Another Rate Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZTdQQ3BfY2dfRkRoOF9LSlZvcnpYcmozNHVadTl2cXhJd0R3MXBVZndvZzFERzBsN2lfcld5Q01LVXpFUDVNMWE0enZ2eTlzTlpMYTN5YWZMRUk?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-01T11:59:36Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -120,6 +130,16 @@
    "date": "2026-12-01T11:46:54Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "992c71746ff829",
+   "title": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTZ0N09UQUkySXF0Zy12by0tQlU1aFVsN3BsX0tMS0NJbHVBZEpGTlIzbjhUOTZjRjhFazVFbDVIYUl0Tm8ydHBKTG1EQks1SThSSnV3eGVSVm4waTBRbC1WOEJoTnp6R1BScjFudkFMNWlwR3RPZmlSQVRHbEFIUkx6OFBMTWpFUUFOWEFyUWJ3STZ1dUotMEFET1U5bDQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-01T11:41:17Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "3a599772050f05",
@@ -242,6 +262,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0ec2d53b83693f",
+   "title": "ROI-Oil shock didn't stall 2026 growth, leaving the Fed at sea: Mike Dolan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRW01WkVsd2pLT3VBRnI3alVreTc3UkNBM180ZVU2TTdpSG93R2NYY21pcF9HZVZwOHJnTzd6QnJOTmRhREc5eGFSZUFDUUJ0aFJNWklhVnd4amdxVnlHV1M5SFpyRENzM3ZpeXJiTFV2eXRnQzJyNVBsOHBSRkJFVG85SW4zYkZvMVZFTnd3MGgxRktGSW01aWlKUWNaLXlUWTdfSDVhQ2R5WEpsaEVJWDlUN2dRVU9PYXJ3RF83d0hDaW9rQ3JTajVZNUNCWTjSAc8BQVVfeXFMTUVtNVpFbHdqS091QUZyN2pVa3k3N1JDQTNfNGVVNk03aUhvd0djWGNtaXBfR2VWcDhyZ083ekJyTk5kYURHOXhhUmVBQ1FCdGhSTVpJYVZ3eGpncVZ5R1dTOUhackRDczN2aXlyYkxVdnl0Z0MycjVQbDhwUkZCRVRvOUluM2JGbzFWRU53dzBoMUZLRkltNWlpSlFjWi15VFk3X0g1YUNkeVhKbGhFSVg5VDdnUVVPT2Fyd0RfN3dIQ2lva0NyU2o1WTVDQlk4?oc=5",
+   "source": "Devdiscourse",
+   "date": "2026-12-01T11:01:14Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "247f6fcb3e4ae8",
    "title": "CFPB, Fed, OCC Increase Exemption Thresholds Subject to Annual Inflation Adjustments",
    "summary": "",
@@ -282,16 +312,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "87001b9cb1d3e1",
-   "title": "Global shares rise, dollar eases ahead of Fed rates bet",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmZzZWdweXY2M1k4aVdGX1lLQW4tMjRTQjkyNV9FZXRzTHJ4REdWM3NJd1RKMHVkQzgzSnhlX3dYblZnTmk4WDhuT2NHVmQ1ck96YlM3ejF3WVlrOWswT0FsZ0EzTnk3N2VicWxzN01OSk9CMmJ5cU42anhxNi1RbVl6VlZDamF6Z0w0Q0lxWlp0ZWpUUFNTa0QyQXJwSmtFRHhOZg?oc=5",
-   "source": "The Canberra Times",
-   "date": "2026-12-01T10:55:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "a34f238c33ce19",
    "title": "Commerce group head downplays threat of trade war from latest Trump tariffs",
    "summary": "",
@@ -322,12 +342,32 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "87001b9cb1d3e1",
+   "title": "Global shares rise, dollar eases ahead of Fed rates bet",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZkZBck1Td2pHaXZSWnRKQVR4c182VFhEQ29mRU5seExFZGNJNUwtbnd3NE9RWEN1VW1FTUZQY25Ma3BPZGhRM091bjdIamdra2RnUjVkMXhycU0xVl83STFHUXBONHZJaHg2Y2RPSmVEXzdMbGh2NExPYmRNUjZtM0dibWN2ejE3Qkc3RUk5Zll0TVBOTHBMRzhXSG11clBtdTVSWmRjZ1o?oc=5",
+   "source": "Illawarra Mercury",
+   "date": "2026-12-01T10:48:53Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "c6e44824ce71c2",
    "title": "Treasury Yields Rise as Investors Await Key US Jobs Data",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXRkhQNUhuOWJUZGp3YjJPb3hNWm9BckxURHlmNjJYSVFndG9uOWpOQl8yS2V4YlNwcDRqQmJ1Mk14cUgyS2RVRXpLZHpxSWNDZGNWMUJNVjdlT3dCVURNcHZzb2pQeUZVTGJaSG40WXVLeUE?oc=5",
    "source": "BeritaJejaring.co.id",
    "date": "2026-12-01T10:44:53Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "b79455d0646ebc",
+   "title": "Treasury Yields Rise as Investors Await US Jobs Data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uYnIycVB6YWY0cjBUTGtTb0hZV1RMY2doUGVkTElFTWZRdHAtQkozR0FhNVZZNWwwOE1Yb09aQmh0d0o3ZWJ5Zlg4a2tHSnNnZUhfSzZwNS1aZExoMjV5V3JETUQwUTNrbzVOZ2hR?oc=5",
+   "source": "Demokratis.co.id",
+   "date": "2026-12-01T10:43:31Z",
    "score": 3,
    "category": "Fed y tipos"
   },
@@ -340,16 +380,6 @@
    "date": "2026-12-01T10:42:19Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "b79455d0646ebc",
-   "title": "Treasury Yields Rise as Investors Await US Jobs Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBakpuWExoNFJ5a1E5Vl83X3pwSndETFhwbVA5MGR5OS1yTXZTVWZvX0hwSWN3bHZYUG15WnVQaThRSEVBb3ZwM1dyUm1SQjhKSV9XbWtSYTJQSndSdHl1Wlc0NA?oc=5",
-   "source": "cwibc.co.id",
-   "date": "2026-12-01T10:41:18Z",
-   "score": 3,
-   "category": "Fed y tipos"
   },
   {
    "id": "78b61d6479e9c0",
@@ -370,26 +400,6 @@
    "date": "2026-12-01T10:34:42Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "53eab3f1a6a9f3",
-   "title": "2-Year Treasury Yield Climbs to 4.69%, Signaling Less Fed Easing Ahead",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZGdvVEtnUVVLZ2hfYlBPcG5lQTc0NTh0SHVIN040Y214M0dsWGFuS1RHZXd3NWdkSUdUMXhxTkxfdVpwYUM0UWV3bTRmbmZ4WTIyOGJ6ZGhlMFhsQmVBY3ZCbDl3RWEweVY1QmZNMmdVdXZJOVA4MjRGeDFkNE5NT1pCM0gtTlB0WGxjMFQ0NGhiY3JhclNxeE5XLU5YX0gyTHRXaHlfN1dSVlVHaXpQdnZRX3lvVURkTTdobllUQVBULVRpX0lKWg?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-01T10:33:55Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "6ee5376f43138c",
-   "title": "10-Year Treasury Yield at 4.94%: What It Means for Rates and Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlpfX0N3R0VfSG9VQVFpWWZiWVFJNVF4SXZmRWxRVXlpVjJ2R2JGTjJYVlRTcnB0azl2U1Zza1dSTkVWcnBpTl9OQlVlZHFrMmRrVjFFc3A4SkFYdFktMjRIeUZpenk4NVBkNC1DeFlMSE1RRVU2Mm4tZFNKdWpUazV3V2JWNVl5NkRmZFRyMnJaemNsQ3F1TGpkR095aF8zNmdHdnNPdVBDR29sYno0V2tjNjdGRk10RFVRelN2TTNtaFItQzBF?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-01T10:33:55Z",
-   "score": 5,
-   "category": "Fed y tipos"
   },
   {
    "id": "f8b84357b4f7da",
@@ -540,6 +550,16 @@
    "date": "2026-12-01T10:10:25Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "7ec5765c1d099c",
+   "title": "The Fed’s alchemy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUkFySjdERlVQRklfQnNlS2F5Z2RFcWV1NnJHbmhEaFFBa2RsV3QyQVBQMS1LYy1ST2hPc1o2ODU0bC1BbFdkY2xDU1AyX0V0MGNGSDZKeFdkcGZGb3EwajVJbjVSRGJ6Z1pkWWxzTHVMbEdUTHJsLVlEWndHTjNLV0NSQTdzVThvOWh4WjBWaEhncVdtdE45Sk1GYXBqYjg1VWs3ZG4tRFllZw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-01T10:08:37Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "f4ba12f5430731",
@@ -775,7 +795,7 @@
    "id": "b0e49b60f00e64",
    "title": "Treasury Yields Edge Higher Before U.S. Jobs Data",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMY282X2hkNE9CYzEwbjZpY3FaRnQyNTVqQmhWS2Vja2xGNEdhT3lITFNXX3lQRlE3OExmbzRKYmNzN0FHZzBjbHFuVjMwUzNJT25TQm43ODZ6TUNpUmhKSmlYY1Nxb2Jwa2I2WlZ1ZHFYQ2F6STRyR0xB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMGtJdFZzOThHam5VUDFJdVlTZzBNZm84UEI1VzBSeGRGdzI1THFjWmFFWnBiYmFRNjNpcldveEF5eXV1bktYNWJxSUNGZXpySFdOZEp2MTRzNFRoSE8xekRtYW5KZWh2eUdtR2VyNDlHYlcteUJWcVIxR3RYS25JLUljeHVXNWltMmw0R0E1VlZjOWVCajdkVTlkQ2tKRmtjcjZtMnlCdkJWY29FdWFuVUdwUG1zTlQ2cy14b0ZuaDhuRjVCbm5UUC1SenhYZzJYMDNjNmNtS1hsSFNIUjFlaV9XMHg5a1lnZWQzNWxudXV4VG9k?oc=5",
    "source": "Oz Arab Media",
    "date": "2026-12-01T09:30:33Z",
    "score": 3,
@@ -1178,26 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3TEFkRFdHdnVzTTI0aHQwczlnbFprNTN4N29CUlJya3lTaDREaWRGbmp1RzYzcnV1SUsyZVNhRHBlQV9JejlPU3FHeldqUU0xSUZzVzgtTnZmQ3NoTEhDdWpOdnNxS0NULTdSeTI0OFpINGxxMXNpZg?oc=5",
    "source": "Crypto Briefing",
    "date": "2026-12-01T07:10:37Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4f4ac0761e87ca",
-   "title": "IXIC: Nasdaq Gains 1.4% as AI Stocks Rally, but November Ends in the Red",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVl0RlRrRWVKWFk3aHltdlF3M0lsZXRaRzROTUtKRGVUWHItTk1wMDBOekF2NGl3dldmMWxtWU9oamdoa09wLVd4X2hGcFFvcW5MYlRzYTZRYVB3ZktPaTNtLUpDTUZlWG44aU05ZjROUEVjc2hBTkFIWFFpaW5LYTl4VU9QV05CaW8zTGE0MGRqa3g2VmtOZ2RSVkNoem5jekt3Ql9qMjFMcXUtTG1aNnRMUjJVSEVnMzlYUFRzVkJzMVowNzRDclU1QQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-01T07:06:47Z",
-   "score": 11,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "3bd275d8a7921a",
-   "title": "U.S. 10-Year Treasury Yield Could Reach 5.10% by End of Q1 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HYlhvYkVycVNzbmRPanFURGJnTlZWNV95MFVjOGRTVllBNW9vU1FyX3NEc1FWc1Boci1uU3d5NGZLUGxsYUhXZHJaU2Z5QUVsNWxZa1NQYVVSdw?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-01T07:04:36Z",
    "score": 3,
    "category": "Fed y tipos"
   }
