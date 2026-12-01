@@ -237,9 +237,9 @@
    "actual": "7.74M",
    "source": "Forex Factory",
    "type": "Empleo",
+   "actual_source": "Noticias (IA)",
    "_tries": 2,
-   "_tried_at": "2026-12-01T15:38:21Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-01T15:38:21Z"
   },
   {
    "id": "dbadcbf2ab8b4c",
@@ -326,7 +326,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-12-01T15:38:21Z",
+ "fetched_at": "2026-12-01T16:06:52Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
