@@ -285,45 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido crecimiento de Nvidia que impulsó al mercado a pesar de las dudas de gobernanza. El Nasdaq ha reaccionado con movimientos volátiles ante sorpresas positivas en semiconductores y datos más débiles en otras megacaps.",
+  "resumen": "Los últimos resultados empresariales han mostrado un tono mixto en las grandes tecnológicas, destacando el sólido crecimiento de Nvidia impulsado por la inteligencia artificial. A pesar de los buenos beneficios generales en varios gigantes, el mercado ha reaccionado con cautela y cierta volatilidad en los futuros del Nasdaq.",
   "puntos": [
    {
-    "fecha": "19 nov",
+    "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas",
-    "resumen": "Presentó beneficios por encima de lo estimado con un BPA real de 2.68 frente a 2.47, aunque generó incertidumbre por la salida del CEO.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "19 nov",
-    "empresa": "Netflix",
-    "titulo": "Desciende tras resultados",
-    "resumen": "Superó ligeramente el BPA con 0.87 frente a 0.82, pero la acción acumuló caídas y tocó mínimos recientes en el mercado.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "18 nov",
-    "empresa": "Apple",
-    "titulo": "Sube el interés corto",
-    "resumen": "Tras presentar su cuarto trimestre con un BPA real de 2.10 superando el 1.98 estimado, el interés corto en la acción ha subido.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "18 nov",
-    "empresa": "AMD",
-    "titulo": "Reacción mixta",
-    "resumen": "Reportó un sólido BPA de 2.09 frente al 1.94 esperado, cotizando de forma mixta tras el informe principal de Nvidia.",
+    "titulo": "BPA e ingresos al alza",
+    "resumen": "Presentó un beneficio por acción real de 2.68 superando lo estimado, impulsado por la fuerte demanda en centros de datos e IA. La acción reaccionó con movimiento mixto y dudas por riesgos en China.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados relevantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre.",
-  "que_vigilar": "Vigilar la sostenibilidad del gasto en IA y la reacción de los índices ante la próxima ronda masiva de tecnológicas a finales de enero.",
-  "sig": "60b28648434197",
-  "generated_at": "2026-11-30T23:27:37Z"
+  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar la sostenibilidad de los ingresos por IA y posibles rotaciones de capital hacia otros valores tecnológicos en los próximos reportes.",
+  "sig": "d470c2761b042a",
+  "generated_at": "2026-12-01T02:32:00Z"
  },
  "updated_at": "2026-11-30T22:39:42Z"
 }
