@@ -285,21 +285,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales han mostrado un tono mixto en las grandes tecnológicas, destacando el sólido crecimiento de Nvidia impulsado por la inteligencia artificial. A pesar de los buenos beneficios generales en varios gigantes, el mercado ha reaccionado con cautela y cierta volatilidad en los futuros del Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han tenido un comportamiento mixto con un claro protagonismo de Nvidia, cuyos sólidos datos generaron un fuerte movimiento en el mercado. A pesar de las buenas cifras generales, el impacto en el Nasdaq ha estado condicionado por la incertidumbre en torno a algunos gigantes.",
   "puntos": [
    {
-    "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "BPA e ingresos al alza",
-    "resumen": "Presentó un beneficio por acción real de 2.68 superando lo estimado, impulsado por la fuerte demanda en centros de datos e IA. La acción reaccionó con movimiento mixto y dudas por riesgos en China.",
+    "fecha": "18 nov",
+    "empresa": "Apple",
+    "titulo": "Sube el interés corto",
+    "resumen": "El interés corto en Apple aumentó tras sus resultados del cuarto trimestre, reflejando cautela entre los inversores.",
     "resultado": "Supera",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "18 nov",
+    "empresa": "AMD",
+    "titulo": "Reacción mixta",
+    "resumen": "Las acciones de AMD se mostraron mixtas tras el informe de beneficios de Nvidia, aunque mantiene expectativas de aceleración en ingresos.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "18 nov",
+    "empresa": "Nvidia",
+    "titulo": "BPA superior al esperado",
+    "resumen": "Nvidia presentó un BPA real de 2.68 frente a los 2.47 estimados, superando expectativas en su primera llamada desde la salida de su CEO.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "19 nov",
+    "empresa": "Netflix",
+    "titulo": "Descenso tras resultados",
+    "resumen": "Netflix registró caídas desde su último reporte de beneficios, situándose cerca de mínimos anuales.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre de 2026.",
-  "que_vigilar": "Vigilar la sostenibilidad de los ingresos por IA y posibles rotaciones de capital hacia otros valores tecnológicos en los próximos reportes.",
-  "sig": "d470c2761b042a",
-  "generated_at": "2026-12-01T02:32:00Z"
+  "proximos": "Los próximos resultados importantes corresponden a Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre.",
+  "que_vigilar": "Vigilar la evolución de los próximos reportes de semiconductores y software en diciembre para medir la fortaleza del sector tecnológico.",
+  "sig": "4a84a9b79427ad",
+  "generated_at": "2026-12-01T05:32:19Z"
  },
  "updated_at": "2026-12-01T04:40:00Z"
 }
