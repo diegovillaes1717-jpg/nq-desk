@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T21:56:43Z",
+ "updated_at": "2026-12-01T22:01:29Z",
  "items": [
   {
    "id": "8d6c251f99f01b",
@@ -323,41 +323,41 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal se centra actualmente en la supervisión bancaria, la modernización de las pruebas de estrés y la evaluación de riesgos financieros globales, sin novedades recientes directas sobre cambios en los tipos de interés. Las comunicaciones se han limitado a aspectos regulatorios y discursos sobre el contexto económico internacional.",
+  "resumen": "La Reserva Federal se centra en la modernización de la supervisión bancaria, la gestión de riesgos y la revisión de normas sobre capital y pruebas de estrés. Los comunicados recientes no abordan cambios inminentes en los tipos de interés, manteniendo el foco en la estabilidad financiera global y doméstica.",
   "tono": "Neutral",
-  "tono_explicacion": "un tono neutral significa que la Fed no da pistas claras sobre los tipos, manteniendo a la expectativa al NQ sin un sesgo claro de subidas o recortes.",
+  "tono_explicacion": "un tono neutral indica ausencia de señales claras sobre los tipos, manteniendo al NQ a la espera de próximos datos macroeconómicos.",
   "puntos": [
    {
     "fecha": "30 nov",
     "quien": "Bowman",
-    "titulo": "Actualización sobre supervisión y regulación bancaria",
-    "resumen": "Michelle W. Bowman presentó ante el Congreso los avances en la modernización de la regulación bancaria, normas de pruebas de estrés y apoyo a la banca comunitaria.",
+    "titulo": "Actualización de supervisión y regulación bancaria",
+    "resumen": "La vicepresidenta de supervisión expuso ante el Congreso los avances en el marco de pruebas de estrés y la modernización de umbrales para la banca comunitaria.",
     "impacto": "Bajo"
    },
    {
     "fecha": "25 nov",
     "quien": "Bowman",
-    "titulo": "Modernización de la supervisión bancaria en las Américas",
-    "resumen": "Discurso sobre cómo los supervisores deben aprender de fallos pasados y adoptar marcos regulatorios orientados a anticipar riesgos futuros en el sistema financiero.",
+    "titulo": "Discurso sobre supervisión bancaria en las Américas",
+    "resumen": "Destacó la importancia de que los marcos regulatorios y de supervisión sean prospectivos para anticipar futuros riesgos financieros y aprender de fallos pasados.",
     "impacto": "Bajo"
    },
    {
     "fecha": "24 nov",
     "quien": "FOMC",
     "titulo": "Actas de las reuniones del tipo de descuento",
-    "resumen": "Se publicaron las actas de las reuniones de octubre de la Junta sobre las tasas de descuento aplicadas a las instituciones depositarias.",
+    "resumen": "Se publicaron las actas de las reuniones de la Junta sobre los tipos de descuento aplicados a las instituciones depositarias a finales de octubre.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
-    "titulo": "La economía de EE. UU. en el contexto global",
-    "resumen": "Lisa D. Cook analizó cómo los shocks geopolíticos, energéticos y comerciales globales impactan en la estabilidad y en el mandato interno de la Reserva Federal.",
+    "titulo": "La economía estadounidense en un contexto global",
+    "resumen": "Señaló que la Fed vigila los shocks geopolíticos globales, la energía y el comercio internacional para cumplir con su mandato interno de empleo y estabilidad de precios.",
     "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Próxima cita a vigilar: Decisión de tipos de la Fed el Wed 09 a las 20:00.",
+  "que_vigilar": "Próxima cita: Wed 09 20:00 con la decisión de tipos de la Fed.",
   "sig": "8daa3104042a46",
-  "generated_at": "2026-11-30T22:01:15Z"
+  "generated_at": "2026-12-01T22:01:31Z"
  }
 }
