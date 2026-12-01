@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T10:30:12Z",
+ "updated_at": "2026-12-01T10:30:35Z",
  "items": [
   {
    "id": "6480973626ec85",
@@ -209,6 +209,16 @@
    "source": "Al Jazeera",
    "date": "2026-12-01T09:33:45Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "74d848d5fe1ce9",
+   "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcjluODVWcU1YbDR1eFdRNlFxak8ybzdOSW1GYzg1amtRWEwzYnB3a0J4dmN0aTdid1RqbmZ3N3FSYnFnakhCTUEzTkVnanpIeElXTHBMNHNINXNJcmNYWW1sTkFFV3d5azRYZEpoX2hZM0F1Wm5JYWFzS0lmYXVGZlBlbFZhc0xTUktPNWFkbzF6LVZBQmFvNm04N3Q3LUJtWkwwR1RLcElqOXFBc05mMW9CbkNaYnpDN0doU0haZFViRko4QzJFNTV3ZTZYbmdNY0RLWG54bFdxVndjNncteTc2bw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-01T09:31:46Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -652,16 +662,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "74d848d5fe1ce9",
-   "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVN5MHUyS1FvRFVsbWZtbEdpR0ducnhpbWNOd3l1bkRJMHNieXZYTkZXM3lYVkNDbEhTM0t2T01IMDY2THBWMFJBeW1TeXZIV3phUU9NTUxSM0daU3AzWGVteTBYYVBpcHlXendCanZ4Z0dBb3ZteUs4MzNNWjlhQjFVS29jT2wxR1J2OFNB?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-12-01T06:56:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "9cf5c0ed1f0b47",
    "title": "ProShares Nasdaq-100 High Income ETF Sets $0.7308 Distribution",
    "summary": "",
@@ -752,16 +752,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "aaebaaa0a25da8",
-   "title": "Nasdaq Rallies as Fear Gives Way to Greed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXJRZjZ0dUw1T1VRcDRQOUVMZlNSYWhXd3o3ZmxRS244OFN5cXZzNXpiR2l4Z19FOFVhWU9JTk5kSXNvQ1owVnVVNVI0dVY0NTV2Z2VPbG1hekJhMFZDTngzbTF4OTNzeWk2bnYyb2o3VWs1cEt0ZGxRLUZ5QXA5MWlOamNpVF9Pc1lSMWQzdFlGQQ?oc=5",
-   "source": "FOREX.com",
-   "date": "2026-12-01T05:53:56Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "d52839773f8be4",
    "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
    "summary": "",
@@ -769,16 +759,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-01T05:50:00Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c301b407fcdd54",
-   "title": "Nvidia in focus as chip exports take center stage.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUkFRSUlQVElnZFFZTXBadENPSUdRR2l5SzBhUnlVSWpSSU90bkRzRVMtMGlsMmk3WDAwdWNoNHNiUk1EQ2ctNTR4ZkZZcnZjdmN2S0ZGQlVEcnRmUzQ4b2RXUFJxR3pnSXpOOEFpYkl0emtCNDVUbVFzRmY5aVQ4MHl1Um5KX3luUHVfUzRMdEk4WkVlMGV2SThuWDByaHNKRjJYQnpianE5QnFFT2hMNjJxQUpYWHRIVzhCN3RPQlNhT2dHN2h2MkZPX2wzaUN5eFNmSTI0NnVjRWF1bG80RGN6anpzNU9CODEtOWlUaVhiYmRpTjZRMmY4RQ?oc=5",
-   "source": "CME Group",
-   "date": "2026-12-01T05:47:54Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -805,7 +785,7 @@
    "id": "e3640594701813",
    "title": "Boeing Stock And GE Aerospace Shares In Focus As Brazil Jet Tariff Risk Grows",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcDE0UWRjOEVYdUN0MUJla2ZZWVlQLXotVl9JbGtVR0FTRjIzQzl3WExpbWVsUWY4ellZZjhDc3NydGFzUnRyMDRIa2JuTHh3bS05M3l3Zk1KQXZSY2lnLWJJYVlCVmxKYXM3VzhEZFFUS1prdUhkMi0zeTNtdHowWUxjbWMxUk9sRl91a3VRcmZLd1h4b1ZaNUd0MzU4dXltaXRSYkZPX2JlUXhQRm9zcVk0TFJuRVFTMUF5LVdtOWw4RnZUUmd1Q29wVXZ5Tk1keFRnWHRMQVBRUdIB2gFBVV95cUxPcDE0UWRjOEVYdUN0MUJla2ZZWVlQLXotVl9JbGtVR0FTRjIzQzl3WExpbWVsUWY4ellZZjhDc3NydGFzUnRyMDRIa2JuTHh3bS05M3l3Zk1KQXZSY2lnLWJJYVlCVmxKYXM3VzhEZFFUS1prdUhkMi0zeTNtdHowWUxjbWMxUk9sRl91a3VRcmZLd1h4b1ZaNUd0MzU4dXltaXRSYkZPX2JlUXhQRm9zcVk0TFJuRVFTMUF5LVdtOWw4RnZUUmd1Q29wVXZ5Tk1keFRnWHRMQVBRUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd1E4RVFfYS1NRnBiQ2hDd3NrVlZadzNwZWtIVHdITmNER0JSNVlLRUp5T3Y1NXA3QVBrSWY5emtnb0NQNzBFdHFSOTUzc0xXbjBHMXdhaFplTG5uaFdicTZyV1JURTRCcTczTUxPaHJiUUV5R1BWbWVweDZzemdZdmlCcHFxUEtKUERrbzJzWndXYVk4X1hwSnZ2Sm5Nd2NWd19MQzRKSHlvRVk2Q2huUHFSdlREY1ZTazFPdzNRRzgyYUliVjlES3ZZOF9qaWNHcmhzctIB2gFBVV95cUxPcDE0UWRjOEVYdUN0MUJla2ZZWVlQLXotVl9JbGtVR0FTRjIzQzl3WExpbWVsUWY4ellZZjhDc3NydGFzUnRyMDRIa2JuTHh3bS05M3l3Zk1KQXZSY2lnLWJJYVlCVmxKYXM3VzhEZFFUS1prdUhkMi0zeTNtdHowWUxjbWMxUk9sRl91a3VRcmZLd1h4b1ZaNUd0MzU4dXltaXRSYkZPX2JlUXhQRm9zcVk0TFJuRVFTMUF5LVdtOWw4RnZUUmd1Q29wVXZ5Tk1keFRnWHRMQVBRUQ?oc=5",
    "source": "Simply Wall St",
    "date": "2026-12-01T05:17:28Z",
    "score": 5,
@@ -1162,16 +1142,6 @@
    "category": "Mercado"
   },
   {
-   "id": "e037f055a20a38",
-   "title": "US stocks open in the green: NASDAQ 100 surges 230 points; Nvidia falls 1% ahead of Jensen's hearing before congress",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOM1pOb1Y1aW84Q21JelZoWHpKdXBfYmpzWjN6UUZOM1ZlZkNFLUdFTzlyMXkwbUtoSFBYRVBIcDliMFB1d0tSaWt2WmFWQmE1N0RiOWQ1Q0l4cmVxZ3UzbTU1MEpGNkU1Q1FfRXpLenpyMkktVTRiQkhLMXNfVnRiY3BDYzljUllXR1VHLTlXTWx4T2h0RjVNd0RDMUNvNi1SWWlISzcyZXNHZXpidWd1Zld6bGZOaml1cWRCR2FQTkpnbU53UGtQWV9RN0hERG5QbHV3bmpkNG44QTJFOXBQRk5HZ250MUhhLU51QWxIWXQwbkF3aUJFNWJlNExBbmhmTlQ4cXdkLU9mR2doT05vRzFKTjh4VVhxSTlSajJ3?oc=5",
-   "source": "Dailyhunt",
-   "date": "2026-12-01T02:31:07Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c94d4f6fe4fcb3",
    "title": "What a wobbling stock market means for Fed rate hikes",
    "summary": "",
@@ -1200,6 +1170,36 @@
    "date": "2026-12-01T02:13:00Z",
    "score": 5,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "6770718ce593c7",
+   "title": "Can Apple (NASDAQ:AAPL) Extend Its Record Run As Tariff Relief Lands?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEdkU0dHZ184Q2RIaGZwSEVyOVJ2cldlM0NtZzZUcDRIRTBTWjRBRnNsdGlEWjNSVTBJTGd6djFlc2NuVjBjM0J6YU9BRmJDT3VlaHlWcjJNV3BYWF8zOVZUUzRCOGNFSTVhaHdXaTJ3Y2J6RDNVQWNuWS1ZVHVSRG1Fdl9qTHhrd0lxVjVVdEhPZ1JjaG5SSkhsSlh4dFFUd3Z4bWF3Q2lMTmJyV3c?oc=5",
+   "source": "Kalkine Media",
+   "date": "2026-12-01T02:11:00Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "a0baa72d004c80",
+   "title": "Bond Yields And Fed Bets Put AI Stocks On Watch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTjNTZE00Ui1sLVNMYXVhYnVrbDlNb1dqNFZTUzlnVGJaRjl6c3FpUUR0WG9mZEEtSExkS1RKMlZHY09ib1hXcGpzd1lzRk4wUDdESlJhdFQ5aUhMY3V4eUdtdU0zdWFyUWZ5THZGN1RuZkxJLVRzYV9qcGNOU3BERUJn?oc=5",
+   "source": "Finimize",
+   "date": "2026-12-01T02:09:59Z",
+   "score": 12,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3e5a30ae58e5ac",
+   "title": "Steady US Job Growth Keeps Fed's Focus on Inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUldkeVJ4eV9sb2xBaXZiWkxhMTJKYlk0NU9SREF3Z3JhQ1IyVXdWWkRpUjMzVWVzUjZEWGFGa2ZuZkxvOVNJY2xPSmtQbElRSUg1SFJSdmxTNzE5TlhGZGNpWGItOWNiUC1KMXdISjhncFdXek94eGx6d0JlY0VaQnFLMTN4Q2xIWEVZbXlYVnlHQ1NpX1RHcDAwVHY?oc=5",
+   "source": "Moomoo",
+   "date": "2026-12-01T01:58:28Z",
+   "score": 8,
+   "category": "Fed y tipos"
   }
  ]
 }
