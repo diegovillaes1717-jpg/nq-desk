@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-01T21:03:41Z",
+ "updated_at": "2026-12-01T21:08:35Z",
  "items": [
+  {
+   "id": "f548f4e4e9ae3e",
+   "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+   "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+   "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+   "source": "CNBC",
+   "date": "2026-12-01T21:06:25Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "4ce44445e79b8a",
+   "title": "Cardone Blames Fed for Inflation as Rate Hike Looms",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkVoLXJXRGs4Y2tURlhMVU5OZWJQRHVFY1BJNHRkZ2xmaGJPcGltMnJoeU9POUVnMF9HZF91Z0YwV2RCNVVjUUdTdEl2Ry1GVnJaZ0l0T3JQOHFZcXR6a2VqTXJ6cDZENUVsa2NBT3NzcUt6SlBsMWZ2THZiVlZoRGdFWVl2NnJsNVdEallQajR4ZkU?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-01T21:00:11Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "c93174107465b0",
    "title": "Bitcoin Price Holds Near $60,500 as Treasury Yields Top 5%",
@@ -142,16 +162,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "6c3e0b8fa5551a",
-   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
-   "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-   "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-   "source": "CNBC",
-   "date": "2026-12-01T19:58:58Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "b418aabc7c66fd",
    "title": "GTA VI Sparks Gaming Stock Rally as Nvidia Slides",
    "summary": "",
@@ -180,16 +190,6 @@
    "date": "2026-12-01T19:57:38Z",
    "score": 3,
    "category": "Macro"
-  },
-  {
-   "id": "23b65a3f123f98",
-   "title": "US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-01T19:56:13Z",
-   "score": 7,
-   "category": "Tecnológicas"
   },
   {
    "id": "e90127a863c231",
@@ -326,7 +326,7 @@
    "title": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "date": "2026-12-01T19:05:28Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -620,6 +620,16 @@
    "date": "2026-12-01T18:24:58Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6c3e0b8fa5551a",
+   "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-01T18:23:26Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "b8bf194ba8c3cb",
@@ -1123,7 +1133,7 @@
   },
   {
    "id": "8953c4c33e14c8",
-   "title": "Nvidia co-founder and CEO Jensen Huang arrived on Capitol Hill Tuesday ahead of his closed door testimony to the House Foreign Affairs Committee. The embattled businessman will be questioned under oath about potential national security risks stemming",
+   "title": "Nvidia co-founder and CEO Jensen Huang arrived on Capitol Hill Tuesday ahead of his closed door testimony to the House Foreign Affairs Committee. The embattled businessman will be questioned under oath about potential national security risks stemming from his affair with an alleged Chinese spy. #NVIDIA #capitol #ceo #testify #spy",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbUVtek01R1U3MW53M2c4cS1vUUdqQ3RHYkVRMDdZQXN6XzNRbm8wRVlXcDMwZzFpT0JWRTVoRDhaMU5sdHZwUzRSeTVlNWFBeEswNHhldFdIR1N2dlVZUWxESjRVTHllbFNteGkxRDBoeE1iZnRzMFl3aGx3NDdoRW9UU0NqOHJWak1iSmRXZjh1QmpBTmFnVVRoR1hBeWhWeW96TUZoc0d2Z2o3RThxeDFZNmh0aGpYNnptQ2hWanJSN0FWbDF3el9YTnNNc2F4LXdaSjZXTFNfdEJuV3U4?oc=5",
    "source": "Facebook",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-01T16:53:55Z",
    "score": 4,
    "category": "Energía y dólar"
-  },
-  {
-   "id": "3d85b1ea26d777",
-   "title": "What Is the FOMC? How the Fed Makes Rate Decisions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05OHVDRlBrblBmUnFsenRnTnRIMWw1VmdTSzJNb3JNZWlKbVl0WDZMY0Utc0V0U3czQV9iTFB1Y1JJOGt1SU13Z1hYYmFWcHpFeXA0T0VZVy1KY2FqNzE4LV9EYXNYREs3TlRHR3g1U1EybFk?oc=5",
-   "source": "MEXC",
-   "date": "2026-12-01T16:53:36Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
