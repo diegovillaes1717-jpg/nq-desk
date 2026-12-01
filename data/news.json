@@ -1,14 +1,34 @@
 {
- "updated_at": "2026-12-01T14:08:30Z",
+ "updated_at": "2026-12-01T14:13:13Z",
  "items": [
   {
    "id": "1d0869cdaca34e",
    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "summary": "",
+   "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
    "source": "CNBC",
-   "date": "2026-12-01T14:08:05Z",
-   "score": 3,
+   "date": "2026-12-01T14:11:35Z",
+   "score": 4.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "40af5029c993a0",
+   "title": "Nvidia, AI Trade Helping Stock Futures Start December Strong",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRGJaajJlemlzUUR1dW93UUpLQ1JTY2NKR3I3aFNXMjlVcFIzOWYtaDhJZ2ItRE9uX0pKdUxKdVQ2SkdUZndJeURjalljczVod24wckN2aVhfUUY2Wmk2QUZTRElPbnVRdEJqbUtsUjdZWFQ5RWM3UDhLN2xVbWRJdnFmMXFLLVlheVplVEo0V3FnZ2VfTVdhUFJ5bkNCRGJWZWNRN2VsRHJqRU5vWXB3clJrVU5URy1QZUI4ZQ?oc=5",
+   "source": "Schaeffer's Investment Research",
+   "date": "2026-12-01T14:08:58Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "8be1c7d887d586",
+   "title": "J.P. Morgan Forecasts Anthropic Joining Nasdaq 100, Drawing $12.7 Billion in Index Buying",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8taWxiaTI1OW1HN05ETlRMcWU5d0hyZ0RtaUFuUGMwMlZlZ2FpZkkwdXBEcXhpbllyWnNVNkpUMkJvaWdocjl3YTljdXZKZm9kbUdqRDJ2T0J4WnVYY001QkttRkxnc0NTbWFRUTZWbzJlWGpRdEE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-01T14:05:00Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -40,16 +60,6 @@
    "date": "2026-12-01T14:00:00Z",
    "score": 3,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "cc970f2af168af",
-   "title": "Anthropic seen joining Nasdaq 100 in annual reshuffle, J.P. Morgan says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ1g3X2liSmR5VHFtYnZzaVk5T09SeWcxMjRUZ1QtMDc2TC1VcjZPZEtybnVMb2l6Q3lOOVRSOUJJOE1FMnlnUHpkYmIyOFV5RV9tQnhVV0NtUEJEYzJXa28zelhIczlTd1FLTC1BSGFJdVB4eFBPY0ZpWXphdGNhSVcxRDJwOVNsajJXWVQ4amswcGcyVjlITFQzUW9FblhuSHFPVklQN2lrZDRJNktN?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-01T13:57:45Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "0cd7188a35c4d2",
@@ -142,6 +152,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "517e1ef30b7dfe",
+   "title": "Nvidia (NVDA): New Buy Recommendation for This Technology Giant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRlRzSDhNWDhiZmlad1RkbThqNWNPT2NYUFpUNVFVQWs1b2toM2J3SHR0dThqQ0xkYVFDbTlXd3JfRzRrOWpHbWpOUjBMVmcxTmRHbG1iWGxsUktDZHFDOWpoSzl3NjBvLXpES05LbzhfYnRjbElDUXhPcEJfT1FrYWc2ZHlidjJ6UEdGZUxpQ084YTlSVEZGc0RoTWNCVS05RE5fdXVIVFprM3ZLRVZOckVtaU5hMUVKdk1heE5wYUhFNGFlWXBheFMybFpHX0N1VmNDeW1HUHRZTXNSVXc?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-01T13:44:03Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "cc958b7fb5faff",
    "title": "Nvidia’s Jensen Huang Arrives at US Capitol for Questioning",
    "summary": "",
@@ -210,6 +230,16 @@
    "date": "2026-12-01T13:32:17Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "cc970f2af168af",
+   "title": "Anthropic seen joining Nasdaq 100 in annual reshuffle, J.P. Morgan says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbXRwa3hMaWlsdEdOTi1DRG9zN2RERHV1SHBGNGV4cjdoaWc5QXVSTkxBdjVhMUxjRFBiLWZyVl9YNEtpT3paUFlsMkJpOGstaG43YzlocTVsZWlmOGNVSElnenpwYXdJSnB2WXhRNTcyVEs2djJyT0czdjRNZ0JVU2t3bVU1ekRRREZiRDJQNUM2Mlg2dVcza2RoTWgzcHMyZWdvTUZVbkY1SEFPYjQ4dWNHQW9CZTJCSERxa1ptTUZ2T0VNbVp6SWZsZFNjQWdQalJjNlVR?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-01T13:32:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "b55cdead164463",
@@ -812,16 +842,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d424dfb22a3bb3",
-   "title": "Will the Nasdaq Bull Market Return? 📈 US100 at a Turning Point (01.12.2026)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEV4bGlURG0wb2JZNVM5Qmt0YVRBZ0NfSTdROTdubEZDdW1GZEZ2Z1J3UjZpalE1NjFvdjFjaDd4X1FrcW9xMjc0Qm5JTDVNcFNCYV8tY1dUTE9KdnA5X2hyM3JJTExaLTFQSlp0cHdjZWRGWThmMWdKcEdFeklXSlRIZWlfS1JnYUpIUHgweHBmSDhna213a3Zmbzl0b2E0dVo2Qks4N190UzVONHFtV2EzZVREZU1QOGJNV1E1VFlfNTdsS2dJ?oc=5",
-   "source": "XTB.com",
-   "date": "2026-12-01T11:24:01Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "39831d627cf036",
    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
@@ -1032,6 +1052,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b79455d0646ebc",
+   "title": "Treasury Yields Rise as Investors Await US Jobs Data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uYnIycVB6YWY0cjBUTGtTb0hZV1RMY2doUGVkTElFTWZRdHAtQkozR0FhNVZZNWwwOE1Yb09aQmh0d0o3ZWJ5Zlg4a2tHSnNnZUhfSzZwNS1aZExoMjV5V3JETUQwUTNrbzVOZ2hR?oc=5",
+   "source": "Demokratis.co.id",
+   "date": "2026-12-01T10:43:31Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "70eda17999daa0",
    "title": "Nvidia Stock Premarket Today",
    "summary": "",
@@ -1040,16 +1070,6 @@
    "date": "2026-12-01T10:42:19Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "b79455d0646ebc",
-   "title": "Treasury Yields Rise as Investors Await US Jobs Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBakpuWExoNFJ5a1E5Vl83X3pwSndETFhwbVA5MGR5OS1yTXZTVWZvX0hwSWN3bHZYUG15WnVQaThRSEVBb3ZwM1dyUm1SQjhKSV9XbWtSYTJQSndSdHl1Wlc0NA?oc=5",
-   "source": "cwibc.co.id",
-   "date": "2026-12-01T10:41:18Z",
-   "score": 3,
-   "category": "Fed y tipos"
   },
   {
    "id": "78b61d6479e9c0",
@@ -1179,26 +1199,6 @@
    "source": "AMWatch",
    "date": "2026-12-01T10:23:49Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ffce95fc55979d",
-   "title": "Wall St futures gain as AI stocks extend recovery",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQy1HNEt6VVlpNVMtZ3J0TnItWV9NMngzVzhBUkQ0cktmMWNfSnZZVDRoRjdoQ2ZLTW94djdvd1ZxNzVsbWZ5ZDk5VzVOd2pGaVJHbXBkXzdxaU9fcG1IR1A0N0Z2MDdaeTZ0Nk1fQWtkaEtoLXFhMFJHLTRBNzNZVUtmcmJjeVhLWG15ejBzN3Iwdw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-01T10:22:53Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "22c1664ae8a42f",
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkeHJSbkZBTW93MXhSOFNMV2RqQUNWS3Y2SlBaTUNJM0F3LWdlZ1EtazV3ZHBqSmRPOVhNTlVqbG9acjlSS2NzWlBhZXMyeHJpWWFoN0s1MkZ4Rk0?oc=5",
-   "source": "BBC",
-   "date": "2026-12-01T10:22:28Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
