@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T03:33:33Z",
+ "updated_at": "2026-12-01T03:38:18Z",
  "items": [
   {
    "id": "86facdbad64558",
@@ -355,8 +355,8 @@
    "id": "dc87b855d4ed0b",
    "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JNFJhNGJNanN6OHZ3TlU4MHJiQ3ZXUHBKcllXY2Z0d3pEemRmQkFCaEprX3MtUlJvekFPQXEwLTljREYzU0haNldHZUEtLURJT2EteUdVZFlteV9ia1V0bEVrZk1GT045U1pyMlNEbWhXMUFBSVF5bXZyT1gzc28?oc=5",
-   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR0lHanJTaXBGRGdRRUwwWGdaNDQ1QmtUcXAwTU0zN3NUTURGTzh2NVJYc2N4T1NxMEJTLUY5ZV9zZDllM3o3UXk2enRpLXVyQXlWZUdXYkJQRWEzcTd4eVQ5eVBDclVHUXlTMzRvSnZLZnhlZ3BlTktCcHhoQWVMSG9uOXhvbXdNMVJrUzdoamtWRTVD?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-01T00:26:00Z",
    "score": 5,
    "category": "Tecnológicas"
@@ -442,16 +442,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "89a0de27c3fc45",
-   "title": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month — ANT, NVDA, HOOD, BE In Focus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLXZfcEc4NXhxb2prT0pocURJY3psSGFBYnB0RTk3cVJBQVc2NzMxZVhrQndKeDlTa005U0haWUpNMWFoVVYzWmVwY29JVGVMNUhtWHZQQ3ZnSHhCYTlqZXdReHQwZUIzS19xWkRZcnZVTjZLbVdyRW9EVlBDSXpaVU9lOTAxWEVkb25lTlhvUFFiZDNNY1p0aE5kaENvUzAzZ0JoVUUybGVieDNqUHBMSm1CbjU2THdtZHRxV01COFE3blBLYjBRUXBBRmxPMExuWi1hZFB4eTgwVlFaLUJaNGNnOTFtMnE0WDI2cTBQRXdsVXltOUZxSUZ1ay0zNkk4RDJ3?oc=5",
-   "source": "Stocktwits",
-   "date": "2026-12-01T00:03:16Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "20d3c0ad5d6007",
    "title": "QQQE's Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
    "summary": "",
@@ -488,6 +478,16 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjBqUVcxcjg5T1FwTzVnUEMxcDVReWhaQnViMXNGUWNXUzlNTWl2NUxkaWtNeHR1OXFrTEI0MWNhNEx6S2xNaV9tQW9kNmFVOHRFSUtoZENMekcyN3JabnFHSVBhak4tZGhnMGhiejVlR0VBLUpZTjkzei1CUHN3LURSUXRQdzh6OWdsbHhJQk5mbjRkaFVhRlo5aFMtSTJQTmtfaXR3?oc=5",
    "source": "BBN Times",
    "date": "2026-11-30T23:59:04Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "89a0de27c3fc45",
+   "title": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month — ANT, NVDA, HOOD, BE In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLXZfcEc4NXhxb2prT0pocURJY3psSGFBYnB0RTk3cVJBQVc2NzMxZVhrQndKeDlTa005U0haWUpNMWFoVVYzWmVwY29JVGVMNUhtWHZQQ3ZnSHhCYTlqZXdReHQwZUIzS19xWkRZcnZVTjZLbVdyRW9EVlBDSXpaVU9lOTAxWEVkb25lTlhvUFFiZDNNY1p0aE5kaENvUzAzZ0JoVUUybGVieDNqUHBMSm1CbjU2THdtZHRxV01COFE3blBLYjBRUXBBRmxPMExuWi1hZFB4eTgwVlFaLUJaNGNnOTFtMnE0WDI2cTBQRXdsVXltOUZxSUZ1ay0zNkk4RDJ3?oc=5",
+   "source": "Stocktwits",
+   "date": "2026-11-30T23:53:13Z",
    "score": 9,
    "category": "Tecnológicas"
   },
@@ -772,6 +772,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "aaebaaa0a25da8",
+   "title": "Nasdaq Rallies as Fear Gives Way to Greed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNemgwX0pUOW9ZODV4YVNXOFZHVVZDWndiZmFsUjRoQlpoaHdFSVhKZ1F0bjYyZ2haZHJfZXBsZm00em9jLW05bmVWV0xrbHRpRkNjbDFyRXhJMTdqRVFDSHNIcjJUbzRVRGlXTXZ3dWo2XzltXzVpQ041Ml9faS1kQzNXZnJ6c3Z3S1ZjTTNkb0M1QQ?oc=5",
+   "source": "FOREX.com",
+   "date": "2026-11-30T22:08:35Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7843583ecd88a9",
    "title": "Not Nvidia. Not Alphabet. This Is the Artificial Intelligence (AI) Stock Most Exposed to Anthropic's Success.",
    "summary": "",
@@ -850,6 +860,16 @@
    "date": "2026-11-30T21:45:04Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "4ec4b46717e712",
+   "title": "U.S. Treasuries Trade Mixed at Month-End as Short-End Lags and AI Rally Continues",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3dONkNxSDhXd2J5SW5oeFdKSHZoaHJXU1dlaTVRQ2htMDNleEpSLWNWNWtxaklBZjRVNkQxd3g0QU5IWDdXODF6dEkxT1BMRE03QVRFUjZUVGt3UFJ6dUtuRXBDeG9VeWN3VTh3YVpTQS1ldzNId1pSRktKRkFpTElHRW1UTm1GTWxuWWlkYmFHdy1kbGdVNmVQYnJNU3IzSUpnbnMyNFM0X1VSeFgxT2pJRHRrMDNvOHRyMDNwMlhzRnBIMGJNYm05SGp0ZlVfLXJxQzZhbXZZYW8?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-30T21:44:49Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "c087b6c624ac82",
@@ -935,9 +955,9 @@
    "id": "40208ac42ed824",
    "title": "GS: Goldman sets Nasdaq-100 auto-callable note with $1,151.50 call payment",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVUJubnBJVEt5b3VWUi15WVdSUTlkRTY0WTd3cXNMd1l0bGhSQXZFQ2xZLUg0bmNKNngzWEZacWkxaEtZMXRhSGpyVHRTZzhBa2RBVFJwSzdrb0VSLVVST2g5Z3hWbWpzZHdfWXQzUTh0SmJuWnFVbkZlWk1BbjhSQVEwZVNqZk1Xb2RNLQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUHpueHdXX0RrQjI4eWxxT2V4bXlYMnhBWERCMVVJdEtUdGw2YUppSURyN0FhWktMVHVlWi03VjUweXNJdjFjdmlVV0N4NFFoZUZYelJjcnpIQlJ3UXJpZFBsUDNfR2MwYmV1aG93b3VXb2tGNFUzQnlhNVdPOXhWM3d5THpRN1pFX3ZGOC1VcGZGdw?oc=5",
    "source": "Quantisnow",
-   "date": "2026-11-30T21:22:05Z",
+   "date": "2026-11-30T21:21:26Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -1178,26 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT1licHFGRjZxVWxVWjk2NzNWT3Q2VTRIc2lkb3d2RU1JNlpMUklCY241MWdPOElPUmtqMGxyV2xlekF5bUFPUHd5a1R0eG1vazV5WlZ6QnlMN2tvWTFFcERwTEJaMkVIWE5FQXFLRVQ0YVphX2RCeG4tQ3c1TTVoaDllajBWNjRzX1o4Y0lBa0t0S2Rv?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-11-30T19:38:25Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f1c10300de960a",
-   "title": "Markets price Fed rate hike as Treasury bill yi...",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ25uV3Q2SkcwTTV4VU9QVjFGYzdMWmpTa1JtTGxla1g5d011WWM2RWR3R182ZjNnQUllZkRISDI5b1NiY3VlcjVzTlRzZGpCZzNXcTVnSXF2azR2RFRYUWFpZE1ZQnl6bXI5YTRTSmp3Slp2QXVJY1ZMdVJib1Nrel9UVUFPcm40ZU9CZnRMbGFEUUhS?oc=5",
-   "source": "Pluang",
-   "date": "2026-11-30T19:36:41Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "f0d93731a8f6e0",
-   "title": "Nvidia vs. Anthropic: There May Only Be Room for 1 Winner",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rLXE0SVNWX2dtRXJCWUxzNXlBekRCY01mdGYxb3gzZDNoaXA0TlJpbktPcHk2V3dpbW4wcjZYbDVSSjI0Sm5EN3ctcU1ic0ZVcW1CMGlqV2JpNlRTQW42XzNtSllEUkNHSWdrTWFaVjBPUkxNcVBBcERLcW5wZWtBcG45UGpha18yTVhVZWszQ0lrT25nbWRQbHdIWUE?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-11-30T19:35:02Z",
    "score": 3,
    "category": "Tecnológicas"
   }
