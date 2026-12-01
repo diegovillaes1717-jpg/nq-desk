@@ -285,61 +285,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un comportamiento mixto, destacando sorpresas positivas en gigantes como Nvidia y Microsoft frente a caídas en Meta y Google que han generado cierta volatilidad en el Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidos beneficios en gigantes como Nvidia, aunque con dudas en ciertas expectativas que han generado cautela en el Nasdaq 100. El mercado reacciona con volatilidad ante las sorpresas positivas frente a riesgos regulatorios y de negocio.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólido informe que supera estimaciones",
-    "resumen": "Presentó un BPA real de 2.68 frente a los 2.47 previstos, superando las estimaciones en un 8.4% y generando un impacto directo y elevado en el mercado.",
+    "titulo": "Bloqueo de beneficios con dudas",
+    "resumen": "Presentó un BPA real de 2.68 superando lo estimado, pero las acciones reaccionaron con caídas y nerviosismo en el NQ debido a riesgos en China y preguntas sobre la sucesión.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Microsoft",
-    "titulo": "Crecimiento estable en beneficios",
-    "resumen": "Reportó un BPA real de 4.89 superando el estimado de 4.72 por un margen positivo, manteniendo su peso fuerte en el índice.",
+    "titulo": "Sólido rendimiento trimestral",
+    "resumen": "Reportó un BPA real de 4.89 frente a los 4.72 esperados, superando las previsiones del mercado con una sorpresa positiva del 3.6%.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Apple",
-    "titulo": "Resultados sólidos y positivos",
-    "resumen": "Obtuvo un BPA de 2.1 frente a los 1.98 esperados, superando las previsiones en un 5.8% y apoyando la estabilidad del Nasdaq.",
+    "titulo": "Crecimiento estables de beneficios",
+    "resumen": "Obtuvo un BPA real de 2.1 superando la estimación de 1.98, manteniendo un impulso positivo para el índice general.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Amazon",
-    "titulo": "Ligeramente por debajo del consenso",
-    "resumen": "Registró un BPA real de 1.89 frente a los 1.96 estimados, decepcionando ligeramente al mercado con una sorpresa negativa del 3.5%.",
+    "titulo": "Ligera decepción en BPA",
+    "resumen": "Presentó un BPA real de 1.89 que quedó por debajo de la estimación de 1.95, marcando una sorpresa negativa del 3.5%.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Meta",
-    "titulo": "Fuerte decepcionante en beneficios",
-    "resumen": "Presentó un BPA de 3.83 que quedó muy por debajo de los 5.42 estimados, marcando una fuerte caída del 29.3% en su sorpresa trimestral.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Google",
-    "titulo": "Desplome en la sorpresa de beneficios",
-    "resumen": "Reportó un BPA de 2.12 frente a los 3.01 esperados, decepcionando fuertemente al mercado con una desviación negativa cercana al 30%.",
+    "titulo": "Fuerte caída en beneficios",
+    "resumen": "Registró un BPA real de 3.83 que decepcionó notablemente frente a los 5.41 estimados, con una sorpresa negativa del 29.3%.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 de diciembre de 2026, seguidos por COST el 10 de diciembre.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos en inteligencia artificial y la resistencia de los márgenes en los próximos reportes de Broadcom y Costco para anticipar el movimiento en los futuros del NQ.",
-  "sig": "626e91c43d1dcb",
-  "generated_at": "2026-12-01T17:52:46Z"
+  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 de diciembre de 2026, seguidos por COST el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar de cerca la guía futura de los gigantes de semiconductores y el impacto de los riesgos geopolíticos y de suministro en la cotización del Nasdaq.",
+  "sig": "023e458beeebfd",
+  "generated_at": "2026-12-01T20:54:11Z"
  },
  "updated_at": "2026-12-01T16:41:03Z"
 }
