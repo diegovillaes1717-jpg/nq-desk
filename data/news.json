@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T15:55:26Z",
+ "updated_at": "2026-12-02T16:00:12Z",
  "items": [
   {
    "id": "f37a7f885fdcdb",
@@ -7,7 +7,17 @@
    "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
    "source": "CNBC",
-   "date": "2026-12-02T15:54:14Z",
+   "date": "2026-12-02T15:58:54Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "6735fa3dc2144d",
+   "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+   "summary": "In his testimony, the Nvidia CEO often said, “I don’t know, I do not recall,” according to one House committee chair.",
+   "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-02T15:55:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -272,6 +282,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "7fac5fe074f815",
+   "title": "Nasdaq falls as Nvidia leads AI stock selloff ahead of Fed's rate decision",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU5ESVVwMEVNOTdPTTdwb2pxZ3BBUERLc1hyRTFqUDFtMnc4azRPWUJmMXAxWFdVVnUzcWsyaFVSd0tQWWxrQ3RLYnF3Zk9OYk5oaktUbTFqM2pWRTZEcDJWVHF2c1Z4MnRkQUJSZmlNUnY5WEo2VG1sRWt4MF9mQnRQQkRING5zWVFMXzdCaTJLSjVFVG5WNXRlN1RYUHBKVkk1YUstUEpGTmhhU3V6T1JR?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-02T15:03:16Z",
+   "score": 13,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "96a79cf31fde1b",
    "title": "Wall Street opens on a mixed note: NASDAQ 100 plunges 120 pts as Nvidia shares drop 3% after Jensen Huang's testimony",
    "summary": "",
@@ -350,16 +370,6 @@
    "date": "2026-12-02T14:53:41Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "7fac5fe074f815",
-   "title": "Nasdaq falls as Nvidia leads AI stock selloff ahead of Fed's rate decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUU9PWXd2WVlZUHljLW5hWjVuc0s2clR1MHQxb09UTzJRSFdMMkhBNmRtYW5qQlJHdnV4VlV3ci1pNW5weWNDQWFhRWw3dEVrd3VJa2lWU296dl9Mcm96cy1sVERZRlBNY0FlQnVSVDl6M0JuT0lQR2xrUkZsd1hCRkIzeFdXb0VRMmY4SldLalBHdnRzanhkaTBJWDZZeEFBWC1CU2xaQkx5SkNtaWMtYmFCaW1rZw?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-02T14:53:10Z",
-   "score": 13,
-   "category": "Fed y tipos"
   },
   {
    "id": "81f7f51f230d54",
@@ -732,6 +742,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "46c0ca4675e32b",
+   "title": "Nasdaq 100 outlook: QQQ and TQQQ inflows jump as BlackRock turns bullish",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmd0cHdkRVo3RHRDU3hqLXFyRWZxd1NPcU1NNmlqUGxvOC1oSUlMdmFrZ0JEWjdCLUViMmdzcEZnNjNjTjVpNHNnbkYtRU5OOGpqckdyTDlaeVNXMFFtSS1EdC1GYzBOVlU4ODBXN0NBUkVZZ0s1QXMxbGdJZzF2MzJPRjVscjd2OGYzcTRxZGxfQ196emxHU0x6UTBZb0NIYjJTRHd1ZV96cnNmUHJR?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-02T13:57:01Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "6ff9cb99fa39a6",
    "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip",
    "summary": "",
@@ -752,16 +772,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "46c0ca4675e32b",
-   "title": "Nasdaq 100 outlook: QQQ and TQQQ inflows jump as BlackRock turns bullish",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmJmVU81VHJ4ZU1KYWxzbnhIYko2WFZmMFVRSy1YNFp1aVpYTmIzQjNpWWIwQjVGR181NTVYWFFQcHhFREdqZVIwd0JXamdMZXd2RExjUWNoYTZpQTN3WmhWdkJ0VHJkOGplakt4bjM4NHJ2a2tKRnZtQlhqUnVsd3ZtVXhpWEYtcVV0RWxRREFxV2JnQkw2aGpycmEyMnpsT2dBN0ZGaV9FQUdfcWlCckdvOA?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-02T13:54:59Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "cb3b700d8817fc",
    "title": "Buffett Dies at 96; Nasdaq Futures Retreat as Chip Stocks Pull Back",
    "summary": "",
@@ -778,16 +788,6 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sVEtDWVZpTXdGQ3JFMG5HZk1kMGhtdFBsVV9WMms0U0lGM3ZoeTdBNFZDNGNSWUJFQ3dYNHRZcEd0MVJYRVFFX1hOSmh1N0Y0Z2RhRVRkcjRrOXZBdzBXZ09mdXByRjNIU0tzb19veVdTTXpKRGJXOWhHN2FfQQ?oc=5",
    "source": "CryptoRank",
    "date": "2026-12-02T13:51:43Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "e91708e261dbc5",
-   "title": "Fed to raise interest rates this month and again early next year",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-02T13:49:09Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -1082,16 +1082,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "0c2e40c0b94ffa",
-   "title": "Nasdaq futures fall as Nvidia retreats after Huang appears before lawmakers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmtpS2s2X0dJQUJvcDZiR282dDA3cVFhQmloczZabXhnbVNseGVXb2JaSWM3UWVfdDkydmdQWXhaTWpyd0Nsa0xpalhIM2UyU1dRd0VDOEZDNWpoUnZBdE5mWVJNcGdWQ0prRUU3SnhNZ2g3QjliWEZKODREUGI1Q283NG9VNWd4US1uMkRqUXgyZ2k1QVA1SnpBZDZqczEtMmFtNVMydG5HYkJTX3hfX2p2djk1ZThGY2RRTEVKeW4?oc=5",
-   "source": "Investing.com Australia",
-   "date": "2026-12-02T13:05:45Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "44c0e10cbb351d",
    "title": "Dow Futures Today: Nasdaq Contracts Fall Before US Open",
    "summary": "",
@@ -1200,6 +1190,16 @@
    "date": "2026-12-02T12:49:14Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "1fd0893179af67",
+   "title": "Tariffs, Oil and Interest Rates: Changes to Cool Inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkg0MW1ZYjVNNWRSRWU0YWQwWVZyYVRwYlA3eEotOUVTSmlDM19NNi1SU0tvSmxwOFpKdnpnMDk3d3hhSkNfVmxwSHZ0WDlFcTFIUUc3R2JTd3FlMVdEd3ZfUW9PZUN6T3UzOHpObExZWVh6VWtQS3hoMjc5OVZ3TUgzUkREOWI0S0t4VTQtX1BXSmtw?oc=5",
+   "source": "MoneyLion",
+   "date": "2026-12-02T12:42:22Z",
+   "score": 11,
+   "category": "Fed y tipos"
   }
  ]
 }
