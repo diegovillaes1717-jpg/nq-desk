@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T16:14:28Z",
+ "updated_at": "2026-12-02T16:19:14Z",
  "items": [
   {
    "id": "915e13d1e37e54",
@@ -9,6 +9,26 @@
    "source": "CNBC",
    "date": "2026-12-02T16:08:03Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "dff5101e793594",
+   "title": "US Treasury Yields Surge as Strong Data Challenge Easing Expectations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMW9hUE1BVmlONERJbzRqWFJrMHktNW5nc2t3YUh0eVoyOHNHdWpEa3YtRmV5OXJ1Q09CT1F3T3dLblJTSUFtUVRBVk16QXBMYWpnUFdJNE9PRm1ReU1mdXo3Z3llTmlGbUl1WXBHd3VoSnpEdDY0bi1ybnl3YXpGN2NQTEN2SnJNNjVDNlBKakVSOWxtRl9BOFJwZlhjeVRXY2lxaHFYZmhYVmc?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-02T16:07:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "f6a5c30fc49d91",
+   "title": "Safe Stocks No More: Why Michael Burry Is Shorting Apple Stock Here",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWk5OWYyWTMzLVh4UU1ad09rWVdRaG9XdjlaN1V1ZXJxR0JTdTFlQURfNGZzTEdxT2xheEhKdWNUYnFWV25rYUhTYTlqVUU4QVp4VmdNUlJqbmpzZDNYbi1IWmdpT19vTUtocmZqcVl0MGFJeTd0ZDJqUjRXbjVVckhCTnlNRE4tcnUzb0pJcE94WlZaTF9fTG9aRHg3RWI5U291YzNVSU1sak85bE9N?oc=5",
+   "source": "Barchart.com",
+   "date": "2026-12-02T16:06:49Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -559,6 +579,16 @@
    "source": "Pluang",
    "date": "2026-12-02T14:38:06Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d9c0979749a118",
+   "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRlpaakNyZ25TbjY1Q1dJOVhZV0lwdVFjU0VpWkdzcW1nNDNHd3BUTVAwc1JaRUgya3BhX180UFdwcS1OVnpGRnI1Z3VmWVNpeS1MVExsMUVsMGVMMlB5cV8tdHVDWjZkYzlvdjgxTkFOOFJMVDBUWnZzUE5GSVNIRUNTeU9vd09VR0RLYVl6dGh2dDdOdE5MU0tLYWk4aHplVXhWd3FPbWFZRDdLdlpCZ3p2S3Njc3NJaVNRa0NYbWNwSmxoaHBPLXZzVk4wZWc0VnBERV9wdnd5ajB2RFpfWW52NlRELVZrMndVT2Zn?oc=5",
+   "source": "The Killeen Daily Herald",
+   "date": "2026-12-02T14:38:03Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1162,16 +1192,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "0c2e40c0b94ffa",
-   "title": "Nasdaq futures fall as Nvidia retreats after Huang appears before lawmakers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmtpS2s2X0dJQUJvcDZiR282dDA3cVFhQmloczZabXhnbVNseGVXb2JaSWM3UWVfdDkydmdQWXhaTWpyd0Nsa0xpalhIM2UyU1dRd0VDOEZDNWpoUnZBdE5mWVJNcGdWQ0prRUU3SnhNZ2g3QjliWEZKODREUGI1Q283NG9VNWd4US1uMkRqUXgyZ2k1QVA1SnpBZDZqczEtMmFtNVMydG5HYkJTX3hfX2p2djk1ZThGY2RRTEVKeW4?oc=5",
-   "source": "Investing.com Australia",
-   "date": "2026-12-02T13:05:45Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "44c0e10cbb351d",
    "title": "Dow Futures Today: Nasdaq Contracts Fall Before US Open",
    "summary": "",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-02T13:03:04Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "8a7cf7f01f7bb0",
-   "title": "Fed expected to raise rates on December 9 and again in Q1, Reuters poll shows",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSExVUG9ra2dRdDNhRE1iNGNiN2Z2a1g5MmdVbnRBYko2eFVNVjFlNkZMYXZPeHNxNWhpT01mZV96Mk8yQzVza1JFR2w3cDB3LXRVYU5xZWl2Vi03emxpbl8zZ1Q4ak1TN0txWHp6bmJEYUt1QXhvUWt2alVubXB2T2VaMGtnVjVsMW1KbW9JTXBsU1B6bXlHcWRiTnpiMzBMMnFWVlpn?oc=5",
-   "source": "PrimeXBT",
-   "date": "2026-12-02T13:02:40Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "20b5af71bd69ea",
-   "title": "Nasdaq futures fall as AI rebound stalls ahead of Fed rate decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWxXM1RJa0RTdGJVQVZhRzFGMHZvVVJ2aFZ0NG5ZUkozb0IwamtCdFRvem8waklGUFlLTkR4YW15MFhLc0YtcV9PMzBTTDhSZndQSExoUFV4T0x0eG1iUDhrdnBVOTg5NmtVWFJraFgxRzctSk04ZGExcEowcjBsWXNmXzhyYi11Zl9kNUgxMnhuNS1SV1VObWJB?oc=5",
-   "source": "PrimeXBT",
-   "date": "2026-12-02T13:02:39Z",
-   "score": 13,
-   "category": "Fed y tipos"
   }
  ]
 }
