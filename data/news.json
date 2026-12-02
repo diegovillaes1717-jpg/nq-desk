@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T04:34:59Z",
+ "updated_at": "2026-12-02T04:39:43Z",
  "items": [
   {
    "id": "1a02fc30e8a4be",
@@ -19,6 +19,16 @@
    "source": "Benzinga",
    "date": "2026-12-02T04:26:01Z",
    "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "858362a7e9a17d",
+   "title": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-02T04:22:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -133,7 +143,7 @@
   },
   {
    "id": "59cd4d7cd0b2c5",
-   "title": "Stock Of The Day Sell HPCL Futures: SL 391 Tgt 384, 380, 375 - Higher Crude prices are negative Buy ONGC Futures: SL 222 Tgt 228, 231, 234 - Higher Crude prices are positive #StockOfTheDay #HPCL #ONGC #CrudeOil #AnilSinghvi #OilStocks #StockMarket",
+   "title": "Stock Of The Day Sell HPCL Futures: SL 391 Tgt 384, 380, 375 - Higher Crude prices are negative Buy ONGC Futures: SL 222 Tgt 228, 231, 234 - Higher Crude prices are positive #StockOfTheDay #HPCL #ONGC #CrudeOil #AnilSinghvi #OilStocks #StockM",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLW9zVDVMYUJCSHNSR2N5cW1lUDNRSDlCMzJXZkViVVRMQjdHaW9yRi14emoxZ1RRZTRNZWpvVzJhcFlGaG1kb0F4Z1dLZEdrYUpKd0Q2Q0xUY1lGSDlNUlVJSU5JTEFoblJlUkdiZExQMFZ3TW1yZkVHS0ZQaEREZVR6SVoyeF9VQnRKNUo3MV9mWDAya3Bzc2dLUlM5X1dZajliUHN2QTBkNGM4RldVYWd4dGxadk5WblFfcUZLbjVzOU9NdmpYUDA0eWhWaE0zb04weUxkc29jNjNXNDNiNlhR?oc=5",
    "source": "Facebook",
@@ -150,6 +160,16 @@
    "date": "2026-12-02T03:17:00Z",
    "score": 8,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "7ec5765c1d099c",
+   "title": "The Fed’s alchemy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHpuQnN5RXNVTGFQZnV3QU5CanhFVTNnTDBRQWhZeHNVUW81TFVSTWxVNERCM1praUlKRTUtZGdZNDduejlSblRPSzYteUdXaUlmWjI1NWxJRG1VTDd2cWEtZEJzSEthQURnS2VReGxjSEl0NS1xcnBMbno5Qi1EU1plLVFwbTNzTTByMXpBcWU2Zk5nMzRycnFmRGVNQUgxbm5CTUltZERtdw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-02T03:14:50Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "9897f93207f8ff",
@@ -1112,16 +1132,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "7ec5765c1d099c",
-   "title": "The Fed’s alchemy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakdEMEtpWUpKUHdLZmNOU1RiaHhFWjB5ZV9IMWY1NEFYeGdoQUY5NVptbGk0NkdvYkNiZkRHMnFFejlXdG96Zk11eVRNMFMtMUtyT1QyTGNrc3ozVE1lYzVKbGhMemFCdU9jMFdIcWtlYWkwc3FaUzBBbHRaZExBN0NYTlp4cllHOERpNFE3WWQzREJESUM2LTlLeEpvY1d2QTU0RGJmM2FqUQ?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-01T21:44:56Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "f4b25b681b0acd",
    "title": "S&P 500 Closes at 7,404.20 as AI Rebound Extends - ad-hoc-news.de",
    "summary": "",
@@ -1189,16 +1199,6 @@
    "source": "CNBC",
    "date": "2026-12-01T21:33:05Z",
    "score": 3.5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8d9f2e2885ea2e",
-   "title": "Nasdaq rises 1.3% as Nvidia leads AI stocks higher",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTRhOXhaNUpWcTFPMlNURGh3U2haeC0xUG9fOWFQUGVMSXNEN3hQUFdkclhwdzFOWXoxM0xBM1dYUk1uWHphLW82Smp5OWpXUEN1NVdmWnhJRm1CeXkxZW9rMFY4clVPTndPRGtqdlE0SHNfVFRVOVRJUVJfTW5NNVFib2FtZW82ODVTQlRnMUFvQmJHRk1ROVZWRFIxbG9ZZHpFN3lxRmE1QQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-01T21:31:35Z",
-   "score": 9,
    "category": "Tecnológicas"
   }
  ]
