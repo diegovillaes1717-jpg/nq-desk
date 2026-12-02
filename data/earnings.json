@@ -285,61 +285,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando el sólido crecimiento en beneficios de Nvidia y Microsoft que han sostenido al mercado. Por su parte, empresas como Alphabet y Meta decepcionaron las expectativas, generando volatilidad y cautela en el Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidos beneficios en referentes como Nvidia y Apple, impulsando al Nasdaq. Sin embargo, algunas decepciones puntuales y el escrutinio sobre el gasto en IA han generado episodios de volatilidad en los futuros.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
     "titulo": "Supera expectativas",
-    "resumen": "Presentó un BPA real de 2.68 frente a los 2.47 estimados, superando por 8.4% y reafirmando su fuerte impulso en IA.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Microsoft",
-    "titulo": "Sólido beneficio trimestral",
-    "resumen": "Reportó un BPA real de 4.89 superando el estimado de 4.72, impulsando positivamente la confianza en el sector.",
+    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 estimado, logrando una sorpresa del 8.4% y reafirmando su liderazgo en IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Apple",
-    "titulo": "Crecimiento moderado",
-    "resumen": "El BPA real fue de 2.10 superando el 1.98 estimado, con una acogida estable por parte de los inversores.",
+    "titulo": "Sólido incremento",
+    "resumen": "Reportó un BPA real de 2.1 frente a los 1.98 estimados, registrando una subida bursátil del 5.8% desde entonces.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
+    "empresa": "Palantir",
+    "titulo": "Fuerte avance comercial",
+    "resumen": "Obtuvo un BPA real de 0.44 superando el 0.40 estimado, impulsado por el fuerte crecimiento de sus ingresos comerciales en EE.UU.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "30 sep",
     "empresa": "Amazon",
-    "titulo": "Ligera decepción",
-    "resumen": "Registró un BPA real de 1.89 frente a los 1.96 estimados, quedando ligeramente por debajo de lo previsto.",
+    "titulo": "Cifras mixtas",
+    "resumen": "Anotó un BPA real de 1.89 frente a los 1.95 estimados, quedando ligeramente por debajo pero apoyada por la expansión en IA y ventas.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
-    "empresa": "Alphabet",
-    "titulo": "Fuerte caída en beneficios",
-    "resumen": "El BPA real de 2.12 quedó muy por debajo de los 3.01 estimados, lo que supuso una gran decepción para el mercado.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Meta",
-    "titulo": "Frenazo en resultados",
-    "resumen": "Presentó un BPA real de 3.83 frente a los 5.42 previstos, decepcionando fuertemente las expectativas del trimestre.",
-    "resultado": "Decepciona",
+    "empresa": "Tesla",
+    "titulo": "BPA positivo",
+    "resumen": "Presentó un BPA real de 0.48 superando el 0.45 estimado, manteniendo el foco del mercado en su valoración y negocio de servicios.",
+    "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre de 2026, seguidos por Costco el 10 de diciembre.",
-  "que_vigilar": "Vigilar de cerca el gasto en inteligencia artificial y la evolución de los márgenes de los gigantes tecnológicos en los próximos reportes.",
-  "sig": "e3c346c39f8d1b",
-  "generated_at": "2026-12-02T18:09:13Z"
+  "proximos": "Los próximos resultados destacados son los de Adobe y Broadcom el 9 de dic, y Costco el 10 de dic de 2026.",
+  "que_vigilar": "Vigilar de cerca el incremento del gasto corporativo en inteligencia artificial y las próximas guías trimestrales de principios de 2027.",
+  "sig": "0d6ef29d7ececb",
+  "generated_at": "2026-12-02T21:10:38Z"
  },
  "updated_at": "2026-12-02T16:48:04Z"
 }
