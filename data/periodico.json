@@ -2,129 +2,93 @@
  "edition_key": "2026-12-02-manana",
  "edition": "manana",
  "edition_name": "Edición de mañana",
- "generated_at": "2026-12-02T06:02:22Z",
- "ai": false,
- "model": null,
+ "generated_at": "2026-12-02T06:07:12Z",
+ "ai": true,
+ "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "Dow, S&P 500 Futures Climb, Nasdaq Futures Inch Lower After July PPI Cools Fed Rate Hike Expectations",
-  "resumen": "Resumen automático sin IA: añade la clave gratuita de Gemini para recibir el periódico redactado en español.",
-  "tono": "",
-  "tono_motivo": "",
-  "claves": [],
-  "secciones": [
+  "titular": "El Nasdaq 100 rebota impulsado por la inteligencia artificial mientras los rendimientos de los bonos superan el 5%",
+  "en_pocas_palabras": [
+   "El Nasdaq 100 ha subido con fuerza gracias a un fuerte rebote de las acciones relacionadas con la inteligencia artificial, como AMD y Nvidia.",
+   "Al mismo tiempo, los intereses que paga el bono de Estados Unidos a 10 años han superado el 5 por ciento debido a datos económicos sólidos.",
+   "Unos datos económicos tan fuertes aumentan la preocupación de que la Reserva Federal (el banco central de EE. UU.) decida subir los tipos de interés para controlar la economía.",
+   "Esto crea un tira y afloja para los inversores del Nasdaq entre el gran atractivo de la tecnología y el coste más alto de pedir dinero prestado."
+  ],
+  "resumen": "El Nasdaq 100 avanza apoyado por el sector de la inteligencia artificial, a pesar de la presión bajista generada por el repunte de los rendimientos de los bonos del Tesoro por encima del 5% y las apuestas sobre los tipos de interés de la Fed.",
+  "tono": "Mixto",
+  "tono_motivo": "Fuerte optimismo en valores de inteligencia artificial contrarrestado por la presión de los rendimientos de los bonos al 5% y dudas sobre los tipos de la Fed.",
+  "claves": [
    {
-    "nombre": "Fed y tipos",
-    "puntos": [
+    "titulo": "Rebote de la Inteligencia Artificial",
+    "detalle": "Valores clave como AMD y Nvidia lideran las ganancias, impulsando la recuperación bursátil del índice.",
+    "impacto": "Alto",
+    "links": [
      {
-      "texto": "Dow, S&P 500 Futures Climb, Nasdaq Futures Inch Lower After July PPI Cools Fed Rate Hike Expectations",
-      "links": [
-       {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSDMwRzJEaXlBNUN3TmVIb2hkRC15Ykp0RzhGUjB3V1d4QUJmVXVrX2xSMExad010V1hrT1ZEZG5RX2wzdnlGdExCU3dheFhVVW5JbTU1RS1EYXRtSmxDeUdzT3hjVFdhRXdFeVppSGxOSmdHTDhZcVNXWWc4anZVdHcwTkVoUXJXUER5X0tGUUlwQTlOZ2NaNFpPb1lzWEduTWJIX01sR0tXX1ZrTFNiaV9IOFoxYUF1VW55a2ZsWXl0SFBEYVN1WjllWEp3UnVzSW96QTFfdnJEcTVRTEVhUkp0eE9TLWxxeGROWGVwaF9YWmsyQ1FvSjN5NA?oc=5"
-       }
-      ]
+      "title": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5"
      },
      {
-      "texto": "S&P 500 Rises as AI Rebound Shrugs Off 5% Treasury Yields Ahead of Fed Hike",
-      "links": [
-       {
-        "title": "BBN Times",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeUxzbTBqbHNCTWlQcmtyMHNFLTRELVlVNVgzYnBBeWZ4SGhjdTBRQUppSktfQnpGR1dhYS1wZW5HS25qOGJWSEk2bEQyTnBFLWlFQmdKVEo3bzE3WFFJdTRWdmNpSms3cHdTaXRweVRueWFSMVVkLWdWblJsLWNLTFhJc0wtejRkWV93U19VVWs3M1BWYmc4MWRRUzIwdXdrWUFodHFyMzlxYTNFTE1raU4zSTdITzNFeTc5NXE1UnlkbmxDSk9LV2ZYbG8yVmIxNnhVUHhObzJFbl91eVVEREdwMA?oc=5"
-       }
-      ]
+      "title": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkltRlpuaGxPR1pRV1ZuSWlwZjdOTUI2UkpnYXJTWGlFREFOSmk1X2lRa1pISlY3VC1mSnJJYU1QUzc1YUlqaG1mR2ZKdlFjZlh0TUtnM3BMMjNlbGlUWkVIREhpbTA4VVRieWh0c0xnX3Z4RWNKWU9BM1R6emRad3JPX21VeVhSY2pmUzVJNWdIX2JtSkE3RktJcllONGVMTFVFa2NIOUlDOW1JNVBHSkRNa3RjdTRBWHRFOVNJWWlFN0NORWtwZldkYVdXN0ZoTGNhckFPUWhVZFJMTkhxQk5kTnlCQQ?oc=5"
      },
      {
-      "texto": "AI stocks extend rebound as Treasury yields rise",
-      "links": [
-       {
-        "title": "JournalArta",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUEtMk96SVZuTkVNVWUzbVhmSVdfWVlVbTU4aW1EbGhudWpGaVlxUjRRdWtubXRNa1VWQUlpQ19xUnlZRXpQQnZFQ0tXRzZDdWRUV1NiOEpyakg0bDhPOXVHbFBLeEtoSXZBR0Vfa0NMOHc5V1ZqTW02UW16cnpNYTBpdWJrSmhsZzgtVEpOMVE?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "US Treasury Yields Rise as Growth Data and Oil Prices Lift Inflation Concerns",
-      "links": [
-       {
-        "title": "kalkine.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSDRKSGhSZFdFU21WckM1VUI0Vkt2SkVuOHBibnYxQ0x2QmwxVXI1LU42cy1SNkVGWEpFLU9VZHAxQkFJaGEwNEtUeDVjdm5iQkkwTG1EZ1BCeXhtN2kxWmh3WjBOa0JzOS0tUzkzanNzcTVPOHoxcXVydlRtVWlHdl8tNFVOV2ZLYnFFcjlWZUdld1dCUWZ5a0UycHJaSEVGdEhIcVM2ZzF3SG4zejNMbHJHYmxvSC1F?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Treasury Yields and Oil Prices Rise, Complicating Fed Rate Outlook",
-      "links": [
-       {
-        "title": "TOKENPOST",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ma3JyalhPOVVHeVhVWExFbVJ3R1hIdVlOdDNPSHh2ZVc1YldNU3AtQWJLQW4xN05uM25HQ3A4REFIcnlBeFhYWGRFRXAtdUlwNFdiTjdFV3JHQQ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Oil shock leaves Federal Reserve facing growth and inflation dilemma",
-      "links": [
-       {
-        "title": "Oil & Gas 360",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdzFaNXdoNXBrckk0eGpIWHRMSjhscVZoV0VCRFVWQURPWkkxaFJnN3lzTl9tb2lnUFptZDdjbUlSUlBoSXdmblpnazB5MU9tbW1TbTVscVB0LTljTDdMOEVZU3otYVdWalRNNm5GVmx4Nl8yNEFrNEYyRFlTZUNEOWxwM1JaUG54VjJwcWQ2YTZwOEYxd0RUanAyUE1aTWc?oc=5"
-       }
-      ]
+      "title": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGpkN1Z1eGJzblJzX25fbGMtaHVvbUhTLVNRdjByd3IwblBzbV9oVzBiTFMxeFJIcEJITWFQTExUMWFYdzFQZFBoNTZ5RmpqcGNnUXktRy1TdEtqQ0U3MUJfWG55SWZpZWJIc0xZMG5LVFFjTHZlMmFVMFhUOGpsb0pQX1M5ZXdFSUd3Zml1R1lKc3ZmSkliUTRWUGNITUVHVUVHdW05b2kyR0x6U3ZwWXBVMlRwYzV4YTRB?oc=5"
      }
     ]
    },
    {
+    "titulo": "Rendimiento del Bono a 10 Años en el 5%",
+    "detalle": "El interés del bono estadounidense a 10 años supera el 5,05% tras datos sólidos de empleo e inflación, aumentando la presión sobre la renta variable.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSGItdG56UUpXWFQxZ0pER2IyOTIzVzF6S0dCTDdZWWxtZ2Z2ZXZ6cVJUMDRaT0tDVGpYRG5raFhqMHkzc2JzZFdEM2NlMjU2TVlTQnNOSU9tT1VMNkRKRGJjakpMaFZtaDd4dWQ5R2NlRzNaUkE?oc=5"
+     },
+     {
+      "title": "bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yUThaMHNkb1FIOHY3OTJMNHphM3g4SFV1SUg0VkViNW93WWt3SC1nRUlMZ2RpYVZMYjJFbXduaGRwLVFGT1VLTEp6YWVhcHNuSFlveg?oc=5"
+     },
+     {
+      "title": "Wolf Street",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjlmSjNTR0FtTjBBX3VRWnVSTUlwdUVaSWlPRUNQcVRjQUk4T3RPU0lyVGNJVXFxSEQ0d2M2NnVmM2phb0lzT0haRmJGVm1zQk01MDNIUWpib1A5MkF1WkVpazNwZURFVktaUUFlc0pNX3RSVkE1VnBNLWlYSGhNM1F2TmJtM3UwNHQwci1FMnNMU3FybXhzRjdsTGI3VmhNOXNUZW82YklnUEQ1Y3UwOEVfV1lEYkY4d3I1ME1oTHk2d0xDVVR2YlR5ZUVJcGxLbWZxRXRRMA?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Expectativas sobre la Reserva Federal",
+    "detalle": "Los datos económicos recientes refuerzan las apuestas sobre posibles nuevas subidas de tipos por parte de la Fed.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Vocal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNE1jVEJjSl9BZjRfMk04ZjUtSmlnX3p4aGRqSDF4WDhzUWpOdF9SUi16Z1hTLUZ1QnRyLXVnVHgyRFNSdnpCYVc5N1R6TGpIb1l2RGhPS09PcjE4VFNPN2pDNGhLUWZIZWpyMHJsQmdmS3BOek52RloycXRTSzAwQXZ6RDlubWFmajlRa2FBOU81bUR3Wk5NbGttTl9YX1VFbV9KZ3hPdDNmQmxpWWY3Y2t3T3c?oc=5"
+     },
+     {
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSGItdG56UUpXWFQxZ0pER2IyOTIzVzF6S0dCTDdZWWxtZ2Z2ZXZ6cVJUMDRaT0tDVGpYRG5raFhqMHkzc2JzZFdEM2NlMjU2TVlTQnNOSU9tT1VMNkRKRGJjakpMaFZtaDd4dWQ5R2NlRzNaUkE?oc=5"
+     }
+    ]
+   }
+  ],
+  "secciones": [
+   {
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Nasdaq 100 Rises 1.69% to 27,523.77 as Nvidia, AMD and Other AI Stocks Extend Wall Street Recovery",
+      "texto": "El sector tecnológico lidera los ascensos con notables subidas en pesos pesados como AMD y Nvidia en medio de un apetito por el riesgo renovado.",
       "links": [
        {
         "title": "Kotak Neo",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
-      "links": [
-       {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkltRlpuaGxPR1pRV1ZuSWlwZjdOTUI2UkpnYXJTWGlFREFOSmk1X2lRa1pISlY3VC1mSnJJYU1QUzc1YUlqaG1mR2ZKdlFjZlh0TUtnM3BMMjNlbGlUWkVIREhpbTA4VVRieWh0c0xnX3Z4RWNKWU9BM1R6emRad3JPX21VeVhSY2pmUzVJNWdIX2JtSkE3RktJcllONGVMTFVFa2NIOUlDOW1JNVBHSkRNa3RjdTRBWHRFOVNJWWlFN0NORWtwZldkYVdXN0ZoTGNhckFPUWhVZFJMTkhxQk5kTnlCQQ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Chip stocks carry the Nasdaq 100 higher as the average stock and health care lag",
-      "links": [
-       {
-        "title": "Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLU1QUU56ZFFYdTQ2b0hNM25NLTdhakwtQ2ItdnlHMUtjQ0hILTFGMGJyRGdXTWFLQzV5Nk4wZHBFaVJRUWVkLTJFdjFWUmRHYkFLSnFTTHpwZGVTd3pkUDhSSWx1UFJvOHRRT3I0QVlsUWRNMGpwQ0FxNENpNkpKb054RTB0ZzRjVUFfeUhpNkppSzhSR3RhcWxKcktySVdrRW5VOVFMY1h5Qk1O?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Nasdaq Index and S&P500: Stock Market Rally Tests Key Resistance Levels",
-      "links": [
-       {
-        "title": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWpuVHFjM3F6V2VKVkRab1lVUHRUVU5hQ1BrUEc3cHpUajBxRWtEdlJPb1RyWkJ6elpwc0ZFY3Q4MWU3UU5Cc3l5T0JqWnRnX21qXzlyd0tpdnhxZEprcDEwV1dkcnJ4cEliajZEZEFBTHdoOHNkTzE4bm5mZFo4cDczdEhMaW04R1JoR0s0Z1E?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Wall Street Highlights: S&P 500, Nasdaq Extend Tech-Driven Rally With Risk Appetite Revival",
-      "links": [
+       },
        {
         "title": "NDTV Profit",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3FnLTNTQjVLY0VPMEIxNDlUVnczVEpOQTNfMW1RSDg5aUM5QVlOc2pzVGhQWnlwMU9ub2JzMWlISUpiZ2N0am43Tm5BNXBXb1VUSFVHM0x3NHBINGkxNnZpb3hqNDhxUy1LbGR2LXFfSE5keG1JRjdPYlJPU1RZSDU5SEZiVlRhcWZGQnlFOHY5WjhkMUpXWTBKUEpBNExmcmJjRWtvMlJhNTFBZFNVT1UySDBIMWdaSEF2NERGN1pFdWMzdnFIZ1ZRZ3pwd9IB1gFBVV95cUxPSklxc3ZEdlpYYWJwZzV2LWppMTdQUmNsVDRTWGRIdmV3LVVDb0lUZllGRjE3NDRlZDRXNGpjSG5jeEhOYllNa1RPd0FTQjg5eV9IUnpWSkZaUU1TRmMwNFRHWUFlMURIbGpnM184LVZQOGtHQzMtM3p0Rm12ak8zRFBqb1FDUzBfei1WRVZmVFdyNWxPU2Fxb2tESkl6ellIRWJTMkNyUl84ZEZqWjFtQU5HamtWSS1ERFZnaVlhaXBfWl9CMzNDRGRpTm1MdlBIbmJIeVNR?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "John Thune Urges Jensen Huang to Be Transparent on Nvidia Chips - NVIDIA (NASDAQ:NVDA)",
-      "links": [
+       },
        {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSy1UWXMyVDFyWkc4bVFXaHFWTkdTN3gxQmYwXzFsY1BRVDdJMHo2V3FYY2p2Q2JVVkFNTFZhQ29wU29Ic3haVm5HT3UteFlRVms0eFRIN3lMMHR5TGRjUFY2aXl2bm93Y2RuUFVJbVdXaElSWnFkeXRtZXh1TmRrSUhEMy1jd244T0hGeHdMWFJxX2k0aEJ2UDBGcjctaHhndnNKYVhwSFZhaHZuVjQ3VG5EZ2dXbFh1SWYzYXEwenFZeFVHTVE?oc=5"
+        "title": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGpkN1Z1eGJzblJzX25fbGMtaHVvbUhTLVNRdjByd3IwblBzbV9oVzBiTFMxeFJIcEJITWFQTExUMWFYdzFQZFBoNTZ5RmpqcGNnUXktRy1TdEtqQ0U3MUJfWG55SWZpZWJIc0xZMG5LVFFjTHZlMmFVMFhUOGpsb0pQX1M5ZXdFSUd3Zml1R1lKc3ZmSkliUTRWUGNITUVHVUVHdW05b2kyR0x6U3ZwWXBVMlRwYzV4YTRB?oc=5"
        }
       ]
      }
@@ -134,28 +98,40 @@
     "nombre": "Macro",
     "puntos": [
      {
-      "texto": "How Are Dow, S&P 500, Nasdaq Futures Reacting Ahead Of Key Inflation Data?",
+      "texto": "Los datos del mercado laboral y de inflación muestran una economía fuerte, elevando los rendimientos de los bonos y complicando el panorama de tipos.",
       "links": [
        {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTjNKdi0tRENtdmZDM1pCbW5GcWFYVmhCazZScGlZSmJwLWRUU3FlQm5WNGhNNzhCS0FNdnlOR3FrQ0dQYy1KSnI4Y2h1cFBsSjJLMjQ3UkQxZWRnQ0ZyVW51azVtVjNRNFh3TmN3R25QOThKbWd4V0FiTkV6N21YWThQaHIxNFZfRkNkLXl2T2RjMVJHSXlWSDlWOUxyc0FpQmFnRnBNanJYMHVBMnV1MGhpNTl6dTc4dXVBRVgyU0l4d2MzX1lmWTBHbmxEc21BdFd1VEwzNHVkRC1OOTczRmh1Z3RXLXZKdTlRSDh3LWJmaFRGWFZUY2RqeWZfM1A4YkpWcmNJTVFjcEdHaUtIS1NuQWI?oc=5"
+        "title": "Vocal",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNE1jVEJjSl9BZjRfMk04ZjUtSmlnX3p4aGRqSDF4WDhzUWpOdF9SUi16Z1hTLUZ1QnRyLXVnVHgyRFNSdnpCYVc5N1R6TGpIb1l2RGhPS09PcjE4VFNPN2pDNGhLUWZIZWpyMHJsQmdmS3BOek52RloycXRTSzAwQXZ6RDlubWFmajlRa2FBOU81bUR3Wk5NbGttTl9YX1VFbV9KZ3hPdDNmQmxpWWY3Y2t3T3c?oc=5"
+       },
+       {
+        "title": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeURSNHBzVi1ud3c4ZENmQVVzM3RIaGoyOE1hanFCRTR1aVMtRUtvMUZSaDNNalB5d3QyQ05OWC1OLTJKcDNTWmhzQ2VyNldDZ1pvaGlYZVZYejcybTllbExqWjZORUJTcVdkQzAzcnFqSTlkdW1tMEUtdVJzRmFwOGV1czNDbUlnTy1HMFRSRElBWV9mb2pJSlUzNWlvRW53endHVHU3b0xEU0wzNXctWng1NFJ4dV8zbEJqVTF5TS0?oc=5"
+       },
+       {
+        "title": "Wolf Street",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjlmSjNTR0FtTjBBX3VRWnVSTUlwdUVaSWlPRUNQcVRjQUk4T3RPU0lyVGNJVXFxSEQ0d2M2NnVmM2phb0lzT0haRmJGVm1zQk01MDNIUWpib1A5MkF1WkVpazNwZURFVktaUUFlc0pNX3RSVkE1VnBNLWlYSGhNM1F2TmJtM3UwNHQwci1FMnNMU3FybXhzRjdsTGI3VmhNOXNUZW82YklnUEQ1Y3UwOEVfV1lEYkY4d3I1ME1oTHk2d0xDVVR2YlR5ZUVJcGxLbWZxRXRRMA?oc=5"
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "nombre": "Trump",
+    "puntos": [
      {
-      "texto": "US Stocks Rally on AI Rebound, Strong Jobs and Manufacturing Data - News and Statistics",
-      "links": [
-       {
-        "title": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaFgtektiRVIycElxNDhhQmRqSVhlZTN1aVV0ZVRKY0dobloxX3p1QU1ueDRtSXZKX0FkQ3RvMGN0V1JxUW1jUWlqb3JFVzItVGVkQ2gwZWtpR0FaTndadUYwM3ZXQ0xOMWVsYTdzRjdVODg4Y0pGVU03bHJmZEptdEJXeDJWeHktaFVub3ZOTDZ3U2JmeVJKWnc0dG11UV8wMTVSQmZGbFc0dFphM2FpN3VHYzBRTFNKaHdPc1FNZ0dfTU03MEF5Q0dNbHhCZw?oc=5"
-       }
-      ]
+      "texto": "Donald Trump destaca el impacto de los aranceles en la llegada de capital a fábricas e instalaciones industriales en Estados Unidos.",
+      "links": []
      }
     ]
    }
   ],
   "agenda": [],
-  "riesgos": []
+  "riesgos": [
+   "Un mantenimiento de los rendimientos de los bonos en niveles elevados o superiores al 5% que frene el apetito por el riesgo en tecnológicas.",
+   "Nuevos datos macroeconómicos que obliguen a la Reserva Federal a endurecer su política monetaria de forma más agresiva.",
+   "Mayor volatilidad derivada del escrutinio político a los líderes del sector de semiconductores e inteligencia artificial."
+  ]
  },
  "archive": [
   {
