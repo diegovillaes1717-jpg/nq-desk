@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T00:33:03Z",
+ "updated_at": "2026-12-02T00:37:46Z",
  "items": [
   {
    "id": "9f611b2a8d82e7",
@@ -10,6 +10,26 @@
    "date": "2026-12-02T00:31:26Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "e125296a46f486",
+   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-02T00:30:00Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "fd6ccaa13d0051",
+   "title": "Treasury Yields Top 5 Percent as Oil Prices Surge",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jLUZqbXdFdXl1bFRoeEtDalhsYnNtZU1wS25WZ0s2YWJmUk5pZW5xTDZQUEFKdURlYXQxNmFaZzRWRVFhWjdfbDRlcUVyekg4ZklYWkdvSGlJZ2xFQ2lF?oc=5",
+   "source": "SuaraGarut.ID",
+   "date": "2026-12-02T00:29:01Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "f9aa07ceb639e6",
@@ -99,6 +119,16 @@
    "source": "CNBC",
    "date": "2026-12-01T23:53:46Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "5794ff55240397",
+   "title": "'Apparently the President Owns a Great Deal of Nvidia Stock': Jim Himes Questions Trump's Financial Interest in Jensen Huang's Return",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3AxRHhTOTRuWkNUeGQzc2wtVGtxYlFCdTNXYUhFeUFvVDhELVljNElaQmZpckIweVpyXzJVTzFVUHltZmxrZHhNZVdwY3lCdXBiam44Z3d3bmVPUzliUV9tMDlBWXdRY0lJdkQxWnRjZkFlazRhVEZmMmdDNllUSE02VWZuSkVlOTVSVmwwZWJ2T2xFV0pLYUFEbko?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-01T23:30:05Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -292,16 +322,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "e125296a46f486",
-   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-01T22:22:00Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "5b8c76ff7cd288",
    "title": "Trading Day: A story of AI and economic resilience",
    "summary": "",
@@ -310,6 +330,16 @@
    "date": "2026-12-01T22:20:52Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "ea2a66394b824c",
+   "title": "US Equity Indexes Rise as Communication Services, Technology Boost AI Trade; Treasury Yields Surge With Crude Oil",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbVA3c0FSMHp5dFdpemxrbTE0QVJxeVJTUWpERWU2c2M3RDVjdFYxWTRwSDRiMXpiNlEydEd1bEJuLTQ1NEd4cFdBVEFNYklsUnAwbkpxVXBRaDFkcm94WkRIUG5JTXhJejR4ZWN0Q1RYRThWN3l2Q2tZaDJDaGZHWXdxajN5elFBUmVvNTd5SmhjVmtjMVp2M0QtelZvRmVraFl5WktSRXZLZVZzSmFpMm5zMDZDZGJtM3NaRjhBSlJsbnJhNEp1MENkRkdRNmJFbUtrb1BlYXVJc09KOFBzN0gtREN2QQ?oc=5",
+   "source": "marketscreener.com",
+   "date": "2026-12-01T22:15:33Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "9130ebf35aafae",
@@ -625,8 +655,8 @@
    "id": "ab43f4d9f95fa8",
    "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMTFQbWhEUWJrbHJJTGZrRWZhY1k4d0M5ZlpKcnVsRGJWaVg5UEJ1Q2kxeGlqekI2b1c3eW1PbldfV092TVJNdEhUclRXMUlxdEpNaDg2R19DdHMzUVA2bTlwS1JONVAwUWxjSG1MVU10X0p6bEFxQWVOOElTQ3VXX1JqOVhmOGtQekQzSjVGNmRpLURXY0dJYQ?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX3ZWS2xyZXZkS0hjVkVCSDR5TG9idEc3bHFYa3RMSG5YMjBVRkg1TU5zUHFIdVpYUEo5OUtzdWw3YXp1U0pfRlFQejJaMnFRZ0F0Vk1qSW5Lc3RmUWdRcWRMWFZTUTY1cEwwVVBoYnA5djZlNWpLNWZRWnhMVE9iUVU2OA?oc=5",
+   "source": "Yahoo Finance Singapore",
    "date": "2026-12-01T21:28:06Z",
    "score": 6,
    "category": "Tecnológicas"
@@ -822,16 +852,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "ea01cd30079739",
-   "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFk4Zk5BZFdXLTNLbGVSb1o1QndhWmEyZlE1cG1tUUIwRHhZM2VfQXJUdTZ0ZTBoUjVOYjM2a1NhVm9zenlNY1Vwdy16Rm9qZzk0bUZMcGFoNEdOVldWajVFLW1MV1dFVkdHOGRDOWtLWjREeVM2R2dkMzBCYjByenpwZEdldWdFY2pEelVCbXc5UGh6b29aZnhSek02QWtkbWdIdUJZZGVmek1jbkVZWGdCS2tHa1RjUWUxeUxVMEtmREZOSFZhNXA1bw?oc=5",
-   "source": "Japan Today",
-   "date": "2026-12-01T21:05:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "39878db43ff724",
    "title": "Nasdaq and S&P 500 notch gains as bruised AI trade steadies",
    "summary": "",
@@ -922,6 +942,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "365ed5e8d08204",
+   "title": "Eurozone Inflation Slows and Leaves the Euro Exposed to Fed Hike Bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDhnWGlsZ2tPaHdkNFNoNGY0MnA0SXpDUEJ6eWJuVEphemNQY3R2N0NkY3BwZk15MV9Cekt3Q3JCSHRRbmd5RDdJbURiTlVwVUxqbFdKX2dqWUI2MU01Z2U3SEZvamlxNUFHSVA5ZEVlNTJ3Q1ZLRzJBMUtHNE5nMmxCRlc5QjJkVmxoaFVrNVIwMHJxeE04eEdIY1M4OXJoTGNaWlJldGU3S252?oc=5",
+   "source": "StoneX",
+   "date": "2026-12-01T20:32:17Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e67c96b7a57e03",
    "title": "Did President Trump Just Give Another Reason to Buy Nvidia Stock?",
    "summary": "",
@@ -970,6 +1000,16 @@
    "date": "2026-12-01T20:17:00Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "be93c3dd2d1ea2",
+   "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREdabUxBeW9DVll3WjV3WGtWa0xhRnBTOTJ6c1NVLWhpME8zdUx6SWd1Q1FSZUhsR3FhMDN0YjRuaE1RTUhPanRNUVd0RGthQ2EwUEVyUmh4TW5CLVhMUnEtWXhsT2hyZVdfejBkMkJiNEFMZlhQTm5vZ0lEekRBc05tTHNnVUZLbkVHN2phdw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-01T20:15:02Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "7cde2af5af9c62",
@@ -1048,16 +1088,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdTh0R0d6TEtGdHV5dkpUQU00TmZSelkteUV6aE5qUEllZ2V6dHRGeHVERkV4OWkxSk42MmNIR1pDNXo4bkl6OEpXU3pUQWFyYVVCSzFDQUlfWUJDanNFQkdtNnlaMnBScFVVVFU1cnpZa3htWjlRYnc4d0tfN2JCZjdkSzVSTW1EZUNyZHItM1MxTTdUZGlYOU1vb0hFV1g1c2tSbTlsSk5kUWxUNU1mMG1nX3dxX2d3MEdTQkNWSTJsNUZRYUl6b3NB?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-12-01T19:56:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "be93c3dd2d1ea2",
-   "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjBFQm1YMmdiTC1ObGFVRkZsZzdoSnNTUXp1THVKaXNOZjdlTmdkNzhxWmlFRlVWcUlVTU56dVRqY1ByeS1zZUhPNlNtNUt5UWE3TDh4b1ktVzZDNGk1bGFvLUNYR3JocG4wYnVldWpYUTJhenlIR0RUdlAycUliNTY2bWJDYnVxcy1laXVFa0RWUXVodk9JYVlTN01nZ1cxZm4zd202aU52VGRKSmJsdA?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-01T19:55:02Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1170,36 +1200,6 @@
    "date": "2026-12-01T19:11:39Z",
    "score": 5,
    "category": "Macro"
-  },
-  {
-   "id": "86ba55bf488ba5",
-   "title": "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjRYRmcwOHRnMjlpMDB5dnpyMHdQZDdwODJfUFFlVnprUFU1WjRQcWU5dkF4MWlTcnBZSEZCNzhBWkxzeXdBLTJheXFfT3MySlVvalpsbWJ4UHZLSGhwclFiN1YxN0VwUHRkejllWEJMZ19GeHFDSDQyczQ0aDhNQXJ5SEUxU3VuVHQ1LTFzTWNXTHMyQVZOY0s0RUJjOTRlSXdPcEpWYUJzMk9udld6N1J0YlBINUs0QUJlTmthd2NnbmhaaE1obldCcGdsVUVXT0M2Ui0xbHJsdw?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-01T19:10:48Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "858362a7e9a17d",
-   "title": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-01T19:05:28Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6060e24b4d7748",
-   "title": "Apollo's Sløk Warns a December Fed Hike Would Repeat Europe's 2011 Error",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTlMxaGc0RDZkdTVlNGNFbGlrb2FNWVBpdEFXc1VNQkxHNVFIT0xyZ1dRODRnMUU0UW5kN1ctY0hpNU8tOWVPSmZsLXNvZFZ3M2Zpdi14QnFld25RbmlDSUo4eEZBUWFuTjM5Ulk3aUpRZWVDcHc?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-01T19:05:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
