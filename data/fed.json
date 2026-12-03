@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:57:52Z",
+ "updated_at": "2026-12-03T22:02:42Z",
  "items": [
   {
    "id": "8d6c251f99f01b",
@@ -323,62 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal se centra en actualizar los marcos normativos de supervisión bancaria, pruebas de estrés y la estabilidad financiera global, mientras evalúa la economía estadounidense en un contexto internacional complejo.",
+  "resumen": "La Reserva Federal se centra en la actualización y modernización de la regulación bancaria, las pruebas de estrés y la supervisión de riesgos, manteniendo la atención en la estabilidad financiera global y doméstica sin anuncios de cambios en los tipos de interés.",
   "tono": "Neutral",
-  "tono_explicacion": "un tono neutral indica ausencia de cambios directos en los tipos de interés, manteniendo la expectativa a la espera de los próximos datos macroeconómicos.",
+  "tono_explicacion": "Un tono neutral indica que la Fed se enfoca en temas regulatorios y de supervisión, sin dar señales claras sobre futuras subidas o recortes de tipos, dejando al NQ guiado por los datos económicos.",
   "puntos": [
    {
     "fecha": "30 nov",
     "quien": "Bowman",
     "titulo": "Actualización de supervisión y regulación bancaria",
-    "resumen": "La Fed avanza en la modernización de los marcos normativos y las pruebas de estrés para asegurar la estabilidad del sistema bancario.",
+    "resumen": "Michelle Bowman presentó ante la Cámara de Representantes los avances en la modernización de la regulación, incluyendo cambios en las pruebas de estrés y el apoyo a la banca comunitaria.",
     "impacto": "Bajo"
    },
    {
     "fecha": "25 nov",
     "quien": "Bowman",
-    "titulo": "Modernización de la supervisión bancaria",
-    "resumen": "Se destacó la importancia de aprender de fallos anteriores para que los supervisores actúen antes de que los riesgos financieros se materialicen.",
+    "titulo": "Discurso sobre la supervisión bancaria en las Américas",
+    "resumen": "La vicepresidenta de supervisión destacó la importancia de aprender de fallos pasados para anticipar riesgos financieros futuros en los marcos regulatorios.",
     "impacto": "Bajo"
    },
    {
     "fecha": "24 nov",
     "quien": "FOMC",
-    "titulo": "Actas de tipos de descuento",
-    "resumen": "Se publicaron las actas sobre la revisión y determinación de las tasas de descuento aplicadas a las instituciones depositarias.",
+    "titulo": "Actas de las reuniones de tipos de descuento",
+    "resumen": "Se publicaron las actas de las reuniones del consejo sobre los tipos de descuento aplicados a las instituciones depositarias a finales de octubre.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
-    "titulo": "La economía de EE. UU. en contexto global",
-    "resumen": "Se analizaron los impactos internacionales, geopolíticos y comerciales en la inflación y el crecimiento económico interno.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "20 nov",
-    "quien": "Waller",
-    "titulo": "Observaciones iniciales",
-    "resumen": "Participación institucional en eventos académicos sin anuncios directos sobre la postura de política monetaria.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "19 nov",
-    "quien": "Jefferson",
-    "titulo": "Política monetaria ante shocks frecuentes",
-    "resumen": "Debate sobre los desafíos de la política monetaria en economías expuestas a múltiples perturbaciones inflacionarias globales.",
+    "titulo": "La economía estadounidense en contexto global",
+    "resumen": "Lisa Cook analizó cómo los choques geopolíticos, el comercio y la energía afectan tanto a la economía global como a la de Estados Unidos.",
     "impacto": "Bajo"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
     "titulo": "Actas del FOMC de octubre",
-    "resumen": "Revisión oficial de las deliberaciones de política monetaria de la reunión mantenida a finales de octubre de 2026.",
+    "resumen": "Se emitieron las actas oficiales de la reunión de política monetaria del Comité Federal de Mercado Abierto celebrada a finales de octubre.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Próxima decisión de tipos de la Fed programada para el 09 de diciembre.",
+  "que_vigilar": "Próxima decisión de tipos de la Fed programada para el miércoles 9 de diciembre a las 20:00.",
   "sig": "8daa3104042a46",
-  "generated_at": "2026-12-02T22:03:21Z"
+  "generated_at": "2026-12-03T22:09:05Z"
  }
 }
