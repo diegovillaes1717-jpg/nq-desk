@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-03T13:55:42Z",
+ "updated_at": "2026-12-03T14:00:28Z",
  "items": [
+  {
+   "id": "993f08e48050b8",
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "source": "CNBC",
+   "date": "2026-12-03T13:59:11Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "48a5046f630eec",
    "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
@@ -52,6 +62,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "2e5038a79427ad",
+   "title": "Is Nvidia Too Cheap to Ignore in December?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFZqY29SakMtZTNCRnlhbldTbmxIRVFpdVJaTHhZTk9TRFEydlY5YkFhZmZWOVlYOTlFMERNVzFYdGU0TG5aZW5lZHNrNVpTS2hJY1hydmE1c2lsRS1mTUo4b3hvS3BYRXl1dWFCOGpYVTQ1dTB0Z3FSQ2dPTHl6aF9oVFFJVTZYeGtzbjJHQ3RnTEpqWXpsYmlZcWRrZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T13:37:02Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "3b2f574c1e861b",
    "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira",
    "summary": "",
@@ -59,16 +79,6 @@
    "source": "Benzinga",
    "date": "2026-12-03T13:37:00Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2e5038a79427ad",
-   "title": "Is Nvidia Too Cheap to Ignore in December?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tV1VRVHF4T2trR1dranpsODVZX1NES1hwaXF6VEhCNHJRWWlXaXByUWs4cmlmcnNTM0xDY2g5ejRPelpRaUJ5MmpYcU10YjhlZjkxZm1Rd3JIVXplVENsZlRYUzNvcmFGNVdFV0o4bnRvQQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-03T13:37:00Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -185,9 +195,9 @@
    "id": "a9512723e88f7b",
    "title": "Prediction: Nvidia Will Be Worth $260 by the End of 2027",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeXVRakNWNHlGNkNPYUdWdEZJdFR0SzZfSWFzTW40SHhybkxWWGZUNjhGcGpQYnh4cVhud1JDRlE2cVNwUzdESHJtaThrTklDQkhDUko4SnRyNTZhN3lWa0dyX29jdmxXRC1odXNvSWgxTGk0NWk1bGNJc0o5c2F0NG5kZ3BQWkR0VkViZnZjM1QtNzkwNE9JSjZYSXA?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T12:50:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa21LbHBUeTAzQ0ZIdGVQYk1sWWIwTF9rS3Y1VEt0THFPS1RYVjVVNy1pUUNTa1RhUXpsOHZLOE5HMExkODlNMmh1OERlYzdLcVFYdGh3VVZkMTY3RUk3M3ZmZHE2MFQtSldVd0h4NTBNQjRqZ0dyTVJ6UTBYd3NuWnhB?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-03T12:50:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -400,16 +410,6 @@
    "date": "2026-12-03T11:55:01Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "993f08e48050b8",
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "source": "CNBC",
-   "date": "2026-12-03T11:47:35Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "e1449fb885a64f",
@@ -1015,9 +1015,9 @@
    "id": "b0e931c8917a28",
    "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm00UTYxdnNfazVmWnUyZ2hjdjVsNW5sR1djb2FRQ2o3dzBmUEdONnMwak5wd2p5NXVfZlFuTHo4Nm00RGN0dGFZVUNRNmNUY3J5dUxocmNSMXE4ejhRWHFXUU5LTERTNmh3RGRaRmZRMU52T0FCbk5lNVUtcUhzNDFLNkpsOHlQYjY3TERZVUltTGN2Z1hvX0hGcW1mQnE4MEE?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T09:35:02Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDV0eTAwVHNNTF91aS1fV0kyeGY3ZjlUVmVEbDZjQnBXQjNkN1dUdGJEUWw4T08wYU1sNzZEM0c1Wi1RLTZES3ZLVklTSHR5cndpeEUtRWptb0R3Rk1LSElTNy0wYlJXbEFMSi15cXo3LVBLU25KXzhDbUJBR3c3eGpialNoYXRWdkhLM1RR?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-03T09:35:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },

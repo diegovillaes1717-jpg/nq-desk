@@ -1,60 +1,91 @@
 {
- "edition_key": "2026-12-03-manana",
- "edition": "manana",
- "edition_name": "Edición de mañana",
- "generated_at": "2026-12-03T06:02:10Z",
+ "edition_key": "2026-12-03-preapertura",
+ "edition": "preapertura",
+ "edition_name": "Previa de la apertura de Nueva York",
+ "generated_at": "2026-12-03T14:00:35Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "El NQ frena por la presión sobre Nvidia y el avance de los rendimientos de los bonos",
+  "titular": "El NQ cede posiciones ante la presión sobre Nvidia, la testifical en el Senado y la tensión en los bonos",
   "en_pocas_palabras": [
-   "Las acciones tecnológicas y los futuros del Nasdaq bajan porque Nvidia está en el centro de atención tras la comparecencia de su consejero delegado en el Congreso.",
-   "Los inversores vigilan de cerca los tipos de interés, ya que la rentabilidad del bono americano a 10 años supera el 5%.",
-   "Hay preocupación en el mercado por las posibles restricciones y controles de exportación de chips hacia China.",
-   "Mañana se conocerán datos clave de empleo en Estados Unidos, lo que mantiene a los operadores en tensión."
+   "Los futuros del Nasdaq 100 bajan hoy lastrados por caídas en los gigantes tecnológicos y la incertidumbre en torno a Nvidia.",
+   "El consejero delegado de Nvidia se enfrenta a una audiencia en el Senado de Estados Unidos que mantiene en alerta a los inversores.",
+   "Los rendimientos de los bonos se mantienen elevados por encima del 5%, lo que añade presión a los mercados de valores.",
+   "Los inversores vigilan de cerca los próximos datos de empleo de Estados Unidos y la próxima decisión sobre tipos de interés de la Reserva Federal."
   ],
-  "resumen": "El futuro del Nasdaq 100 cotiza con cautela presionado por las caídas en los valores de semiconductores, la investigación a Nvidia en el Congreso y el incremento en los rendimientos de la deuda pública.",
-  "tono": "Mixto",
-  "tono_motivo": "El NQ sube ligeramente en el acumulado diario, pero frena por la presión regulatoria sobre Nvidia y los tipos de los bonos altos.",
+  "resumen": "Los futuros del Nasdaq 100 registran descensos ante el escrutinio regulatorio y la comparecencia del consejero delegado de Nvidia en el Senado. La rentabilidad del bono a 10 años continúa por encima del 5%, condicionando el apetito por el riesgo en la sesión previa de Nueva York.",
+  "tono": "Negativo",
+  "tono_motivo": "Los futuros caen presionados por descensos en grandes tecnológicas, la incertidumbre sobre Nvidia y los tipos de los bonos altos.",
   "claves": [
    {
-    "titulo": "Escrutinio a Nvidia en el Congreso",
-    "detalle": "Jensen Huang ha comparecido ante los legisladores mientras crecen las dudas sobre los controles de exportación de chips a China.",
+    "titulo": "Escrutinio y testifical de Nvidia",
+    "detalle": "Las acciones de Nvidia caen y su consejero delegado afronta una audiencia en el Senado, generando incertidumbre en el sector tecnológico.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxObkljUmtiT1VHaFhsYVFSeUxRSGFUenczeDdBT3NfV0xrazdXMDd4X05qWmVBUzNrY2hDTFpCd3MwaVBBckJqckNsOGo3Y19oTDRHS184VE1Oa3F4bHdHT3BUQzhLRFY1cU5DMzJZT0kzVVBlZDVjbTdtWGlUTktBTGtqaUxCT0s1TVYwNzF3azR0WmN2U3dZOElyekk?oc=5"
+     },
+     {
+      "title": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5"
      },
      {
       "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aa05DYmhBblpqRHNQR0VSckhpdFRRS0ZRcFNxQV93UnVjQ3U3NHJoVHFqdlY0d3IwX3VtYjRIUjZWcko5ejFIejhZNXRBaTQwQ2ZjX3o5TEdEaUh1RXdLb2lwTU4wQlBUeHBsZXpQM1E5Y3JIM1JCUWtGVQ?oc=5"
      }
     ]
    },
    {
-    "titulo": "Rendimiento del bono a 10 años",
-    "detalle": "El interés del bono americano a 10 años supera el 5%, lo que genera dudas sobre las valoraciones del sector tecnológico.",
+    "titulo": "Rendimientos de los bonos elevados",
+    "detalle": "El bono estadounidense a 10 años se mantiene por encima del umbral del 5%, estresando a los mercados de renta variable.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BcnNzZENsaGg2cjVtYjNnQ0lLRWxHLWFQMFBBTWVha2E3ZkVOaS11ajZaemlqa0k5Q3RadzZtSVIzZjZCV04tRkJjaDlBbl9RdW9PWFQ3Z05xQQ?oc=5"
+      "title": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdkltZ0xkTGQ3NnU2T2thQjI0QWhWUGNYR1E4azZLaHBVZmI4VGxMVThad3lCbTU5S2tpNnBObG4xMFB2MXF0dURNdjFjTTBYc0plbV90d2oyOFV3ak1xd2V0ZklWelYyUE1UbVJueVZVT05TVThlMnk5YU1wbDVQcW1lekUzVEo0YXNxZjZmUGdZV3dBUG1falJhNml0SFpTS0xUQk0tNmlrZjJxWERoQkZmLUE5dUVXZ2REV3oyR3BWNTVWWWt2MWN6dkdBckNLRkM4RU5RUmRTdlhISi1XenZqTnVVeE0tS1drX2tfdWRINTNtemhqRTNtWjR6b09oM0pIUW05TG04Y2J30gGSAkFVX3lxTE00aEFxeHd2SUFnUlNkdFY3YmFpUUJ5Z19XcW1rNXd0SDAtYmNQcFVJTzhuT3djTE00MTZYVWdSZnVnLVVlaFo1YjVlZS1QaElScXM1NkRvaVBYYkNpdjNIeXRQU1BQOVZJQkRkVHhlZlYwZFV4OHctZjhEQktUV0VoLVI0WWhwUWdQRjBQYUVTSDFOQ1l1Z1IzemNrWkRVR2I1SDYwSWNudFhDYmg2ZVg0NVYtc09QSE81Y2dGM0tNZTdaZXlGV2E4dkJ1T1BCVUNPVUtyRWNsY3VmMDJvaGU4UTVZZFhwcFFnN2h3OVJ2VlpqQ3lBZnc4TmgyRGFiblFVWDlPZkptYS1XQTJoLW5LS1E?oc=5"
      },
      {
-      "title": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5"
+      "title": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHdBZVVQOS1YZThfRUs0cmNULS1nNUxCaHNnamotZC1pQlRVOXBnOTNzcWtZeVoyeUhGaUw0WXhSNWNHTTliLTliZV9tSXRHMFVPNkI4M3ZSemhsOEotMVB0aVVmR2lFUFlmRmVfbjNlRmpoQmg1ZGoyVVozVUp5UzRVbHJZcnVZUENES2trejJkMnE1VmtOeWdQdkN6WDZHZXF6bFB2bEM0TDJFT2JqMFFzanIwMHZDRzFuaWlpeVY0Z1l6dnfSAc4BQVVfeXFMT1dGZVVZUEpIYUxUOFl1a2dNZTZIU2YzejZoYjAzZ1dVVHk4UEZZaEtwQ19LU2RxMXFZMlcyVXlULXFxSmh1dndQeEJuOG9fTEdJRENfZmZVSmhnV0lrTUZyZnhTeS1CMHJlbjVWVi02UjhNWW1nNS1JUk1NUHRDMEU5UXJOZlJ1WFFmSVBVZzcyWEpGZS1xbVNBQWdlLUdIajRyWm5vMHZ0TFU3WHhRME04ckowV21nODlPRGtFM1F4aE5qSHFDUVRGYnhPWUE?oc=5"
+     },
+     {
+      "title": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPai1QZk1fczVHSk9nR3pHVS10TWl1cVR0Mk45MFVHSDJuc25PbF9nSEZDOFRfREYzcXhsSGFnWG5HZHE3VndEdk5GaWdVMnVHeDMyUE1qajBsMWdqOTROZjhzSHdqZzJTYmpZX1daNjBuQXowUnJHZU5zY3d5TTVlejN1NXdWcmhFdHZ0eHFHNHNNcGNHR1FfaDV6TzRkQWJtZmg0YWZHRkdEb2NsaDJJU2NwOFBZUQ?oc=5"
      }
     ]
    },
    {
-    "titulo": "Datos de empleo pendientes",
-    "detalle": "El mercado se prepara para la publicación de las nóminas no agrícolas y la tasa de desempleo en Estados Unidos.",
+    "titulo": "Expectativas de tipos de interés",
+    "detalle": "Los inversores ponderan la posibilidad de nuevas subidas de tipos por parte de la Reserva Federal ante la persistencia de la inflación.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cWpmNHFSMFNXbWVldUlLLUR0QmczYVdLOHFXY1RuUVJ3c0o1Q3NmQ3ZNMzBFUzl2ZE1TMUZ3NllKRFNiWGhSMnRiM0JOQUtuSDhXT2NZblA5OHNGbjVvaTNQYTVNZnBSVTFfTU12d1g0aHdUVUE?oc=5"
+      "title": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbkgzbElSeDVPMXNNYWxZYW1ZNkNZZUR2eUszZVhVWTJUTjJzUldMUTBxQ0VJWjdOV19CRTUyRnVPUVZ2bGVzSW1CNnhxVjZzN1JCSFRURU91R1A2ejFDM044S3RhOGlzWlk5XzEzYmlfOTM3LS1Ed3ZBUmxqREZfTWx2cGJkb2h0TGZKeUdOZjR0Ql80TVJuODloUFh0VEtEQmlCZ1lRUkcxUTl3d2hpMkxkWlFweEdBMWxnbEFaS25iYlc1OUdMcE5uOA?oc=5"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDVRR09ZdmpLWkUwX1BzQmRkTklSSTYwOFk4SzU0VXpueDhHVUZ1QXRleUpQTVVISnRYa1ctazQ4V1NSR292SVd6c0ZFSmdDbWk1NS1tZGRyN2R1c0J5VEQ4RGxWNWRwUTR1MlVqRUJUVFU3a19ESVZ1empBVG56NGpFR2FGTDhKc2FwOTIwb3Y3NGxJSkZjckdUV1g?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Aviso de seguridad en ciberseguridad",
+    "detalle": "Grandes tecnológicas advierten sobre riesgos de encriptación e IA, impulsando temporalmente a valores de ciberseguridad.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZG15RFhJV1h4SjFPdHJzajBsb010UnZtbWJpVzJFWl92bUlXR1E1b3hsSHJiWnlPY1JILVJBSXZXTmpuUzVvb05MYndMdUtXMUpXM2YxVUFlQXJ6dUY3TEJlMXZzSVpkU0VZVzlERXZVdlhwTWxhSloyWHBHRnRRUWgzRXRveVdheEJNSHhjTnNWeUdiYU9JM1dJZk9iaWNkX1gxbUdn?oc=5"
      }
     ]
    }
@@ -64,52 +95,48 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Nvidia y los semiconductores lideran los recortes tras las declaraciones e investigaciones en el Congreso sobre el envío de chips a China.",
+      "texto": "Nvidia retrocede un 3,16% en la jornada previa mientras su máximo dirigente comparece en el Senado estadounidense.",
       "links": [
        {
-        "title": "BBN Times",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHlfbHowMGg4cDZGbzNNYWFzNTZuZU1sNlFXSEhSNFdRUEhCeF9nMThnamh6Q0NUWHhHTkpEeU5EWHNwbFpERmwxaGtRQkZjdk9mQ3liWkJhX0pYaDhCZGdHVWV4UDZncEJqcUp2T3lkQVhrQXpvMmxBX0U3MW1pdU9pRVdkeDdaNGJ6Z3F6MVRqLVBIYXlxbS16bEVjOUFXN3ZIYmhTWVdkT001cUFVclhYVFBWNzU1NllqQmRrT1JsR2lVUGUtaFltV0IyLUhfYkk4Rg?oc=5"
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxObkljUmtiT1VHaFhsYVFSeUxRSGFUenczeDdBT3NfV0xrazdXMDd4X05qWmVBUzNrY2hDTFpCd3MwaVBBckJqckNsOGo3Y19oTDRHS184VE1Oa3F4bHdHT3BUQzhLRFY1cU5DMzJZT0kzVVBlZDVjbTdtWGlUTktBTGtqaUxCT0s1TVYwNzF3azR0WmN2U3dZOElyekk?oc=5"
        },
        {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVFMQzdvMWoxd2gyNW44dVg2TXMzX3JKYl9fLUtBeTU2X3NGbS1RYW9zVWl1ak9GdXllM2thMDZBTHhqN2prTEJnQ3Vuek94VGhTb1E0cW5HUUxZb0RFWF9nSTdQRTAxbWVtYVNEWXktenlxcW1fTC1MaVpDSnI2cTQ5MF9kV1FVZ2tBSnRLSFpXUFlCaEo4eU5MRXRwc2NKam5DT3FpSkV1WlE?oc=5"
+        "title": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Alphabet y otras grandes firmas sufren descensos diarios, arrastrando a los futuros del índice tecnológico.",
+      "links": [
+       {
+        "title": "Peradaban.id",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VRUN0NGRMQ3hDUnZVbFZMTG41RURCU2k5bTNFUlpUT1BSWEEwdFFIUlBkZG1KRm5xSFpRaHNBQTF4SVJHelQyN1p5anBjTmx0cWNMQUVIR1poOUtoM1Z6TXZGSmxjYlU?oc=5"
        },
        {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+        "title": "CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMl9PNjlnWnRCdXZtOG0taF9NQmFQd2pKVFRLUEdTRzlhN3pHemR1MWNSbXVkU3JUWVY3andMekctTno5U3NfaXNUZjd3a21RRFFGTVhYSUh6VkRHV1JteUtxLWZVTXBOVHpEZnh5UlI4UkR0Q2dmN1FrcllGZm1IUE9aRF8tQ2RsZTA3QkxTdVZDMGJxdUN0NFlFODRnaFZGcndDcjBB0gGrAUFVX3lxTFBKSjlhekR0ZmtNLTdMNnZXM0lnQ1QtbkRmWFVFMTFfazNKQ3NkWkpfaW1LWFZMcU9hNkdyMFMtc3ZMVV9UTVUzZ2YwMFJiTDV1bnUwZjJpWFVnWkVyQ1lxTURFZzZGWktKYl9TRkVCVERPZkxuU1BWOXl6dWdMRzQtaHI0SGZXNlhlaWxTSEpEdWVSZ3RCS0h2OEtNZ203U2JXZ2tVTTRYQlhqZw?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Macro",
+    "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "El bono a 10 años supera el umbral del 5% en un entorno de menor optimismo sobre recortes agresivos de tipos de interés.",
+      "texto": "El mercado vigila de cerca la sostenibilidad de los tipos de interés y la próxima decisión de la Reserva Federal prevista para diciembre.",
       "links": [
        {
-        "title": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblFtZ093R3o0emMxbGkzU0Z5ME9NWXlwOU1kREZtZl9neTBjQTY5MGQ1S05oanNlblhtXzZrMjRwUnBDci13bXZsLUt1QXVmMUFOY0lKTEVqbkRocmFhU1ZrN3dscldFQUxDd3NaSW9HUWNfcUdDNjVZaE15NkRnZjV5MFZXUG1leWxZanllbm4xUEUxODhVTzhhSVJGbHF5?oc=5"
+        "title": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdkltZ0xkTGQ3NnU2T2thQjI0QWhWUGNYR1E4azZLaHBVZmI4VGxMVThad3lCbTU5S2tpNnBObG4xMFB2MXF0dURNdjFjTTBYc0plbV90d2oyOFV3ak1xd2V0ZklWelYyUE1UbVJueVZVT05TVThlMnk5YU1wbDVQcW1lekUzVEo0YXNxZjZmUGdZV3dBUG1falJhNml0SFpTS0xUQk0tNmlrZjJxWERoQkZmLUE5dUVXZ2REV3oyR3BWNTVWWWt2MWN6dkdBckNLRkM4RU5RUmRTdlhISi1XenZqTnVVeE0tS1drX2tfdWRINTNtemhqRTNtWjR6b09oM0pIUW05TG04Y2J30gGSAkFVX3lxTE00aEFxeHd2SUFnUlNkdFY3YmFpUUJ5Z19XcW1rNXd0SDAtYmNQcFVJTzhuT3djTE00MTZYVWdSZnVnLVVlaFo1YjVlZS1QaElScXM1NkRvaVBYYkNpdjNIeXRQU1BQOVZJQkRkVHhlZlYwZFV4OHctZjhEQktUV0VoLVI0WWhwUWdQRjBQYUVTSDFOQ1l1Z1IzemNrWkRVR2I1SDYwSWNudFhDYmg2ZVg0NVYtc09QSE81Y2dGM0tNZTdaZXlGV2E4dkJ1T1BCVUNPVUtyRWNsY3VmMDJvaGU4UTVZZFhwcFFnN2h3OVJ2VlpqQ3lBZnc4TmgyRGFiblFVWDlPZkptYS1XQTJoLW5LS1E?oc=5"
        },
        {
-        "title": "www.tokenpost.com",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wWmZCSGVGbHZZRTBMT0lOaHYtMWl6cWVLM0NaTzF1NGlvV21FSnJRa0NrLWZBZ3lIdkZXN05ReXdLSmczOGtRVkR4SzRpbDVDSlBGdTRqS2M?oc=5"
-       },
-       {
-        "title": "www.tokenpost.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BcnNzZENsaGg2cjVtYjNnQ0lLRWxHLWFQMFBBTWVha2E3ZkVOaS11ajZaemlqa0k5Q3RadzZtSVIzZjZCV04tRkJjaDlBbl9RdW9PWFQ3Z05xQQ?oc=5"
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDVRR09ZdmpLWkUwX1BzQmRkTklSSTYwOFk4SzU0VXpueDhHVUZ1QXRleUpQTVVISnRYa1ctazQ4V1NSR292SVd6c0ZFSmdDbWk1NS1tZGRyN2R1c0J5VEQ4RGxWNWRwUTR1MlVqRUJUVFU3a19ESVZ1empBVG56NGpFR2FGTDhKc2FwOTIwb3Y3NGxJSkZjckdUV1g?oc=5"
        }
       ]
-     }
-    ]
-   },
-   {
-    "nombre": "Trump",
-    "puntos": [
-     {
-      "texto": "Donald Trump destaca el impacto de los aranceles en la llegada de inversión extranjera y reclama fondos para defensa ante el gasto militar de China.",
-      "links": []
      }
     ]
    }
@@ -117,22 +144,150 @@
   "agenda": [
    {
     "hora": "Vie 14:30",
-    "evento": "Nóminas no agrícolas (NFP) y Tasa de desempleo",
-    "por_que_importa": "Determina la salud del mercado laboral y condiciona directamente las decisiones de tipos de la Fed."
-   },
-   {
-    "hora": "Vie 16:00",
-    "evento": "Confianza del consumidor Michigan",
-    "por_que_importa": "Mide el sentimiento económico de los hogares y sus expectativas de inflación a corto plazo."
+    "evento": "Nóminas no agrícolas (NFP) y tasa de desempleo",
+    "por_que_importa": "Mide la salud del mercado laboral y condiciona directamente las decisiones de tipos de la Reserva Federal."
    }
   ],
   "riesgos": [
-   "Un endurecimiento regulatorio mayor sobre el sector de semiconductores y la inteligencia artificial.",
-   "Que la rentabilidad de los bonos siga escalando y comprima las valoraciones del sector tecnológico.",
-   "Sorpresas al alza en los datos de empleo de mañana que alteren las expectativas sobre los tipos de interés."
+   "Un mantenimiento de los rendimientos de los bonos en niveles elevados que siga castigando a las valoraciones tecnológicas.",
+   "Nuevas restricciones o noticias regulatorias que afecten de forma directa a los ingresos de los fabricantes de semiconductores.",
+   "Un dato de empleo inesperadamente fuerte que incremente las apuestas por una política monetaria más restrictiva."
   ]
  },
  "archive": [
+  {
+   "edition_key": "2026-12-03-manana",
+   "edition": "manana",
+   "edition_name": "Edición de mañana",
+   "generated_at": "2026-12-03T06:02:10Z",
+   "content": {
+    "titular": "El NQ frena por la presión sobre Nvidia y el avance de los rendimientos de los bonos",
+    "en_pocas_palabras": [
+     "Las acciones tecnológicas y los futuros del Nasdaq bajan porque Nvidia está en el centro de atención tras la comparecencia de su consejero delegado en el Congreso.",
+     "Los inversores vigilan de cerca los tipos de interés, ya que la rentabilidad del bono americano a 10 años supera el 5%.",
+     "Hay preocupación en el mercado por las posibles restricciones y controles de exportación de chips hacia China.",
+     "Mañana se conocerán datos clave de empleo en Estados Unidos, lo que mantiene a los operadores en tensión."
+    ],
+    "resumen": "El futuro del Nasdaq 100 cotiza con cautela presionado por las caídas en los valores de semiconductores, la investigación a Nvidia en el Congreso y el incremento en los rendimientos de la deuda pública.",
+    "tono": "Mixto",
+    "tono_motivo": "El NQ sube ligeramente en el acumulado diario, pero frena por la presión regulatoria sobre Nvidia y los tipos de los bonos altos.",
+    "claves": [
+     {
+      "titulo": "Escrutinio a Nvidia en el Congreso",
+      "detalle": "Jensen Huang ha comparecido ante los legisladores mientras crecen las dudas sobre los controles de exportación de chips a China.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+       }
+      ]
+     },
+     {
+      "titulo": "Rendimiento del bono a 10 años",
+      "detalle": "El interés del bono americano a 10 años supera el 5%, lo que genera dudas sobre las valoraciones del sector tecnológico.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BcnNzZENsaGg2cjVtYjNnQ0lLRWxHLWFQMFBBTWVha2E3ZkVOaS11ajZaemlqa0k5Q3RadzZtSVIzZjZCV04tRkJjaDlBbl9RdW9PWFQ3Z05xQQ?oc=5"
+       },
+       {
+        "title": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ01XVnNSdmRPYmYxOWNxejJQZ3Zsa3Ywa21rWWNDSi0ydnk5N0RjZ1BNQS1BRnNuSlZDcXpkUkZ4QkQ0V25rLUQ1MjRMa2hsRWlOQy1HOVRadlBZcG5TT3NIZ0duRDJvb0JGVHc4ZFE4dlVQSDBQcDhuMTFsdkRuRGQ4djl3bDE4c3lpMjEzU0dZWHo1dlNRTWo5LThIMHZtVk9iVjhoWGR1azJKUEE?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Datos de empleo pendientes",
+      "detalle": "El mercado se prepara para la publicación de las nóminas no agrícolas y la tasa de desempleo en Estados Unidos.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50cWpmNHFSMFNXbWVldUlLLUR0QmczYVdLOHFXY1RuUVJ3c0o1Q3NmQ3ZNMzBFUzl2ZE1TMUZ3NllKRFNiWGhSMnRiM0JOQUtuSDhXT2NZblA5OHNGbjVvaTNQYTVNZnBSVTFfTU12d1g0aHdUVUE?oc=5"
+       }
+      ]
+     }
+    ],
+    "secciones": [
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Nvidia y los semiconductores lideran los recortes tras las declaraciones e investigaciones en el Congreso sobre el envío de chips a China.",
+        "links": [
+         {
+          "title": "BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHlfbHowMGg4cDZGbzNNYWFzNTZuZU1sNlFXSEhSNFdRUEhCeF9nMThnamh6Q0NUWHhHTkpEeU5EWHNwbFpERmwxaGtRQkZjdk9mQ3liWkJhX0pYaDhCZGdHVWV4UDZncEJqcUp2T3lkQVhrQXpvMmxBX0U3MW1pdU9pRVdkeDdaNGJ6Z3F6MVRqLVBIYXlxbS16bEVjOUFXN3ZIYmhTWVdkT001cUFVclhYVFBWNzU1NllqQmRrT1JsR2lVUGUtaFltV0IyLUhfYkk4Rg?oc=5"
+         },
+         {
+          "title": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVFMQzdvMWoxd2gyNW44dVg2TXMzX3JKYl9fLUtBeTU2X3NGbS1RYW9zVWl1ak9GdXllM2thMDZBTHhqN2prTEJnQ3Vuek94VGhTb1E0cW5HUUxZb0RFWF9nSTdQRTAxbWVtYVNEWXktenlxcW1fTC1MaVpDSnI2cTQ5MF9kV1FVZ2tBSnRLSFpXUFlCaEo4eU5MRXRwc2NKam5DT3FpSkV1WlE?oc=5"
+         },
+         {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Macro",
+      "puntos": [
+       {
+        "texto": "El bono a 10 años supera el umbral del 5% en un entorno de menor optimismo sobre recortes agresivos de tipos de interés.",
+        "links": [
+         {
+          "title": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQblFtZ093R3o0emMxbGkzU0Z5ME9NWXlwOU1kREZtZl9neTBjQTY5MGQ1S05oanNlblhtXzZrMjRwUnBDci13bXZsLUt1QXVmMUFOY0lKTEVqbkRocmFhU1ZrN3dscldFQUxDd3NaSW9HUWNfcUdDNjVZaE15NkRnZjV5MFZXUG1leWxZanllbm4xUEUxODhVTzhhSVJGbHF5?oc=5"
+         },
+         {
+          "title": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wWmZCSGVGbHZZRTBMT0lOaHYtMWl6cWVLM0NaTzF1NGlvV21FSnJRa0NrLWZBZ3lIdkZXN05ReXdLSmczOGtRVkR4SzRpbDVDSlBGdTRqS2M?oc=5"
+         },
+         {
+          "title": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BcnNzZENsaGg2cjVtYjNnQ0lLRWxHLWFQMFBBTWVha2E3ZkVOaS11ajZaemlqa0k5Q3RadzZtSVIzZjZCV04tRkJjaDlBbl9RdW9PWFQ3Z05xQQ?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "Donald Trump destaca el impacto de los aranceles en la llegada de inversión extranjera y reclama fondos para defensa ante el gasto militar de China.",
+        "links": []
+       }
+      ]
+     }
+    ],
+    "agenda": [
+     {
+      "hora": "Vie 14:30",
+      "evento": "Nóminas no agrícolas (NFP) y Tasa de desempleo",
+      "por_que_importa": "Determina la salud del mercado laboral y condiciona directamente las decisiones de tipos de la Fed."
+     },
+     {
+      "hora": "Vie 16:00",
+      "evento": "Confianza del consumidor Michigan",
+      "por_que_importa": "Mide el sentimiento económico de los hogares y sus expectativas de inflación a corto plazo."
+     }
+    ],
+    "riesgos": [
+     "Un endurecimiento regulatorio mayor sobre el sector de semiconductores y la inteligencia artificial.",
+     "Que la rentabilidad de los bonos siga escalando y comprima las valoraciones del sector tecnológico.",
+     "Sorpresas al alza en los datos de empleo de mañana que alteren las expectativas sobre los tipos de interés."
+    ]
+   }
+  },
   {
    "edition_key": "2026-12-02-cierre",
    "edition": "cierre",
@@ -1362,188 +1517,6 @@
      "Incertidumbre sobre los próximos movimientos en los tipos de interés de la Reserva Federal.",
      "Escrutinio regulatorio y político en el Congreso de EE. UU. sobre el sector tecnológico y Nvidia.",
      "Volatilidad derivada del debate sobre la burbuja de la inteligencia artificial."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-11-29-previa",
-   "edition": "previa",
-   "edition_name": "Previa de la semana",
-   "generated_at": "2026-11-29T17:03:26Z",
-   "content": {
-    "titular": "El NQ se enfrenta a una semana clave con los datos de empleo, la Fed y las restricciones de chips de Nvidia",
-    "en_pocas_palabras": [
-     "El Nasdaq 100 intenta recuperarse tras caer en terreno de corrección debido a las dudas sobre la inteligencia artificial y los aranceles.",
-     "Los inversores vigilan de cerca las tensiones sobre los tipos de interés de la Reserva Federal (el banco central de EE. UU.) y la subida de los bonos.",
-     "Esta semana se publicarán datos clave sobre el empleo en EE. UU., como las nóminas no agrícolas, que medirán la salud económica.",
-     "Además, el consejero delegado de Nvidia, Jensen Huang, testificará en el Congreso sobre los controles de exportación de chips de inteligencia artificial.",
-     "Todo esto ocurre con un repunte en la volatilidad del mercado que mantiene a los operadores en máxima alerta."
-    ],
-    "resumen": "El futuro del NQ busca estabilidad en 26.765 puntos en una semana marcada por datos críticos de empleo en EE. UU., la comparecencia de Nvidia en el Congreso y el fantasma de los tipos de interés y la burbuja de la IA.",
-    "tono": "Mixto",
-    "tono_motivo": "El NQ intenta rebotar tras entrar en corrección, pero choca con temores sobre tipos de la Fed y riesgo regulatorio en IA.",
-    "claves": [
-     {
-      "titulo": "Prueba de fuego laboral en EE. UU.",
-      "detalle": "Se publican las nóminas no agrícolas y la tasa de desempleo, datos que pondrán a prueba la fortaleza del mercado laboral y la política de tipos de la Fed.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "سانا",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5"
-       },
-       {
-        "title": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWFc4UUJwNDhoakRrRHVjT1VVRUJVanE5Y09wYjVYLXE4Y0RDdmxJbEc1VGVITVJFWGV5cWxsdzdJUnE3b2hhUkhfbmwzeWhYSENIbUZlOTlTZXpEaGNHenN1bi02VWlFdEdHS3A4Q0RyUGlJcEpGa09pN2hjOEQ1ZkdFUC02OUFvOWRxWUlibThRV09vR2VWOUFiYWRnVTlmV3MtWVZabmxGN1gzQkVhWlBCMWs1UlptcVA0bEh4clpKdmFCRWtMeURFUW1NTVBNYzNuY0dSSEw?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Nvidia en el centro de Washington",
-      "detalle": "El consejero delegado Jensen Huang testificará ante el Comité Bancario del Senado sobre los controles de exportación de chips de IA.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Stocks Down Under",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5"
-       },
-       {
-        "title": "PrimeXBT",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUw3MHhpTmVKdXE2eXNCWk9MSGRfRHVmbk9TNU9kektZem9SdjRhQ2Vlbl9uMjhvV3NFSXYyaEVXeHhycmRSLW1ZU2N1ODUtUHBwNEo4NGpRMkJXVUlqTGZEU1FpTDY0akstdmVSN1lUbG82bERLYldUYVNLUkhpeDN3cjJKZVVCMW1lSzB5MFNUbzZBTEQ4UzAxQjdJTURSY3ZIUWFoODJzSE0?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Presión de tipos y rentabilidad del bono",
-      "detalle": "El bono estadounidense a 10 años se sitúa en el 4.936% con temores crecientes sobre subidas de tipos que amenazan a los activos tecnológicos.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Stocks Down Under",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5"
-       },
-       {
-        "title": "VT Markets",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDhKRXlMZ3BZNV85RkVzdGZPclU0T002TVZfRksyM2o3ZkltbnVSSnBxUlp4cGFpUkYwaU5OMjR1ckgwODR3WUx6b1h1MmZHcmp2UkQ1Xzd2NnJEUU1ELXJvV0pqOC02SFkzNHdHeGViOEdOU0lpa2N0MEg5UVlwMjNiRGJCQ0RxTmFORDVRbmNMSWx5azZyQ1BCNXNjTXJOdzVtSS1kWGk5OWM4WXZWbDRHOTFyRExRNHZQUHBSdkt1QW1ybFE?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Cambios de índices y Anthropic",
-      "detalle": "La entrada de Anthropic en varios índices genera movimientos masivos de compra de acciones de IA mientras CoreWeave y Nebius afrontan riesgos de exclusión.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "www.tokenpost.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOUY1LTVROW5qZEFhemVDeUpnaV9qaGREaEI4aFRTbEhJWm9hMGhUc0gtdVJfalNScldrUE85VHJRc0hfQ0xlUnZFUXJzYVRvTTNFOGM4cVJZQQ?oc=5"
-       },
-       {
-        "title": "Smartkarma",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlptRVhma1FvQ3JCbXNrTWRkRnd1SnVtTE9hOUpOUlJsYmZhVzBGMjhNUktxZEtnX0o5OGtmaVJyT1ZVVUU2T09Pcm1Qa2FUM1hHTkNSdUdneW5XeHZUa0hoSXFfRFFZT1l1RWxiRFgxWmVvRmJsN1dOdXhzWmkyUTJLb21JME9hREV4UmtzT1pvZVozVU5NZHNhcUlGMEFPYXJMcldfOThLUUlnblJndEMxQS1hVmd2bVdlWGc0azdtRTlFcHJaeGpn?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "Los temores a subidas de tipos de interés por parte de la Reserva Federal impulsan las rentabilidades de los bonos y ponen bajo presión al NQ.",
-        "links": [
-         {
-          "title": "Stocks Down Under",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWktGbVVhN294ODRqcFJHM3lkSUpXdFpHbElaeER3VDRvTnJacDhpNW1UeUtIeHJ0dXg3cGtBQ1FOdGQxNllxUUdzNG4wc0p1cENEVU5mSXN0YTEzTzdJMTl5My1PQ2FNNXotemZDb3VrZUp0TXpuM0tLeXZrYzN0Mg?oc=5"
-         },
-         {
-          "title": "VT Markets",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbDhKRXlMZ3BZNV85RkVzdGZPclU0T002TVZfRksyM2o3ZkltbnVSSnBxUlp4cGFpUkYwaU5OMjR1ckgwODR3WUx6b1h1MmZHcmp2UkQ1Xzd2NnJEUU1ELXJvV0pqOC02SFkzNHdHeGViOEdOU0lpa2N0MEg5UVlwMjNiRGJCQ0RxTmFORDVRbmNMSWx5azZyQ1BCNXNjTXJOdzVtSS1kWGk5OWM4WXZWbDRHOTFyRExRNHZQUHBSdkt1QW1ybFE?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "El Nasdaq intenta rebotar tras entrar en territorio de corrección, lastrado por dudas sobre los ingresos reales de la inteligencia artificial.",
-        "puntos": [],
-        "links": [
-         {
-          "title": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MmNwVXJNemp2OHp6RFVCOEpuWURhOGhHdnVoX054cnhQRmlPZHBiczVZYV9LX1pQTXplNkVVb05kdUpzb1FubW1VaTQ1Ulc3SXNGSUgtZDloSU5fZXJrUUtZWjd5TkJHSzh0Sw?oc=5"
-         },
-         {
-          "title": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjh1cXNidGllbGNKSFoxd05qdlJxbDVwWjdEWjY1Z3NNQVBBejVsVXI5dnRZQkVPZ3N3OU00NnFfb29LN0ZMdFMyZTBYX2g1cW9nYnZPTkEwVjFQOXd0eUd5Rlhad2R6YVQtckMyUHp0WVZrSS1ORlR1WHF6WWtPeWRNa3ZBbGdhX3VzeGFwYWFNdjNvbXJyVVpR?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "El mercado vigila la incorporación de Anthropic a diversos índices y los riesgos de exclusión para empresas respaldadas por Nvidia como CoreWeave.",
-        "links": [
-         {
-          "title": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOUY1LTVROW5qZEFhemVDeUpnaV9qaGREaEI4aFRTbEhJWm9hMGhUc0gtdVJfalNScldrUE85VHJRc0hfQ0xlUnZFUXJzYVRvTTNFOGM4cVJZQQ?oc=5"
-         },
-         {
-          "title": "Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlptRVhma1FvQ3JCbXNrTWRkRnd1SnVtTE9hOUpOUlJsYmZhVzBGMjhNUktxZEtnX0o5OGtmaVJyT1ZVVUU2T09Pcm1Qa2FUM1hHTkNSdUdneW5XeHZUa0hoSXFfRFFZT1l1RWxiRFgxWmVvRmJsN1dOdXhzWmkyUTJLb21JME9hREV4UmtzT1pvZVozVU5NZHNhcUlGMEFPYXJMcldfOThLUUlnblJndEMxQS1hVmd2bVdlWGc0azdtRTlFcHJaeGpn?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Geopolítica y aranceles",
-      "puntos": [
-       {
-        "texto": "Los aranceles y las tensiones en las cadenas de suministro de chips añaden cautela a los inversores tecnológicos.",
-        "links": [
-         {
-          "title": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MmNwVXJNemp2OHp6RFVCOEpuWURhOGhHdnVoX054cnhQRmlPZHBiczVZYV9LX1pQTXplNkVVb05kdUpzb1FubW1VaTQ1Ulc3SXNGSUgtZDloSU5fZXJrUUtZWjd5TkJHSzh0Sw?oc=5"
-         },
-         {
-          "title": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUlJZVYzUlJmNlNaYUF3TW5YbjM5c1ZDTnpXd3dqUmZ5SVpWcDdKWWhkTk1HOVh6Um1tdEtoWklhM0ZYV1hGUG1wYnAxeXJIdzlJTmlZWjdDa0xqRVJ4LUNnQlRSeDFiYzNUV193UzhtMnJMVWhORjJXM1A5NG44NWdJbF96N3Jwem85OE1rWS1XMHliWUZJb3FtWV8?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "Donald Trump señaló que el presidente de la SEC, Paul Atkins, hará obligatorio el uso del término 'Super Inteligencia' en lugar de 'Inteligencia Artificial'.",
-        "links": []
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Mar 16:00",
-      "evento": "Vacantes de empleo JOLTS",
-      "por_que_importa": "Mide la demanda de empleo y la salud general del mercado laboral estadounidense."
-     },
-     {
-      "hora": "Vie 14:30",
-      "evento": "Nóminas no agrícolas (NFP) y Tasa de desempleo",
-      "por_que_importa": "Es el informe macroeconómico más relevante de la semana para calibrar los próximos movimientos de la Fed."
-     },
-     {
-      "hora": "Vie 16:00",
-      "evento": "Confianza del consumidor Michigan (preliminar)",
-      "por_que_importa": "Evalúa el optimismo de los consumidores y sus expectativas de inflación a corto plazo."
-     }
-    ],
-    "riesgos": [
-     "Un dato de empleo demasiado sólido que reactive las apuestas por subidas de tipos de la Fed y hunda los bonos.",
-     "restricciones regulatorias o normativas inesperadas tras la comparecencia del CEO de Nvidia en el Senado.",
-     "Aumento de la recogida de beneficios especulativos tras la fuerte reducción de posiciones en futuros del Nasdaq."
     ]
    }
   }
