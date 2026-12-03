@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-03T17:49:10Z",
+ "updated_at": "2026-12-03T17:53:56Z",
  "items": [
+  {
+   "id": "993f08e48050b8",
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+   "source": "CNBC",
+   "date": "2026-12-03T17:53:01Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "029adac440bb84",
+   "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+   "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+   "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-03T17:48:00Z",
+   "score": 7.0,
+   "category": "Fed y tipos"
+  },
   {
    "id": "04cc144ea7fcf9",
    "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
@@ -9,6 +29,16 @@
    "source": "The Globe and Mail",
    "date": "2026-12-03T17:46:41Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "603d191914778b",
+   "title": "\"I Have Nothing to Hide\": Lutnick Fires Back at Senators Probing Nvidia Chip Exports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRE5iUUNsa3Bfalo2d0dWZ0E1ZmpfMHpRTGY5UFVlT3lEY1BjMUF5U0Q4MUM3RzB2WnNYdlU0UmN2Z2YxY3BtQXJ5SXZ1Ym52aFpxMmh1ZFg4TmxiVjdiRFdkbW9wb000QVM5dlBNOHVZLXNyc0VtUlhBMkR6bzZhTkxDblB1QzFJNnc2LXlWOWtqZXdUdjFXY1NOSEtDU2ZsWExnRnBTOWp2OThHM1dReDRpUG83c2pnMnZ4a2hHN2FheDA?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-03T17:42:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -467,7 +497,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0JRQkRPQ2lvazQ4SUpIZFR5TVZEai1rV2RQNFUxc2ZlMTI0bmpXN0ZzRTJUTnRYRnIyZzNCdkw5NmEzMlpydVhfa1Ffb0cxdXBzZ2dEcjVWMC12WndtSEszWUk3Sm9vYkZTWFQ0VWRRY3h2MkFadDBwZC1NVkdvamJ5dVZ1b0kxTjYw?oc=5",
    "source": "The National Interest",
-   "date": "2026-12-03T16:01:53Z",
+   "date": "2026-12-03T16:02:21Z",
    "score": 7,
    "category": "Fed y tipos"
   },
@@ -662,16 +692,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5016fcf9ecb1b9",
-   "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQelpjMVRpaEltQVJxTGNvRXZkUnRUMnprUjdEeDFTLWF5YW1KUUZBMlQtMlN0SHlhcHdDNHFJZldfbDVPRUVjYjVKOXlEV1VIaFJDbDh6eUZodkNZMGtZMTI0dDMwZFkwUWFlS3UxOFdaUVl3Z1BlRnBoLTFJS1hELWRtRXZQSjc2eWJjQzMwWjBPT1BGUmVIMElIeS13aDBvRHVYWjZDUE5MWnpJLVpDek5aRHVzbWRmSVJfOXU5bmx4cWlUT0dIME1fajRsUjF2VDFDUVg5SmprbS1IcmxReU9PTVFSaTNKMzFfUC1TV1lMTmozU21NTEpxSUw3U0VhMUstZkVtcUtYMFpaSEYtQTM0Q1daMTkzazlQLTlqYw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-03T15:34:22Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "70eef47a0bf189",
    "title": "Rep. Adam Smith: Tariffs, Iran conflict driving prices up",
    "summary": "",
@@ -792,6 +812,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "5016fcf9ecb1b9",
+   "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVEFYbjItQklBTlNRNWZIMktITUFxQ2RFVTVYTjNHUV9jUktEbGZuUTB6OVp3NnBTeEpXSkZIQXJxM1EzRDhVNEJRQ0lpa3E2SUVWWlhEZktUNFMwTDBHOEZUTURfc1FIeGppbVhBYmx4cDhkWldHOXJJY1owb016aWlOWUh4d2g4QkhIRnFlWTlIa0NCQVA3QjZ2a0xwSFd5Ym1Ia3M2X3hxVU1kSTVHS3RaelowU3g0bUVNSW5WOHBJdHBmUG9QMXRER2poQUlBazdid2lHeDhGb25KRE9NUWx4d2NCUDR3?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-03T15:11:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1b0cb5f4917002",
    "title": "Cathie Wood delivers a stark prediction for Nvidia stock",
    "summary": "",
@@ -902,16 +932,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "993f08e48050b8",
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "source": "CNBC",
-   "date": "2026-12-03T14:43:28Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "cc53fef250d415",
    "title": "Fed rate decisions since the 1980s: What happened to stocks next?",
    "summary": "",
@@ -1012,6 +1032,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "3740441083e8b1",
+   "title": "AI recovery falters after conflicting Nvidia testimony, crypto falls hard in early trading",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUxfdUtTTDdoV3ltN2xsT29rcERlRWdGRnRyMTI1aFN1cEVCaUh1VWpzYW5IODdmQ3lkeUxYeFRFRVFPZGpSOUFDN29FYWxvRk1WaFVmYUNpbHRNcnVVYlpZV01fS1BsQ1BwMzlKeDM5WUJoYzRhdjRaUS1vMUlLVHBn?oc=5",
+   "source": "The Press Democrat",
+   "date": "2026-12-03T14:26:15Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "9692432f56ac49",
    "title": "Wedbush Has a Bullish Message for Nvidia Stock Fans",
    "summary": "",
@@ -1049,16 +1079,6 @@
    "source": "Yahoo Finance UK",
    "date": "2026-12-03T14:19:17Z",
    "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "3740441083e8b1",
-   "title": "AI recovery falters after conflicting Nvidia testimony, crypto falls hard in early trading",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlRhOGdna0NTUmp0ZjIxS2t2OVc3YmRwYmRPcUlabFdkd0h6VE5BbzltS3Z2SmFLamQ1YXd1S1cwaUptbHRlU0lnTDdQVG5rTm8tMHhRR2Vha0paUkI0V0lRSWpoSnkyUGNoSC1NXzZqZFE1LXlrNUk3SzNmc0hpMg?oc=5",
-   "source": "Sun Sentinel",
-   "date": "2026-12-03T14:19:02Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1179,26 +1199,6 @@
    "source": "Howl.Link",
    "date": "2026-12-03T14:02:35Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "4bb641a875549f",
-   "title": "Fed preview: Another hike with more to follow in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUVKWGxOOWY4U0hsaTNCWmNWdkphdlpIVFB3X0pPcVVla1huRlhTR29IRGt1d3JxRXNpSnFFSFBfN1o0OWtzWGlBNmVKUUh3cWk3MTgwak85cnpGREhhWjVfaGhKMU04N0x0OHZKZ2VkZVhZcm1INHhPRmh5Zmt4aGE5YVQ0RTZuZHJFemFFZkRWU3FhNHQ0RGVHdEc3SEdQ?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-03T13:56:35Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4c08ea68cfe5a9",
-   "title": "Apple’s Global Smartphone Revenue Share Rises To 50% In Q3 Even As iPhone Shipments Fall, Reports Counterpoint Research",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3VOMGpMY2NYY1BvVUpzS2JIMXpYY2NKd1JQZGRXLXdWOGh4V2hXcDhDWGtxMWtoODNKZDBScUQyV21LdkZ5ZHlkREtsRU16TXkwMEJEWXZHWDVCVDZjSFpmZW85X0UzcWdVX3dkU0JYZm1yRU9TdUtyOUVEZmF6Z19lUEl5S1RRNVZLNEwwR3ZNYTBQT1dySi1vUkJDSHRtb0ZCTA?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T13:55:30Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
