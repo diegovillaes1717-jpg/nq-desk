@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-03T23:44:24Z",
+ "updated_at": "2026-12-03T23:49:16Z",
  "items": [
+  {
+   "id": "5e5c7a87a2c213",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "source": "CNBC",
+   "date": "2026-12-03T23:47:56Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "5d121c8a481b1b",
    "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
@@ -462,6 +472,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "87778e3ef629c2",
+   "title": "Trump says Fed should lower interest rates, had call with Warsh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBclo5TjBTQnFDZThsUVFjSWRCYXJPYmVZWHltUlprcExYSUMwOTF2WmJ4VmtkZjE4Y0R1NWhPTTRLWmplUEQ1dnJMU1gzTmhGLTJ6ZmlVUTNuZTRqa2VWUkNrMW1ZV3M?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-03T21:38:48Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "89b9426bbe8e0e",
    "title": "Cybersecurity and quantum computing stocks boosted the Nasdaq. Bitcoin fell to a two-year low",
    "summary": "",
@@ -632,16 +652,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "87778e3ef629c2",
-   "title": "Trump says Fed should lower interest rates, had call with Warsh",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWWxEZ0pZTmpmQkFRQU5JbmdWUHM5VU41SjNZOXhJMkRHZkhCNWpuX0YtU0daNkw0bU8tWlZ1YUlxMU1NOG40NmdERGUxWmZjbnpMWW1EbW1lbzF4ZV90YXczOEhkc2U3WmhKend1RDBXZ1hLcVRMYi1ibXJObGJoRDA4ODA?oc=5",
-   "source": "Yahoo",
-   "date": "2026-12-03T21:10:46Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "59c05aa0c7d93e",
    "title": "Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today",
    "summary": "",
@@ -680,6 +690,16 @@
    "date": "2026-12-03T21:03:38Z",
    "score": 3,
    "category": "Macro"
+  },
+  {
+   "id": "95e33ae1351139",
+   "title": "Trump Says US Should Lower Interest Rates After Call From Fed Chair Warsh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVIxVEpGYnV4TXlJN2dnOEVGNlpORVZDX2FTREpiR1UxZVZuUlFHeUpCanVaTUFBWlJ0cy1PbzMwaDNIYUtpMThZTGpGVGI2ZjJ4NVdwZllJUk1ndERsd3FLOWJVWmFNOURWbXdHUHZZUm41TVVZQzVSVmlNMTNrYlJiMGFGd0NvSWZQU2loMkFOVTg4SXd2M0ExLU9NUDI0TFE?oc=5",
+   "source": "PrimeXBT",
+   "date": "2026-12-03T21:02:04Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "41d96929bc3501",
@@ -772,26 +792,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5e5c7a87a2c213",
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-   "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "source": "CNBC",
-   "date": "2026-12-03T20:49:14Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9ceb8f8a976778",
-   "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUNObGdRMEF5V25QRDltTl91TkFuVmlzcHVSNEFpRmctbndxWTNhNHNxZjdkUEE1MzBMeFIxdnNKR2xmR0dSWUdEUWpLb181WVJQWC1rOEVwUVlzR3JyNXRiMzA1bkEzTU0zUkluMU9lWkRWVTI1QXpOeEs2MnJlcg?oc=5",
-   "source": "Kansas City Star",
-   "date": "2026-12-03T20:49:10Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "7ff16e41b96493",
    "title": "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates",
    "summary": "",
@@ -835,9 +835,9 @@
    "id": "8afd2f65f748ec",
    "title": "The Fed Meets Dec. 8-9. Here's the 1 Thing Long-Term Investors Should Ignore.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWhGa2ljcGRFWVFCQmFxa05kczh6dF9SRnBmdDFzSVdZazJLVHZCUzJaM1ZXT1k0Xzk2SGxUQnR3YTVETWFub0NDb0JGeG0zWE1kcFM1b1VoRThVTlZJZkswWDNEMi03eTZkS1NfRkdNWXZuT05vR3pnQ3N0ejUtLU43dUZjRDBmZjJzV3pGVTV5Y2dwdE9fdkVKeWZidw?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-03T20:38:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOLUF4RVJFdHplbHl2aFpiN2xMaGtpSzl1UWhoUzRXamNubE1VeDV2U2lNV181eUN5MEpMaDM4VGdLcDNlYzd4ZjUxa0JkbXpWbVZmZFZwRXFBdEpFekJ0UU9qMXBncGVmMHFlSW5oSzR6THVaQWxwa3MxWGRFWTd2cTJfUERXMFc4UENlWmZkM3hTT0FPcEExb0l1Zl91OUprSml2aTRiVmFFUXdSV2xqUXhQLUlWOGd1WWxVb3BucG5GLWdJQ0FmNjJPRkF5WE93SEpoRWg1M0k0S1AwZi0yV3hOOFpEQl85LXVWaDBpNWVDdw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-03T20:39:08Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -929,6 +929,16 @@
    "source": "The Star",
    "date": "2026-12-03T20:20:54Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "9ceb8f8a976778",
+   "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXl1LWlLRExELS04ZGRNRzhjb3lDZkVQdnlIVUM2dmg1QjQwcFJudUlIOU1lLTdlMzJZaVZZSnNSNHk0bm45QjV1VUU5dFk2SWNVY2hiQTRLeFRXaFhOU3YtMjhWaE9uaDRvV05LVm5oQU5tdmk1UlJzdUhnd3Z4XzlLWnl1U2ZEbnJVcTRTQkxSQWQzYWtHcFpuU1hodVh0?oc=5",
+   "source": "WTVB",
+   "date": "2026-12-03T20:18:42Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -1170,16 +1180,6 @@
    "date": "2026-12-03T19:36:07Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "e971a467f41b48",
-   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUldXRG5ubi1PaThTbVNaMjlPS1R1M1loQXY0OTV1WElMS2NvcDgzWmo2cVZ4M3NrWnRxN1dtM0o2Y1A1YzJvanVlUzhJU3QzblhhejlUaUNxTi1fTW9OZDRVZUI0TVpxTGNzQUpkSVMxTlU1YUlaeDBtcjVTZi1FRklscXVDSFJRbkdBdDhBczg4RUc5SHNMZjcyeGxOY2hRSno2TDdiQmRCVGFYeGFFX1FjOFhwVzdmenNwQ1NPNFI3MmszVHk5dlNfLTMwakxaQl9US1RuUTUxOGV2TVNDN0JUWUtkMmV4ZlYzczR4VkJYTjhq?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-03T19:35:03Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "4e1142c9c07325",
