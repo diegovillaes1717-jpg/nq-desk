@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T10:38:33Z",
+ "updated_at": "2026-12-03T10:43:19Z",
  "items": [
   {
    "id": "54933c3791c2b3",
@@ -19,6 +19,26 @@
    "source": "CNBC",
    "date": "2026-12-03T10:28:58Z",
    "score": 3.5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "4b200f990e1201",
+   "title": "Wall Street Futures Decline Ahead of Nvidia Senate Hearing as Salesforce Falls on Weak Outlook: Dow Jones, S&P, Nasdaq",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkxObkljUmtiT1VHaFhsYVFSeUxRSGFUenczeDdBT3NfV0xrazdXMDd4X05qWmVBUzNrY2hDTFpCd3MwaVBBckJqckNsOGo3Y19oTDRHS184VE1Oa3F4bHdHT3BUQzhLRFY1cU5DMzJZT0kzVVBlZDVjbTdtWGlUTktBTGtqaUxCT0s1TVYwNzF3azR0WmN2U3dZOElyekk?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T10:22:22Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ea8d539b84c9cb",
+   "title": "US Futures Retreat as Investors Await Nvidia Testimony and Salesforce Shares Drop 10%: Dow Jones, S&P, Nasdaq, Wall Street",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMk1aRlZtMEluc2gzU0ZaTGFySDRkc1ktU2Y3eEd5eWdlenZBbjEwMlZRV2lqSlpISFllYmJLRWVubWw4N01mSFdiRUZVZzBKS3B0WW5JRXlrcUhOYVlQZ1lxTUQwQVR0dXNfR2cxMHowYnNjYnJ0ZXJuRjNGdzU1WnY4VzRDeHhuUUdF?oc=5",
+   "source": "Yahoo Finance UK",
+   "date": "2026-12-03T10:21:55Z",
+   "score": 9,
    "category": "Tecnológicas"
   },
   {
@@ -205,9 +225,9 @@
    "id": "b0e931c8917a28",
    "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDV0eTAwVHNNTF91aS1fV0kyeGY3ZjlUVmVEbDZjQnBXQjNkN1dUdGJEUWw4T08wYU1sNzZEM0c1Wi1RLTZES3ZLVklTSHR5cndpeEUtRWptb0R3Rk1LSElTNy0wYlJXbEFMSi15cXo3LVBLU25KXzhDbUJBR3c3eGpialNoYXRWdkhLM1RR?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-03T09:35:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWm00UTYxdnNfazVmWnUyZ2hjdjVsNW5sR1djb2FRQ2o3dzBmUEdONnMwak5wd2p5NXVfZlFuTHo4Nm00RGN0dGFZVUNRNmNUY3J5dUxocmNSMXE4ejhRWHFXUU5LTERTNmh3RGRaRmZRMU52T0FCbk5lNVUtcUhzNDFLNkpsOHlQYjY3TERZVUltTGN2Z1hvX0hGcW1mQnE4MEE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-03T09:35:02Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -562,6 +582,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "2db61cdccc63d0",
+   "title": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjJXV3p3UmJkc1dhRkVFYmF4U2JkNG9zeFFubUtLeGdXMW1xUWgxUHNqTkoyX1NDOFhGeFFORnpiYkhQSjBCMUZETjZQdzNxYVBYeXc4SWxLTnVKR0NKNEVJSnlNWTgwZFpzbjduX1R6c2VJMDlOLW5LWGRqNmJia3g4WXJFNmpwRXQw?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-03T07:18:45Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1cb8fbadc2ac81",
    "title": "Nasdaq-100 (Derivatives) Exchanges NDX Markets | Buy & Sell & Trade",
    "summary": "",
@@ -862,22 +892,22 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c3f414c2f68c3b",
+   "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMl9GU2t1Yld4Z0gycUNSbm9YVkxFU2V0ZHhOOGpPNW5rMWp5QTA5cU1zQUxTeXRGZkpObmo1akU4SXBGcDZLdGstOXJIX2ZNUXpkQlI0ODZpdmJVQ1NyT0JacHJ5UzFiRlg2UFNGNGRhNkxvczZiODVaWm54YnRjNUN1SVFkZGk5VTdiM3JyeGdyZWQwUVN1QnJfLTMzMmkwM1hQVDl6akZ6dGFzY21HLXRVX1Z6YmdmMmp0M2k5aXV6amRMam1EY2llcmJ4Wi1uODN6alAzeWRRcWRTcmJNUFpoWFFpZHdUcU5oMVByRVJmZG9Eb1E?oc=5",
+   "source": "Bozeman Daily Chronicle",
+   "date": "2026-12-03T05:25:37Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7c036e11c5a9a0",
    "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - News-Press NOW",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRDFNeGpwU2d0QUJ4YUphZGlicWJoWGh5Q3hNYU5qMU5nRmdQbzNMVGszME9NYXVfQWgxN2dHdTdLbUxjZHVFWEFrRTlrcXoxU05FQkFobWY5WVROeWdOLXRPRXBvR21RNmZ1ZVNHQlppYnhwZ0hpRFZBY2RUOHl4ci1nLWF6Sy1JMHE5V3ljMW94SkpUSjNsM3JRUlEwVUpYQmJDTGx2ZVV4cjZfalJValkxbEgtZGszVWVETVNFZHhRcjBfQkQ1SEJ2eTVvS1h6VzduVWhIZlZ3T1ctbElJRnF5NFczYk9VaGRQVg?oc=5",
    "source": "Google News",
    "date": "2026-12-03T05:25:37Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c3f414c2f68c3b",
-   "title": "Asian Stocks Are Mixed as the Nvidia Inquiry Widens in the US",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTVZQTBkSWZBQW1CU05ubF84VEZ5XzVXSWd1c0NxSWh1OXBiWE9hMVFoc0VUanV4cmlRZ045UmJEWXJ2c1FGS0tyWkZjbE8xYWE3eUNYaEVyNlZ3cHVhaUtmeDNmQzNLMi0yVmljQTVOQk8wY2Flc3hlbnpQSHBSM1JFMkZWX0t6N3Atd3NkT3RELXdtZjEyT3hMb1JuSFdPUDJyNnlqZjBOTkJhM1VyeHBNSzhYZ2FTTXc?oc=5",
-   "source": "U.S. News & World Report",
-   "date": "2026-12-03T05:25:00Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -889,16 +919,6 @@
    "source": "Briefs Finance",
    "date": "2026-12-03T05:15:41Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2db61cdccc63d0",
-   "title": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM29rS2MwVGFqWnFrbGZnbzNmazRWcjRjLWE5UkxWb0FEbjhtM2djemtoNjN4UGVTS05OT3JNd1Buc2NqVlVabWt5R1l6MDI2cWFWMmJjRFZENVlVQWI2SWQ1RVQ0Tk1yUmVxXzYtX0lMTm5aM2pLUVZ6MWhNbFRXZF9jTzcyc2ZwNGxOSXRnTUd0NjN1cmFQbkpSQTI?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T05:15:00Z",
-   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -1180,26 +1200,6 @@
    "date": "2026-12-03T03:11:00Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "6121187fa50150",
-   "title": "2-Year Treasury Yield Hits 4.84%, Signaling Markets Have Dropped Rate-Cut Bets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZko2MG1lWG45Wng3Q1Q4R3A3OUM1QkwzZHoyS053bVNKY3RwVVR3RDY0clhISnZSTGlTX3Nvc3VwU0FxY05qSEs1ZDBOeGxuMThRUUVmZUNRM0NjOV8wNXVNUXgtVG5BM3gwLUNNUnFmODh5R0ZldUxJbVRDWVdldnp4eTduOXM0WWUyYkxpNFdvQzdSVktZa3dCaDJtQjFUam9zREhDbDZfMHJ2YThiOWMtNHRWTlFSbEdlejA1QWZsalNZTk9B?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-03T03:05:29Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "500ea0004d2e88",
-   "title": "Citigroup: Fed expected to raise rates through January 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXY5T2dERUh6R01Hc0JjMzljZEMzRFVqTENvSFg3cUtqa0Y5Tkd6ekl6VExQTkdWQ08wSTZnOVd3MmxRNGRXOUU3d1pfeWdYN3NEc2JKTzVZelVVd1lXRWJ6YkpjWkRYQjFjZV85SGRGeUFEdUJwaE1pX2M3eG1GcUZ3VXRneHVpZGRKZ2xTcFF1TmtPM1BabnFsNW1hcmtV?oc=5",
-   "source": "IDNFinancials",
-   "date": "2026-12-03T03:00:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
