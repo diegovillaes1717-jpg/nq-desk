@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T15:46:51Z",
+ "updated_at": "2026-12-03T15:51:36Z",
  "items": [
   {
    "id": "988e6183a4e0f8",
@@ -20,6 +20,16 @@
    "date": "2026-12-03T15:41:54Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "351b79a9e7d4fb",
+   "title": "A Wall Street bull says the collapse in the stock market’s fear gauge points to a major rally ahead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVJzZVVOSWl5Z2tjOWFHM1hSdXJGUFhZNURJRjMtcnhSaTgydkFfZC1ua1dqd20tOVJGblhQWWkxTmdRaURkMi0zYm9yRl9PcHhOQ0ZWLW5yYm9nS1l6Vlc0V3Y1UENlR0tkLUdyZUJvTkFPN3lOcjlXdHBtWE5ZaFg3V0hDX0RBUnVRQlBGZUVjdDN4?oc=5",
+   "source": "Business Insider",
+   "date": "2026-12-03T15:40:00Z",
+   "score": 4,
+   "category": "Mercado"
   },
   {
    "id": "0fcad386f2e069",
@@ -82,6 +92,16 @@
    "category": "Macro"
   },
   {
+   "id": "5f731487d7eec3",
+   "title": "Nvidia CEO Jensen Huang testifies on Capitol Hill as Daniel Newman analyzes AI stock outlook",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UUp3UFk0b25vbG1VTDZuV1h3TWdfZ2R6aHhpNUp0eFVicXZYMncycTFLUGs3aFljMmdrS0d2VjlsWGl1SEhrYm9CcXNtSEZ6U3QweUdBZDJfYXc?oc=5",
+   "source": "Fox Business",
+   "date": "2026-12-03T15:30:02Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "b1870837fc9901",
    "title": "Alibaba Stocks Edge Lower as It Shifts Nvidia Budget to T-Head Chips",
    "summary": "",
@@ -142,6 +162,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "d41dce9ed37cb8",
+   "title": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkJzNUR4Xy0zVzdxRmIwa3lYdkhKTFBMclE0aFJYdjMtdnVvRHFvc3lLY3RrN3pLdkpBd3NTWEhyUTZPN1VBTWljUGx1ZDZZalZnQnRhMVV3bGV1UG1KMDR5dG9OOWJUUzZDLWdKbV9xZnprNDQ5LVpjaklFMGZ6RA?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-03T15:11:04Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "5016fcf9ecb1b9",
    "title": "Here's How Many Shares of Nvidia You'd Need for $1,000 in Yearly Dividends (It's Far Fewer Than It Used to Be)",
    "summary": "",
@@ -182,16 +212,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "52e8834906bded",
-   "title": "Anthropic jumps 7% as post-quantum encryption push, Nasdaq-100 hopes lift shares",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWV9KblctNHBaZVVyLVk3akc2REdDQWZYd3djWU11ZUxCamtQSE5SbXQ5RjJ4WmhlLXVJZXJvZEE0SWV6aC1vWHNIWm53MktVLTNlX1k4VHlkTy1jSklUMGY1SzNWbjZNVUxhUUNqbkk5WFZPc2VLaHplblZjaVF1dFlvLVZjNThydFl5clNVdHNUMmNPVFBzS042cTRWbG5Ic2YyUGN4S0cxZHExUVcycERFQ0tEWnZSdHZRYUhqem40LWoyTTB1dHgwVDhBdw?oc=5",
-   "source": "Investing.com",
-   "date": "2026-12-03T15:00:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "cc53fef250d415",
    "title": "Fed rate decisions since the 1980s: What happened to stocks next?",
    "summary": "",
@@ -200,6 +220,16 @@
    "date": "2026-12-03T14:53:24Z",
    "score": 6,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "52e8834906bded",
+   "title": "Anthropic jumps 7% as post-quantum encryption push, Nasdaq-100 hopes lift shares",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWV9KblctNHBaZVVyLVk3akc2REdDQWZYd3djWU11ZUxCamtQSE5SbXQ5RjJ4WmhlLXVJZXJvZEE0SWV6aC1vWHNIWm53MktVLTNlX1k4VHlkTy1jSklUMGY1SzNWbjZNVUxhUUNqbkk5WFZPc2VLaHplblZjaVF1dFlvLVZjNThydFl5clNVdHNUMmNPVFBzS042cTRWbG5Ic2YyUGN4S0cxZHExUVcycERFQ0tEWnZSdHZRYUhqem40LWoyTTB1dHgwVDhBdw?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-03T14:53:11Z",
+   "score": 6,
+   "category": "Tecnológicas"
   },
   {
    "id": "fd30df71a58eee",
@@ -395,9 +425,9 @@
    "id": "3740441083e8b1",
    "title": "AI recovery falters after conflicting Nvidia testimony, crypto falls hard in early trading",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkJzNUR4Xy0zVzdxRmIwa3lYdkhKTFBMclE0aFJYdjMtdnVvRHFvc3lLY3RrN3pLdkpBd3NTWEhyUTZPN1VBTWljUGx1ZDZZalZnQnRhMVV3bGV1UG1KMDR5dG9OOWJUUzZDLWdKbV9xZnprNDQ5LVpjaklFMGZ6RA?oc=5",
-   "source": "Boston Herald",
-   "date": "2026-12-03T14:18:31Z",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelBlSm1nLTdkaWJHSlA0akRNeEYzbzBMTGtoTnVHcFQzRjVMd1NRU0ZidmRDclRkNGdYS2tYMWJVMVQxMV9NdFhQOWJ0VURyN1lzVmJaSDh5NWxXa3U2VVZVY0hLLXJneTg5V1NJcFZrTU5kWks1M0pKeHJDbFNQa2VfdkM?oc=5",
+   "source": "Orlando Sentinel",
+   "date": "2026-12-03T14:18:27Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -425,7 +455,7 @@
    "id": "d91cda0a0bb792",
    "title": "Nvidia: A U.S. Government Stake Could Be Next (NASDAQ:NVDA)",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWR1ZG1kY1RhQUcyQy1QYlk1RGFfMFIyU0IzM0ZJdlZ4R1F4UDE5RG9zLUpCZXNIb0VOWDRJRFZrWWhBeWk1dDlSRFlQZ0VacW9NNE93cG96OFIxcWNFeFd1VS1PTXFabF9CdjFQdHlfaGRJUHp5OGg3Z1hpMjZINlVPVDhKNDlSRndv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXB6elhFX1F5bDBsSkV1b2FGU1d2bzU1M05jVnVjemhZQ1lGbS1xQVpaUi1pUUFMMURQeHlzbUt5ZnByd1NveUVMLXd6SV9tOHRLOG1BRzZseTd0Y1NicE5TZG5Mc0sxSjRDdC1zOG1GMzdJMEpFWnlHTEh3QzhKUjJHemVtVW1BTk1KUGxsTTBJOVVlVVhpNzJjSHFNcEkyUFBxQw?oc=5",
    "source": "Seeking Alpha",
    "date": "2026-12-03T14:14:26Z",
    "score": 7,
@@ -500,16 +530,6 @@
    "date": "2026-12-03T14:06:04Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "8032c12dcf7213",
-   "title": "Gold and Silver Prices Surge: Why Precious Metals Are Rallying Despite a Hawkish Fed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMkh6QzY5WF9tNjRvNjY1UkhsalduYWVhT2pYdndIbU95SEFkZm1OSHR6QW1iU3VVYzBtNjhQbU5JSzVyNGl6d195SzNQVFlUVi05YVVHZE9GTVE?oc=5",
-   "source": "Cryptonews.net",
-   "date": "2026-12-03T14:03:56Z",
-   "score": 6,
-   "category": "Fed y tipos"
   },
   {
    "id": "a3b27161617971",
@@ -622,6 +642,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "3d2f02b2e12cb2",
+   "title": "Nasdaq 100 Forecast: NDX falls after hotter inflation, Anthropic IPO details announced",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONlV1TjZ5NmxlX0RhWDhzQTlFd1lXUE5ObUlrOER3NVI4eVpyM1JVZjNOUEFfWm9TTnRIOERMUVBGV0RzT3pMWldNVnhjY2YxeW9QMGQwaGhFN3NyZy1HWTVqbUxCbkYyRGIwMlRmbVNjRTJQR3NUN0YzUmNiUTlPSXpPWl9Sb2w4SGpDdFRWYnBUUmxyN3FXcGFYcGk3UkRZV0lWT3FsZTBDZmROa3BVMVZ5QzJkVmRpNmhKOGw1dDFsd1k3cURRM1JJdw?oc=5",
+   "source": "FOREX.com",
+   "date": "2026-12-03T13:36:41Z",
+   "score": 8,
+   "category": "Macro"
+  },
+  {
    "id": "42ae1263df4713",
    "title": "5 High-Yield Dividend Stocks Built to Beat the 10-Year Treasury",
    "summary": "",
@@ -680,6 +710,16 @@
    "date": "2026-12-03T13:22:17Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "2bd02a396e1252",
+   "title": "The Fed's December Hike May Be The First Of Several",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1VWZ0FxazVxWFJzTFM5X05lXzFHSEo0OG9DZV8tTERjZ0R4V2ltZWxKbl9DYi12S3BzeGlUc3lwXzhtc3hWQlhYMy03eWRwNzNORGhUbHA4dl9feW13TWVxUXZuT1JjVllPeV9fQWdtWTZzV0xabjY5aHA0R1hPWEF2bGNwazhlcFE?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-03T13:20:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "92188c43abc29d",
@@ -862,16 +902,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2ce73806bbf141",
-   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-03T12:30:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "173487d03bda27",
    "title": "What Happens To Index Funds When AI Giants Lose Trillions? Lessons From Nvidia",
    "summary": "",
@@ -880,6 +910,16 @@
    "date": "2026-12-03T12:30:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "2ce73806bbf141",
+   "title": "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kMlJHRWhRY2owbnpsZWhWOHVVZFR1ZmM3NzhqTUVEVnpHR2xlMHp0QnR2eXFwV2wzQ2FMbXZTN3lTLUJ5OHgxdnk0S3Z2Q3hEQ2pEYW9xcWhrRktVS3B0RXB0NkdnM0hPMzBReG5neWZ1TTdvVWs4bWgxdWFNUkk?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-03T12:30:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "7a6b32c8eccfd2",
@@ -962,6 +1002,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "ec5f0a08b7c444",
+   "title": "Crisil Ratings: Telcos look beyond tariff hikes; ARPUs to grow 12% on monetisation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGdqTV9Ud0ozSkt0cWNPcHB3S1YzS0Z4Zm0tRzVOSExLQXZOX3R2VVhsSnRSTzNZVEQ5YXd3R1FTRWJqUlF1a0huRGJDbTlGUHpTMW5BdHhsakhvV1E5WnVQQjZueVYxbnBSU3VsZGFQVnpRaXhKNFZ6SWpHcHU2WHphSENYWWtaNXZuNFZpTG1vcHlxaGFR?oc=5",
+   "source": "EquityBulls",
+   "date": "2026-12-03T12:03:57Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "a626a5b113e032",
    "title": "Why Is NVIDIA Stock Sliding Today?",
    "summary": "",
@@ -979,16 +1029,6 @@
    "source": "CNBC",
    "date": "2026-12-03T12:00:01Z",
    "score": 4.0,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "fea08c4308ea7c",
-   "title": "The S&P 500, Nasdaq, and Dow All Entered Correction Territory Last Week. Here's What I'm Doing With My Investments.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWWhjYnMzWmczdUFkbmp1RlZZOUpIRUlvODVtbk9GRGNlZ3dqejg4NUZKaF9oTVVFSnUydldralFuSl9BTU9RekFFeFBuOWxFTFNzd09fakhFbl9qUnNjdS1VQVU5RGctOWRWandSZElrZ1BELWtUZk5QSUxyLUtaVHdtNnNsclFKQU9rdnBXNUhmZ2pOYzdoZ3dVUXBZUDl2b0FVMlBlQWx6T05vekRleW1kVmxkYUh6SzRv?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-03T12:00:00Z",
-   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -1082,6 +1122,26 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "8032c12dcf7213",
+   "title": "Gold and Silver Prices Surge: Why Precious Metals Are Rallying Despite a Hawkish Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTzNNZ3AtOFRDN1laXzdDajU3bi1LaVNSMHB1Zk5GZFU3cEp1dXN6Wlh4ZzJZRG56emlKalctZnhNLTl0UlAzcHFaQ1k0WnBVbGFuQzdaQXJwVk0ydWdJVTRDX0IyOWttNWpLV2o2bUFIYkdfRkhRdTdQX2Z1YlNvQ3BsV0Npb2hyeV84MDQ2SDYzd050OWtTSUxqbWxoQWRaWXVKWnBNNzI2VndUOFJXZkh0ekR6bWYyOE9pTlNjNjlMdm9zcjd6SDYxQllPSVdta1RPa19oSXFncTA?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-03T11:40:13Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "fea08c4308ea7c",
+   "title": "The S&P 500, Nasdaq, and Dow All Entered Correction Territory Last Week. Here's What I'm Doing With My Investments.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZFBCZFRaQm9YQ25ONDc0eUY4N09FUFMwTmhLTVBubFhsdnRjN3lSdjlxa2JBMHMtNVJ3c1A3by1ILUdSa1k0emZTZ0pZTWZLQ1VDRnpWcDJsQ3hvdHFSY3RrTkpEUEp1OWN2WDM3TC00Zzh5V09HT2tiRkM1SEJlZ1lJVXREOHY3ZWdwREdnT0J3N1dSWEM0eVp4a2xsblBEalVHYktnejN1UXM3U1lHN2hSUUZHeWtBWkRjVHE2eG01TU9WZjlvdHEzazBmaElJMWtESURTeHRBOFhycGxsU2dGM044Zw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-03T11:40:02Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "283fa843ba2153",
    "title": "NVIDIA Corporation Tokenized Stock (Coinbase) USD Price (NVDAC-USD)",
    "summary": "",
@@ -1140,66 +1200,6 @@
    "date": "2026-12-03T11:33:17Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "1787207fc6e4ed",
-   "title": "Nvidia's Huang Returns As AI Market Corrects, Hidary Says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51WHZSenVEa09iSlY3ZXhfLTV1aENHNm5BZmd5ajA0YzdSTW43eTcwQ19Mcl9jLWlZa1JTd2s3SHowNFNOYk9XMWcxRW5CMWF4OE5XelFGLXJha05NYkZBcEduWkV1ODJxR2xOTzhBNWN0QQ?oc=5",
-   "source": "Quantum Zeitgeist",
-   "date": "2026-12-03T11:31:08Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "49365ee0b24f98",
-   "title": "More pain for US markets? Dow, S&P 500, Nasdaq futures hint weak open on Dec 3; Crypto stocks, AI stocks to watch",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRkRfRVlpYzNRNlEzRy1FU29yUjcxWjgtNkFveEwtMFlINjR2T1p2M0ZDZVlwUVJxdER6dl9sek9MaGdTal9kQ3dGOGh0SlFrYzR1ZjRRekllbjNnTUFQdzktWGNJWmZiSGxGckY1ZFZvTERRNjNIVmVYeGx5QnhnSUdTQjRIbVBYc3huN0tteXpnSVpuVWVPUVZ5OVlFdmhoVmk0Si1GQTM4U09MZDhMeFJ0ODVNQVJ0MVlKZlRhUXlRVl94RlNTMk1PbWVnNFpveWFEME04SndZSW52OFFUVnlEWVJyQnBlbmV2VFhSSzFWN2t5cE9ZOWZrNGo3eVExaGRIcA?oc=5",
-   "source": "Upstox",
-   "date": "2026-12-03T11:28:59Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "db2a176c721745",
-   "title": "World stocks are mostly higher as the Nvidia inquiry widens in the U.S.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMTBpSmFQdHNzSE5tVng0bkI0OVlpZEJJVm5CQjh1UmVEN0lKanc4U295bm9lVGc4OTdsNHNlQ3Y2TGZQNVlQZnM5TUhRNlBjRWJyTmxfb2lYbUFHOWtELVJMUS03NVJibnhSamxmMnlRLWEtNnpRSHRCUFdCcl84UE9ocXVKQm9WVGFKV0NOQV9pVFNnNHlZVEd6dkh4dUVUc0hPWjc2cHhyLURaN1pWMGlZbG1KX29B?oc=5",
-   "source": "BNN Bloomberg",
-   "date": "2026-12-03T11:27:27Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "dfa002eade805b",
-   "title": "Treasury Yields Above 5% Test U.S. Stocks Ahead of ISM Services Data and Jobless Claims",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPai1QZk1fczVHSk9nR3pHVS10TWl1cVR0Mk45MFVHSDJuc25PbF9nSEZDOFRfREYzcXhsSGFnWG5HZHE3VndEdk5GaWdVMnVHeDMyUE1qajBsMWdqOTROZjhzSHdqZzJTYmpZX1daNjBuQXowUnJHZU5zY3d5TTVlejN1NXdWcmhFdHZ0eHFHNHNNcGNHR1FfaDV6TzRkQWJtZmg0YWZHRkdEb2NsaDJJU2NwOFBZUQ?oc=5",
-   "source": "TipRanks",
-   "date": "2026-12-03T11:23:54Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "d608b3707a3439",
-   "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T11:21:50Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "26264212635d82",
-   "title": "Should Nvidia Owners Worry About Broadcom's Report?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORmpJdkdVdXNXSzNybUZuLXRHNWFWUC1jQ1IyazlxOVI2ZTREWEJqOFhZVmx0X3JIMDRuSnJILTVFVENRVGlMNHV1bkVSQW0zby1CcEZ0V18wSHhZbEZ6ZlpNNmtPQ2V1MXJ3Q2Y0S0RRYWsyOEVYbUg3Vm5URHNObjktbE5KODNVSWRVTWV1TVZDTzZiOVpVY3ozRGdobzdydGZF?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-03T11:21:35Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
