@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-03T21:28:39Z",
+ "updated_at": "2026-12-03T21:33:28Z",
  "items": [
+  {
+   "id": "19b90ac43f6387",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "summary": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "source": "CNBC",
+   "date": "2026-12-03T21:28:10Z",
+   "score": 3,
+   "category": "Macro"
+  },
+  {
+   "id": "38f3717c872417",
+   "title": "Fed chair praises US economy, but may push for higher interest rates — Trump",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fTHg0eERKckU4ODQ2Vm1xd0lTSWFVU0tsWUFtYk5sVjhXdEE0UGdlQTc3Sy1PTlV5cDFOclR0T1c3Nm1VSUo4Y0pwRmhmV0Z2eVdZSnMya0U?oc=5",
+   "source": "TRT World",
+   "date": "2026-12-03T21:26:27Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "a196c75e7c0c44",
+   "title": "SpaceX and Nvidia Are Co-Developing a Supercomputer -- Here's Why That Should Excite Investors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC1JSjREdzNZYWJnRUczTVZUbVBxeGRnYXVLOVpLMFhBcTdDemt4MzY5Q3FlNDNMcmFtbjF3NXRLenBTMTlMcEZaY0lUQi1vcTRpSFpBTlNYWWphZFJkNGx2bFk2Z3ZTNElVOTNpVmRlQVA2cUp0WDFabGhTTHBFRWs2cGhhSThxal92ZGFaSnhvZjNLdXlSNE9QZUk5cGZacFVpNkJnN0ZrQQ?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-03T21:26:16Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f0d573dc794ca5",
+   "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
+   "summary": "Several senators who questioned Nvidia CEO Jensen Huang Thursday have called for more questioning and subpoenas.",
+   "link": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-03T21:26:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "4657c0e2007a54",
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -9,6 +49,16 @@
    "source": "CNBC",
    "date": "2026-12-03T21:13:49Z",
    "score": 7.5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "73d64cb383c4e0",
+   "title": "Trump says he spoke with Fed Chair Warsh about strong US economy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-03T21:13:17Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -252,6 +302,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "9ceb8f8a976778",
+   "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHEtNzVmZXJLbDZocnI3SHhYLV82b1NWOHVDZnMxRmloVXlURDFvTlU3Q21rVXJlVkhwRzljRDZ6Um45T3NTRFlVSVJwWjd5VUhKMUdQVDdxRUJJRXdHTHlWMGpDNklKMUFZdnUtM0haUWN5ZjR0MUF2TWpfRDZMc3lmRlZwbnhaZ0FNbk50bjNBdTg0UU9hQVBIRkFXZw?oc=5",
+   "source": "WKZO",
+   "date": "2026-12-03T20:18:41Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "85d9ce6ae16f7f",
    "title": "Canada pursues interim tariff deal with U.S. as Miami G20 nears",
    "summary": "",
@@ -320,16 +380,6 @@
    "date": "2026-12-03T20:09:00Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "9ceb8f8a976778",
-   "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-03T20:07:11Z",
-   "score": 5,
-   "category": "Fed y tipos"
   },
   {
    "id": "4ffc2769b321eb",
@@ -532,16 +582,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "e971a467f41b48",
-   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTVp4T0VYRHN4bTNhZzE0Z2tQVlBLeXZqMnBpN1hIVUNwUzdVYXk3d2p6YThpaFF6ZUVSZDNHa0sxelY3czliUTB2ckxoMWpCRGowRndKalJBeDhIeTVxS3c1RmRoMC1Pb1hoV1VyMGpSazZjVXAzTlk2dlh2V1NPcGRMZ3BDdzBFajMwcm9UZkxqU3ozUWpwbDQybmFkQjhDanZ5Sw?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-03T19:18:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "29f74757fc8a31",
    "title": "Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped.",
    "summary": "",
@@ -578,6 +618,16 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNC1yb2tZTDRmWHdhdHoyLWpaTU5QdGs3RldHaENwYklRSnVMYkFmSFNBZk45aGNDR1hMNXFFbjQ1d2VsanMxMFJwMGd3NC00RnNXT2dqVDQycTA?oc=5",
    "source": "Fox Business",
    "date": "2026-12-03T19:00:06Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "e971a467f41b48",
+   "title": "Jensen Huang Says He \"Did Not See Clearly Enough.\" Is Nvidia Stock Still a Buy?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU043ODNCckNQX3dVbnlXcVNCU21QcUxFZTJwWDlBcjRfY1VMa3BoZUxwcGNULVlfNXBMTjlqeUxPRktvZzFFeDA1dlJYUXFrb1dvUVJMdDhJSEMzYnM2VTFxR1RIbnlZREVkVUhtMzNJWlV2UF8tWVUyUEVTbXFYZFN1YVlWUlFzc2hmYkd6enR1QmZOc29LcE9FZF80TkVPcHcwU3ZmY1NpNk8xYVlRb2pMYUkzNzdLQkE?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-03T18:58:48Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -622,6 +672,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2db61cdccc63d0",
+   "title": "Nebius Needs a Rally to Avoid Nasdaq-100 Removal. Here’s What Forced Selling Would Miss",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12cnBCQlNBaWlrWkI4RE9HUE54R1FNajFScFNYSjZvblkyaEkxYnVTdllyRWlYTXZBbnFHbXRvUVljdHhLaXhHZ1NRSGYzVUZtOTA2MDVwemx1S3hsMHJXY0cxX01PWk5tbl9nODdxTDYxR0JxZVQycXp3?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-03T18:45:00Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "624523687fe770",
    "title": "Apollo's Sløk: Nvidia's AI Financing Pullback May Match Two Fed Rate Hikes",
    "summary": "",
@@ -632,6 +692,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ea3ab252a7b626",
+   "title": "Huang Admits Affair With Nvidia Executive (Live Updates)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLXF6SS04dzlaRDcxUnctMzd4X1RpNzE1RWpZN3R3ZmFuN0k4ZEJEREVtR3Bhbk0yRFZTeTUybnhfRll2SnhiVm9vOTlQM1BLZ2lYS1AtSWhZVTRSYVhiUDBuOWJYU2lMZ3l0MVMtWWY3dWQ5aWpQbTRYRml5Wk1fYTA1dFpNeHlUckcwcExtWk43WTU3YW1WVmpUa3c5eUViOEVCU1BQY05RNWVoY1J4aDR0MEkzN1Q3bnRQV0tlRmN3TGI3c1hiSEJkRnJHMEduX0xDRkZ0eHVNV0N4bnRjekxmUm92dUt4d0kwRXJOY2FDMmM5UFp2Z1JkYjB1R1E?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-03T18:25:57Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "8fda498ba34fe7",
    "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
    "summary": "",
@@ -640,6 +710,16 @@
    "date": "2026-12-03T18:24:53Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "ce53c22c834a70",
+   "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakZHNnYxQmhhV0pKblI4ekNldW5RTnJpTTJHMWFVMXBzM0xpQnRSU3VnRE16MXRpTWpJYU9LaEZtU2lsSmxWXzdQYXUzMmgteXZMcTd1UGVNY1hRSjU0WDc2TG5GQ2ljN0phWjNhcDBkb0NxemxGNHlSWGFoVzBYMS1lekJQS1NhVmh4TFhaMm82a01vLS01akd4MTRzWlFtREl0QXRTaF8?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-03T18:24:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "47336f62418786",
@@ -729,16 +809,6 @@
    "source": "AFP.com",
    "date": "2026-12-03T18:05:56Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ce53c22c834a70",
-   "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS2V2Y0N3TWVjSFVnbHBSMnFDY2RHZnBjRGV6OEpzRkRydHRGckIyTW8tMFlmRzJDSEJ4bFRTY0d5T3hFbDVMRkMzWVc1R0lVZHp0YndrMU5mTGdXaDlzV0FTdzQ2dUtNM1Q4Ry1XOVFWdHNUYkVZb292VmxLeEhMZVJCNy1oWmpZb2U0R3duSnlGVlF3andHTnBWNW5abFFuWUhjc2hxMWFlZDRFMG9sU0RiT29iZWhRczBJMndJV09TemVZUEJIUC1WbDNUYTNRT05BQnVGVQ?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-03T18:04:02Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1052,13 +1122,13 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "ea3ab252a7b626",
-   "title": "Huang Admits Affair With Nvidia Executive (Live Updates)",
+   "id": "9076ee295f40fd",
+   "title": "Nasdaq 100 Forecast: NDX rises amid Nvidia scrutiny, BTC tumbles",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLXF6SS04dzlaRDcxUnctMzd4X1RpNzE1RWpZN3R3ZmFuN0k4ZEJEREVtR3Bhbk0yRFZTeTUybnhfRll2SnhiVm9vOTlQM1BLZ2lYS1AtSWhZVTRSYVhiUDBuOWJYU2lMZ3l0MVMtWWY3dWQ5aWpQbTRYRml5Wk1fYTA1dFpNeHlUckcwcExtWk43WTU3YW1WVmpUa3c5eUViOEVCU1BQY05RNWVoY1J4aDR0MEkzN1Q3bnRQV0tlRmN3TGI3c1hiSEJkRnJHMEduX0xDRkZ0eHVNV0N4bnRjekxmUm92dUt4d0kwRXJOY2FDMmM5UFp2Z1JkYjB1R1E?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-03T16:56:00Z",
-   "score": 3,
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczRYSmQtaVh4NDhSXzlKQm5ucU4xQUgtT0pjOFBLNjVKVjVUQi1lWlVrSzdPM1dlV3hfbDRqVk41N2hTQnhibUJETS1QM1VlMEYyYlJjTDRQeDhZcGpZUVVLZnpzQWgwbHpFTGtNWXdFUXR3UzRDM280bVdtN1U1MVVhYUVJaU1pUWp4Ull3VE1UYUtWZERWUWYxOFl3TFVCWU50dTRWMlB5ZGlIbHc?oc=5",
+   "source": "FOREX.com",
+   "date": "2026-12-03T16:55:36Z",
+   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -1129,76 +1199,6 @@
    "source": "The Motley Fool",
    "date": "2026-12-03T16:45:02Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c38e0d14fa6957",
-   "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-   "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
-   "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-   "source": "CNBC",
-   "date": "2026-12-03T16:44:25Z",
-   "score": 4.5,
-   "category": "Macro"
-  },
-  {
-   "id": "032a7805634a85",
-   "title": "Nvidia stock turns positive, adds $80 billion in market value as Jensen Huang testifies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XenBpclp6cmJzc1UtdXY4bHpSQVJJaU5hRHNiVXhOTVBEeFdhOVJmOWtPTU9MbzR0dTN3X2pEblVxRENjQ2tONzEzQUFIVEw1LW9Ia0pWTVV5MGhlZTVYWVM4YTBRN1gyc3BoRHU3RXoyalU?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-03T16:44:07Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "aa8cb83b0a2646",
-   "title": "Washington Post. . Sen. Elizabeth Warren (D-Massachusetts) pressed Nvidia’s Jensen Huang on his previous claims that there was no evidence of chip smuggling to China. Huang maintained that he believed that Megaspeed had not diverted chips. Follow for",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNczkwajFpUXFWWnNWdlM2aTBoZkxjYjRRaU12czBXM0ozcFVqUndLNmM1YXRrc2p4SU54SGdOaWhpcERQWGZIaGRtLWtNUEJnTXhOWmwyZmlaWV9PM2xXeEVvMWlEbmZ3YXVXU01PRXNRVFhrMlR5Q0d2d3dDYlljQm1mQmsyRDlidlo1YkdnZ1JWdFJ4c2Vza1kyYWdfaEZPODRyN0pTRVNOUnpxTllaeUExVkZzRVEyRDh4cHI0ZWxURzZvOU1OOGF3RXpyQ2M2Yi1aa0NGX1lkMVpoaWc?oc=5",
-   "source": "Facebook",
-   "date": "2026-12-03T16:40:03Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "26b9069ba92712",
-   "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-   "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-   "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-03T16:40:00Z",
-   "score": 5.5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "66e9bd19cd28d4",
-   "title": "UBS Nasdaq-100 UCITS ETF USD dis (QQQE.SW) performance history",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xOTRBcVp5bHRvZWRIRk9Vd1BkX2FPNDMtR3JhUE50cWg2ank5Ym8tY1FVYXQtSGp2UUdvRWI4SmMwTzByb3REWHFrZ2lGMlItbUkwYl9Pbnl1ZXRvbGRFTVZ4SzlRdw?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-12-03T16:37:54Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "859326efe8fe4e",
-   "title": "Anthropic Shares Hit Record High, Up Nearly 50% From Offering Price, Added to Bloomberg Trillion-Dollar Index",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNUNWTmp1cDREOXRVa1k1Sy1NY1hOUE5IRWhnc19TeUxOQWhLYVo1YUxraUpuTW92VDZjb0RPSEp1MUcyNXF4V1dkbmZKOVdraGZDczRSc1pKcXpXb3NRU3IzbGpyay1pQ1MzUWdsZ3JwbjllOVRFQWs3M3VKVmNJbFdIWEpYbzhzYlJ3N0xHdFBBdWdHSmlhbkNlcEhvd1ZObldJU1M0QnRPVXhvXzRxVTdiZXRub29NR1J0SENsUkRGWEJ4TmtqUXhyb1hSWmp6cmttSnpGbEVrdXpSUFhTdzRQc2pwVnk3UVR1T3NGRHlvT1p4?oc=5",
-   "source": "TradingKey",
-   "date": "2026-12-03T16:37:13Z",
-   "score": 3,
-   "category": "Energía y dólar"
-  },
-  {
-   "id": "85691b8bb20fb4",
-   "title": "Nvidia CEO Huang on affair with senior company leader: She is still employed, I feel terribly",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMU1tdEo5WlhmckZxYjNURUNFTk9zeU9oNl8xd3RUR3BjNG5jOGhMczV6UzlBTUZLdFJCZkxKQ2h2eEJYY2tSUzF2elFXVnlaejVxWkhFNVpTbEo5cEJEMXMtNENQZ2daOUVLQjNObEtSS3U1ZEc1b0t3VXk0dXdhNUZ1Z1ZPMkd1RnBfVFhIS1lrcnhBbnRvY0VoZjdvY3VGc0lpYk9TODJwMHpaclBQREJudzBaZGZWbGlUcjB6QjdyblA0ZDc0amFiQ3QydUU?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-03T16:31:44Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
