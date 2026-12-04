@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-04T11:51:41Z",
+ "updated_at": "2026-12-04T11:56:33Z",
  "items": [
+  {
+   "id": "55f6cf513be46a",
+   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "source": "CNBC",
+   "date": "2026-12-04T11:52:59Z",
+   "score": 3,
+   "category": "Mercado"
+  },
+  {
+   "id": "6a1606a0fcab7a",
+   "title": "Nvidia revenue: up for 11 straight quarters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTlhWkFkb2JaXzJsRE92R2N4ZGlRS1I2aV8xSzdxbHJmNl9adzJGZHpzXzBHTVI5bjR4OHE5T0M5SmYwSW9WTnN2ZnFYamhtR2Y1eDRNY25wbkE4dFRfWHRIZlZ4YXlna3dmaV9hTFB2M3JTaG9iZ0ZhbVN6dVhTeU1EYnY2c3h5dW55d3FB?oc=5",
+   "source": "Opening Bell Daily",
+   "date": "2026-12-04T11:51:17Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f44f7bdc11fed3",
+   "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTm12enBhYXpqYkMzNF9MVnhBaHd3UnY5Mld1dFFjdjFEUllMR3ltTmdKMmczdldMOXNrT1RpQVZTWmh0Y3VHd0x2S2ZmNEtOX1l1ZWl4WGFjZUVIYl9Uc3JlS1FfVHEtamo2dFhlbG1fTkNzVHpZZEE4ZGZfRHlESFk4R0dGNWktWXhfeDRDM1MtcmlRREpMOVpSM3MwVnRQMHl4eW1qa0p4LWJPc0lyNTBndHFHZE81dmFob0loUmoxZ2Y0?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "date": "2026-12-04T11:49:49Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "ddd2e5b8369110",
    "title": "Nasdaq futures fall 2.5% as Wall Street faces pressure",
@@ -112,6 +142,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "dca55b0f5fbb93",
+   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU5tc2JrMjJoRlpoZ29iYkJLdTBIWEx5NndpajhvOVlHT1l0WnB5MXNGaXpDZ0Rid2FDNUszNjRZazNCamVnMFhXRk5Zdm1NYWxxM2ZvNV9rSkxqQzJQVmd3ZE1TXzJfd0lYWVR3VDBMNk90dEgtLTBuYU5QQVJFTjhIR0VPc1d2TjIzUG1hd1JUTEFoSGQtMnJPS0ExRkJySnJaTzR2SUw?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-04T11:20:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "9754a18fc61efd",
    "title": "What's Next With Nvidia Stock?",
    "summary": "",
@@ -170,16 +210,6 @@
    "date": "2026-12-04T11:03:05Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "dca55b0f5fbb93",
-   "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2pYMVZHS2NsRnNIUFQ0X0I4RW52TTA1S3ZWMnJrNU5wbEU3eVJuZVNwRTdBYWVla2ZRYzVtSGhGNzd4czFRUUgyT3daUmotenRUSEZLZGlPUjUzVGJwNlRhd0tiSVoyVWRBeU1IS1BUUXJoa05RaFRrbjRVenVmMElJbElBalFKZVNHMlkwNnhPSTY2OUN5eGV5ckdUNmhWT2o1TlEybElIem1XY1hyWWZJMHgzeGg4eGM3QWNzZ0lscWU2LWZQYUV1RkQ?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-04T11:00:02Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "6fe4b56bc892c1",
@@ -295,9 +325,9 @@
    "id": "2add679626a57d",
    "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGpEajB6a1NWdzBSNENrTHhzaXBZRWFlRmFPdkdBSUlnSmhJaEpJaE40SkdNdTZFMDdUa2dIQ29MeGswZjF6UW0yajNQRVNLQ21YQm1hZVlfMF8zRzhYN1c2Uy14VFR4VDVjWlR1ckNCRDBGd2ZRa3Mtc0IyYUhZMjRMUTNJdkRuN1U1RW9xVVRaOHY5czhLTDVn?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-04T10:37:40Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-04T10:37:55Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -502,6 +532,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "c06f92c02c32bb",
+   "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQRXRONUdGa0p6TkNKMmwyVFJTci1RdmJoV0hieXZuOEdybFV5UDRaMjlkb2ZWWFk1UGxUTUJpaDcyblQxdWxDUTF6MDJCdlNxRV9wWlpKZ2s4aUtlT1lFMnltaWtQUS0ya3MxUjZxUUNQVTI2SXNHcFNDNm9yN2w5SGY5UUQxQzFFdkdHcUN0eF9pbnRSN2NIc0Z6dW5Cbmw4VEpKUm9KdXhBQ1h0RUNjaFRVVXMzbF9hRTU1cU9Ha1VUR0V6ek5POEhtUmNERDJVNGJTOGpxbW1TS2ZKbDdQQzVmblRMWW5OUHgxVXNkbDg0UGs2eEIwdkp1RzdUVXJJY3dmX0RDRk5MazNib3d0VExveFJ2d2ZzdUNiR1dhUDN5bGV4MVprZDdoNGFBdW5qMmx2SGdWakgtZ1phOWtCQkxGZ1NxQQ?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-04T09:48:42Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "bd816671873b26",
    "title": "Anthropic Nasdaq-100 inclusion is scheduled for Dec. 21",
    "summary": "",
@@ -612,16 +652,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "c06f92c02c32bb",
-   "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-04T09:27:02Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "88491083dc92dd",
    "title": "Is Nvidia Still a Millionaire-Maker Stock?",
    "summary": "",
@@ -669,6 +699,16 @@
    "source": "CNBC",
    "date": "2026-12-04T09:07:43Z",
    "score": 8.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "639d5050e2c20a",
+   "title": "Anthropic to Join Nasdaq-100 on December 21",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQendvRkc1MktmTzZMSlRiRjVlVFp3UHpRSmczSHVPTk9MdVdvNnBock1qTDhFM0V6OXphYzdTNjNOTXdVbXQ5aE9TQmpNbkRvRGo3NldGWDY1S0I2WTdtWnVGclR2dG1ZTWRaLWpIMXVqbjZiY0h3V3VjNER4TmxlVmRUTG9BWHMzc3c?oc=5",
+   "source": "Brief IA",
+   "date": "2026-12-04T09:06:59Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -1055,7 +1095,7 @@
    "id": "cb57b50f252ab5",
    "title": "Nasdaq futures crash up to 3% as AI jitters return after OpenAI falls short of revenue targets",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWZnQTJCRVZHV1o3X21aelJ6N1VsWXVYYWhjMHF6MkRUM2J1WVdBYjVla1Y4TGJrMEZRelVpT1B4aTJMbTVLTVlTeE9YQVFJNEtHdTFiRi1hNXR6dzRmYjdyWFdMMWdXTDZ3YlRsYzgxeXlJaHBjSFloM2RrcW16UnlnRjRxbDdqTWxMOWo4bHVzS1l1T3hlazRUMnNQMkU5QTJMZWpqTFlkZ1MxcjJ5eFZhZ18tLVhMWG81ekNVNnF0RlRLbF9idVdORktZUTVZRkFzMHVEOU15X196SGttbzk2eVFJU0swalRGSC1udmR5Z2Jh0gH0AUFVX3lxTE4xZmdBMkJFVkdXWjdfbVp6Uno3VWxZdVhhaGMwcXoyRFQzYnVZV0FiNWVrVjhMYmswRlF6VWlPUHhpMkxtNUtNWVN4T1hBUUk0S0d1MWJGLWE1dHp3NGZiN3JYV0wxZ1dMNndiVGxjODF5eUlocGNIWWgzZGtxbXpSeWdGNHFsN2pNbEw5ajhsdXNLWXVPeGVrNFQyc1AyRTlBMkxlampMWWRnUzFyMnl4VmFnXy0tWExYbzV6Q1U2cXRGVEtsX2J1V05GS1lRNVlGQXMwdUQ5TXlfX3pIa21vOTZ5UUlTSzBqVEZILW52ZHlnYmE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZG5adnNnUThnX2MyUU5kQzM5Q0xyNWdIVS1UUkdkT05QRnZvVXlpLXdmbEFBcHU5ZldXdV8xTDZXaHh2X01qcWdDczVmY1hRTXZsTzdLOFVUZ3FuSHlnWTY0SFJuRHBoNjcwSy0zc0hMVGwyMXZQVlJkYWt6RW9WcXZSejVmLURXSVU2Sjg5Qi1nNERWaDZ0dXFYdHFJbWNWUFBaUjJvcnVKY2poTU56ZlZuZDFjOWljdzBKek1jOW1UVGxOazhuQ1ZQc25ZMDh2N1FWREdjbFVpbFV0eFdXN1JvR1RsTml6Q3F2NmY3WdIB9AFBVV95cUxOMWZnQTJCRVZHV1o3X21aelJ6N1VsWXVYYWhjMHF6MkRUM2J1WVdBYjVla1Y4TGJrMEZRelVpT1B4aTJMbTVLTVlTeE9YQVFJNEtHdTFiRi1hNXR6dzRmYjdyWFdMMWdXTDZ3YlRsYzgxeXlJaHBjSFloM2RrcW16UnlnRjRxbDdqTWxMOWo4bHVzS1l1T3hlazRUMnNQMkU5QTJMZWpqTFlkZ1MxcjJ5eFZhZ18tLVhMWG81ekNVNnF0RlRLbF9idVdORktZUTVZRkFzMHVEOU15X196SGttbzk2eVFJU0swalRGSC1udmR5Z2Jh?oc=5",
    "source": "Moneycontrol.com",
    "date": "2026-12-04T07:39:07Z",
    "score": 10,
@@ -1160,46 +1200,6 @@
    "date": "2026-12-04T07:11:47Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "753924f95bc111",
-   "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-04T07:10:00Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4e92b117b0e13a",
-   "title": "Anthropic was added to the Nasdaq 100 index on December 21, triggering over $12 billion in passive buying.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMmIyRnhoVDR2c2pNcnFoRG9oSG00dVNjY1kzZEJ4clROc0xneEQ1c0I2MEM3cHd2M2t6clRzbmc1TVJBVVdhaFF2R3VHbzNPQVFYb2tBdHF4QlNGNDhlZlFtallHcERlZ0puZXZKYTFoSmdfckV1UGNuRUdSdS1lY2F2ZG80aVRSakZGaU5kZE9tdEVYSmJrUV9FOE5tbGM?oc=5",
-   "source": "富途牛牛",
-   "date": "2026-12-04T07:09:58Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "08b55e35f3b310",
-   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG1wNnJmclBmZERpbXFxTVpNMWkzNjhydHJGeXpMX3lwNTZ0MW1xTkxIS1RnVURpUVRHQW1JdzM1WFMwNmY0enA1NnBiNVVMQnJFaFoyaW5XMEJicE83Zk9HZVlvczBiUEVGejQ1RjI5ZUU3Zmo3aWJJTUNia0xXS1lHRnI1dmFELXZPLTFJblkzOFhqTkFDOEVB?oc=5",
-   "source": "WKZO",
-   "date": "2026-12-04T07:09:58Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "a6fd43bb37a57a",
-   "title": "Inflation spreads across economy, putting pressure on Fed to accelerate rate hikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVo2dm5TdndHVjBkMDV6V1JCTXROUXVmQkpqa3BRZmV0U1FmUThQWmNiLWc3Rk1zRkktdG81OFBJMmRlOGdlSWpUaml3dE1yX2pPY2JpYjJpaXMxZU5yT0R0cVRWX3VwQmRMNEFNUlZwM3k0bTVFbHBzUkg3dEtXRHJXbzF2TG1PWEVBUmdOYkNPMG82dEFHZjk4OUFpTkZDSElEekF6MG5tYkRjTWRBVGREei1hSHp4R3loMWxZbUs5VGpqRGJTalo4czB1YVV5N2pPZ2t3bEJXNlE1Mk9xWkx3?oc=5",
-   "source": "The National Desk",
-   "date": "2026-12-04T07:06:52Z",
-   "score": 10,
-   "category": "Fed y tipos"
   }
  ]
 }
