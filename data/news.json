@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-04T05:23:37Z",
+ "updated_at": "2026-12-04T05:28:25Z",
  "items": [
+  {
+   "id": "3aec73886b2ed3",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "source": "CNBC",
+   "date": "2026-12-04T05:26:39Z",
+   "score": 4,
+   "category": "Macro"
+  },
   {
    "id": "784f422ebf5314",
    "title": "November jobs report: 86,000 gain expected days before Fed decision",
@@ -22,21 +32,11 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "3aec73886b2ed3",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
-   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "source": "CNBC",
-   "date": "2026-12-04T05:16:07Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
    "id": "f11c410e20b2c4",
    "title": "Anthropic To Join Nasdaq-100 — Here’s How It Stacks Up Against Market Giants",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2RYcW84SjU2TnV5aWpySF9zQ2RJczhaRGdmRG1GdzhnekNab05ILXE0Njdjd3FUOUkxell5WkFRSE14R0pKaGNZeUlEUmV1bFRPR0psZm9HVzNnMldnUldOM1c4NHR5b1pHc3pZdE9tSEdleVE1NDR4dmE4dm9IaFNjdmFfYlF2S0hkSFoxQ2daeklWRGNjZGd1SjVxZw?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaVJiVEtRanNwM3E2QWUyb04tVXZnYlVMaE9HZFJHamRqWE4tVjRyallnWU1xSURQZzl0bzlKeVJOYjV2aF9CWV9OQ3Q2WGdvSjFFOHVHc2ZQTHZVcGNUdFlGOFVYb0JZc0RlRnllQlFVcFFPM2ZaeFp6ZXhtY1d0bWNXRFYwQkE5cGllNzZwcUN2OGFFdk1sTVZiaVQ4aXhBeFBOZXdZaEZYaUdqckZraWRRenB2bFVhSVc5M2ZDMmRKMVZGVGVIbmJSdVNrdlNY?oc=5",
+   "source": "TradingView",
    "date": "2026-12-04T05:01:00Z",
    "score": 4,
    "category": "Tecnológicas"
@@ -50,6 +50,16 @@
    "date": "2026-12-04T04:57:36Z",
    "score": 4.0,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "a577489fca3dfe",
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-04T04:51:00Z",
+   "score": 9,
+   "category": "Macro"
   },
   {
    "id": "9c88ff1d94f631",
@@ -112,12 +122,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "a577489fca3dfe",
-   "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus",
+   "id": "864819ed1781e3",
+   "title": "Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxON1hocGplSl9BSVQxSkZKSkJkUkFCdmtQYm9wT2V6U0FmSURLQVBZUVJIYmIxdUJWY2c5N2o4UDd5Y2lyM3RocVp1cjhKR2tFc0oyNl9yMk5LRm14QnBDQktETGd0b2k2WU1JQTJYc2dzOS1CMG13ckFoWDRPd0pxeERVeEs1eE83cG9OenJSYnc3dlFkMmViN0lJTWQtUVZ4MDh6bTRuY1JJMjk2WDlOZXNjN0xxVE9MOTUxbnhYdGZVQTVfdUIyQks4a0lNLWtTWFU4LUw4b2VuanFfNUxWUzNDU2prWmEzNWcxWll2d19xTW5zb2lEc2E0MUVBLWNvU2kzMQ?oc=5",
-   "source": "Stocktwits",
-   "date": "2026-12-04T04:21:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-04T04:21:25Z",
    "score": 9,
    "category": "Macro"
   },
@@ -1189,16 +1199,6 @@
    "source": "Reuters",
    "date": "2026-12-04T00:26:04Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c19562cf2ea431",
-   "title": "NBC 6. . “You want us to believe you’re this naive?” Nvidia CEO Jensen Huang was grilled by members of the Senate Banking Committee on Thursday over reports that his company’s microchips were given to the Chinese military. “I don’t mean any disrespect,",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHNNenVDc09IQ1hVY1BWOFY2Y25OQVZVYTVzUU1hMmFEenVfak44R0Z0ZzRFZk4yMkpLZXBYancxM2RIUkRhYVgtUnRkcU1kNmJqVXZlMEtvanV0UmNPU1VidS1lQ1FxbWh6Y0ttWVBkY2dYdS1kSGZyejJBUHozYUlKTWF5dm5RS2JNbVNIeWg4REVvUUtDMlFMUVBKQWhnU3ctTDU2V3ZkRTV5dDNPckpkdnFFRHB1Y2o5OFI1c3Q1TG9yd3ZUR2s3T3FJX19VZ2tQMU52c1cyQ1BGQ3E1dA?oc=5",
-   "source": "Facebook",
-   "date": "2026-12-04T00:25:50Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
