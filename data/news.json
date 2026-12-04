@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-04T20:26:34Z",
+ "updated_at": "2026-12-04T20:31:22Z",
  "items": [
+  {
+   "id": "b345a98127daad",
+   "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+   "summary": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-04T20:28:01Z",
+   "score": 4.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "582f98a59027c1",
+   "title": "Weak Jobs Report Unlikely to Derail Fed Rate Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41NnN6V2VxY3lFel95ZGlDOTIyUzRKNXdVVHhMVFZjalBtanlsVGxRMVpqOFNHeWFOaEhMb2hqMWZxX3VYYzl5MVlEWFQwazktRGNyUHFUTmFuQXNWQmNYbkx0SjNxc2x6bHRWVnVURU1heWRwTGVsNVAxVXFPZw?oc=5",
+   "source": "Global Finance Magazine",
+   "date": "2026-12-04T20:25:38Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
   {
    "id": "b686febbc589bf",
    "title": "Fed rate hike still in play despite disappointing jobs data",
@@ -310,6 +330,16 @@
    "date": "2026-12-04T18:48:02Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "3998e40747efb8",
+   "title": "The Federal Reserve has a new problem brewing in the bond market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "date": "2026-12-04T18:47:00Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "f897acce897ee0",
@@ -1075,8 +1105,8 @@
    "id": "072c384a2751e2",
    "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajlacklLLTR4NndmRVptcHZTTHp0Qy1NcVpCeVM3RV9GcnZpb1BaenB6X05sX1ZYMTZsS2JmRTJmVkdIMWJTZ0xNWGFHNmFWaVZ0dU5XVE00SzJGeXBfLVZBMW9IM0NBOWxMUjdVQzNrNjdrendJVU5RaHg4UkppbkI5RUxBbVYxOTZZLWJ3ajJfdEFqWE9QWVRQc1k2Nmx0UWpQUUFwbnZaLWRzd3dSWHpJMldPRXdMMVZBekpwcjRhVWROdTVINFN0MkZoU0xXMDFsSmtYTlltLVppRWZEa0UwbHRsR3Y5eEh0cEttQzNCeXlaUkNxbVFSczdDaktWeXZMRGY5R0VJMzBEeTZqeEx2dE91SUpWOUFUdl9tWkM5dTA?oc=5",
-   "source": "Bozeman Daily Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2FUU0MwN1MzdnhOUmFsZEo2Y1ZaYmdiNDhTMVB6NXlpX2xTTG1JdVBUcGFjOS1RSWxyQVBiZGZlektGUUY1WWp2NnFobkNOU0NlRGFLV0xiRG9CYzJZMThQUmZDamJWOTIxRFZDYmRDbFlYWW5ISXowV3p6SzJMVzRJLXczQ0NEWFF4TmxmbWd1MUFVSmRBUG9tcGZzMmM5Mm5WWTktbm1WQVEyRzl0bUxxX2diX2diV2JSWDdYUkRxVWgtczNfcjVhdkNrSVNzQTNaRE9YSjVUNDVXaUkxcU42eXlRbGhWcW5keDgxUGlxWTZlWXNWbkgtb2VCQnBwV0ZqZnBfekQydjFZQV9wazVJbWh4WmUwM2dJeHVQbw?oc=5",
+   "source": "Clinton Herald",
    "date": "2026-12-04T16:28:28Z",
    "score": 8,
    "category": "Fed y tipos"
@@ -1169,36 +1199,6 @@
    "source": "Reuters",
    "date": "2026-12-04T16:13:49Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f53e40934c0d8f",
-   "title": "Nasdaq drops more than 2%, and these 15 names are fanning the flames",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGlFUU5WSXJta1hrSDJzSjk4NDJmU1pzOEM2dWFSQWo0R1lVWkpFaG1EbjFhanRrbVo4N0hZdU1tck05TTFHQ2tSN1RmU09pTzl1a0JGNWx4QWsyc1p5c3FtQlZnVUo0eWFZX2pYTFY1ZzdialdhaWU0MUUwOThtV3d3dG93OFpkcVE1MlB4bDVMODF2eVRuakxYWUV0Rm54d0JTcXZCc2wzV29SQy1HQko4TUc4TGQ3am1HZmZabFFFRWVOWWw3MQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-04T16:13:48Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b45417a5e34a35",
-   "title": "Nvidia: Tom Lee's 10X Case vs. George Noble's Warning - Cisco Systems (NASDAQ:CSCO), NVIDIA (NASDAQ:NVDA)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1NlUmlsUDBEOGhqWEVycEpUQm1SeVJHajNJX3pSaHJCcVdVYW42eFdFbTQtY2FtbFRrSVRpM0xiWkt4cEFtcmZjLW54c3BkbjRtalJuTkRLQ0ZLZ2QxbTdHWlY0dnlVRFZUM3ZIY2hJWUxZdjZCLVA2ejhuS0t1Y2cyc0FjX0dscjZuTjNhWkxuQXVGRmc?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-04T16:12:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5b2a99e71f4a3a",
-   "title": "Nvidia Loses Ground to AMD as Graphics Card Shipments Plunge 9.9% in Q3",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTUySVlfaEdWc1pEZXpMN083NHR2dWhoVGcwb0ljUGFqS19KcmJJTlRCRmZ6eXN2ZFVuRktnOWRRMFBKZTJTclpKcERTMGhVQXFQMUl2bE5TN0VZOWtGUEJBMFkybllDdUZkZjhsWlVzbE5SMXBxc1MyU0tDZ0Z2czN6SF9ULWVCS3FCQW5CTkRmY2dRVEpKOA?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-04T16:06:00Z",
-   "score": 5,
    "category": "Tecnológicas"
   }
  ]
