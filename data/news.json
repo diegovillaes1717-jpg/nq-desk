@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-04T13:05:33Z",
+ "updated_at": "2026-12-04T13:10:20Z",
  "items": [
+  {
+   "id": "4657c0e2007a54",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source": "CNBC",
+   "date": "2026-12-04T13:08:43Z",
+   "score": 7.5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "60816eaac846c1",
+   "title": "Nasdaq-100 futures drop 1.6% after WSJ report on OpenAI revenue",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tX3BuX2Q2RDZodnJPVkx2dVpxTlBQTGl1X3p3V0lvbnpFR2NkRnBFMklyZHdiNHdJTFBzQXFKWmRzTlMyLVBjMFFpVUlIZkoycWJ6ajN4ZmJVdUtnOTVjaDdwVnRUWEVmbi0xUTREbkU?oc=5",
+   "source": "qz.com",
+   "date": "2026-12-04T13:07:39Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "2d29c22a3952be",
+   "title": "NVIDIA Is Shockingly Cheap Right Now. Could This Stock Double in 3 Years?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnhGMjJBLVZHSDJBQTc2LWN5RFQ0Q3Z0SXdneVR3aFIwRHdSLXhDMTk4QjVGT19rb29NNWZWWHNseFk2Q21aUVdkMUtEYXlJd3BMWDZBaXNONkdyeG92TndLYUNlX2lVTzM3OEdEdmtoWTFpa1kwMGZUMG5FMEZVZGhpR3BWNXU4MmN6bVhpX3NWMkI5ZWEzOWhKS0NrTTRhZlhlTTI3djBlOU5TZklNWmo5MEZIUQ?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-04T13:04:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "53ee60b86e610d",
+   "title": "Don’t Let Rate Hikes Shrink Your Payouts: 3 Dividend Stocks Built to Keep Paying",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUc2V3FyMWFpeDZOWUF1aEJtTnM5RkNIN2UwazNjYXo3X0Fabzl6cFAzbVlKX2phNVFwN0xsVWRiZE9Da1FBVl9vZHhaanRPYkxERWNoNXVhcGI2TFVrNFl4WHo4d2ZsSnRhQ0ZlMEw1Y2NDaEFIVjROU25FQjQ4c1BNZGQyYzc4SnhwcHBXZ29JdmZxdkFPaG5lejJfSnZ6eFJDY1g0Ty1GdE16a3gydVFnLVIybEluNXl0cjBBQQ?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-04T13:04:00Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
   {
    "id": "398f2d1645cef1",
    "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
@@ -20,6 +60,16 @@
    "date": "2026-12-04T12:59:15Z",
    "score": 6,
    "category": "Macro"
+  },
+  {
+   "id": "d6b294da8eb02d",
+   "title": "Trump said Fed Chair Warsh called him days before rate decision as he pushes for cuts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PTktPMTRsb1BCNlpYbTQ5NEc5dGZ0YW03ajM5b0Nib21TSGhwckViTmVKUWRyV29aU0tiTGhqcFc0c1VXSU9SSGg5eTY0V3hZV1hkU2xkUWU4aUVuQjduQ0VlRVBjRWxVeThWVHhR?oc=5",
+   "source": "Quartz",
+   "date": "2026-12-04T12:57:20Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "8cb514a64e5faf",
@@ -59,6 +109,16 @@
    "source": "Traders Union",
    "date": "2026-12-04T12:50:23Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "49db41de81d25a",
+   "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEVTLWpaVWVLYWlxRWYwX3Z3U1FFYWU0WHlrMTdCMFFuN0dGd0Y0aGFZWUd2X1E1djQxanF2RHY1Q0Mza2tDcXJFRGhXMDRvZ0JhNFZGQVZMeUt1dS1BeDE1ZDJoakdjTTZoMy00aWFVU3RsN0NKUlBmeUJzTVhfaW50a0wwZ2hwN2JkX0g2N1NOVU1FOXVuVG1FLXZtNU8zS2N4RUd3?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-04T12:50:02Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -140,16 +200,6 @@
    "date": "2026-12-04T12:30:41Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "49db41de81d25a",
-   "title": "Amazon Just Challenged Microsoft's Suite of Office Products With a New AI-Powered Solution. Can It Displace Microsoft's Seemingly Unbreakable Grip in the Space?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRkk2Q3U1V1pYSmg2b0R5VllfTklFbHhkaEZ1YlBiQUNFOE5CRlVIMldZYVQtQk5pVEE0c1V5X0FWRVlZYkh4b01DcnhrSzJIVUdfczgtOFBZOWxncU4wRjl5OUVxWU9Kd3N1b0h6NV9CM1h4RVgxRWx4WC1RdWFUQlNDR3JXczhSbVFhczUwWnBIbFQydXBkS3FRWlBJME1RWXZZM3o0SEtkeVhfdEhEVGY5c2ZxaTk5NUpNY2NIY2xSNWhIT2VfRkdLSHRhVWc?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-04T12:30:02Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "6430b11ae66faf",
@@ -255,9 +305,9 @@
    "id": "2301f310cdd8a4",
    "title": "My 3 Top AI Stocks to Buy in December",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVJ3ZldxN3liMzJnSlhzNFhKajliMXRFejVwNy1VanJFZHNrejlqckViUnVUUlptWUtUUm1lV1Z4M190cFJESnUyZjJhdGwwa0JTdDN1NTBjUE9sZ3pJaWhkX3JpSVBib3JTekdmMW1rR19TMG45aXZ1QjRMdzAwVFhtQnM5elVteGlxcHRDRjlNUDdmREM1SU9jY0NKU2UyRi0zSk95Y19zMGlScnZzTGw3dVlGbjZQNmJmSktoMWI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjE3S0c4aXd3MjBOaWpHd2lrUWFTMmR4d045VExVLUZyOXFSeEJYeDdJZ3Y3ZmRUdWwzenBEX3Q2Ykt6anFVMDZKeTlVamdXZ0x2UWFwNTJaUGFRcFR3RXVWME9wMktZSGtPVmc3ZW8yM2pBS1dWclh1NjZNYUhXWUdEaXExSmNFN0pweDZoa05jNlVJY1ZFUjVEQ0J3TmYxN0pOemNhRUJjbFRldjBRUU5XUWtZVk9FV2pWMjN3?oc=5",
    "source": "The Globe and Mail",
-   "date": "2026-12-04T12:02:13Z",
+   "date": "2026-12-04T12:01:04Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -867,7 +917,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjZpN1ByWmlVSnVLZThyZzhHQlFrdXE5R3NkMTBGSEwxYzU2Qml2TzJjeHRWUUtUQ2ZBc29fUWc5SlZZcUU4TlNfOGt5cG1ITmctem9fM0lndUJLa1pUb29ISE52LXpSNDEzVm85cnV4V2VWVXhIMW1ySVI1TUNhdWp6SG5TZmJGNGc?oc=5",
    "source": "The New York Times",
-   "date": "2026-12-04T10:02:48Z",
+   "date": "2026-12-04T10:02:49Z",
    "score": 6,
    "category": "Tecnológicas"
   },
@@ -1150,56 +1200,6 @@
    "date": "2026-12-04T08:54:54Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "1e31e9b8fff263",
-   "title": "Options Income Strategy | Rapid Inclusion in Nasdaq-100! Anthropic Surges 8.28% in a Single Day, Hitting a New All-Time High",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdTMxdkxQeUtSa2NId25RT0JxQzdfZU1lanBadWVUR1VpcGg3X256aENidUZpSmctN1BlVmI4cS1FS2FfSmIxdG4xalNBVElyN180blFVUUhYSWpoWWdkV1Y2UlJtVlpyT0hfLTIzTk9BSWg0ZGlUWHpxN3RqSzFXa0taVEhaOVNUNjk3WEdxZlE1bkNEdHJZb1RVaDAzUUZuWUgwUHRGdEowdkNrcTUzRU5Ldw?oc=5",
-   "source": "富途牛牛",
-   "date": "2026-12-04T08:40:32Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "602c7a7bf1de1a",
-   "title": "Options Rent Collection | Approved for Fast Inclusion in the Nasdaq 100! Anthropic Surges 8% in a Day, Hitting a New All-Time High",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmlyaXE2RWp1ZkVKTERmTXBZVFlLQ1hjb01NYmo2eUdaVDlaN3JncDA3c1JwOFpqU1BaTENGUzFWdGFQSXQxMVJOTUpubWlyZkk0M285QXg0TVV3R0FUQWV5VkQtUm1iRXR6WXp2QktIWWdKTi1LbWZLYlMxVFJqWjhRSG4yMDBlaTRxSngzdTRpcG1kdnp3cVpyclpTVmZKS0RMZzJsMU5hMEt5?oc=5",
-   "source": "富途牛牛",
-   "date": "2026-12-04T08:39:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "05b29c2a40fa2b",
-   "title": "Betashares Nasdaq 100 (ASX:NDQ), Vanguard International Shares (ASX:VGS) and JPMorgan Nasdaq Equity Premium Income (ASX:JPEQ) Take Different Routes Through US Tech Volatility",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPODctV2tCRGZzZHVMS0htbHFHY0Z5bmMtVkc3S2ZwN2hub01lc1ZDbEI3b0U2OFctVjJmN2xvNWw5VlgyWncxOG9zbkNuaVRxcnkwY1kyTWJJQXVidHRISVdRZ0E0TTc3NWM3WlNfTVdnSTlNVmdpVjRmMk52aDAyLXhYbWNBY0dFMFpGN3FmNTl2bmdSejl1bkl0dzl0Z0k3S1pjR0hiQW43ZkNqWUFfUDhOV1NxbzhaM1VBbVBDLTU0Znk3cTRRYS03Z2xZanFJdU84OHBoSFFnT3VEQVc4TVB3eVZxb28tY0RYZVFWSmFTMFVueG8tMk0tbmJJaTdhZ2M5UWNZNkhpNW83VGh1Y0xGU3dXemtqVFBxZHpiSm1YN3JfaVRuUnhR?oc=5",
-   "source": "Kalkine",
-   "date": "2026-12-04T08:39:00Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2b4a845bc23519",
-   "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-04T08:37:29Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e531d07b4b9eac",
-   "title": "Nasdaq Futures Slide 2.6% After OpenAI Revenue Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ncnc4UXRlMHZpOG4zbWd4U0lSRDA4elpHWmVRU1d3Q2JVNUdZYXdaUGo3eEV6SVlHTWZfQmNIaFJMRGtTbFlVWl9jVXpfeUdQbG9QT2F1NnpjV2tfV1JPbEQzOFgtdnotcTdfZ2J5LTQ?oc=5",
-   "source": "SuaraGarut.ID",
-   "date": "2026-12-04T08:35:53Z",
-   "score": 7,
-   "category": "Tecnológicas"
   }
  ]
 }
