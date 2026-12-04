@@ -146,55 +146,55 @@
    "tries": 0
   },
   "2026-11-30": {
-   "sig": "464463e5bea228",
-   "generated_at": "2026-12-01T15:38:35Z",
-   "resumen": "La semana se centra en los datos de empleo de EE. UU. del viernes, que definirán si la economía sigue fuerte o si la Reserva Federal (el banco central de EE. UU.) tiene vía libre para bajar los tipos de interés. Hoy ya hemos conocido que hay más empleo disponible del esperado, lo que muestra una economía resistente.",
+   "sig": "da66fe0e884cf8",
+   "generated_at": "2026-12-04T13:43:50Z",
+   "resumen": "La semana ha estado dominada por unos datos de empleo mixto publicados este viernes, donde la destrucción de empleos contrasta con una tasa de desempleo que baja al 4,0%. Esto mantiene al mercado nervioso ante los próximos movimientos de los tipos de interés.",
    "items": [
     {
      "id": "d62c2c88de8e1f",
      "estado": "Publicado",
      "resultado": "Mejor de lo esperado",
-     "explicacion": "Las vacantes de empleo han subido a 7.74 millones, superando lo previsto. Esto demuestra que las empresas siguen buscando trabajadores y la economía aguanta bien.",
-     "efecto_nq": "Neutral"
+     "explicacion": "Hubo más puestos de trabajo vacantes de los que se calculaba, lo que muestra una economía fuerte y suele ser positivo para las bolsas.",
+     "efecto_nq": "Positivo"
     },
     {
      "id": "dbadcbf2ab8b4c",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si los salarios suben más de lo previsto (0.3%), aumentaría el miedo a la inflación y a que los tipos de interés sigan altos. Si suben menos, sería una buena noticia para las acciones tecnológicas.",
+     "explicacion": "Si los salarios suben más de lo previsto, la inflación podría aumentar y asustar a los inversores; si suben menos, el Nasdaq reaccionaría con alegría.",
      "efecto_nq": "Depende"
     },
     {
      "id": "8ddcaba6961ebb",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Si se crean más empleos de los 94K previstos, mostraría una economía muy fuerte. Si sale peor, podría indicar debilidad económica.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Peor de lo esperado",
+     "explicacion": "Se destruyeron 6.000 empleos netos (Nóminas no agrícolas) frente a los 92.000 que se esperaban ganar, reflejando un freno muy brusco en la contratación que asusta al mercado.",
+     "efecto_nq": "Negativo"
     },
     {
      "id": "b9bf7acfeeaf83",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Se espera que el desempleo se mantenga en el 4.1%. Si sube inesperadamente, el mercado podría interpretarlo como una ralentización que obligue a bajar tipos, lo que suele animar a la bolsa.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Mejor de lo esperado",
+     "explicacion": "El desempleo bajó al 4,0% en lugar de subir al 4,1%, lo que indica que la gente sigue encontrando trabajo con relativa facilidad y apoya a la economía.",
+     "efecto_nq": "Positivo"
     },
     {
      "id": "2ec09b85519e78",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si la confianza de los consumidores supera los 53.4 puntos previstos, indicará que la gente está más optimista sobre su bolsillo y gastará más. Si baja, mostrará preocupación.",
+     "explicacion": "Si la confianza de los consumidores de Michigan es mayor de lo previsto, la gente gastará más y las empresas tecnológicas se beneficiarán.",
      "efecto_nq": "Depende"
     },
     {
      "id": "3d5594004c79b2",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si los consumidores esperan que la inflación suba, los mercados se asustarán ante la posibilidad de tipos altos durante más tiempo. Si esperan que baje, será bien recibido por los inversores.",
+     "explicacion": "Si la gente espera que los precios suban mucho (inflación), los tipos de interés podrían seguir altos y castigar al Nasdaq.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-04T13:39:01Z"
+ "updated_at": "2026-12-04T13:43:50Z"
 }

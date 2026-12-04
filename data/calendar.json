@@ -253,7 +253,9 @@
    "previous": "0.4%",
    "actual": "",
    "source": "Forex Factory",
-   "type": "Empleo"
+   "type": "Empleo",
+   "_tries": 1,
+   "_tried_at": "2026-12-04T13:43:33Z"
   },
   {
    "id": "8ddcaba6961ebb",
@@ -265,9 +267,12 @@
    "category": "Empleo",
    "forecast": "92K",
    "previous": "165K",
-   "actual": "",
+   "actual": "-6K",
    "source": "Forex Factory",
-   "type": "Empleo"
+   "type": "Empleo",
+   "_tries": 1,
+   "_tried_at": "2026-12-04T13:43:33Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "b9bf7acfeeaf83",
@@ -279,9 +284,12 @@
    "category": "Empleo",
    "forecast": "4.1%",
    "previous": "4.1%",
-   "actual": "",
+   "actual": "4.0%",
    "source": "Forex Factory",
-   "type": "Empleo"
+   "type": "Empleo",
+   "_tries": 1,
+   "_tried_at": "2026-12-04T13:43:33Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "2ec09b85519e78",
