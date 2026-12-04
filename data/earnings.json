@@ -285,21 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los resultados recientes de las grandes tecnológicas muestran un balance mixto con beneficios sólidos en líderes como Nvidia, aunque el mercado reacciona con sensibilidad a los temores sobre el gasto en inteligencia artificial. Para el Nasdaq 100, esto se traduce en alta volatilidad y dependencia de los próximos reportes del sector de semiconductores.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron cifras mixtas, destacando el buen comportamiento de Nvidia pese a las recientes caídas del sector por la presión en los ingresos de OpenAI. El Nasdaq se ha visto presionado a la baja debido al temor de los inversores sobre el retorno de la inversión en inteligencia artificial.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "BPA supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 2.68 frente al 2.4752 estimado, superando lo previsto en un 8.3%. La acción ha enfrentado volatilidad reciente por noticias del sector y temores de gasto en IA.",
+    "titulo": "Resultados récord con dudas de IA",
+    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.47, pero la acción reaccionó a la baja por preocupaciones sobre el negocio de OpenAI.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 9 de diciembre, seguidos por COST el 10 de diciembre y MU el 17 de diciembre.",
-  "que_vigilar": "Vigilar la sostenibilidad de los ingresos por inteligencia artificial y las previsiones de gasto en los próximos reportes de semiconductores y software.",
-  "sig": "d1f29ef0dd5ca8",
-  "generated_at": "2026-12-04T18:41:19Z"
+  "proximos": "Los próximos resultados importantes serán los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre.",
+  "que_vigilar": "Vigilar de cerca el retorno de la inversión en inteligencia artificial y la evolución de los ingresos en el sector tecnológico.",
+  "sig": "cd2fad62c0b5ca",
+  "generated_at": "2026-12-04T21:50:52Z"
  },
  "updated_at": "2026-12-04T17:13:17Z"
 }
