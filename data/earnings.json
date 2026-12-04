@@ -27,8 +27,8 @@
    "date": "2026-12-10",
    "hour": "amc",
    "estimated": false,
-   "eps_est": 4.90636,
-   "rev_est": 74660221250,
+   "eps_est": 4.91174,
+   "rev_est": 74809121540,
    "eps_act": null,
    "rev_act": null
   },
@@ -168,8 +168,8 @@
    "sym": "NVDA",
    "quarter_end": "2026-10-31",
    "eps_act": 2.68,
-   "eps_est": 2.47313,
-   "surprise": 8.4
+   "eps_est": 2.4752,
+   "surprise": 8.3
   },
   {
    "sym": "MSFT",
@@ -333,5 +333,5 @@
   "sig": "99d9b45a9ac67e",
   "generated_at": "2026-12-04T09:32:32Z"
  },
- "updated_at": "2026-12-04T05:09:17Z"
+ "updated_at": "2026-12-04T11:11:00Z"
 }
