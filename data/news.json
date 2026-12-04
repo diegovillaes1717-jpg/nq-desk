@@ -1,13 +1,33 @@
 {
- "updated_at": "2026-12-04T22:48:10Z",
+ "updated_at": "2026-12-04T22:52:57Z",
  "items": [
+  {
+   "id": "1e0c65fb057f40",
+   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+   "summary": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+   "source": "CNBC",
+   "date": "2026-12-04T22:51:45Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "93e5b708dafb23",
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "source": "CNBC",
+   "date": "2026-12-04T22:49:18Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "6a4730af63bb0d",
    "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
    "source": "CNBC",
-   "date": "2026-12-04T22:43:28Z",
+   "date": "2026-12-04T22:48:54Z",
    "score": 3.5,
    "category": "Tecnológicas"
   },
@@ -26,7 +46,7 @@
    "title": "Anthropic's $1.7 Trillion Value Pushes Past Tesla as Nasdaq 100 Entry Nears",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5",
-   "source": "finance.biggo.com",
+   "source": "BigGo Finance",
    "date": "2026-12-04T22:35:00Z",
    "score": 6,
    "category": "Tecnológicas"
@@ -562,16 +582,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "93e5b708dafb23",
-   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "source": "CNBC",
-   "date": "2026-12-04T20:45:30Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "1021999720a71c",
    "title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks",
    "summary": "",
@@ -902,6 +912,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "f8bacbcc25c13d",
+   "title": "Treasury Yields Fall After November Jobs Unexpectedly Decline",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSbGNVLXN1OHlnazcyQnRIRzFzUTdJTmQwX0tWWDFnVVl2MmdaNmJBV29EWUE3MEhWWkllYXV1S0pUaXNKaW1YUVVWbi0tZ2s5dFlTLXFiRzhzZ0tQaTdLMlBodk5yTVYzcld4UHdQOWVUZw?oc=5",
+   "source": "Limapagi",
+   "date": "2026-12-04T19:23:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "978ceec48ac065",
    "title": "Stocks fall, bonds rise amid soft U.S. jobs data, revived AI anxieties",
    "summary": "",
@@ -910,16 +930,6 @@
    "date": "2026-12-04T19:15:13Z",
    "score": 5,
    "category": "Macro"
-  },
-  {
-   "id": "f8bacbcc25c13d",
-   "title": "Treasury Yields Fall After November Jobs Unexpectedly Decline",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mMVZmNEJ6VV8xeTBUYktJWl9YZnF5ZGdSdi1pbERxV1ptYVJnUURkakNwSzByc1ZtZEZUU3RfY3ZTRE5TeXFoVEgwYTlnaDUtQzRlT0NueE5IbGtMcjZGRVdvampWeHNyblJR?oc=5",
-   "source": "bsinews.id",
-   "date": "2026-12-04T19:15:00Z",
-   "score": 3,
-   "category": "Fed y tipos"
   },
   {
    "id": "151b1c954759b6",
@@ -973,11 +983,11 @@
   },
   {
    "id": "9a36439b24a852",
-   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
+   "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI's Revenue Send It Down 5%. Here's What's Left of His $493,000 Gain",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdk9MdjlTaExXUlhGY2Y4UkJYQkNrUjlBOXVmeTJsem43MDVTNWNQSV9RcFN2OEZyNTJwVGhQNEVsWmFWNjJPNldoRnprM2lUNEpwdEVuWTlIMmtXTXVJcGZ6Zkh3VnloNDBTS1NzVlQxUFRqSlB5Y3FsMEJ2Wnk5S2Q4aUlyOVMtMmtGSg?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-04T18:52:28Z",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOE5vaGx6RWJ1Si04Y1V4b0ZLNlhDRDRpSkUzRGRMSDNUSFl3RUdGclJNcVNVUm9kN3llSE1yYmhaV2F1MDR4RHFxLXJteG1KQnlqbWl2MTVEU2QwVmY0d3psRmRPT2xCX3VRX1B3cWdVaDBwMi1QTzJncTMzeEd1TWs5RFpJX0pYVnJQbm9CdF9vaWNkTEFJcjRPSWVnbEI3WUFESWVsR1c4dllqZ2ROb1FTeGR0ZGRCZWNJaXNUenNrOHdfbGwxUmdQeEVzc2oyX0JhRTNDeFN0cGZnMnp0SU42QXlYcVYxekRjVXlRbVk5ajVFN000LUotNm02d01rS3owdHdDWThGWVNjeGNyRmtNY2k?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-04T18:52:00Z",
    "score": 3,
    "category": "Mercado"
   },
@@ -1190,16 +1200,6 @@
    "date": "2026-12-04T18:06:00Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "d45c8cd149313c",
-   "title": "Gold rallies as US payrolls shrink, Fed hawkish bets unchanged | FXStreet",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pVHJiT3N1bWNTSTg5QUE4cWJQYlAwTUdycVliSmJqOWNrWTlnNVBrSkZ6RGduMHV1WGFvcEZqWm9Da2JRZ3VwdFdJNklJQTdmV2tN?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-12-04T18:05:33Z",
-   "score": 7,
-   "category": "Fed y tipos"
   }
  ]
 }
