@@ -270,9 +270,9 @@
    "actual": "-6K",
    "source": "Forex Factory",
    "type": "Empleo",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-04T13:43:33Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-04T13:43:33Z"
   },
   {
    "id": "b9bf7acfeeaf83",
@@ -287,9 +287,9 @@
    "actual": "4.0%",
    "source": "Forex Factory",
    "type": "Empleo",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-04T13:43:33Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-04T13:43:33Z"
   },
   {
    "id": "2ec09b85519e78",
@@ -334,7 +334,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-12-04T13:19:44Z",
+ "fetched_at": "2026-12-04T13:48:26Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
