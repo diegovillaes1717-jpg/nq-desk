@@ -321,8 +321,8 @@
    "actual": "",
    "source": "Forex Factory",
    "type": "Encuestas de consumidores",
-   "_tries": 6,
-   "_tried_at": "2026-12-04T17:11:52Z"
+   "_tries": 7,
+   "_tried_at": "2026-12-04T17:32:22Z"
   },
   {
    "id": "34180240a25c2d",
@@ -339,7 +339,7 @@
    "type": "Banco Central"
   }
  ],
- "fetched_at": "2026-12-04T17:07:03Z",
+ "fetched_at": "2026-12-04T17:32:22Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
