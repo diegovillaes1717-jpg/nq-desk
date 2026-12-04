@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:15:41Z",
+ "updated_at": "2026-12-04T21:20:28Z",
  "items": [
   {
    "id": "70508ea4616028",
@@ -60,6 +60,26 @@
    "date": "2026-12-04T21:04:53Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "ffd211518b14f8",
+   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-04T21:01:10Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0ffcb4e2ce05f3",
+   "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR29lS1RHRDAtTFRSSG1KWVdnbjRPclo1eWwzNVNzeEtLY1JBNkVNYW10ckMwY1V6dk1lSnkyQWxOT2NCQTh1bGZBTHlFYWxEdkF0ZVVMOUl5bEN4VnlKeGNlZXY0Mzh1dVR1elRpSkJxNDRoLVV1UVctcVRLVjRBLUxKTUtnYVNfcjl0UXVB?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-04T20:56:43Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "32eb3d42f09609",
@@ -462,16 +482,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "fb62f3df488b50",
-   "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0tXdzhNdWdqcFFiTGk1YndjZTlGZ3JNZ2JJZzdqZUNraVpmbWl1ZkVpR3g0T3NnVl9FdzE2YVA5c2MwOThLdkI3cTJYZjhfa1A5S1RTMjFtRVdGOVlKYnlMa21XNnhVQ3Fna3ZDV2NaakNEdXNRN3hjcVV0U2ZTaG1WakNZTnJWek0yblB2SXg4OHN5Wk1qc0NRYzN6ZkpoaThPbml3NkgwNFozemNWRVZXQlRsTzBUNWtsVzBn?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-04T18:52:45Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "9a36439b24a852",
    "title": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI’s Revenue Send It Down 5%. Here’s What’s Left of His $493,000 Gain",
    "summary": "",
@@ -490,16 +500,6 @@
    "date": "2026-12-04T18:48:02Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "3998e40747efb8",
-   "title": "The Federal Reserve has a new problem brewing in the bond market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-12-04T18:47:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
   },
   {
    "id": "f897acce897ee0",
@@ -629,6 +629,16 @@
    "source": "MarketWatch",
    "date": "2026-12-04T18:19:00Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "fb62f3df488b50",
+   "title": "Nvidia Stock Faces New Test as Washington Scrutiny Deepens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa0tXdzhNdWdqcFFiTGk1YndjZTlGZ3JNZ2JJZzdqZUNraVpmbWl1ZkVpR3g0T3NnVl9FdzE2YVA5c2MwOThLdkI3cTJYZjhfa1A5S1RTMjFtRVdGOVlKYnlMa21XNnhVQ3Fna3ZDV2NaakNEdXNRN3hjcVV0U2ZTaG1WakNZTnJWek0yblB2SXg4OHN5Wk1qc0NRYzN6ZkpoaThPbml3NkgwNFozemNWRVZXQlRsTzBUNWtsVzBn?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-04T18:17:27Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1188,16 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxvNEFmdnlNQnhVVHJpRi1nMmVVUUxMYUE4b3pCQ3h4dnZUdl9YTDNEQjFBWE1xcHhOX1kwMmwyLTUtZE1HVmZHbXJTUVdzbS1WV2liMXFNVTFSMkZ5TGFuV2pWR2NMbTczMTgzaG1YU013YW5fMVRnRjg0aWh1ZTdfbWdSdm9oZ1JxYUh1QWtwSnY2?oc=5",
    "source": "Investor's Business Daily",
    "date": "2026-12-04T16:50:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5904844b68e320",
-   "title": "Nvidia Stock Is Plunging on Reports of a Delayed 10-Q. Here’s Why Investors Should Be Concerned.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGpmRUw2Y3RXZEVWYkVsSFNJZUdKUDA2eV9iM0Itc0JoLTJmY2xfUGNpem52VXdBOUEtNnBNemsyTHFHT1B6SjFEQ29IcFV1SjZIUE54VXdpV09nc2FSLTFLWU9CTDF6THFDVFdTUzFVMlU0SDRiLUdzRmFRRWdqamxsYVBOazFmQ21sVmtycGw5ZzdoanVwbXpvUDdXcmU5c3NMZl9McGZxMC1xN3VJek1JNTB0Z3ppLUUtRHllTjAybVZzcUtJQzk0UlhuVE0wTVNR?oc=5",
-   "source": "Barchart.com",
-   "date": "2026-12-04T16:47:20Z",
    "score": 3,
    "category": "Tecnológicas"
   }
