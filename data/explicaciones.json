@@ -146,55 +146,55 @@
    "tries": 0
   },
   "2026-11-30": {
-   "sig": "da66fe0e884cf8",
-   "generated_at": "2026-12-04T13:43:50Z",
-   "resumen": "La semana ha estado dominada por unos datos de empleo mixto publicados este viernes, donde la destrucción de empleos contrasta con una tasa de desempleo que baja al 4,0%. Esto mantiene al mercado nervioso ante los próximos movimientos de los tipos de interés.",
+   "sig": "48209c58a0dd39",
+   "generated_at": "2026-12-04T15:16:53Z",
+   "resumen": "Ha sido una semana de infarto marcada por un dato de empleo (NFP) negativo que destruyó puestos de trabajo, lo que en principio asustó al mercado por debilidad económica. Sin embargo, la tasa de desempleo bajó al 4.0% y la confianza del consumidor superó lo previsto, amortiguando los golpes en el Nasdaq 100.",
    "items": [
     {
      "id": "d62c2c88de8e1f",
      "estado": "Publicado",
-     "resultado": "Mejor de lo esperado",
-     "explicacion": "Hubo más puestos de trabajo vacantes de los que se calculaba, lo que muestra una economía fuerte y suele ser positivo para las bolsas.",
-     "efecto_nq": "Positivo"
+     "resultado": "Peor de lo esperado",
+     "explicacion": "Hubo más ofertas de empleo de las previstas, lo que muestra que la economía sigue fuerte pero puede obligar a los tipos de interés a mantenerse altos. Esto suele ser negativo para las tecnológicas (NQ).",
+     "efecto_nq": "Negativo"
     },
     {
      "id": "dbadcbf2ab8b4c",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si los salarios suben más de lo previsto, la inflación podría aumentar y asustar a los inversores; si suben menos, el Nasdaq reaccionaría con alegría.",
+     "explicacion": "Si los salarios suben más de lo esperado, aumentaría la presión de precios y asustaría al mercado; si suben menos, relajaría los temores y animaría al NQ.",
      "efecto_nq": "Depende"
     },
     {
      "id": "8ddcaba6961ebb",
      "estado": "Publicado",
      "resultado": "Peor de lo esperado",
-     "explicacion": "Se destruyeron 6.000 empleos netos (Nóminas no agrícolas) frente a los 92.000 que se esperaban ganar, reflejando un freno muy brusco en la contratación que asusta al mercado.",
+     "explicacion": "Se destruyeron 6.000 empleos netos (frente a los 92.000 que se esperaban crear), un dato muy flojo que refleja debilidad laboral y que asustó momentáneamente al Nasdaq 100.",
      "efecto_nq": "Negativo"
     },
     {
      "id": "b9bf7acfeeaf83",
      "estado": "Publicado",
      "resultado": "Mejor de lo esperado",
-     "explicacion": "El desempleo bajó al 4,0% en lugar de subir al 4,1%, lo que indica que la gente sigue encontrando trabajo con relativa facilidad y apoya a la economía.",
+     "explicacion": "El paro bajó al 4.0% frente al 4.1% previsto, mostrando algo de resiliencia en el mercado laboral que ayudó a calmar los ánimos en el NQ.",
      "efecto_nq": "Positivo"
     },
     {
      "id": "2ec09b85519e78",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Si la confianza de los consumidores de Michigan es mayor de lo previsto, la gente gastará más y las empresas tecnológicas se beneficiarán.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Mejor de lo esperado",
+     "explicacion": "Los consumidores están más optimistas de lo que se calculaba (55.7 frente a 53.4), lo que apoya el consumo y suele sentar bien a las grandes empresas del Nasdaq.",
+     "efecto_nq": "Positivo"
     },
     {
      "id": "3d5594004c79b2",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si la gente espera que los precios suban mucho (inflación), los tipos de interés podrían seguir altos y castigar al Nasdaq.",
+     "explicacion": "Si la gente espera más inflación, es malo para las tecnológicas; si espera menos, el NQ respira aliviado.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-04T15:11:52Z"
+ "updated_at": "2026-12-04T15:16:53Z"
 }
