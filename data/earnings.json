@@ -285,69 +285,69 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un panorama mixto con fuertes sorpresas positivas en gigantes como Nvidia y Microsoft, aunque algunas empresas sufrieron caídas. El mercado ha reaccionado de forma selectiva, priorizando aquellas con mayor impulso en la demanda de inteligencia artificial.",
+  "resumen": "Los últimos resultados empresariales han mostrado un comportamiento mixto, destacando el fuerte crecimiento en gigantes tecnológicos como Nvidia, Microsoft y Apple, mientras que otras firmas sufrieron grandes descensos. El mercado ha reaccionado con volatilidad selectiva, premiando a los líderes en IA y castigando las decepciones de beneficios.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados sólidos con boom de beneficios",
-    "resumen": "Presentó un beneficio por acción real de 2.68 frente a los 2.47 estimados, superando en un 8.4%. La acción mantuvo un gran interés alcista ignorando ruidos políticos.",
+    "titulo": "Resultados sólidos con auge de beneficios",
+    "resumen": "Presentó un BPA de 2.68 superando lo estimado, impulsado por el boom de la demanda de IA a pesar de la atención regulatoria.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Microsoft",
-    "titulo": "Beneficios por encima de lo previsto",
-    "resumen": "Reportó un beneficio de 4.89 superando el estimado de 4.72 con una sorpresa positiva del 3.6%, impulsando la confianza en el sector.",
+    "titulo": "BPA superior a las previsiones",
+    "resumen": "Reportó un BPA de 4.89 frente a los 4.72 esperados, manteniendo la fortaleza de su negocio en la nube.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Apple",
-    "titulo": "Crecimiento sólido en beneficios",
-    "resumen": "Registró un beneficio de 2.1 frente a los 1.98 esperados, marcando una sorpresa del 5.8% y apoyando la estabilidad del Nasdaq.",
+    "titulo": "Sólido trimestre superando estimaciones",
+    "resumen": "Obtuvo un BPA de 2.1 superando el pronóstico de 1.98, apoyando la estabilidad del índice.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Amazon",
-    "titulo": "Beneficio ligeramente por debajo de estimaciones",
-    "resumen": "Obtuvo un BPA de 1.89 frente a los 1.95 estimados, quedando un 3.5% por debajo de lo previsto por el mercado.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Alphabet",
-    "titulo": "Fuerte decepción en el BPA",
-    "resumen": "Reportó un beneficio real de 2.12 muy por debajo de los 3.01 estimados, registrando una sorpresa negativa del 29.5%.",
+    "titulo": "Beneficios por debajo de lo previsto",
+    "resumen": "Registró un BPA de 1.89 frente a los 1.95 estimados, quedando ligeramente por debajo de las expectativas del mercado.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Meta",
-    "titulo": "Caída notable en beneficios",
-    "resumen": "Presentó un BPA de 3.83 que quedó lejos de los 5.41 esperados, con una importante sorpresa negativa del 29.3%.",
+    "titulo": "Fuerte decepción en el BPA",
+    "resumen": "Reportó un BPA de 3.83, muy por debajo de los 5.41 estimados, lo que generó presión bajista en la acción.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Alphabet",
+    "titulo": "Notable caída en los beneficios",
+    "resumen": "Presentó un BPA de 2.12 frente a los 3.01 esperados, decepcionando fuertemente a los inversores.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Tesla",
-    "titulo": "Supera expectativas a pesar de los retos",
-    "resumen": "Anunció un BPA de 0.48 superando el estimado de 0.45 por un 6.4%, apoyado por recortes de costes y un sólido desempeño.",
+    "titulo": "Supera estimaciones de beneficios",
+    "resumen": "Alcanzó un BPA de 0.48 superando la previsión de 0.45, mientras centra la atención en futuros proyectos de conducción autónoma y robotaxis.",
     "resultado": "Supera",
-    "impacto": "Alto"
+    "impacto": "Medio"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de ADBE y AVGO el 9 dic, seguidos por COST el 10 dic y MU el 17 dic.",
-  "que_vigilar": "Vigilar de cerca la demanda continua de chips de IA y las previsiones de ingresos en las próximas presentaciones de Broadcom y Adobe.",
-  "sig": "b8991daffcac85",
-  "generated_at": "2026-12-04T03:28:10Z"
+  "proximos": "Los próximos resultados importantes llegarán con Adobe y Broadcom el 09 de diciembre de 2026.",
+  "que_vigilar": "Vigilar de cerca la demanda continuada de chips de inteligencia artificial y las previsiones de ingresos para el sector de semiconductores en las próximas presentaciones.",
+  "sig": "51903cc4f57923",
+  "generated_at": "2026-12-04T06:30:49Z"
  },
  "updated_at": "2026-12-04T05:09:17Z"
 }
