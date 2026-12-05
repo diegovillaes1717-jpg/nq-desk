@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T02:31:43Z",
+ "updated_at": "2026-12-05T02:36:27Z",
  "items": [
   {
    "id": "2f05a7bc86bc62",
@@ -319,16 +319,6 @@
    "source": "Nasdaq",
    "date": "2026-12-04T23:35:00Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "4d57fe37f68f42",
-   "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOVFxZ0t1RWpDcjQ4N3FmNU43LW8wMTdRalVaT1RBaTZETmZlN0hjSUF6dVEtTERCbXAydGZvZHQ2Zzl0TTRsSm13bzhmTTdHSWl2ZTlfQXljMGhPcC1kYnE2QURlaDJPX0txYVhSQlVnMHZhNVJ3S0hJRHRYQW9RRzlkeC01OTFxckgtWHRBUjJvdUEwM0NiR2w4NmJHcTRKM2FJVkZPY2dBbUVlUXJNRFJ2Q0FxTFJHWVl0WUMyTWJQTkd2dDZ3aHRIOTNJTnBRRkFHV3NZNVdmX3lZa09tTTYzR1p6YVBLSVFFZldZaEdGWWxIRkJJbA?oc=5",
-   "source": "Toronto Star",
-   "date": "2026-12-04T23:33:46Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1200,6 +1190,16 @@
    "date": "2026-12-04T20:56:43Z",
    "score": 8,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "32eb3d42f09609",
+   "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source": "CNBC",
+   "date": "2026-12-04T20:52:36Z",
+   "score": 3,
+   "category": "Tecnológicas"
   }
  ]
 }
