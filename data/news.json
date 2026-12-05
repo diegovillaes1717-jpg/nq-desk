@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T18:32:07Z",
+ "updated_at": "2026-12-05T18:37:00Z",
  "items": [
   {
    "id": "6db63969cd8271",
@@ -29,6 +29,16 @@
    "source": "Nasdaq",
    "date": "2026-12-05T17:40:00Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ad356c0f93f380",
+   "title": "The Fed Will Still Hike Despite Disappointing Nonfarm",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN2RONXBuXzJON2EtSG1fbU8yMlBoY3Z4bExsMzRWOEtHMXZOWVR5bDhmNDVSYlRVVWRldHpxd29JVDRCMDhoZTVNc0lwTmdNajk1OEh0S29Oa05xdVp6NUlxV244T0dLaThCTFBWdi1rUUZkRTgtUmJjd1czeFVKdkFQZjFIZEQzOXlKRC1Xel8tZlJhcmRPaktlRdIBoAFBVV95cUxNUXZHNXZETW02UlBVNGVxNzlVcGlxeW43YVI1QXBrRTVlb3hoNkRKR2RWYmgwS2EwMUJaZFlBMGRqWnNEUXJpemJSRjFGNDRTWTBnY0JaZm5hQUI2b1BFa0kyb0tHTVJVVDBjcGc4OTVxZnoxYWl5ZHpTc0R5OFhER1pPTDR1VWNCMGlnM1RBXzFfalV2eExWaVNzc0JNQm1M?oc=5",
+   "source": "Forex Factory",
+   "date": "2026-12-05T16:57:00Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -412,16 +422,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "8c62a3b368d693",
-   "title": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkxEbE1ZVGs2UC0yb1ZFVXlGNnplYUJjZzlQYnJNLXVFUUFVc0tfb2tXdW9oYXdiOXBEX003aElZVV80TFg2LXVCRU05b2RVRnFKcnk5WmUwdnVWLVNXOGJEUnl0dHFjZjdKUUVYcVZ2N3RtZzlVbFh5RFJmZkdpVkJYTEs4X2xEV0ZiLVh3SEQ3bjRDMUJZVm5reFd1ejl6RS1PSjdiQWxva0h1WVBZek9GUjBrQWVlOHZnZ3U5V0pQdFU?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-05T13:00:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "87b9146567ff7c",
    "title": "Smart Investor: Top Dividend Stocks, Lessons From Nvidia and Weak Jobs Dampen 2027 Rate Hike Calls",
    "summary": "",
@@ -430,6 +430,16 @@
    "date": "2026-12-05T13:00:00Z",
    "score": 9,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "8c62a3b368d693",
+   "title": "Washington wants Jensen Huang out at Nvidia — and Wall Street is betting he survives",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTkxEbE1ZVGs2UC0yb1ZFVXlGNnplYUJjZzlQYnJNLXVFUUFVc0tfb2tXdW9oYXdiOXBEX003aElZVV80TFg2LXVCRU05b2RVRnFKcnk5WmUwdnVWLVNXOGJEUnl0dHFjZjdKUUVYcVZ2N3RtZzlVbFh5RFJmZkdpVkJYTEs4X2xEV0ZiLVh3SEQ3bjRDMUJZVm5reFd1ejl6RS1PSjdiQWxva0h1WVBZek9GUjBrQWVlOHZnZ3U5V0pQdFU?oc=5",
+   "source": "MarketWatch",
+   "date": "2026-12-05T13:00:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "8f8273e6305a17",
@@ -812,6 +822,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "9a797b66f8918e",
+   "title": "\"Explicit\" Rate Hike Fails to Halt Yen Decline! Nomura: U.S.…",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KMDZrS1dkdzJ4aUpleHp1U3I2YVJUekE0TVJQSmk3R2Y3UmdjQ2lxandvWnd4SkI5cmo3Tmg3bjdEQ1A3QzJrNnlSZE5memNCQ0E?oc=5",
+   "source": "Longbridge",
+   "date": "2026-12-05T09:32:21Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "63b12eb0e80952",
    "title": "Explicit rate hike signals fail to halt yen's decline! Nomura: U.S. Treasury may have tacitly approved unilateral intervention by Japan in the foreign exchange market.",
    "summary": "",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-05T04:42:06Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "c536473ebe081b",
-   "title": "Bitcoin Sell-Off Deepens as Cybersecurity and Storage Stocks Gain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wNWtoRlFXR1BYYVhveWViSUI3UkVWNVZUcmFLcmNLbDVRTmlmRTlvdDlhb091Y1F3ZnBXME9tNXREQ1BES2xZNU9NMWVjcFJwYlltSUdoTlRIdw?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-05T04:42:00Z",
-   "score": 4,
-   "category": "Mercado"
-  },
-  {
-   "id": "14f8ebed2ad0cd",
-   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-05T04:19:00Z",
-   "score": 5,
-   "category": "Macro"
   }
  ]
 }
