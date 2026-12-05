@@ -285,21 +285,77 @@
   }
  ],
  "summary": {
-  "resumen": "Los resultados recientes de Nvidia han superado las previsiones con ganancias sólidas, impulsando al mercado pese a ligeras revisiones y controversias menores. El Nasdaq mantiene la atención en la fortaleza de los gigantes tecnológicos a la espera de los próximos reportes.",
+  "resumen": "Los resultados recientes de las grandes tecnológicas han sido mixtos, destacando las ganancias de Nvidia pero con retrasos y controversias que han pesado en el mercado. El Nasdaq 100 ha reaccionado con cautela ante las dudas sobre el retorno de la inversión en inteligencia artificial.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados sólidos con gran sorpresa",
-    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.4752, lo que representa una sorpresa del 8.3%. La acción ha generado alta expectación en el mercado de futuros.",
+    "titulo": "Supera expectativas",
+    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.4752, aunque recientemente ha retrasado su informe trimestral y enfrenta controversias que han hecho caer la acción.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "ASML",
+    "titulo": "Sólido rendimiento",
+    "resumen": "Obtuvo un BPA real de 11.8193 frente a los 10.75815 estimados, superando las previsiones en un 9.9%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "PLTR",
+    "titulo": "Crecimiento positivo",
+    "resumen": "Registró un BPA real de 0.44 superando el estimado de 0.4058, marcando una sorpresa del 8.4%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "GOOGL",
+    "titulo": "Fuerte decepción",
+    "resumen": "El BPA real fue de 2.12 frente a los 3.0089 estimados, decepcionando al mercado con una caída del 29.5%.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "META",
+    "titulo": "Caída en beneficios",
+    "resumen": "Presentó un BPA real de 3.83 que quedó muy por debajo de los 5.41956 estimados, suponiendo una sorpresa negativa del 29.3%.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "AMZN",
+    "titulo": "Ligera decepción",
+    "resumen": "El BPA real se situó en 1.89 frente al 1.95787 estimado, quedando ligeramente por debajo de lo previsto.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "MSFT",
+    "titulo": "Cumple expectativas",
+    "resumen": "Reportó un BPA real de 4.89 superando el estimado de 4.7207, con un crecimiento moderado del 3.6%.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "AAPL",
+    "titulo": "Resultado positivo",
+    "resumen": "Alcanzó un BPA real de 2.1 superando la estimación de 1.9848, cumpliendo con las expectativas del mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a ADBE y AVGO el 09 de diciembre de 2026, seguidos por COST el 10 de diciembre y MU el 17 de diciembre de 2026.",
-  "que_vigilar": "Vigilar la demanda continua de chips de IA en Broadcom y Micron, así como la evolución de las ganancias en el sector tecnológico para el Nasdaq.",
-  "sig": "1fed0c4b859ccc",
-  "generated_at": "2026-12-05T00:52:31Z"
+  "proximos": "Los próximos resultados clave son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre.",
+  "que_vigilar": "Vigilar la demanda de chips de inteligencia artificial y la sostenibilidad de las inversiones tecnológicas en los próximos reportes de diciembre.",
+  "sig": "e21323e64e4706",
+  "generated_at": "2026-12-05T03:56:40Z"
  },
  "updated_at": "2026-12-04T23:16:58Z"
 }
