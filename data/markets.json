@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T05:40:23Z",
+ "updated_at": "2026-12-05T05:45:06Z",
  "main": [
   {
    "sym": "NQ",
@@ -94,11 +94,11 @@
   {
    "sym": "YM",
    "name": "Dow Jones (futuro)",
-   "price": 50794.0,
+   "price": 50809.0,
    "prev_close": 51238.0,
-   "d": -0.87,
-   "w": -0.05,
-   "m": -0.11,
+   "d": -0.84,
+   "w": -0.02,
+   "m": -0.08,
    "mode": "pct",
    "market_time": "2026-12-04T21:59:58Z",
    "spark": [
