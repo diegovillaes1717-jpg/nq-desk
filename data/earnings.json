@@ -7,8 +7,8 @@
    "date": "2026-12-09",
    "hour": "amc",
    "estimated": false,
-   "eps_est": 6.32884,
-   "rev_est": 6830578620,
+   "eps_est": 6.32888,
+   "rev_est": 6828057950,
    "eps_act": null,
    "rev_act": null
   },
@@ -27,8 +27,8 @@
    "date": "2026-12-10",
    "hour": "amc",
    "estimated": false,
-   "eps_est": 4.91174,
-   "rev_est": 74809121540,
+   "eps_est": 4.91227,
+   "rev_est": 74846942970,
    "eps_act": null,
    "rev_act": null
   },
@@ -87,7 +87,7 @@
    "date": "2027-01-27",
    "hour": "amc",
    "estimated": false,
-   "eps_est": 0.50473,
+   "eps_est": 0.5033,
    "rev_est": 29097152960,
    "eps_act": null,
    "rev_act": null
@@ -357,5 +357,5 @@
   "sig": "e21323e64e4706",
   "generated_at": "2026-12-05T03:56:40Z"
  },
- "updated_at": "2026-12-04T23:16:58Z"
+ "updated_at": "2026-12-05T05:21:37Z"
 }
