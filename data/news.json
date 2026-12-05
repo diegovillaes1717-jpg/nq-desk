@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T16:51:08Z",
+ "updated_at": "2026-12-05T16:55:54Z",
  "items": [
   {
    "id": "bb21c680b00316",
@@ -52,6 +52,16 @@
    "category": "Macro"
   },
   {
+   "id": "8f1486687dbc2e",
+   "title": "SA Asks: What should Nvidia investors be watching for near term? (NVDA:NASDAQ)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdUFtY3ladzI3RDl0VUs2WnZnSGhTXzYwNF91TU50OWYzNmViOHhMN3U4LXhSTWJKRHVHYlVsRmV5RTZRV3ZSU3JpN0hGY3hocTZKU0RnM0NBZjQwQl8xcVZDRVZseDVDNDJ6cXpFX2lNY0pmMG5WM1Q3VnNHQ1N4WkozUFRrNm1QaDNGTHBZbjI4QjhIR0FxQjY1b2dNaERYTmc?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-05T16:00:22Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "e70fd4dd59f5b2",
    "title": "Jobs report shakes up 2027 Fed rate bets",
    "summary": "",
@@ -85,9 +95,9 @@
    "id": "050df90d90bc3b",
    "title": "“It’s Hard to Be Nvidia Shareholders”: Jim Cramer’s Club May Trim Nvidia Stock",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEZ4ZWNhZHJDVlEwd3lqQlh6UW10blpyTG4xdVJoOEpqdmlGb3lBdktpcTBNNVU0cDRRakdORGxMcjBMOWx4c2NhcXQxNTVyYW40VWdvM0x2Y2N5am9pMXg5NGdKbzZWR2xqeXdTcFVyOG0zcXVSdXpSaTBwWUM4U1hjLTlRdnpfQVVUd0o3OXJSelkzSVRZTWhtaTJLMVFQTU9CRFBRaEVsTUtsSnc0NHF4NEpISjFt?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-05T15:08:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzJraXNrLTBaWUxPTmplS28weE1tY1JDbkI3ODJ1SzNycFB2TkZZVXJhZ2dITE53c0NIQnBoSlZJRGJzcWRVejVUUXF3eXlPb01VQURHTl8ybTJabDA5TVRwSWtrUnpoQThKaFBraEgyQ0U5Ymgwakh4V2FWNGphNi1felZqZ0pQa21hTFhybjdtYmExN0tJZlItNVZtNl9vRVE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-05T15:08:25Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -360,16 +370,6 @@
    "date": "2026-12-05T12:33:45Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "fd66a6dcea1855",
-   "title": "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWcwMEpvTkZrM1FpVEMwVnJTZk1CWGxHc2REV0pFZ05ELTZCRHR2N3VBVVNiWlFmaDRKbTlWZ0hZc2ZzdDVpd2RwXzR6NTA4cU9WSHVtbHZGdG9VOW5pOFdHZlR0ME9UY2ZVS1BQYWhLWjk5eVNnbzhrWjFlemNidEdrYjPSAYoBQVVfeXFMUGRWdzdUbXM4YWU4SzAxd2hNLWtQQnpiY2llR3hQRXZoTkdvN24zRjhobmN2SHg5amhOMjI3NWNhTEhMbmpON25KenRUMjViY01WdmdjR3VQdEpINkRTMWlxOHljT2hOTDlObDRIV0ZxUFRfbTUtVkJhWXh3SnA3VEZYRHNFTnVVOWt3?oc=5",
-   "source": "Forex Factory",
-   "date": "2026-12-05T12:32:39Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "7305d7a4110b8a",
@@ -712,6 +712,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "fd66a6dcea1855",
+   "title": "Macro & Markets: What would it take for the Fed to raise rates more than markets expect?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWcwMEpvTkZrM1FpVEMwVnJTZk1CWGxHc2REV0pFZ05ELTZCRHR2N3VBVVNiWlFmaDRKbTlWZ0hZc2ZzdDVpd2RwXzR6NTA4cU9WSHVtbHZGdG9VOW5pOFdHZlR0ME9UY2ZVS1BQYWhLWjk5eVNnbzhrWjFlemNidEdrYjPSAYoBQVVfeXFMUGRWdzdUbXM4YWU4SzAxd2hNLWtQQnpiY2llR3hQRXZoTkdvN24zRjhobmN2SHg5amhOMjI3NWNhTEhMbmpON25KenRUMjViY01WdmdjR3VQdEpINkRTMWlxOHljT2hOTDlObDRIV0ZxUFRfbTUtVkJhWXh3SnA3VEZYRHNFTnVVOWt3?oc=5",
+   "source": "Forex Factory",
+   "date": "2026-12-05T09:30:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "97ba86fddce7ec",
    "title": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries",
    "summary": "",
@@ -772,16 +782,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a2515bbb002222",
-   "title": "Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRVl5RHlOdlYxLWtpMUpxSVRPZUU1NGlWd3g1a0YzN2hudFc1NENYblhISy1hWGpiT2RwRnZNVHd4aEpIdXBTbTl2aGNHSWRnTEdmSE9hU1lxUG1HVHplRnpqTXVjMjRaX29rTXRiV2NHWTdjR0NwU19pcFZzbTZFSmpQS3VORmkxM2R6UGRQY1F6MzNneks3OGNSM2JIT3lrdDBhQWRvQ1NZVl9leVEwMjluQVdXZHVuaXc0LXoxc2kyZ0dOMXJEWThCaU0wR3RvalVzZVBjY0d5eGJJRVJkdG5SR3ZicFFncW52OENB?oc=5",
-   "source": "Cape Argus",
-   "date": "2026-12-05T09:17:34Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "4a8af46f96d5f3",
    "title": "If You Can Only Buy 1 \"Magnificent Seven\" Stock Before 2027, Make It This 1",
    "summary": "",
@@ -809,6 +809,16 @@
    "source": "WSJ",
    "date": "2026-12-05T09:07:50Z",
    "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "a2515bbb002222",
+   "title": "Market reactions after the Federal Reserve's steady interest rates amidst ongoing US-Iran conflict",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeEluVERQNjNrSVdlRUM2MXVHbWF1UV9pUnAzaTljQ3FhNUJpVjFiM1FUZFhvc08wWDF1eU5MMC13emVyQm1Rdm9oTm9QVXNkaTBzam9TSWpJbEJxNkEwOW84ZGpGT3hZNGtGU2hQVFJseGpxS0JUSkxiTmxaNlBJQmZNWUtMek1NMEtQTnNDM1hxS1dpd24xMi1wS01tbTVyM2Q5Rko5NnF0cjlkaTMwQ0xoX2xTcWlpRWUxYnZqYXJqVk9NNFc1R2FSa3FKM1NTVzZLMm50SmVCcWpnYjJQc1pvT1pNVGVZYTBz?oc=5",
+   "source": "thepost.co.za",
+   "date": "2026-12-05T09:05:28Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -1112,6 +1122,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "31d337b65f8455",
+   "title": "Gold gains as traders mull Fed rate path after weak jobs data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnk2NlJwMG5DYzhHb0JhQk9EY2NqRXgyZENCMDluOFZ0UlBPTnlkVGYzODBzLXVQekpSQWxHRE1fMlZhVVpabWxBc1QwYzFnRWlJVkRqYUdhQmI1TEZKRjViVnJ4a1psREpQcEJuSHM1bE1sQmZRdldoMEJKeWg1WDhHM0lfVjBsaG1DenRrMjlrcVUwZkxFY25jS2xDQXNjR3p4cTFTNXc?oc=5",
+   "source": "The Business Times",
+   "date": "2026-12-05T03:37:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "a9c563f313e8e3",
    "title": "Rupee likely to remain stable, further rate hikes expected in Feb/Apr: Report",
    "summary": "",
@@ -1179,26 +1199,6 @@
    "source": "BusinessToday Malaysia",
    "date": "2026-12-05T03:04:54Z",
    "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "7cb9f24c24cf4a",
-   "title": "Highway Holdings Receives Bid Price Compliance Letter from Nasdaq",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWZWQktnUkl0X0x0dXNwOE1BakM2dzQ3bHBJVUVKRDdicFdkV2xneS1Nc3RqMk1PLU50Y0p6dV9naE10WTFiSXdtNElRQlctQmlqNGRwZ3h4bzZVRndIT043YmZkN1M5aGR2M0ZzY0VtdzdjZnlzWTZPdFpGS0Q0ODBrbVQ1OC1QZXI0Rnp1ZlNyczZFNVpF?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-05T02:58:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1566a9a396bc63",
-   "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU1uTnR5UE4yc2VEQ3ozRVNVclVtaUNOcmdkRFlXMDAwUkJDZEQ2elFmUzNDTmJDY0tuZlppaGt3T1hlcVFUcDlRODgzOGYybGRwVGVoMjNtaFlRdUFUNGRkOFdrSEtuMmZwQmxFckhzTmw5NEFnZnlFZ2J2SWxIZENlV0xQNkJZUnpXYWZudU9HcTB3S0NhY0ZWWGVwYTZ4NUJmNm5mMGs1LXc?oc=5",
-   "source": "The South Shore Press",
-   "date": "2026-12-05T02:57:55Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
