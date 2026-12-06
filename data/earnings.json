@@ -285,21 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado una tónica mixta con fuertes sorpresas positivas en gigantes como Nvidia, aunque con recientes dudas sectoriales por retrasos de informes y caídas ligadas a OpenAI. El mercado del Nasdaq ha reaccionado con volatilidad y movimientos a la baja ante las preocupaciones sobre la IA.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas fueron positivos en general, destacando Nvidia que superó expectativas aunque enfrenta retrasos en su informe y controversias. El mercado ha reaccionado con volatilidad y caídas recientes en el sector de chips debido a preocupaciones sobre ingresos de IA.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
     "titulo": "Resultados sólidos con retraso",
-    "resumen": "Presentó un beneficio por acción real de 2.68 superando lo estimado, aunque recientemente ha generado ansiedad por un retraso en su informe y caídas bursátiles.",
+    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.4752, aunque la acción ha reaccionado con caídas recientes y retrasos en su informe.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a Adobe y Broadcom el 9 dic, seguidos de Costco el 10 dic.",
-  "que_vigilar": "Vigilar las tensiones y preocupaciones sobre los ingresos de IA y los próximos reportes del sector de semiconductores.",
-  "sig": "d2c720a0972bb7",
-  "generated_at": "2026-12-06T19:17:42Z"
+  "proximos": "Los próximos resultados importantes son los de ADBE y AVGO el 9 dic, y COST el 10 dic.",
+  "que_vigilar": "Vigilar las tensiones y preocupaciones sobre ingresos de IA, así como los reportes pendientes de chips.",
+  "sig": "51bbc192873b70",
+  "generated_at": "2026-12-06T22:19:05Z"
  },
  "updated_at": "2026-12-06T17:37:38Z"
 }
