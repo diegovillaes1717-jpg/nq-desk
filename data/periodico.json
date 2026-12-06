@@ -2,84 +2,97 @@
  "edition_key": "2026-12-06-previa",
  "edition": "previa",
  "edition_name": "Previa de la semana",
- "generated_at": "2026-12-06T17:04:05Z",
+ "generated_at": "2026-12-06T17:08:56Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "US stocks face Fed rate decision, CPI data and Broadcom earnings as Nvidia, Bitcoin sell-offs weigh on markets | Hindustan Times",
-  "resumen": "Resumen automático sin IA: añade la clave gratuita de Gemini para recibir el periódico redactado en español.",
-  "tono": "",
-  "tono_motivo": "",
-  "claves": [],
+  "titular": "El Nasdaq 100 se enfrenta a la decisión de tipos de la Fed y a las dudas sobre la inteligencia artificial",
+  "en_pocas_palabras": [
+   "Esta semana los mercados afrontan la reunión clave de la Reserva Federal, el banco central de Estados Unidos, que decidirá sobre los tipos de interés.",
+   "También se publicarán datos de inflación (IPC), que miden la subida de los precios para saber si la economía sigue tensionada.",
+   "Las grandes empresas tecnológicas y del sector de la inteligencia artificial arrastran caídas recientes debido a dudas en el sector.",
+   "Donald Trump ha pedido públicamente bajadas drásticas en los tipos de interés, presionando a la Reserva Federal.",
+   "Para el índice Nasdaq 100 (NQ), estos eventos son cruciales porque determinarán si la frágil recuperación tecnológica continúa o empeora."
+  ],
+  "resumen": "El NQ afronta una semana crítica marcada por la decisión de tipos de la Fed, las nuevas proyecciones económicas y los datos de inflación del IPC, todo ello en medio de fuertes caídas en gigantes tecnológicos como Nvidia y dudas sobre la inteligencia artificial.",
+  "tono": "Negativo",
+  "tono_motivo": "Las fuertes caídas recientes en los pesos pesados tecnológicos, la presión sobre la rentabilidad de los bonos y la incertidumbre ante la próxima subida de tipos de la Fed lastran al NQ.",
+  "claves": [
+   {
+    "titulo": "Reunión de la Fed y tipos de interés",
+    "detalle": "La Reserva Federal decide el tipo de interés de los fondos federales con una previsión de subida al 4.25%, acompañado de las proyecciones económicas y la rueda de prensa.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5"
+     },
+     {
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSmgzWXFaWVJjaVJyekZocV9TU0ttcEJEMDB6YWhRaF9scFMyWkdXLXBZSFIzZXlBN0JHdmJ2b04telJJQ2k3VlFkU2YyWFJQOUpmWE16STh6RFJuRmk5azRqYkhpLTluMzJ4Wjg1Zy02ZEpKRnc?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Datos de Inflación (IPC)",
+    "detalle": "Se publicarán las cifras del IPC mensual y anual y el IPC subyacente, indicadores clave para medir la evolución de los precios en Estados Unidos.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "AskTraders.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnY5SWJwSTZYUHFhY3AyUm1hWk1ZX2FjVWp0aDREblNPZXpNVW1ibkFQUUg3TXFqcjRJZUxma0E3YWhMWEN2T0tqZmZsUHhEM0E1TUQzNzk5UHF6TUhyREEyYXpWclZteGpIR3JCN2hLaW03X2FtOUZyNlNJZERfM0VfQ0FSR1ZWWngwR3lBdzJMUjNY?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Fuerte corrección en tecnológicas",
+    "detalle": "Los pesos pesados del Nasdaq sufrieron fuertes descensos recientes, destacando las caídas de AMD, AVGO y NVDA, junto con problemas regulatorios y retrasos de Nvidia.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5"
+     },
+     {
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SVnk2M2lOaFdVZS1KaExlTXRHWHAxd3Y4dkgtcVZXclkzekxlNkZLMGVwMHF6SUpSUHg1blUwcUZGcHBTdXlPRFBlaUNmYTBOSG9lTVJxckhBRTRmbXZEQXhreEFPaGQzZ0NxT1BEajBEcW4tcmc?oc=5"
+     },
+     {
+      "title": "PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXNwN3NpMHVVZXpRbjhIOG9iQWhjQ3pnU3FXbnY3SFg3RFUxUUpJWXh3RE9qWDAyU3BMTWVQZVFGZG5fRTdGV243ZktTSnpOZ3FlMVNCMkc1VmdZV2JtSFNwSWJVUmZESnBBS1FTRUhzcTVMMm85STgtclpTLW1zcXg2ZHRwbmM0VUM3VlBMUW9GUzR3NkF4eA?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Presión política de Trump",
+    "detalle": "Donald Trump ha criticado duramente a la Reserva Federal afirmando que los tipos son demasiado altos y exigiendo un recorte gigante de tipos.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "Forex Factory",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQajE4V3pRSjFnTm8ybUVaZTh4aFgwZW1SOXRjdWo4cXQzQlUzSmdHalE0SlRvcGpzX01fRUZQcUF3QzU2aC16Nl80SS03NFZKUEJtdWxaYXA3cG1tS2dvbnl0YzBFWjdmcVhfa3VNQ3RPM2RUYmhKYmpRQUNKbno0RGpsaW5DZXllRUHSAY8BQVVfeXFMT2JoWUVIS3VCVlpEbGZYSE1rT3dGUl9NckFIOTBTMXZYTGFHRzNxUW4waVNMWHhscnRqZ3FLc24zZ2FWVVI1WV9YUzRyMWF5M1FlblUtSlFPd0Rzcl9PSmdnUjRoTWhGZGtMNXo1SF9nRC1CMTVic2VJV0dCM1hKWDZsN19RcG5hM3VxMG9pd28?oc=5"
+     },
+     {
+      "title": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRF9pQl80OE43Z2Y1cWZrRmNOckNTTFpYLXRKNHdjSW1obmM3bU1melU3dFRpRHpWYXdkU2FNRmVXRDlCamdnZWNzTW9rb2VnZ2JGYjFIY2s4UUlNT0Z6M3AyNmxmVmdsU2stWmdmcHZhVHJfX3BoR1pSU00xQ0ZUUkVZMlZTcDVsU3lxX0V4ZEtxaHBmeEZ3WXFxcUJkLWtUVXU3NDNUMEJqZ08tTkVlMURfSFhiSm82UzZFaEYwQ2RLZ9IBxwFBVV95cUxPVnRmeHlad0pEZmtPUnEzY0hPSk5PcVRaSTk1SmgxQzhSREFxdG1lOWszbmJrN3BBLUhFa1BxRmhvbG1jbmd0Q2h6NkZ6VlMtMncxQUVFRFpmeUExbXN4Q0ZwNzA4S3VxVEhVemNiNEZIXzVfUFVhR2ZWQnFVMTYxLTRPWi1GaUloSDVxTENpRHlIZmpURjh0ZEhkZ2FhaC1fdlpISFFicVR4UHA2RDRBODBJY1E3dUotdXhOTUhybjRvcFF1ZTdR?oc=5"
+     }
+    ]
+   }
+  ],
   "secciones": [
    {
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "US stocks face Fed rate decision, CPI data and Broadcom earnings as Nvidia, Bitcoin sell-offs weigh on markets | Hindustan Times",
-      "links": [
-       {
-        "title": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "links": [
-       {
-        "title": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
-       }
-      ]
-     },
-     {
-      "texto": "Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally",
+      "texto": "El mercado vigila la decisión del tipo de interés de la Fed y las proyecciones económicas del FOMC en un entorno de persistencia de la inflación.",
       "links": [
        {
         "title": "BigGo Finance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSmgzWXFaWVJjaVJyekZocV9TU0ttcEJEMDB6YWhRaF9scFMyWkdXLXBZSFIzZXlBN0JHdmJ2b04telJJQ2k3VlFkU2YyWFJQOUpmWE16STh6RFJuRmk5azRqYkhpLTluMzJ4Wjg1Zy02ZEpKRnc?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "links": [
+       },
        {
-        "title": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
-       }
-      ]
-     },
-     {
-      "texto": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "links": [
-       {
-        "title": "MarketWatch",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Week Ahead: Fed Decides, US Inflation and UK GDP Follow",
-      "links": [
-       {
-        "title": "AskTraders.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnY5SWJwSTZYUHFhY3AyUm1hWk1ZX2FjVWp0aDREblNPZXpNVW1ibkFQUUg3TXFqcjRJZUxma0E3YWhMWEN2T0tqZmZsUHhEM0E1TUQzNzk5UHF6TUhyREEyYXpWclZteGpIR3JCN2hLaW03X2FtOUZyNlNJZERfM0VfQ0FSR1ZWWngwR3lBdzJMUjNY?oc=5"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "nombre": "Macro",
-    "puntos": [
-     {
-      "texto": "Apple News: Meta Rivalry, AI Shopping Push and Michael Burry's Bearish Bets - Apple (NASDAQ:AAPL)",
-      "links": [
-       {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUh4MFc5ZURiak5zeTQ0SGhNV3dCOXg2eWJWWHhfNDIzaFB5cUtESU1LdEdjTHlEaExmOTVRdndrWktXaC1wWXNkc0VsQnpnMGtQU1dYbDdVUHVjTTAxcEhPMTFrOEZTYjZxcjdPS09KbWktcFZEODJwYmlpc2xCNnJFa0xjQ0JERzgyN2g0MnVCWGRZUXdkV1hZOE82YjlTT3NHZXotbklKRHM?oc=5"
+        "title": "Minute Mirror",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2NtYk13NWFJRmRCbUgtNXdwNktfblkxbTRjdXcyaDRzNkMyUnI4akFKYU1vc1ZHYzJzZXdOS1p3eUxGWV9ZYmdVM3ZaYWtHbHRIYVFnNVI1RjhBVURicWNmeW1fSE5la2tnUFhvcTluRzBkcTAxSGRGU0gzSThtbkpJYm14QUtFUllpaERBY0hxcVctNmJmU0hiZw?oc=5"
        }
       ]
      }
@@ -89,28 +102,70 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Quantum Cryptography Warning Rattles Markets As Money Managers Flee Nvidia (NASDAQ: NVDA), Amazon (NASDAQ: AMZN) and Microsoft (NASDAQ: MSFT)",
+      "texto": "El sector tecnológico sufre por las dudas en torno a la inteligencia artificial, el castigo a valores como Nvidia y Microsoft, y la corrección general del Nasdaq.",
       "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+       },
        {
         "title": "Foreign Policy Journal",
         "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRGFlRWhKdGNXYjJuRVhvZFRyTXR6Q09RWFJzcDQ5Z2VqaG1UaHd5S1N1RXVkR2UyakV5X3FCcGwwNnZnNEtobDNraU1JaWdEQ1JiWmxRLVp1cFZINV9MeC1neFFSeXdvTE1MLVNLNHhtclg4YkV2RUxHOFhlaktHaUY5TFgzNTZhRm5DaXZkQ3FZdmg3bXFpZ2ZJQnhyS0YzdkhGei1wZzgwem5IUllSR0VrOHhyRm0xZlZQMnJmcDkwYkZwVzdKQUJ6LTVhNWRXYmo1SzFhTnAzaUNRYk9WNVhIcUtLWFVUWHgxU2dhM183aHY2bE5lckl1b21pQkNRcHc3bm00MS1nOXE5?oc=5"
+       },
+       {
+        "title": "PrimeXBT",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXNwN3NpMHVVZXpRbjhIOG9iQWhjQ3pnU3FXbnY3SFg3RFUxUUpJWXh3RE9qWDAyU3BMTWVQZVFGZG5fRTdGV243ZktTSnpOZ3FlMVNCMkc1VmdZV2JtSFNwSWJVUmZESnBBS1FTRUhzcTVMMm85STgtclpTLW1zcXg2ZHRwbmM0VUM3VlBMUW9GUzR3NkF4eA?oc=5"
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "nombre": "Trump",
+    "puntos": [
      {
-      "texto": "NVIDIA Tokenised BStocks Price Rebounds 6.4% After Selloffs",
+      "texto": "Trump ha manifestado que los tipos de interés actuales son demasiado elevados y ha exigido un recorte gigante por parte de la Reserva Federal.",
       "links": [
        {
-        "title": "MarketForces Africa",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzFMa2JCZ29fQVNoZU1KUVgtNUtFX1FqSUxYem92NWJZeGpTbjZmVTFLS2M2cVIwcDU3S1FKWkxiWm4yMk0ySzd1VkpMWnpwQWVXWUNUOGNZYnJIczA0azUtWlk3YkNsbFI0Q2xnWldqSnBlN1NFbHZlcGVXTTVsaVdEMmxJWXNDcU5yV0dB?oc=5"
+        "title": "Forex Factory",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQajE4V3pRSjFnTm8ybUVaZTh4aFgwZW1SOXRjdWo4cXQzQlUzSmdHalE0SlRvcGpzX01fRUZQcUF3QzU2aC16Nl80SS03NFZKUEJtdWxaYXA3cG1tS2dvbnl0YzBFWjdmcVhfa3VNQ3RPM2RUYmhKYmpRQUNKbno0RGpsaW5DZXllRUHSAY8BQVVfeXFMT2JoWUVIS3VCVlpEbGZYSE1rT3dGUl9NckFIOTBTMXZYTGFHRzNxUW4waVNMWHhscnRqZ3FLc24zZ2FWVVI1WV9YUzRyMWF5M1FlblUtSlFPd0Rzcl9PSmdnUjRoTWhGZGtMNXo1SF9nRC1CMTVic2VJV0dCM1hKWDZsN19RcG5hM3VxMG9pd28?oc=5"
+       },
+       {
+        "title": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRF9pQl80OE43Z2Y1cWZrRmNOckNTTFpYLXRKNHdjSW1obmM3bU1melU3dFRpRHpWYXdkU2FNRmVXRDlCamdnZWNzTW9rb2VnZ2JGYjFIY2s4UUlNT0Z6M3AyNmxmVmdsU2stWmdmcHZhVHJfX3BoR1pSU00xQ0ZUUkVZMlZTcDVsU3lxX0V4ZEtxaHBmeEZ3WXFxcUJkLWtUVXU3NDNUMEJqZ08tTkVlMURfSFhiSm82UzZFaEYwQ2RLZ9IBxwFBVV95cUxPVnRmeHlad0pEZmtPUnEzY0hPSk5PcVRaSTk1SmgxQzhSREFxdG1lOWszbmJrN3BBLUhFa1BxRmhvbG1jbmd0Q2h6NkZ6VlMtMncxQUVFRFpmeUExbXN4Q0ZwNzA4S3VxVEhVemNiNEZIXzVfUFVhR2ZWQnFVMTYxLTRPWi1GaUloSDVxTENpRHlIZmpURjh0ZEhkZ2FhaC1fdlpISFFicVR4UHA2RDRBODBJY1E3dUotdXhOTUhybjRvcFF1ZTdR?oc=5"
        }
       ]
      }
     ]
    }
   ],
-  "agenda": [],
-  "riesgos": []
+  "agenda": [
+   {
+    "hora": "Mié 20:00",
+    "evento": "Decisión de tipos de la Fed y Proyecciones del FOMC",
+    "por_que_importa": "Define el precio oficial del dinero y marca el rumbo monetario para el NQ."
+   },
+   {
+    "hora": "Mié 20:30",
+    "evento": "Rueda de prensa del FOMC",
+    "por_que_importa": "Los inversores analizan el tono de la Fed en busca de pistas sobre futuros movimientos de tipos."
+   },
+   {
+    "hora": "Thu 14:30",
+    "evento": "IPC m/m y a/a / IPC subyacente",
+    "por_que_importa": "Mide la inflación oficial en EE. UU., factor determinante para la política de la Reserva Federal."
+   },
+   {
+    "hora": "Fri 11 20:00",
+    "evento": "Discurso de Waller (miembro del FOMC)",
+    "por_que_importa": "Aporta la visión de un miembro de la Fed tras las decisiones de política monetaria de la semana."
+   }
+  ],
+  "riesgos": [
+   "Una postura monetaria más restrictiva de lo esperado por parte de la Reserva Federal en su reunión de tipos.",
+   "Lecturas de inflación del IPC superiores a las previsiones que incrementen las presiones sobre los activos de riesgo.",
+   "Mayor presión vendedora y continuidad de las dudas sobre los valores de inteligencia artificial y semiconductores."
+  ]
  },
  "archive": [
   {
