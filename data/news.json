@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:31:06Z",
+ "updated_at": "2026-12-06T02:35:52Z",
  "items": [
   {
    "id": "2e90e99104f698",
@@ -9,6 +9,16 @@
    "source": "Pluang",
    "date": "2026-12-06T02:28:30Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "b278a462a37296",
+   "title": "Fed Expected to Raise Rates to 4-4.25%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3pkcE4tbXV2Z3doOEVuSGJTMTc0QUZwUkhPSGRDNl9Rb1NydnFsdXNYamFpTVJQTktlNk9VTzMtU1RxNDQ1eFFJX0VOMnQ2N2lPMXVwc2M2MDJueFpoSGwwV1JvT2lLdmpxY2sxY3NJalF3N2lzTnBsTmp3bzRzaEtaWkVsVG8?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-06T02:28:00Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-05T13:00:02Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "5ff7aff60ef7f7",
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "summary": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "source": "CNBC",
-   "date": "2026-12-05T13:00:01Z",
-   "score": 6,
-   "category": "Macro"
   }
  ]
 }
