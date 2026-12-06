@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T02:45:25Z",
+ "updated_at": "2026-12-06T02:50:11Z",
  "items": [
   {
    "id": "2e90e99104f698",
@@ -62,16 +62,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "5a3d27f2ff2d62",
-   "title": "US Federal Reserve expected to raise rates as inflation bites",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORndHWFdIUXEtb3lueTRxZDNIZDRBTGJwbmRPSG5IcDMybWZqekFUMkplU1owRmtveEJvYXV1LXZ3b1BaODdOc0MyMGt3cGFJbG5aU0Nsd2RxYUJVdkVaYzJpd1RuSkwwckZyWlVUcklUSFkwUnc3bkJTSDVrOXJ3ZU1HRFdGYW5CQ3h0LTdiVmdIaURmTVctTGQ2NVhuS0Y2?oc=5",
-   "source": "The Straits Times",
-   "date": "2026-12-06T01:53:00Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "d6a8d120d64339",
    "title": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets",
    "summary": "",
@@ -90,6 +80,16 @@
    "date": "2026-12-06T01:45:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "5a3d27f2ff2d62",
+   "title": "US Federal Reserve Expected To Raise Rates As Inflation Bites",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ0pGS1N0VWY5VnQ3Q0tCQXk0LTBGWEtHMnZtcmF5V2EtMG5WTEg5UmljRXZwck0tYTJ2cm5CTmFWTl9TTmsxMlVXSVVQYUNycDBidDJsUDFmUmJ5NkxyOFVjOThZMVFpNUdjcC12OC14UDE4b0JwWVdRdVJ6V3Jpb0FlejJqU3NDazc5M0FoQmd1dWxzRU9JRjYtUmpRSkNo?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-06T01:23:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "580ae4008088dc",
@@ -842,6 +842,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "a577489fca3dfe",
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxON1hocGplSl9BSVQxSkZKSkJkUkFCdmtQYm9wT2V6U0FmSURLQVBZUVJIYmIxdUJWY2c5N2o4UDd5Y2lyM3RocVp1cjhKR2tFc0oyNl9yMk5LRm14QnBDQktETGd0b2k2WU1JQTJYc2dzOS1CMG13ckFoWDRPd0pxeERVeEs1eE83cG9OenJSYnc3dlFkMmViN0lJTWQtUVZ4MDh6bTRuY1JJMjk2WDlOZXNjN0xxVE9MOTUxbnhYdGZVQTVfdUIyQks4a0lNLWtTWFU4LUw4b2VuanFfNUxWUzNDU2prWmEzNWcxWll2d19xTW5zb2lEc2E0MUVBLWNvU2kzMQ?oc=5",
+   "source": "Stocktwits",
+   "date": "2026-12-05T15:39:24Z",
+   "score": 9,
+   "category": "Macro"
+  },
+  {
    "id": "aec3b090bd34e9",
    "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
    "summary": "",
@@ -869,6 +879,16 @@
    "source": "Anchorage Daily News",
    "date": "2026-12-05T15:21:07Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "104bccafc63395",
+   "title": "Nasdaq Starts 23-Hour Stock Trading Sunday; Few Firms Plan to Join",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mdHQ0MlA4OFVmby14UWc3V1psS1JBR2dXWXFGMGdZUDY3VjZMdE5PWHNxUG8xaHRxRjBaVGRxZEtwZXhHQUpZTEhEWlQwdXMzZW5ZQzJWbmd5RWpQaTNTNFJQYmR4dWFxaTVCNlp3UVplMVNrU0dLMzZreDk2Zw?oc=5",
+   "source": "The Eastern Herald",
+   "date": "2026-12-05T15:16:41Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -1102,6 +1122,16 @@
    "category": "Mercado"
   },
   {
+   "id": "07b55ad435be18",
+   "title": "Dow Rises 300 Points, Nasdaq Ends Three-Day Rally; Tech Stocks Under Pressure, Nvidia Falls 3%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSGxSOE9VeHhodlRHbmQ5SVdCSEt4ZWhVS1lMNUJOMHBnZG03MFRkQmxENGQ1eVQ1MmVScmU5T3A1Z3M3NVhEQWpXaUphb3I1TGwwN0cxUUZXWUdUSjd2NUplSkVpY3N0Q1hqZUgzOTFvU0dCa295UTUydmNQeEZXRm15Z2Zma1lGZlBvNmoyT2RVN1N5ckxUY3N0RXVSX09jYXZ6bzFpbW5JblVZSXpQc2pGUmhVSlU2R0YwSDRGQm5HZjVuQkEzYi14QlFtUWc?oc=5",
+   "source": "TradingKey",
+   "date": "2026-12-05T13:29:46Z",
+   "score": 15,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "0cf0b17ccef895",
    "title": "Bond Market Triggers Wall Street Risk Warnings As Long Yields Surge",
    "summary": "",
@@ -1169,36 +1199,6 @@
    "source": "FOREX.com",
    "date": "2026-12-05T13:05:54Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2d1a2856ca28bb",
-   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-12-05T13:05:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "143876ed7af1a1",
-   "title": "Fed Likely to Keep Raising Rates Despite Market Decline and Weak Jobs Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMjlpNnZpNWxOM3dlbTYzWEQxTjZVZGEtSjFBdnJpbjdLMUNWb3NDNGI3N3V1WVZpVDJ5SkZWZjJRTzEyNWVYYlgyZjFScThXeXhQZ0pUMlV1NWxOZ0szbnZDZXU5Z3k3eFphYzlQT0FqdVIzT0ZPdW5yY28wTFBNd3owTXRvUzFLQ2ZBV1JXa0diaG1tcWlZeDByRE9GV0k2SmRESTFB?oc=5",
-   "source": "PrimeXBT",
-   "date": "2026-12-05T13:02:12Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ecd861873ea994",
-   "title": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTFoR1hhcnZFUjNWdTB6RHpOWDhoY1I1WGZHcjRjMDB0SVpMRTQzQ05IdlpfWTRWeGhHTWtkTTcyQWdUMTdBR3N4WmpVUzJBWV9xTWtQbWFxUEJQUnRkYWEyVVZSX0U5YkdTZnk2MDVDYU9LMWZpSDBuM1ZQRXdKeFlOTTV1XzlERnc1cjJDOUpEb1htNXkzcy1WYlI2R0xHeU91aVJ3R3VuUWhTRXY3RXFUYUN1cXA3VUc0TndaOUtoNFRtZzFyclhCYVMxSVFuZnI3SFFEbnZKRGFXaWxR?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-05T13:00:02Z",
-   "score": 5,
    "category": "Tecnológicas"
   }
  ]
