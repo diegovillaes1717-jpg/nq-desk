@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T22:09:32Z",
+ "updated_at": "2026-12-06T22:14:17Z",
  "items": [
   {
    "id": "8d6c251f99f01b",
@@ -323,41 +323,41 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal se centra en la actualización y modernización de la regulación bancaria, las pruebas de estrés y la gestión de riesgos globales, mientras procesa las actas de sus reuniones de política de descuento y del FOMC de finales de octubre.",
+  "resumen": "La Reserva Federal se centra en actualizar los marcos de supervisión bancaria, las pruebas de estrés y analizar las perspectivas económicas globales y nacionales. No hay mensajes recientes directos sobre cambios en los tipos de interés, manteniendo la atención en la estabilidad financiera y el crecimiento.",
   "tono": "Neutral",
-  "tono_explicacion": "un tono neutral significa que la Fed mantiene su curso actual sin alterar las expectativas de tipos, por lo que el impacto directo en el NQ depende de los próximos datos económicos.",
+  "tono_explicacion": "un tono neutral significa que la Fed no da pistas claras sobre subidas o recortes inminentes, manteniendo al NQ a la espera de próximos datos macroeconómicos.",
   "puntos": [
    {
     "fecha": "30 nov",
     "quien": "Bowman",
     "titulo": "Actualización sobre supervisión y regulación bancaria",
-    "resumen": "La vicepresidenta de supervisión detalló avances en la modernización de los marcos regulatorios y pruebas de estrés para los bancos.",
+    "resumen": "La Fed avanza en la modernización de la supervisión, incluyendo marcos de pruebas de estrés para grandes bancos y umbrales para la banca comunitaria.",
     "impacto": "Bajo"
    },
    {
     "fecha": "25 nov",
     "quien": "Bowman",
-    "titulo": "Supervisión bancaria en las Américas",
-    "resumen": "Discutió lecciones de fallas bancarias previas y la necesidad de que los reguladores actúen de manera anticipada ante riesgos financieros.",
+    "titulo": "Discurso sobre supervisión bancaria en las Américas",
+    "resumen": "Se destacó la necesidad de que los reguladores bancarios anticipen riesgos futuros y actúen antes de que se materialicen en el sistema financiero.",
     "impacto": "Bajo"
    },
    {
     "fecha": "24 nov",
     "quien": "FOMC",
-    "titulo": "Actas de las reuniones de tipos de descuento",
-    "resumen": "Se publicaron las minutas de las reuniones de la Junta sobre las tasas de descuento aplicadas a las instituciones depositarias en octubre.",
+    "titulo": "Actas de reuniones sobre la tasa de descuento",
+    "resumen": "Publicación de las actas de las reuniones de octubre del Consejo de Gobernadores para revisar las tasas de descuento aplicadas a las instituciones.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
     "titulo": "La economía de EE. UU. en el contexto global",
-    "resumen": "Analizó cómo los shocks geopolíticos, energéticos y comerciales globales afectan tanto a las economías internacionales como a la de EE. UU.",
-    "impacto": "Bajo"
+    "resumen": "Se abordó cómo los choques geopolíticos, el comercio y los precios de la energía afectan tanto a la economía global como a la nacional.",
+    "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Próxima decisión de tipos de la Fed programada para el miércoles 9 a las 20:00.",
+  "que_vigilar": "La decisión de tipos de la Fed y las proyecciones económicas del FOMC el próximo miércoles 9 a las 20:00.",
   "sig": "8daa3104042a46",
-  "generated_at": "2026-12-05T22:12:38Z"
+  "generated_at": "2026-12-06T22:14:19Z"
  }
 }
