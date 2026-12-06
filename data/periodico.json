@@ -1,98 +1,140 @@
 {
- "edition_key": "2026-12-05-semanal",
- "edition": "semanal",
- "edition_name": "Resumen de la semana",
- "generated_at": "2026-12-05T09:07:03Z",
+ "edition_key": "2026-12-06-previa",
+ "edition": "previa",
+ "edition_name": "Previa de la semana",
+ "generated_at": "2026-12-06T17:04:05Z",
  "ai": true,
- "model": "gemini-3.7-flash",
+ "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "El NQ salva la semana (+0,65%) pese al desplome de chips por Nvidia y OpenAI",
-  "en_pocas_palabras": [
-   "Esta semana los gigantes tecnológicos que impulsan el Nasdaq sufrieron una fuerte sacudida el viernes debido a dudas sobre la rentabilidad real de la inteligencia artificial.",
-   "La empresa líder de chips Nvidia cayó casi un 8% tras retrasar un informe financiero oficial obligatorio (el formulario 10-Q) y por noticias de que OpenAI no alcanzaría sus metas de ventas.",
-   "Además, los datos oficiales mostraron que en Estados Unidos se destruyeron 6.000 empleos en vez de crearse los 92.000 previstos, lo que asustó a los inversores sobre la marcha de la economía.",
-   "Para empeorar las cosas, el mercado teme que la Reserva Federal (el banco central de EE. UU.) pueda seguir subiendo los tipos de interés para controlar la inflación.",
-   "Todo esto provocó que el futuro del Nasdaq cayera un 2,6% en un solo día y la volatilidad aumentara, dejando al mercado muy nervioso antes de la reunión de tipos del próximo miércoles."
-  ],
-  "resumen": "El futuro del Nasdaq 100 despidió la semana con una ganancia acumulada del 0,65% en los 26.937,75 puntos, tras sufrir un desplome del 2,6% en la sesión del viernes. La caída estuvo liderada por el retroceso de Nvidia (-7,81%) tras posponer su informe 10-Q y las dudas sobre los ingresos de OpenAI, en una jornada donde las nóminas no agrícolas salieron negativas (-6K) y el VIX se disparó un 17,39% hasta 21,67. La atención de la próxima semana se concentra en la decisión de tipos de la Fed del miércoles con el bono a 10 años en el 5,022%.",
-  "tono": "Mixto",
-  "tono_motivo": "El NQ conservó saldo semanal positivo (+0,65%), pero cerró con un severo castigo diario del -2,6% arrastrado por semiconductores y un informe de empleo negativo.",
-  "claves": [
-   {
-    "titulo": "Venta masiva en chips por Nvidia y OpenAI",
-    "detalle": "Nvidia se hundió un 7,81% tras aplazar la presentación de su formulario 10-Q, mientras un informe apuntó a que OpenAI podría no alcanzar sus objetivos de ingresos del cuarto trimestre, arrastrando a AMD (-8,01%) y AVGO (-7,82%).",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-     },
-     {
-      "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
-     },
-     {
-      "title": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Contracción inesperada del empleo estadounidense",
-    "detalle": "Las nóminas no agrícolas de noviembre cayeron a -6.000 frente a las 92.000 esperadas, con un desempleo situado en el 4,0%, reavivando el temor a un parón económico.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
-     },
-     {
-      "title": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Disparo del VIX y tipos tensos a las puertas de la Fed",
-    "detalle": "El índice VIX escaló un 17,39% hasta 21,67 y el rendimiento del bono a 10 años cerró la semana en 5,022% (+8,6 pb semanales) entre especulaciones de subidas de tipos por parte del banco central.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
-     },
-     {
-      "title": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-     },
-     {
-      "title": "https://www.indiagazette.com/",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Posible entrada de Anthropic en el Nasdaq 100",
-    "detalle": "Con una valoración de 1,7 billones de dólares superando a Tesla, la posible inclusión de Anthropic en el Nasdaq 100 podría generar hasta 12.000 millones de dólares en flujos de compra obligada.",
-    "impacto": "Medio",
-    "links": [
-     {
-      "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5"
-     },
-     {
-      "title": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkJUVTdnRnNLOXhpTWRBMVcya213a3VfV1dnM3RUNGgxWUtKNmZuYmt5RUNuZGh4VmdzRHdHNWtieWxhYnVjbXYwREZCSG0ySVY0MjB5YU5yVGpJY3ZGa3R5MjZVVlFPWUxDQ3pXdGxHbFYxRW8tNW90SWRDeHdRd1lKU191VnRQdzUtOXNQc0R1a2FFWGdIUw?oc=5"
-     }
-    ]
-   }
-  ],
+  "titular": "US stocks face Fed rate decision, CPI data and Broadcom earnings as Nvidia, Bitcoin sell-offs weigh on markets | Hindustan Times",
+  "resumen": "Resumen automático sin IA: añade la clave gratuita de Gemini para recibir el periódico redactado en español.",
+  "tono": "",
+  "tono_motivo": "",
+  "claves": [],
   "secciones": [
+   {
+    "nombre": "Fed y tipos",
+    "puntos": [
+     {
+      "texto": "US stocks face Fed rate decision, CPI data and Broadcom earnings as Nvidia, Bitcoin sell-offs weigh on markets | Hindustan Times",
+      "links": [
+       {
+        "title": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "texto": "Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally",
+      "links": [
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSmgzWXFaWVJjaVJyekZocV9TU0ttcEJEMDB6YWhRaF9scFMyWkdXLXBZSFIzZXlBN0JHdmJ2b04telJJQ2k3VlFkU2YyWFJQOUpmWE16STh6RFJuRmk5azRqYkhpLTluMzJ4Wjg1Zy02ZEpKRnc?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "texto": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Week Ahead: Fed Decides, US Inflation and UK GDP Follow",
+      "links": [
+       {
+        "title": "AskTraders.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnY5SWJwSTZYUHFhY3AyUm1hWk1ZX2FjVWp0aDREblNPZXpNVW1ibkFQUUg3TXFqcjRJZUxma0E3YWhMWEN2T0tqZmZsUHhEM0E1TUQzNzk5UHF6TUhyREEyYXpWclZteGpIR3JCN2hLaW03X2FtOUZyNlNJZERfM0VfQ0FSR1ZWWngwR3lBdzJMUjNY?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Macro",
+    "puntos": [
+     {
+      "texto": "Apple News: Meta Rivalry, AI Shopping Push and Michael Burry's Bearish Bets - Apple (NASDAQ:AAPL)",
+      "links": [
+       {
+        "title": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUh4MFc5ZURiak5zeTQ0SGhNV3dCOXg2eWJWWHhfNDIzaFB5cUtESU1LdEdjTHlEaExmOTVRdndrWktXaC1wWXNkc0VsQnpnMGtQU1dYbDdVUHVjTTAxcEhPMTFrOEZTYjZxcjdPS09KbWktcFZEODJwYmlpc2xCNnJFa0xjQ0JERzgyN2g0MnVCWGRZUXdkV1hZOE82YjlTT3NHZXotbklKRHM?oc=5"
+       }
+      ]
+     }
+    ]
+   },
    {
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Nvidia retrocedió un 7,81% tras demorar su presentación regulatoria 10-Q y acusar el impacto de audiencias públicas que aumentaron el nerviosismo sobre el gasto en inteligencia artificial.",
+      "texto": "Quantum Cryptography Warning Rattles Markets As Money Managers Flee Nvidia (NASDAQ: NVDA), Amazon (NASDAQ: AMZN) and Microsoft (NASDAQ: MSFT)",
+      "links": [
+       {
+        "title": "Foreign Policy Journal",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRGFlRWhKdGNXYjJuRVhvZFRyTXR6Q09RWFJzcDQ5Z2VqaG1UaHd5S1N1RXVkR2UyakV5X3FCcGwwNnZnNEtobDNraU1JaWdEQ1JiWmxRLVp1cFZINV9MeC1neFFSeXdvTE1MLVNLNHhtclg4YkV2RUxHOFhlaktHaUY5TFgzNTZhRm5DaXZkQ3FZdmg3bXFpZ2ZJQnhyS0YzdkhGei1wZzgwem5IUllSR0VrOHhyRm0xZlZQMnJmcDkwYkZwVzdKQUJ6LTVhNWRXYmo1SzFhTnAzaUNRYk9WNVhIcUtLWFVUWHgxU2dhM183aHY2bE5lckl1b21pQkNRcHc3bm00MS1nOXE5?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "NVIDIA Tokenised BStocks Price Rebounds 6.4% After Selloffs",
+      "links": [
+       {
+        "title": "MarketForces Africa",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzFMa2JCZ29fQVNoZU1KUVgtNUtFX1FqSUxYem92NWJZeGpTbjZmVTFLS2M2cVIwcDU3S1FKWkxiWm4yMk0ySzd1VkpMWnpwQWVXWUNUOGNZYnJIczA0azUtWlk3YkNsbFI0Q2xnWldqSnBlN1NFbHZlcGVXTTVsaVdEMmxJWXNDcU5yV0dB?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "agenda": [],
+  "riesgos": []
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-05-semanal",
+   "edition": "semanal",
+   "edition_name": "Resumen de la semana",
+   "generated_at": "2026-12-05T09:07:03Z",
+   "content": {
+    "titular": "El NQ salva la semana (+0,65%) pese al desplome de chips por Nvidia y OpenAI",
+    "en_pocas_palabras": [
+     "Esta semana los gigantes tecnológicos que impulsan el Nasdaq sufrieron una fuerte sacudida el viernes debido a dudas sobre la rentabilidad real de la inteligencia artificial.",
+     "La empresa líder de chips Nvidia cayó casi un 8% tras retrasar un informe financiero oficial obligatorio (el formulario 10-Q) y por noticias de que OpenAI no alcanzaría sus metas de ventas.",
+     "Además, los datos oficiales mostraron que en Estados Unidos se destruyeron 6.000 empleos en vez de crearse los 92.000 previstos, lo que asustó a los inversores sobre la marcha de la economía.",
+     "Para empeorar las cosas, el mercado teme que la Reserva Federal (el banco central de EE. UU.) pueda seguir subiendo los tipos de interés para controlar la inflación.",
+     "Todo esto provocó que el futuro del Nasdaq cayera un 2,6% en un solo día y la volatilidad aumentara, dejando al mercado muy nervioso antes de la reunión de tipos del próximo miércoles."
+    ],
+    "resumen": "El futuro del Nasdaq 100 despidió la semana con una ganancia acumulada del 0,65% en los 26.937,75 puntos, tras sufrir un desplome del 2,6% en la sesión del viernes. La caída estuvo liderada por el retroceso de Nvidia (-7,81%) tras posponer su informe 10-Q y las dudas sobre los ingresos de OpenAI, en una jornada donde las nóminas no agrícolas salieron negativas (-6K) y el VIX se disparó un 17,39% hasta 21,67. La atención de la próxima semana se concentra en la decisión de tipos de la Fed del miércoles con el bono a 10 años en el 5,022%.",
+    "tono": "Mixto",
+    "tono_motivo": "El NQ conservó saldo semanal positivo (+0,65%), pero cerró con un severo castigo diario del -2,6% arrastrado por semiconductores y un informe de empleo negativo.",
+    "claves": [
+     {
+      "titulo": "Venta masiva en chips por Nvidia y OpenAI",
+      "detalle": "Nvidia se hundió un 7,81% tras aplazar la presentación de su formulario 10-Q, mientras un informe apuntó a que OpenAI podría no alcanzar sus objetivos de ingresos del cuarto trimestre, arrastrando a AMD (-8,01%) y AVGO (-7,82%).",
+      "impacto": "Alto",
       "links": [
        {
         "title": "Investor's Business Daily",
@@ -103,30 +145,49 @@
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
        },
        {
-        "title": "Courthouse News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEVPRVkxc3dvTUxHN0NRZEdHNVRseklBeTZ1MUYzaVdiOWdBdUctb3NaMlAzY2gtNXo3eUxNa3NaMzF0VzhZTEFaZGJkS2FTWVY4TEVocFVkTmFPV1BjUTFFNHl6OW01am9NcGRNQ2NmR19FXy1mVHlQdGd2TkxJbmFDeVVnXzVHUll2SA?oc=5"
+        "title": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5"
        }
       ]
      },
      {
-      "texto": "El informe de WSJ sobre debilidad en los ingresos del cuarto trimestre de OpenAI afectó a los proveedores de infraestructura y semiconductores, con desplomes en AMD (-8,01%) y AVGO (-7,82%).",
+      "titulo": "Contracción inesperada del empleo estadounidense",
+      "detalle": "Las nóminas no agrícolas de noviembre cayeron a -6.000 frente a las 92.000 esperadas, con un desempleo situado en el 4,0%, reavivando el temor a un parón económico.",
+      "impacto": "Alto",
       "links": [
        {
-        "title": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5"
+        "title": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
        },
        {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-       },
-       {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5"
+        "title": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
        }
       ]
      },
      {
-      "texto": "Anthropic alcanzó una valoración de 1,7 billones de dólares, superando a Tesla, y su eventual incorporación al Nasdaq 100 podría desatar compras por valor de hasta 12.000 millones de dólares.",
+      "titulo": "Disparo del VIX y tipos tensos a las puertas de la Fed",
+      "detalle": "El índice VIX escaló un 17,39% hasta 21,67 y el rendimiento del bono a 10 años cerró la semana en 5,022% (+8,6 pb semanales) entre especulaciones de subidas de tipos por parte del banco central.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
+       },
+       {
+        "title": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+       },
+       {
+        "title": "https://www.indiagazette.com/",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Posible entrada de Anthropic en el Nasdaq 100",
+      "detalle": "Con una valoración de 1,7 billones de dólares superando a Tesla, la posible inclusión de Anthropic en el Nasdaq 100 podría generar hasta 12.000 millones de dólares en flujos de compra obligada.",
+      "impacto": "Medio",
       "links": [
        {
         "title": "BigGo Finance",
@@ -138,91 +199,143 @@
        }
       ]
      }
-    ]
-   },
-   {
-    "nombre": "Fed y tipos",
-    "puntos": [
+    ],
+    "secciones": [
      {
-      "texto": "Crece el debate de cara a la decisión del FOMC del 9 de diciembre sobre si la Fed mantendrá una postura restrictiva e incluso acometerá alzas adicionales ante una inflación persistente.",
-      "links": [
+      "nombre": "Tecnológicas",
+      "puntos": [
        {
-        "title": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+        "texto": "Nvidia retrocedió un 7,81% tras demorar su presentación regulatoria 10-Q y acusar el impacto de audiencias públicas que aumentaron el nerviosismo sobre el gasto en inteligencia artificial.",
+        "links": [
+         {
+          "title": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+         },
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
+         },
+         {
+          "title": "Courthouse News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEVPRVkxc3dvTUxHN0NRZEdHNVRseklBeTZ1MUYzaVdiOWdBdUctb3NaMlAzY2gtNXo3eUxNa3NaMzF0VzhZTEFaZGJkS2FTWVY4TEVocFVkTmFPV1BjUTFFNHl6OW01am9NcGRNQ2NmR19FXy1mVHlQdGd2TkxJbmFDeVVnXzVHUll2SA?oc=5"
+         }
+        ]
        },
        {
-        "title": "ActionForex",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHQ0WnZIeTNYbFFUT0F6YzB0d05ZX3ducUJnZGR0MGVkY0lEYlNKci1zOVdQajFSUWIxaUhUY2d4M0owV2RPNHNHclZvVXdKVVdJWnhlTWl0UFhjMjhBaGNiUHI1YWtiOGo3MzdLemtLUDVrbGxZMjV5MkJwRFhMUHRwaXhycjE4dmREZE83ZjBac3pwY0UzUHlzZUxMSzUyZlZHRkRoNnpTVjhVLVdPNnlZWmVndU8xbDNXbjNqVUlwR2sxMmc?oc=5"
+        "texto": "El informe de WSJ sobre debilidad en los ingresos del cuarto trimestre de OpenAI afectó a los proveedores de infraestructura y semiconductores, con desplomes en AMD (-8,01%) y AVGO (-7,82%).",
+        "links": [
+         {
+          "title": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5"
+         },
+         {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+         },
+         {
+          "title": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5"
+         }
+        ]
        },
        {
-        "title": "https://www.indiagazette.com/",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
+        "texto": "Anthropic alcanzó una valoración de 1,7 billones de dólares, superando a Tesla, y su eventual incorporación al Nasdaq 100 podría desatar compras por valor de hasta 12.000 millones de dólares.",
+        "links": [
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5"
+         },
+         {
+          "title": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkJUVTdnRnNLOXhpTWRBMVcya213a3VfV1dnM3RUNGgxWUtKNmZuYmt5RUNuZGh4VmdzRHdHNWtieWxhYnVjbXYwREZCSG0ySVY0MjB5YU5yVGpJY3ZGa3R5MjZVVlFPWUxDQ3pXdGxHbFYxRW8tNW90SWRDeHdRd1lKU191VnRQdzUtOXNQc0R1a2FFWGdIUw?oc=5"
+         }
+        ]
        }
       ]
      },
      {
-      "texto": "La rentabilidad del bono del Tesoro estadounidense a 10 años sumó 8,6 puntos básicos en la semana hasta el 5,022%, presionando el coste de capital para el sector tecnológico.",
-      "links": [
+      "nombre": "Fed y tipos",
+      "puntos": [
        {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "nombre": "Macro",
-    "puntos": [
-     {
-      "texto": "El informe laboral de EE. UU. arrojó una pérdida de 6.000 nóminas no agrícolas frente a la creación prevista de 92.000, mientras la tasa de desempleo se situó en el 4,0%.",
-      "links": [
-       {
-        "title": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
+        "texto": "Crece el debate de cara a la decisión del FOMC del 9 de diciembre sobre si la Fed mantendrá una postura restrictiva e incluso acometerá alzas adicionales ante una inflación persistente.",
+        "links": [
+         {
+          "title": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+         },
+         {
+          "title": "ActionForex",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHQ0WnZIeTNYbFFUT0F6YzB0d05ZX3ducUJnZGR0MGVkY0lEYlNKci1zOVdQajFSUWIxaUhUY2d4M0owV2RPNHNHclZvVXdKVVdJWnhlTWl0UFhjMjhBaGNiUHI1YWtiOGo3MzdLemtLUDVrbGxZMjV5MkJwRFhMUHRwaXhycjE4dmREZE83ZjBac3pwY0UzUHlzZUxMSzUyZlZHRkRoNnpTVjhVLVdPNnlZWmVndU8xbDNXbjNqVUlwR2sxMmc?oc=5"
+         },
+         {
+          "title": "https://www.indiagazette.com/",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
+         }
+        ]
        },
        {
-        "title": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "nombre": "Trump",
-    "puntos": [
-     {
-      "texto": "Trump advirtió que las empresas extranjeras podrían enfrentarse a aranceles de hasta el 300% si no construyen plantas en territorio estadounidense.",
-      "links": [
-       {
-        "title": "bloomingbit",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZk85dFN1eW9qQVdXN1dFQWRNQ2VxTFFGTmZyR203em1zTjhPakFGajhKWGhvN0xMcXFkSUJ1MmlDR2V3Q1VBNXB3X1ZadklaWDBzNQ?oc=5"
+        "texto": "La rentabilidad del bono del Tesoro estadounidense a 10 años sumó 8,6 puntos básicos en la semana hasta el 5,022%, presionando el coste de capital para el sector tecnológico.",
+        "links": [
+         {
+          "title": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
+         }
+        ]
        }
       ]
      },
      {
-      "texto": "El expresidente anunció su presencia en la inauguración de las obras de TSMC en Arizona, destacando una inversión de 265.000 millones de dólares en fabricación local de chips.",
-      "links": []
+      "nombre": "Macro",
+      "puntos": [
+       {
+        "texto": "El informe laboral de EE. UU. arrojó una pérdida de 6.000 nóminas no agrícolas frente a la creación prevista de 92.000, mientras la tasa de desempleo se situó en el 4,0%.",
+        "links": [
+         {
+          "title": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
+         },
+         {
+          "title": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "Trump advirtió que las empresas extranjeras podrían enfrentarse a aranceles de hasta el 300% si no construyen plantas en territorio estadounidense.",
+        "links": [
+         {
+          "title": "bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZk85dFN1eW9qQVdXN1dFQWRNQ2VxTFFGTmZyR203em1zTjhPakFGajhKWGhvN0xMcXFkSUJ1MmlDR2V3Q1VBNXB3X1ZadklaWDBzNQ?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "El expresidente anunció su presencia en la inauguración de las obras de TSMC en Arizona, destacando una inversión de 265.000 millones de dólares en fabricación local de chips.",
+        "links": []
+       }
+      ]
      }
+    ],
+    "agenda": [
+     {
+      "hora": "Mié 09 20:00",
+      "evento": "Decisión de tipos de la Fed (FOMC)",
+      "por_que_importa": "Determina las condiciones monetarias de EE. UU., un factor de primer orden para las valoraciones de las grandes firmas de crecimiento del NQ."
+     }
+    ],
+    "riesgos": [
+     "Incertidumbre regulatoria y contable en Nvidia tras la demora en la presentación de su formulario 10-Q.",
+     "Dudas continuadas sobre la rentabilidad del gasto en IA tras los informes de debilidad en ingresos de OpenAI.",
+     "Decisión de tipos de la Fed del miércoles con el rendimiento del bono a 10 años anclado por encima del 5,00%.",
+     "Amenazas de aranceles de hasta el 300% para empresas que no fabriquen en EE. UU., con potencial impacto en cadenas de suministro de hardware."
     ]
    }
-  ],
-  "agenda": [
-   {
-    "hora": "Mié 09 20:00",
-    "evento": "Decisión de tipos de la Fed (FOMC)",
-    "por_que_importa": "Determina las condiciones monetarias de EE. UU., un factor de primer orden para las valoraciones de las grandes firmas de crecimiento del NQ."
-   }
-  ],
-  "riesgos": [
-   "Incertidumbre regulatoria y contable en Nvidia tras la demora en la presentación de su formulario 10-Q.",
-   "Dudas continuadas sobre la rentabilidad del gasto en IA tras los informes de debilidad en ingresos de OpenAI.",
-   "Decisión de tipos de la Fed del miércoles con el rendimiento del bono a 10 años anclado por encima del 5,00%.",
-   "Amenazas de aranceles de hasta el 300% para empresas que no fabriquen en EE. UU., con potencial impacto en cadenas de suministro de hardware."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-04-cierre",
    "edition": "cierre",
@@ -1585,131 +1698,6 @@
      "Un mantenimiento de los rendimientos de los bonos en niveles elevados o superiores al 5% que frene el apetito por el riesgo en tecnológicas.",
      "Nuevos datos macroeconómicos que obliguen a la Reserva Federal a endurecer su política monetaria de forma más agresiva.",
      "Mayor volatilidad derivada del escrutinio político a los líderes del sector de semiconductores e inteligencia artificial."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-01-cierre",
-   "edition": "cierre",
-   "edition_name": "Resumen del cierre",
-   "generated_at": "2026-12-01T21:03:45Z",
-   "content": {
-    "titular": "El Nasdaq 100 sube un 1,83% impulsado por Nvidia y valores tecnológicos a pesar de que el bono a 10 años supera el 5%",
-    "en_pocas_palabras": [
-     "El Nasdaq 100, el índice de las grandes tecnológicas, ha subido con fuerza hoy gracias a las ganancias de empresas de inteligencia artificial como Nvidia.",
-     "Esto importa porque el sector tecnológico se recupera de caídas recientes y alcanza máximos de dos semanas.",
-     "Sin embargo, el rendimiento del bono a 10 años, que mide los tipos de interés a largo plazo, ha superado el 5% debido a datos de empleo sólidos.",
-     "Para el NQ, esto significa que la euforia por la inteligencia artificial choca con la presión de unos tipos de interés más altos."
-    ],
-    "resumen": "El NQ sube un 1,83% hasta los 27.596,25 puntos impulsado por el repunte de los valores tecnológicos y la IA, ignorando temporalmente la subida del bono a 10 años por encima del 5%.",
-    "tono": "Mixto",
-    "tono_motivo": "Fuerte subida del índice respaldada por la tecnología y la IA, pero con la presión al alza de los rendimientos de los bonos y temores sobre los tipos de la Fed.",
-    "claves": [
-     {
-      "titulo": "Fuerte impulso de la Inteligencia Artificial",
-      "detalle": "Nvidia y otros valores de semiconductores lideraron las compras, ayudando a que el índice toque máximos de dos semanas.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1dyRkJ1YkJCU0JHV1VyNFpScjJ1MFhOMXRPV2NpTFVHQm5XSnNtMnRkSkNiRm9PVVU2QkdwcFJvMzhvbW5vcmNCVDNkM3ZIeFBnZm81OExTV3ZnWE5mb19nQUhQSjlwek15ZW1GRGoyX2prbktoT1BkMDdIS2JtMVFibzFKRTR4V251ZG9B?oc=5"
-       },
-       {
-        "title": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5"
-       },
-       {
-        "title": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxoYnVCckxrU25XWW1GUnFTZC1ER1ZhY3M5OEVrX1FwRmJfRXN6Ql9fdktwdk1kZzcwZ011YXZfckFUaDk5eElPUGNFRmI3bC0tVjdNejdadl8xc1ZYeWpTTjgyUkx4RDF3aEs3N2RlcGxrMG1KUlBrOU5wZ042SnRQaXV0dUhyejFaY3ZGOFozUEU?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "El bono a 10 años supera la barrera del 5%",
-      "detalle": "Los rendimientos de la deuda pública treparon por encima del 5% tras unos datos de empleo sólidos que aumentan las apuestas sobre subidas de tipos de la Reserva Federal.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "investingLive",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU1VQV3NiZGtnekRZd0IxcVhOYVlCcnRYQnBrMVQ1TE1Wd0tMOF95TzBRbzVsMm5VeXdDZ0hHM3hXa21STTVuRDZ0V3dFRUJINlFLUF9BTkhNVHFmUjEzdThYeXRMUDhzODRITFQ0Znh5Wk5IRUoxRzhmVHluVkNWWHpXdlU2UGIxU2NkR1ZUcXZpVWJvZGpENVpVYlVqTTNxWFZFVFpudFF0dHAtMllLMmZacnZjc25yYktiNk5sTGptQm1NLWc?oc=5"
-       },
-       {
-        "title": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5"
-       },
-       {
-        "title": "Wolf Street",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjlmSjNTR0FtTjBBX3VRWnVSTUlwdUVaSWlPRUNQcVRjQUk4T3RPU0lyVGNJVXFxSEQ0d2M2NnVmM2phb0lzT0haRmJGVm1zQk01MDNIUWpib1A5MkF1WkVpazNwZURFVktaUUFlc0pNX3RSVkE1VnBNLWlYSGhNM1F2TmJtM3UwNHQwci1FMnNMU3FybXhzRjdsTGI3VmhNOXNUZW82YklnUEQ1Y3UwOEVfV1lEYkY4d3I1ME1oTHk2d0xDVVR2YlR5ZUVJcGxLbWZxRXRRMA?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Datos de empleo JOLTS más altos de lo previsto",
-      "detalle": "Las vacantes de empleo en Estados Unidos se situaron en 7,74 millones frente a los 7,44 millones estimados, mostrando un mercado laboral fuerte.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "Wolf Street",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdjlmSjNTR0FtTjBBX3VRWnVSTUlwdUVaSWlPRUNQcVRjQUk4T3RPU0lyVGNJVXFxSEQ0d2M2NnVmM2phb0lzT0haRmJGVm1zQk01MDNIUWpib1A5MkF1WkVpazNwZURFVktaUUFlc0pNX3RSVkE1VnBNLWlYSGhNM1F2TmJtM3UwNHQwci1FMnNMU3FybXhzRjdsTGI3VmhNOXNUZW82YklnUEQ1Y3UwOEVfV1lEYkY4d3I1ME1oTHk2d0xDVVR2YlR5ZUVJcGxLbWZxRXRRMA?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Nvidia, AMD y Tesla registraron fuertes subidas diarias, impulsando al conjunto del sector de semiconductores y software.",
-        "links": [
-         {
-          "title": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1dyRkJ1YkJCU0JHV1VyNFpScjJ1MFhOMXRPV2NpTFVHQm5XSnNtMnRkSkNiRm9PVVU2QkdwcFJvMzhvbW5vcmNCVDNkM3ZIeFBnZm81OExTV3ZnWE5mb19nQUhQSjlwek15ZW1GRGoyX2prbktoT1BkMDdIS2JtMVFibzFKRTR4V251ZG9B?oc=5"
-         },
-         {
-          "title": "FXEmpire",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGpkN1Z1eGJzblJzX25fbGMtaHVvbUhTLVNRdjByd3IwblBzbV9oVzBiTFMxeFJIcEJITWFQTExUMWFYdzFQZFBoNTZ5RmpqcGNnUXktRy1TdEtqQ0U3MUJfWG55SWZpZWJIc0xZMG5LVFFjTHZlMmFVMFhUOGpsb0pQX1M5ZXdFSUd3Zml1R1lKc3ZmSkliUTRWUGNITUVHVUVHdW05b2kyR0x6U3ZwWXBVMlRwYzV4YTRB?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Amazon e iniciativas de inteligencia artificial acapararon la atención tras anunciar nuevos modelos y movimientos de financiación.",
-        "links": [
-         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-         },
-         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "Los inversores incrementaron sus apuestas sobre futuras subidas de tipos de la Fed tras conocerse la fortaleza del mercado laboral.",
-        "links": [
-         {
-          "title": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTFRaHdwTlhRT3pyb1Q1c2JWNE9sZFpYbFZsWERMNllzblZ5Q3FQei1vQnQ4VmE1b25IUDh2UXhzN2NoTGtjUnE4S092MnNFMUdwRXZ4WTRNbzZlajl2Uno0SHlpeFJxaEFJYnlIbXFtU0NMcWtNX3JMbC1XZWxoZlREcnhNR1lhNVJjVUx6NlNSOXExblU0ZXZoUTZuTG55?oc=5"
-         },
-         {
-          "title": "Mortgage Professional America",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNk1oY1VLeGtKWldORTQ0TmhCS3c1cHpCbzE1bzdLQlZtN3BwM3BpRjZweG01aUlhWm82MHRCSmhoVlQ1VDdwMmg1Y0V3TEJtVkl3SmRlRXVQYUJEdkVZVjg0ZGNQa3pteFdRWDdWNHBfZjBQaDZWRW1fbFRHMW9KYW1USHVIYWs1UFZjMDNZdnl0NkxZYzJJbUlZVnlsWkpaWEhmNzc4SUZHM3NVWHBCa19lMldsMW4zek1BeDdxdEZ1enhmX1JHZzZmNTQ?oc=5"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "agenda": [],
-    "riesgos": [
-     "El sostenimiento del rendimiento del bono a 10 años por encima del 5% y su impacto en las valoraciones tecnológicas.",
-     "La posibilidad de que la Reserva Federal adopte un tono más agresivo ante la fortaleza del mercado laboral."
     ]
    }
   }
