@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T03:04:30Z",
+ "updated_at": "2026-12-06T03:09:17Z",
  "items": [
   {
    "id": "be37f896b7ead2",
@@ -10,6 +10,16 @@
    "date": "2026-12-06T03:02:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "eeefa91b72c0e9",
+   "title": "US Federal Reserve expected to raise rates by 25 basis points to combat inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82elB0NldxaDFkY0Y4N2h5WXBLS3RVdkxSNm1wUDRVdGFMWm5qWm5kaU1JWEtTTjRnTDlHajVWT0FTc252eUdRd0VMdC1rZGlqY3B4RE1jZlE?oc=5",
+   "source": "TRT World",
+   "date": "2026-12-06T02:52:52Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "2e90e99104f698",
@@ -92,6 +102,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "78afefa9a79d6b",
+   "title": "Trump trade war attacks Christmas",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTh4TndFd1pITXdyRnAtWFk4R183cXZRakZmbmM2QWloNHNhRE1nS2QxeWpxY0pjQ0NKUzh5NmtwWlZVWDk3YUk4d1MzOENCNGdHNUY5M3VvNHdBR0plbUoxdWhpWlg2Y2lhMEkzc3dqU29GTkxYRlpta1RLYnFwWXdYT3BFWGNmOG5J0gGLAUFVX3lxTE91OHhOd0V3WkhNd3JGcC1YWThHXzdxdlFqRmZuYzZBaWg0c2FETWdLZDF5anFjSmNDQ0pTOHk2a3BaVlVYOTdhSTh3UzM4Q0I0Z0c1RjkzdW80d0FHSmVtSjF1aGlaWDZjaWEwSTNzd2pTb0ZOTFhGWm1rVEticXBZd1hPcEVYY2Y4bkk?oc=5",
+   "source": "The Korea Times",
+   "date": "2026-12-06T01:36:04Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "5a3d27f2ff2d62",
    "title": "US Federal Reserve Expected To Raise Rates As Inflation Bites",
    "summary": "",
@@ -110,6 +130,16 @@
    "date": "2026-12-06T01:07:14Z",
    "score": 3,
    "category": "Macro"
+  },
+  {
+   "id": "df20ff4a09f395",
+   "title": "Gold prices next week: Optimism returns, market awaits Fed interest rate decision.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2dGRkdKazRsY0N5S2pGeUJZbXd5dk9IUVczNms3Vmg2UWI5VFAxcFVla2UtWk1KbkpNdVI4N1Z3bU1yREFRTmx2MHFCdU5zUXhHOXRTYlBtZnY5RE56V1g1V3UyanoteGlBenk4Y1N6RDF1R29mSjFRaW1LRUJZeE9OV2JVLVpKQkg0MHU2c0pHdTNnTHROVVdWZHdncGFvU1V6QUNKbkp0SmtsSEJv?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-06T00:56:24Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "136647457176d6",
@@ -530,16 +560,6 @@
    "date": "2026-12-05T18:55:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "4d57fe37f68f42",
-   "title": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBvRTRzZmxZV0lrS3dOT3dva0RQYjI0R3B2Q19fYzNHcFRmaUdIU1BNRDZvXzVKbFJaRGVPbkNwZWRyX2stXzBYSjZrellhWGpKSUNDR2VtUnJ6Ykd6MWQyOHpEdmd4U2tMZWt2bXI3UlVDWGFKZVZ2NEZDSkJDbFo0ZzNUU2NMYWowYlNUajBuci1sdTVPeGJHUE1COEYwcHlQZ2JaalpoVnpRcG82czBKUGJnU1U?oc=5",
-   "source": "WHEC.com",
-   "date": "2026-12-05T18:53:25Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "619ca33a56f587",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-05T13:16:22Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "806a80cf74015c",
-   "title": "Nvidia’s 14% drop hits public pensions holding up to $706.6 billion in AI stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUdXZDZkJEdnJxcGI3LWpRY2pNckI2MHN2bTQ1aUhvekxXTXQ4cEJNNVFiSmNCekRlUVpYTDg4NHdaQUptYjB3ZTd6Ukl2eWR2QllVb1NBaFpyMU04cnV2MTNaVmtDNzk5ZDdNTW9UVEh0SFZDNUkzd0ZaSkc?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-05T13:12:29Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "26b18bae5c0924",
-   "title": "Stablecoin Impact Treasury Yields and Dollar Strength",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTQmYzRGxqRVhKd1VtZTNoZVotYUdHVFpPYU02ZlB6cG5OLXdtOUg5OTI1LXJkZ21xZVJWWUhuUEQwMFpQUW8yTU1vQ2ZuamIxUWJBZ1Q1X2RQWEdXdlVTcS1uQ3h0Xy1HVG5qRENuX2xnNXVhN2FuQllYWUU?oc=5",
-   "source": "The Cryptonomist",
-   "date": "2026-12-05T13:12:16Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
