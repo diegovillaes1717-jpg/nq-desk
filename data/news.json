@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-07T19:27:20Z",
+ "updated_at": "2026-12-07T19:32:08Z",
  "items": [
+  {
+   "id": "17f0cc9c68c3d4",
+   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-07T19:31:44Z",
+   "score": 7.5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "23eb47efe81f74",
    "title": "TREASURIES-US yields subdued as Fed, inflation data awaited",
@@ -10,16 +20,6 @@
    "date": "2026-12-07T19:22:14Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "17f0cc9c68c3d4",
-   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-07T19:16:24Z",
-   "score": 7.5,
-   "category": "Tecnológicas"
   },
   {
    "id": "48d2e312d98cb5",
@@ -40,6 +40,26 @@
    "date": "2026-12-07T19:08:01Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "b1d78ebd66aec0",
+   "title": "Jensen Huang Hearing Gets 'SNL' Treatment: Nvidia Controversy Goes Mainstream",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVEgtWW5Gb0hNVHFMNFVYOVgtM2RjQzNNTkltYTRteXJ6NmhLTi0wc2R4WVRJbmdLY3luWGs2TTZnbEd5dTkxRmhyc2JVdEZMX1ozWTljeWpKWHBLSmduc1BRWl91dGttWTZyRHY3V3U3TGhjaC1wMWtnWFV6MXNaYlQyYlRaS2o2WDE2ak1HLVFkbVRncXktZGVibXFoankyU1VzWFFsanZYT0lBZmJKdkpTUnhGZGVzQzJTVUczaGxWb0tBQmpBd3cwTWhaZw?oc=5",
+   "source": "Benzinga",
+   "date": "2026-12-07T19:06:12Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "e8c56ff91a0ecd",
+   "title": "Williams-Sonoma (NYSE:WSM) Defends Margins As Its Home Brands Navigate Tariffs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3EyTkpvX3lsZG9XV3Z3dmROTGdVM1V5ay12WEJrOGlSVTh6ZGF4aUc0SmJDQmFCalpjby11YTZEUURJV1VKdHZLTkx1V09RQWpFWGFLT1EtdU5BUFB4b2k4SUowbi1qcTJ4dzVjcGYtS2FYdVl1WjF4bk9iVGRvRXdYMjVZbm9KSlNkbW9pVTlESzdTZmhDRVdvVnJnU3pTYmNPbTdwZDM0bGtGU0pTTXZhUW1wM2x5?oc=5",
+   "source": "Kalkine Media",
+   "date": "2026-12-07T19:05:00Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "fffd05d3ae6567",
@@ -82,6 +102,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "4698b3e64d38cd",
+   "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-07T18:47:59Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "6fee47710c647d",
    "title": "Trump Calls for Giant Rate Cut Before Fed Decision—Data Worries Economists",
    "summary": "",
@@ -120,6 +150,16 @@
    "date": "2026-12-07T18:39:32Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "8228f9d8051e1a",
+   "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-07T18:38:53Z",
+   "score": 9,
+   "category": "Tecnológicas"
   },
   {
    "id": "cd46a4e51bc2ca",
@@ -552,6 +592,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "878d5eeae85e16",
+   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZzk1V2VTR3c0SVI0VnRQMXBjckRqTzdWREx1eFh4cms3aFFEU29rc2g3S3FkZlo5RDZpbnlrMmdwWnZjSVFVNS1XUDMxSG1YQ1RUN25QaTBBdGpIaTZBYnRKSU9US3NHMk9neFRERjhzZGFSWi1UX0VfTTY2SGsyRzBRbw?oc=5",
+   "source": "Hilton Head Island Packet",
+   "date": "2026-12-07T17:04:09Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "4c2dea16c8b551",
    "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Fort Worth Star-Telegram",
    "summary": "",
@@ -742,16 +792,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "878d5eeae85e16",
-   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRjFENVZsX2JHZWlsRGllRndqbFo5TUtmNHdLc3Vtc3FEMGRrcHZONlp1YkFGRWpVY3ZYUGRRQzE4S1UzYk00elcyZ0RwTy01TjZUVVVIY3ZhaktNdHlVdFlLVElDaGVWc081UWYwTk9sTFN6Nmh0RHRpWmhnMl9DQnEtenRGZXBtdTlST01kV0hsMTVlMmNoaWRB?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-07T16:46:17Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "b24a3f168cf640",
    "title": "Why Did BRP Inc. (TSX:DOO) Post Higher Q3 Revenue but Thinner Margins? Tariffs, Freight and an Early Snowmobile Push",
    "summary": "",
@@ -902,16 +942,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "4698b3e64d38cd",
-   "title": "Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-07T16:09:28Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "5cc10ee88bf642",
    "title": "NY Fed finds moderating expected inflation and anxiety over finances",
    "summary": "",
@@ -952,6 +982,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "341043af8c1710",
+   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates - Scranton Times-Tribune",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb05fdVBFcEVYSkM1SlJTM3ZfSkxtYkx1RHpQblBEQTdZVTZfZlZCOGpaMzB1YmluSzNybFQ5WU5LYW1uc2hpTVFBeHV6dEQzMjNab194clk1U296QlRuNFVOMUZfRVF2QVN3d25YVDdLUzhsOFZXemZQdEJMMWlkT3djVmlhLUJ3dnRjV0ZwbkJVbmZpRlJTemk5MExNUElvdGhOc0JqRFdfTnNZdHp4YjVwc0wzVkVY?oc=5",
+   "source": "Google News",
+   "date": "2026-12-07T15:56:59Z",
+   "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "b9d487f5c35f1f",
    "title": "Dollar Index Falls 0.18% on Weaker Treasury Yields",
    "summary": "",
@@ -960,6 +1000,16 @@
    "date": "2026-12-07T15:56:00Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "82084fe12078ad",
+   "title": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-07T15:54:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "0b92358be2e61b",
@@ -1040,16 +1090,6 @@
    "date": "2026-12-07T15:46:05Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "341043af8c1710",
-   "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVEU2SllSSjZtQWdMSlhQaDFxMlhzRzJoMVFEWWVkUDVUZU5aN1JPVUpjZEdYblc3OHg5aFl4a2pPWWRtYms3NTRwLVBidFpKRjFlWW5EODZTc1FQaXFJODJGVDV0aWpZZmhBa3pZZGVlVzRiaDAxN2FvMnBPalRtcjBXRldvMjN2M3JTZjNXMjNsb05DRDVtZjhPNGwyQ3dKTVVjaHQtbVBOZkRhTWdtazI2TQ?oc=5",
-   "source": "Reading Eagle",
-   "date": "2026-12-07T15:45:21Z",
-   "score": 9,
-   "category": "Fed y tipos"
   },
   {
    "id": "e5a3f9d3d0d001",
@@ -1159,46 +1199,6 @@
    "source": "InvestmentNews",
    "date": "2026-12-07T15:30:45Z",
    "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0733021f78d28c",
-   "title": "The Fed's Last Hike May Be Closer Than the Bond Market Thinks: Goldman Maps the Road Through 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaHFTREFMbkxvYV83djRNNVc4aEhUWWctTFAxVktxeXFNVzNaMUZzbGpLaVA2MDRwNEx2b1Rlc1JFSjhXWDExNGJSblNtOXFaTVE0ZFlfTHVpczFvM1JSZjdVUDZrcHl6ZUtKZ3dFYVBYcVZmRXJlT1NQTW9yaUdQelRR?oc=5",
-   "source": "The Dark Side Of The Boom",
-   "date": "2026-12-07T15:30:31Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "726f6dcca1f43a",
-   "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEdqbGdZT2gwZE50QWxOS3JJaWh4MXFuODZpWkstWFQ3aVVxSnRLMmRIb1ZfN1FmTW50ZnhINFE5YWNTRUEwQnJscXZzMFpoazhVMWNEcjNwZnJIcFBwUExLMnVnZFdQUTNZc2wtSEZxMTVWTlhuamUzMlNVSUxqS1pRQ3F1c0Y1cW5EblJkRnpYc2FJQ1U0WXhrdXpOcGFSZ1A2eFlMSWhGVkpWR3YtTw?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-07T15:28:58Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c79ac37e69cd36",
-   "title": "Why Nvidia Stock Dropped on Monday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXlFU09DY1dNcmJjZWE0ZnNHTkhnRmFHOU14MGQ4b3lMNmZtZ2JJUVIybFJOMzZyUmtRX2N3Q1diQnlxYzJsSnRfSGRZa21YNkdDdmgwWEpzbWFpNjJDdHpldTFrR0kwN21Yc2FiS1R2WXVtQllEWncwaklvRVdkLTlNdw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-07T15:27:51Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "80eb2733dff7fc",
-   "title": "Dollar eases before likely Fed rate hike this week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-07T15:27:49Z",
-   "score": 5,
    "category": "Fed y tipos"
   }
  ]
