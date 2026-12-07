@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-07T17:22:20Z",
+ "updated_at": "2026-12-07T17:27:08Z",
  "items": [
+  {
+   "id": "34d33257740654",
+   "title": "Americans' inflation and employment outlooks improve",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFVzU3hoYXlPcWZNZHlHMFE4N2RPNG1ueGNYU09EVVN4MW9WbWhZalZMQkgxN3EyWWFGVmpvOXA5d2MtckhVNWVpQWpBZ2YzMWRuTW1haVhFejgwRy1hbjJjVXlUSzJOY3VXaUdjZmt3eURuR3FYdnAyRm0yQ2xJd0R2UDc1bGxHdjNKUg?oc=5",
+   "source": "Axios",
+   "date": "2026-12-07T17:25:15Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
+   "id": "02de88aab63bdd",
+   "title": "Dell Stock Slides as Nvidia Filing Delay, Supply Risks Fuel AI Spending Worries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdE5uYTU1VGV5Q3dTY3BmaTlSeUpsaG13QmhiS0diLUdKY19uVkp4TXhvZFpPTHVhYl9oem55UFZiVkZhYU9zaDlQTnFXMmo2UkdPMXNnYlpvMmE5bl9OdW1Idnc5Yi1pbktxT3VVcUZRQmhLeU5fUzNKdlVfUUkxTWRJazF4WDVRWHNMU1J2UkIzNkpibmI1aFN4bW5BMXBFeFZGY0YzUkF3dHZQV2xIa21CY0pTbVhCMkZSTTNoWmk2WlpNZHI1cklWbw?oc=5",
+   "source": "Benzinga",
+   "date": "2026-12-07T17:22:21Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "cc266d4534def1",
    "title": "Fed Expected to Raise Rates Dec. 9: What a Hike Would Mean for Your HELOC and ARM",
@@ -30,6 +50,16 @@
    "date": "2026-12-07T17:15:00Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "4b8d1a4647b121",
+   "title": "Why is Nasdaq 100 down 1.6% today?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0tPS3FUVWFjSzF1clRITEFtd0NVaVg3WDRnUTBpcGMyQjdTUjBlZUZjMm5fc0JBUkhvSUlMa1Uyb05iUFVTUEwwc3pST0w4bkxKYjdDV21wYkQ3eHpYa0dGX3hIeFp1RmxOeWVLRl9PbjhldVRIcUNMNkZwdnA3SkM4bmFLVXBuZ0c0OHd1NA?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-07T17:12:45Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "492c17e1d4130e",
@@ -189,16 +219,6 @@
    "source": "Benzinga",
    "date": "2026-12-07T16:33:25Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6fe3bf63b4fb51",
-   "title": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-07T16:32:48Z",
-   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -500,6 +520,16 @@
    "date": "2026-12-07T15:38:00Z",
    "score": 5,
    "category": "Macro"
+  },
+  {
+   "id": "f85221e8afceaf",
+   "title": "Federal Reserve Faces Heat Over Likely Rate Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRW1GUEdkc3hnVUk4OGU3MGN5aktsZjRVc21TNlYwU3Awb1ppWTEwYms4Z2NVZVBrYnp4REN3NkZJbnZJLV9xcHlSY2V5eEZWN1FGek5sM19PM0FVdlNqcC1JRFZWUGROX3VLT2g4MERDclZSV2xDQjRKbjBScURscTdOT1FuYTg4QWJ5YTVCMHk?oc=5",
+   "source": "JournalArta",
+   "date": "2026-12-07T15:33:19Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "179b2f78d2df88",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-07T14:30:00Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "0f01a701071ff0",
-   "title": "Trump Says There Is “No Real Inflation” Ahead of Wednesday’s Expected Fed Hike. That’s a Big Test for Realty Income",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1g1RkN0enpJN2NRSHBpNURGeTFfc0tRQm4tdVhWd203YnRicmMxNXZXQUo1U0RBYTk0T19PMjNKZzYxVE9iVWhtbVpjNTdSaXpkRDAtRy0xcGRQb0YyNmN4WXQ0RlAwX1U2bEM2SElxYkZVbGZPd2s2TVBvT0pJZDZramUxZF9GQk5xbzVpbXRiV1JrNGNoc2l4WUpab0ZrUWhRMzAtVi1ObFlreXBuUVVzbVZNdmViQ0FDRV9KY1ZCTmRVMVdqQXdxS3VwNkF0aWc?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-07T14:27:16Z",
-   "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "875e4b96e90acf",
-   "title": "Attorney General Todd Blanche Calls Nvidia a “Good Corporate Citizen.” Here’s What That Takes Off the Table",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQzduMjVMbmg4dEItZV9GTlhzOXRmbEo2UGFqdzczeXNuOV9LM2NONUp2STdwWmhJcWp2STh0aTZwN2o2V3h5YTlEOXlPQlRHTnhwalNQRzVDRTgxd2hkdzlvOWw1eWc5dVdyS2IzZmx1Zml2TFkxS004dUJyQnhvVTFPc2xsNmU3SmxJbjE5YkhRNDRzdWx1b2pSNWZ6T0w0dk93X3gxZXQwa1M0RTBaZm9vc2wyU1lsaTJwMFg3TkJDTUhBbFJsOQ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-07T14:27:16Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "52b7366ec78c5c",
-   "title": "Retail investors just cut their Nvidia buying in half, Anthropic by 70%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWExQlcxMVBkZnFmWHZNUTlVZXVCc3BCdkhaQ0c4bkpFTXh2R3MxWHk1TXU2LUwweGk5WUp5cXZoUTdpZ2xkcXpKZE5sNTNHRDBKS0JhMTgtUENfb2xKazVBTW1qc1F5R2VWTWFDN2dzUHFoaHIyYnI4emNyeG5Dc0Q2VFNabXJ3aGdNLUN2andpeE92bnBRaWYyb01qdS1TcDQ5UVBkQXpxM08xYW5GR3VHWjhLZEp5RkFaNmt0UFFlbUx3?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-07T14:27:04Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
