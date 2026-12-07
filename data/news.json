@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-07T19:12:57Z",
+ "updated_at": "2026-12-07T19:17:45Z",
  "items": [
+  {
+   "id": "17f0cc9c68c3d4",
+   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-07T19:16:24Z",
+   "score": 7.5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "48d2e312d98cb5",
+   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "source": "CNBC",
+   "date": "2026-12-07T19:13:25Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
   {
    "id": "fffd05d3ae6567",
    "title": "Stocks Fall as Nvidia Turmoil Pressures the AI Trade",
@@ -80,6 +100,16 @@
    "date": "2026-12-07T18:36:49Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "1e8c24d045e8eb",
+   "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-07T18:36:07Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "6518dd0760f923",
@@ -172,14 +202,14 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "17f0cc9c68c3d4",
-   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-   "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-07T18:00:00Z",
-   "score": 7.5,
-   "category": "Tecnológicas"
+   "id": "3956d77b0e0f86",
+   "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-07T18:01:29Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "50609d602205bf",
@@ -209,16 +239,6 @@
    "source": "Business Insider",
    "date": "2026-12-07T17:47:57Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d0eadab450f61e",
-   "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUZrNGFnUUpKYlAwM2NnSVhFWkFyc25yX0NCcFNrdlRkTE9hb3hCTnVXTWhBUHVKelppYUVseWlHSjRWSlVRbXlRYkdCTThpb0hjWFBXSldaX0wtYV9PdDZxbldDdWxRODI0Qzh1cjhNenY5Q0ROWW4wWnNBakFzUzA3UXBkNk5DSFIwNG1JXzhxV0hNZmYxbHpLSTRfbDFFZHpyREtIOFQ2SnV4SE5ENVlTNWJJVkRpTXdTX1ZwRQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-07T17:44:00Z",
-   "score": 11,
    "category": "Tecnológicas"
   },
   {
@@ -270,6 +290,16 @@
    "date": "2026-12-07T17:37:10Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "352fe28a485eb6",
+   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-07T17:36:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "b1908f573d932f",
@@ -359,6 +389,16 @@
    "source": "TipRanks",
    "date": "2026-12-07T17:30:12Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d0eadab450f61e",
+   "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnk2X0hPempkWVFGcWtha3pTX0l1X2xTcTlDQWlMVG9zU2o1ZmRfcGtWYmEwZ25MblhXUlNhXzBDeVRSYkpVZTEwejBYejg5cm5kZ2NOREJaazM5R2FrMHJ2RzJtSWN6dU5IaGdRcXlpY0NTRFZYd2tzT2tKcE9CX0RqTlBET3FTRlNvNzM3dF9MaXZCVjBlYTF0amV6dlVuam1BRVBBV0owSVZoSXVmYnJkd0tkQXhhWVJpaGMxenZYMDdaVWFvR0Q1bjVEN2RnVnNNUTJfZkdFUWtKR1J5S0g0RkJuTDluQlpZcnZuVGl1Rk9yMkF2aTdqU0xRVnYwZTlR?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-07T17:24:19Z",
+   "score": 11,
    "category": "Tecnológicas"
   },
   {
@@ -895,9 +935,9 @@
    "id": "341043af8c1710",
    "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR09OQkQyb0YyRjQxMVpkVjdDcHpSUTczMnhud0JqalZLbjNxODZXT2h2bEpBQS1oZ2JEZzU0X01DaXFBTG9iQkJweWtOaHlzUl9LTzNpenNCVlllaTNOR1FUQmVsM3dlZHU5Z2JKMGkwVFIwS1haV3BOX01iYWxKQXBndjcxNHZFR0hlLTh2ci1yNUkyTXN1WmJTZGRWam1USW5fbnlfUGk0Yl9wUGxDNFZ3?oc=5",
-   "source": "Daily Camera",
-   "date": "2026-12-07T15:56:55Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnVnanZxdnBIeDhLSzczcjYyYkhFRzJ6cWFpdUtFeEhwNXFCbGYzSmxZd2t1eHpWZ1BDOWxYQWgzMVBUMVM1eTBFa2Z2c01BVG53TDZ1TEpVN0pCazQtbFRkcUgwU05tUUtUOG4xYmYyVnk2YUNFU1o0bUhtZ2lVOFExOWJfYWh1TWhRNGxCTTNOWW85SGR2TEtXYkNva2ZYZ2hUbkw2UDZXb2lUZmJMNGNlNGU?oc=5",
+   "source": "The Citizens' Voice",
+   "date": "2026-12-07T15:56:51Z",
    "score": 9,
    "category": "Fed y tipos"
   },
@@ -950,16 +990,6 @@
    "date": "2026-12-07T15:51:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "c79ac37e69cd36",
-   "title": "Why Nvidia Stock Dropped on Monday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVpJSldqLWtmeEVJaUxYbnRhalZrZTJ2d054Ul9CYWo2bHNHVnItOWVJaEptVkNhRGYwR2V3eWxMU2Y4Y0IxM0N3czc2RXBsdE9CWWVqOFpwY085Y0Fralo2UkwxV3BqYUNXRGExRzRzamlaOVFKMG1TYTY3Y2RjdGNqSHhKbkRvNzZ1UXVpZm1aYy1OYUt4QXpRaHQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-07T15:47:51Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "6bcf45fa183388",
@@ -1132,6 +1162,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c79ac37e69cd36",
+   "title": "Why Nvidia Stock Dropped on Monday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXlFU09DY1dNcmJjZWE0ZnNHTkhnRmFHOU14MGQ4b3lMNmZtZ2JJUVIybFJOMzZyUmtRX2N3Q1diQnlxYzJsSnRfSGRZa21YNkdDdmgwWEpzbWFpNjJDdHpldTFrR0kwN21Yc2FiS1R2WXVtQllEWncwaklvRVdkLTlNdw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-07T15:27:51Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "80eb2733dff7fc",
    "title": "Dollar eases before likely Fed rate hike this week",
    "summary": "",
@@ -1160,46 +1200,6 @@
    "date": "2026-12-07T15:23:58Z",
    "score": 11,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "441bca330d54f8",
-   "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MamNTQkpsYkZmQWtUZzQ0RWQxTlF2Z0M2MjhpVnhhemZ2aDVsMk1wcTlpUWRNRHl1MmdEVGNJcHNPZ2VYd3V6dkFUUUs0cE4tTHhVbXlLTV9udVV1R210UmwyMA?oc=5",
-   "source": "BeInCrypto",
-   "date": "2026-12-07T15:21:29Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "57b2fffca2fb60",
-   "title": "Nvidia Stock Falls Below $140: Is Now the Time to Buy?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rYzlXZnRKUFNGVDRMXzhXSTZtQXBYeGUzRENZOEtvTDFwT0p4dExXaklOWnQ2eFFuS1ZRa2FqOWZDWVFfSW9pdTJFeEtuRVE1MW5KWnVGWjZ5S3lqQWNhZ3Y1VV9ERUhKVTJZRmxDcERqRXoxenFCNzZzdWVMUQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-07T15:19:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9e1b7c99ee5724",
-   "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-07T15:18:30Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8c54daaa3d3445",
-   "title": "Wall Street tumbles as AI and chip makers fall; NASDAQ 100 and S&P 500 drop up to 1.3%; Nvidia falls 7%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDdNbGI0bUVnSTh4cXdCVVIwMGNsTE0wNUUyZHdjOFRSUEpaMUd1V1RSSmVTLVZOTGRuTExEc244b3RvamlqTllnejhoUjBUdUhFS0EtSHhSR1VDbm5RSHdWT3VZZHhDRmxzaVRnZmtZSlhrYVNJc3M3SVBhVE9QcGF6V0l3TXBPVENjZWFSQWhBVlBCX0pCb0s0ZUhXSkgtckM5ZFp0bFFqblVnTUhtQzNLWkdDX3JtUFlld01ocmF4X1F6VVJRRk5WZ3k2cl9GS0Y1Vm1zSm9nWXhPdV9vQWR2WTlkY1prMFFrUkpMRTc1bGl1MnFuaF9EbmVXX1FnMkotdXZHMjM?oc=5",
-   "source": "Dailyhunt",
-   "date": "2026-12-07T15:12:18Z",
-   "score": 9,
-   "category": "Tecnológicas"
   }
  ]
 }
