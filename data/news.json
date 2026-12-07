@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-07T23:26:39Z",
+ "updated_at": "2026-12-07T23:31:25Z",
  "items": [
+  {
+   "id": "48d2e312d98cb5",
+   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "source": "CNBC",
+   "date": "2026-12-07T23:29:43Z",
+   "score": 5.0,
+   "category": "Tecnológicas"
+  },
   {
    "id": "2dcc48c8ce1e42",
    "title": "AI & Tech Brief: Nvidia has more pain ahead",
@@ -40,6 +50,16 @@
    "date": "2026-12-07T23:06:00Z",
    "score": 5.0,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "1e8c24d045e8eb",
+   "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-07T22:55:56Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "e3abbb91082541",
@@ -129,6 +149,16 @@
    "source": "Reuters",
    "date": "2026-12-07T22:39:54Z",
    "score": 12,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "337c0721765c8b",
+   "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPenhkelBtVndrWTJkZmZ3YXk2ZHhfQ0dzVGFQVUV1LVVVOVNfalgwdlFpRDR1TEM4SGpzbFBseUt1VFdlVkZ4c0MxM29kWGZpbTNGNW5WRHBodDV3NXBFU0YwTE9ZUjJoU3ZPdzg4NEpxdzRmaUJtejFzbHZzUEp4Vk5nSjdPZ1E0UnZfNzhOWlc4S1BkZ091aTdmbWtvejVlNlotag?oc=5",
+   "source": "FOREX.com",
+   "date": "2026-12-07T22:38:27Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -260,16 +290,6 @@
    "date": "2026-12-07T21:46:00Z",
    "score": 9,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "337c0721765c8b",
-   "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVU9KQ0VlbURKZHFwdlFPbXBGaXNHV0Y0MnVZZlFhOXVPTlBBMVE2RVNoTXFVeVJmTm16NnJTRWRyZC1nTGxsVnVxSUEybTdWbVU5M3RhRExQTGhiUUVDOTZaWThLREVzbFhPNWdZWWt4dU5oanBPdmNsdHRGNm5EZGx3dUNzQUw1ZWJ5dlJCNlFoYjY3UUcxM25QYjc3bWVqaFRRazFR?oc=5",
-   "source": "StoneX",
-   "date": "2026-12-07T21:44:17Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "e7e9c2749b1083",
@@ -782,16 +802,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "48d2e312d98cb5",
-   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "summary": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Huang.",
-   "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "source": "CNBC",
-   "date": "2026-12-07T19:41:33Z",
-   "score": 5.0,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "5253227b8973e0",
    "title": "NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Retreats As Tesla Dives 10%",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-07T18:02:49Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "50609d602205bf",
-   "title": "Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmt4Nl8wcENoSnhjX3dNT3BjUW5ZQWg4RkY0c3VqdXBhX3BxcGVfdUhhMlI4OVZTWjBETlF2MEp0MC1rbmRGRVZ0VEYyR19TR05qeGVSc2NZaF9mUndzeC1EQ1BwclNwTkxMR1hBd04xN0V1a080T0xyNnYtMEQyVXoyS3BudXM3MFdZVUdRNENPQVRZWE1USlFyYw?oc=5",
-   "source": "Realtor.com",
-   "date": "2026-12-07T17:57:49Z",
-   "score": 5,
-   "category": "Fed y tipos"
   }
  ]
 }
