@@ -325,6 +325,20 @@
    "_tried_at": "2026-12-04T18:45:51Z"
   },
   {
+   "id": "dfe6ccef6675ec",
+   "title": "Habla el secretario del Tesoro (Bessent)",
+   "title_en": "Treasury Sec Bessent Speaks",
+   "date": "2026-12-08T14:30:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Bonos",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Discursos"
+  },
+  {
    "id": "35ebecb35dfbf8",
    "title": "Decisión de tipos de la Fed",
    "title_en": "Federal Funds Rate",
@@ -451,7 +465,7 @@
    "type": "Discursos"
   }
  ],
- "fetched_at": "2026-12-08T14:20:27Z",
+ "fetched_at": "2026-12-08T14:49:11Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
