@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:04:56Z",
+ "updated_at": "2026-12-08T07:09:47Z",
  "items": [
   {
    "id": "dda60a6246d344",
@@ -30,6 +30,16 @@
    "date": "2026-12-08T06:31:00Z",
    "score": 7,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "5e6bf384277888",
+   "title": "The Reserve Bank of Australia holds rates steady after five consecutive hikes! A rate hike by the Federal Reserve this week is all but certain; will it provide clues about rate cuts next year?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNelN2TEpXcTJCQ0NIdThYUm5YNnBwN1lvR3dZUE9tZWhNNFJxWEFlV1ZmRWJfVTFFeG85bDFRLTlzT1g1dG1HblRmVkF3b2V2b3N0QUV2OUk1QzVJdkxaZFAyU1RtZ3gwY3hIQkNLVWNwUkRJNk1GcXlCYlFFNTB3TmtrYnplc2licTh2M25PeG1LMkltVTAtbGZpWWxIWlcwRUJNVXpB?oc=5",
+   "source": "Moomoo",
+   "date": "2026-12-08T06:25:30Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "b5d1c34b486771",
@@ -72,16 +82,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "33ea97b0619e6e",
-   "title": "Nasdaq 100 Index",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WbGl3X2pxVGxQLW9uSmxtVGwwWDA3aW4xTTl4SDZnSXlNbUJDSWgweThpRXozeWYxdXI4MnRnMXBNZUQ5TVlTaWpFNUxSMndtYjNodDdkLXY5R1A2VnlKQVVJaS1JM0lIOUE?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-08T05:54:07Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "da0bcd8a24c2c3",
    "title": "Gold holds steady as markets await Fed decision",
    "summary": "",
@@ -89,16 +89,6 @@
    "source": "CNBC",
    "date": "2026-12-08T05:46:53Z",
    "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "b7a86ab17c5d75",
-   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zaWlKbXRCa2VfNTNZcHZDcEIzM1FVVGtzT2xveTFGNVdWZV9nMnFERS1kbGJUenlZdVNYR3A0SlJKNVJVTm1GclREanpoT1lyVk91Um1Wdnh4Z2xWLVZFU01tRHptSjJ6RzRzamtyZVF3TTR0c29veEZUWjNaSVXSAYQBQVVfeXFMUHBmRzk3R0g0cXMyckhwWmxaRHVwTXJfcDY0dTV2YzNna2wzS3lLbldsZXBnZ1RLUkE5dmg1N3c0eG16dW9CMThwdFh4Q3FYa0ZYQWtXTTlXaldPbDBoZEs2dTBtQ1M3RDRKOVdjSVlSNW5TeVdYZEJmTU1WamNrbkkyZGE4?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-08T05:46:50Z",
-   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -275,9 +265,9 @@
    "id": "43184d65eab0f5",
    "title": "Aussie dollar near one-year low after RBA hold, Fed looms",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-08T04:21:51Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT3BhTDdqdjcxYzJ3b0tGbmJYU0x2Q2tqdXRCa1p6aXlXV1FyZ3lrckN5ZHJXM2E3YnhhZ25POW5XRXZ3NjB4NDF4UWc3UWVzTW1SYmhENmtwaDMxdVd4dnhuNHFGNjk2RklTLXp6ZTc0dkJyenAzdGRXM0V2WjhncmgzU0ZzOFoxTHJ1dmFyTkdQaFR0TFJnbFdoOA?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08T04:20:00Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -432,10 +422,20 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2aae45627d5241",
+   "title": "Indian 10-year bond yield seen trading at 7.20-7.40% as global cues weigh: Report",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVBOTmxDajh4bkFEd04zelY0c2RJN3RLT2NGTUQzajBMc1RzU2ZRUk1oUE1lRjRYYUhMcXR1aXJ6LWtULS1BQ2ppUzZXOG93Zk9wSUN2VEJwWW5hNksybFF5M0R5OWFZREk3dDF6RnNFZ1lRZEh0TGhDcktDVFJIOFR6eTFBM2tPOXNaX0hyQklPNjBTRlI2MkFhaW5XTWhtSUQzVG5Id3J6czdSMkVobWZpLXFnckFLSDBnc2pQNGk?oc=5",
+   "source": "Big News Network.com",
+   "date": "2026-12-08T02:59:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "900135aedeab5b",
    "title": "Trump warns Fed of 'unhappy' response if it raises interest rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaDBjMjBoN05nOXQ0ekE5TTJYdWVzRFhIQ0dmR1VaR0dKZG8wRnZnQURIbzBIdjJRcGlUYk9SeGd2UUdJczRoNXM1aVF0eXFUMnFRQ3BiU0FjdnpVek15LUJkVEtvZENtaWg5V0EtZnFXLTdHUldhQ25wRWdremxGSWp1dGNaS3dUYjM4dTZLVU9VdFhjRXplSU5sMnRMem9FZDg1Q3h3UjVDMEdCVEM0MnhZbTJKN29nS1VGanVoQ29hdkZBV1Q2ZHFva08zUk96dnRXc1RwUVhuZDhIQ2FPWg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGY3ZjdSUG5qbHVTVUR3Q0xabWEtMUVoZmFUczM0VkpQelNuN0NNaGtGMjdXbzhRSVBnZFZzZEVZVWRXUGtXUk5tdnRfV2NaaDNuR0pzay02WEFnMVZhcWhuTDdVQXB5bF9HZGxQT0NGWVZXQ2tRVmlnd09BcDhIbEVoMktNMFNCalN4MkJwTzhpX210U0hkM1Q4OUZxS1llUFJzMnBTcWh6NzVpSk1icnBYanVlWVI5ZnRYMXhmOFE2U1EtMjdmNDl1NUFhclNXN01jVFpONk5XYlozSklncTRQN0ZhXzdmSHZ3QdIB5gFBVV95cUxPWUxXdGo4T0s0cHQ5bzVabTJKaC0tLWZTODQybGEzZExTdVdnRGlJS3FqSTZrbjV5MW9SUlY4V25HdWpaZnd3VXJSbWJfY2EtR2RIRklBQXM3TXRMZXZTQWk3dG93eUdBTmczNWJZaDlkOXZ4c3hZd0FWVGZ2M1JTWTVQMms4Z3N3SG42SC1va1hLMzBMczE4S1BxYWV3d0lYdzlQQTRZRGJickZ6WFlZamFhZy1UMmJKcVdhUHlkUDdWLU1SellBVW5VSWJ1bFFvQmZSYkhpczNTXzFOczRwR1hIcEloQQ?oc=5",
    "source": "The Economic Times",
    "date": "2026-12-08T02:58:34Z",
    "score": 5,
@@ -470,16 +470,6 @@
    "date": "2026-12-08T02:53:54Z",
    "score": 4,
    "category": "Mercado"
-  },
-  {
-   "id": "2aae45627d5241",
-   "title": "Indian 10-year bond yield seen trading at 7.20-7.40% as global cues weigh: Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZkZxR1JTenJRdVUteWJnb1dxZ0VyVlMzRFE0NEFxVWxFTlA0VWs3QTNoQk8yM0FrMUlvZ1FZUHNGWmZpTHZsbFQ1c2VpYW03aDdISW9mMGJfWkllaFlacnhhWFVuZ3Q2Um9fUG1WMkl3UHBOQWdNOHF3RW1kbG5UNEtlVDFzNkRmR0FoMVJNa0NyNFgzM1F6c0FMMHB2TThCZHNxVVpsN192R2s2em1jOHRldENXaDdyNmN4a3llcDlKRVNOQ2VB?oc=5",
-   "source": "ANI News",
-   "date": "2026-12-08T02:49:00Z",
-   "score": 3,
-   "category": "Fed y tipos"
   },
   {
    "id": "4c1eac764d7d63",
@@ -712,6 +702,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b7a86ab17c5d75",
+   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-08T01:04:39Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "91b16df5f02bc5",
    "title": "Aussie dollar near one-year low after RBA hold, Fed looms - Merced Sun-Star",
    "summary": "",
@@ -765,8 +765,8 @@
    "id": "552b6da6f1f140",
    "title": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU1VSb0FCUW5YdU9qbHhXV0ZIelNfQjNrYXlWSVI4T2hWaE5QMDNxWXNlRzY4VWJIRVFpZXNmUE9CbWt5VXUxUnZzdjlrZlBZTUtIZTJjZzNISkZtX2pWaUJGa3BlSEhsWWQxejNnN1p4YVZaY2JRa01aYWZxWTctaE1tNm9lVDdRM2UwaEJ6V0tWcXBCX3VQZkRVNkFKTUt5STVNc2FYMHVEdnQwdG1TRWNaNWRfUV9WZnFONzZGQnp6THBZa3gwWTlHbUo3c3Bs?oc=5",
-   "source": "WXII",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2l3LU9Jb1p1dHBtd29oSWV4eHlsbVNORTBfSWk5ZVMzZEJ2c3VWQlJIVGYxWmE0UmZGdTVsd3hlUWtLYzhmb25GY1F1U3lpZXo1RkJKampVdnN4WXU3Yl9iMnJwTU80c2xhR3Flb1pINHFLNllPNWVCV1RhZ2lLOGtTU3FjblBxdVpkTThpMWkwbTA1dDc1Q0w0b1V0YXdSMjllNWV5S1ExR1dzMnptd21yWXZEWlp3Ulp4M2hFQzJYWHFOMDFxNVBUd3JCZw?oc=5",
+   "source": "WPBF",
    "date": "2026-12-08T00:53:00Z",
    "score": 5,
    "category": "Fed y tipos"
