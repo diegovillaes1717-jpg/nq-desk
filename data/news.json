@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-08T19:51:20Z",
+ "updated_at": "2026-12-08T19:56:05Z",
  "items": [
+  {
+   "id": "9ad69dfefebb83",
+   "title": "We're buying more shares of this chipmaker ahead of a key catalyst",
+   "summary": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+   "source": "CNBC",
+   "date": "2026-12-08T19:52:39Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "45d59391732151",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "source": "CNBC",
+   "date": "2026-12-08T19:52:12Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "f432f9750eb659",
    "title": "Anthropic to Join Nasdaq 100 Index on December 21, Is Now a Good Time to Buy?",
@@ -10,6 +30,16 @@
    "date": "2026-12-08T19:48:31Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b2a8d00568d739",
+   "title": "Higher Treasury yields make quality bonds more ...",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUi1YMm84eWVOeGtRbFJwLVVIcGJva3NUdkpHSmk3b3J0a3VWMVNvX2U2NFBucFpiVmdpSnY1N3hoQ2dGRktoZ29jRFdCQ3lhNEpLYjF0M1lubDBWMlZLVGtvME5WYTJWVHZWWGtxSktZTTU0dmR4elFoU3RZeUtaY3ZVc2hDQkFNQVBzSFQzRzJyNGRhVzdhRUpR?oc=5",
+   "source": "Pluang",
+   "date": "2026-12-08T19:43:24Z",
+   "score": 3,
+   "category": "Fed y tipos"
   },
   {
    "id": "d463fd57d53973",
@@ -102,6 +132,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f9a628e97f329f",
+   "title": "Fed rate decision: what mortgage pros need to watch Wednesday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2VjRXZUcU94cGo2LWFpR21ndFVBdjJCQkdXM0w0RmlRZGVHRWJMS2xFRW1kTG5ZbWxVeXZ1UFJxUEh1Y3lpaFNFdGktTXlGUHlGaHJOYWRMWmMyWHREWGZHN19GUXZ1eFJkUVViME5sTjZhakxuUk1ISHpHWWpVQkVoSWdINUdNQWgzYUJKWnI4UVFhV0FCRmR5MXlxNVJReURfYmVOTVoyeHNBeXJfQmRfekNLaFVLNUFzNW00X3UxTk52c1E?oc=5",
+   "source": "Mortgage Professional America",
+   "date": "2026-12-08T19:16:44Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "d710772c476d5c",
    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
@@ -182,16 +222,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "f9a628e97f329f",
-   "title": "Fed rate decision: what mortgage pros need to watch Wednesday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2VjRXZUcU94cGo2LWFpR21ndFVBdjJCQkdXM0w0RmlRZGVHRWJMS2xFRW1kTG5ZbWxVeXZ1UFJxUEh1Y3lpaFNFdGktTXlGUHlGaHJOYWRMWmMyWHREWGZHN19GUXZ1eFJkUVViME5sTjZhakxuUk1ISHpHWWpVQkVoSWdINUdNQWgzYUJKWnI4UVFhV0FCRmR5MXlxNVJReURfYmVOTVoyeHNBeXJfQmRfekNLaFVLNUFzNW00X3UxTk52c1E?oc=5",
-   "source": "Mortgage Professional America",
-   "date": "2026-12-08T19:03:42Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "ec85b527a1fb5e",
    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
    "summary": "",
@@ -230,16 +260,6 @@
    "date": "2026-12-08T18:53:05Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "45d59391732151",
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "source": "CNBC",
-   "date": "2026-12-08T18:46:38Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "f451f5eb635559",
@@ -732,6 +752,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f36f51617ce065",
+   "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUhxT09qVEV3TGJfQTZmRlEtYnh5QmZEc2RfcC1CWGJjczdpRXZsUktRai1CQTZLRE9qT1lTODA2TmEzQVdHUzZRTGJPWkY5MXJHMVhFeHJuWVVjVlVCenFfLWl5Ykt6Sk9kMXVEc0FleDZSSlJJNFoxcmdlcFZkNnYzdjVIUThLYXA0TDF4NWc4ZFF4NkRVMTgxVjN2aWVoNDlXRmo2OVdjNlZUbC1SMjB1Qng2UQ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-08T17:06:38Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "e75ddcd5937fd0",
    "title": "U.S. 10-year Treasury yield returns above 5% as markets await the Fed’s final 2026 policy decision.",
    "summary": "",
@@ -778,16 +808,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeU5ucmNXcnA4b25qcDBRemRMTzBzenR0LWZnaFFidUo1OWc0cmlPMXFYeGhaX3EtbXV0Y0gxeTB0V3l5TkZmdGFuZVRvcnNhVTMyZjFTUGR1WWZWdjAydmhxOTZWRWt6QnJqX2Z4MG5qVnljWXZTMjZzb3VIRmhMQlFRZW90VUZtZ1RGd09XNkR5WU9jNmdjYUpWeVNTeUt4ZTVXMGdqdC1nRDBTRXlDcjU1alQzQ1g1TlFsOEtFWmZrOWhFT0V5YnlB?oc=5",
    "source": "TradingView",
    "date": "2026-12-08T17:01:59Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "83c097f3e85412",
-   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-08T17:00:41Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -862,16 +882,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "78367b360162a6",
-   "title": "Among the Top 3 Rate-Sensitive Picks, Which Handles 5% Treasury Yields Best: SPDR S&P 500 ETF Trust (NYSEARCA:SPY), Lennar (NYSE:LEN) or Toll Brothers (NYSE:TOL)?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNzYyejlVNFNJMFJCeXNTRTQwaGNFN2VpelVfcEpMWTczd3lXMEd5bU9wcl9sb18wNFdkU1BCbGJ4MWlNR3pnWVViX2dxbEgwaTU4S2tJLXd1aTgyOUYwdzktZnhWUDY3b2N5Y0VPUEFxWm1jbVhoUjJpeUNEOFJJeDZRS0J5TUk2aW5ncm5mWFN3UTdZejJGM0x6dDlkdzdnSjJKMnlJTFozWGNMZzZlWkpiUlhWWkxTQjBTcWdacU12UTgwMEZ6Y0tjNVlDdlVzczBGZ01abXNyZkZIaDlVZGpId2hoZ2NqVXJyTUVzT0kyaktGdmo2UmFxejNxMG5yR3JrUFRUa21PRW9jUmdfRQ?oc=5",
-   "source": "kalkine.ca",
-   "date": "2026-12-08T16:54:00Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "f2f91070bf9364",
    "title": "Following Toll's Earnings Shortfall, Could Builders Like Lennar (NYSE:LEN) Weather 5% Treasury Yields?",
    "summary": "",
@@ -879,6 +889,16 @@
    "source": "kalkine.ca",
    "date": "2026-12-08T16:54:00Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "78367b360162a6",
+   "title": "Among the Top 3 Rate-Sensitive Picks, Which Handles 5% Treasury Yields Best: SPDR S&P 500 ETF Trust (NYSEARCA:SPY), Lennar (NYSE:LEN) or Toll Brothers (NYSE:TOL)?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPNzYyejlVNFNJMFJCeXNTRTQwaGNFN2VpelVfcEpMWTczd3lXMEd5bU9wcl9sb18wNFdkU1BCbGJ4MWlNR3pnWVViX2dxbEgwaTU4S2tJLXd1aTgyOUYwdzktZnhWUDY3b2N5Y0VPUEFxWm1jbVhoUjJpeUNEOFJJeDZRS0J5TUk2aW5ncm5mWFN3UTdZejJGM0x6dDlkdzdnSjJKMnlJTFozWGNMZzZlWkpiUlhWWkxTQjBTcWdacU12UTgwMEZ6Y0tjNVlDdlVzczBGZ01abXNyZkZIaDlVZGpId2hoZ2NqVXJyTUVzT0kyaktGdmo2UmFxejNxMG5yR3JrUFRUa21PRW9jUmdfRQ?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-08T16:54:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -890,16 +910,6 @@
    "date": "2026-12-08T16:54:00Z",
    "score": 13,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "f36f51617ce065",
-   "title": "Opinion: Microsoft Is 19% Below Its High. 23x Fiscal 2028 Earnings Would Take It Back to $556",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnZvbzRtdEVoWGozd3ZDLUNYV0VXXzhNOHJJd1VXWXhweXA2cy1CT1ZHdWVkZkRwYTg3OTh4U2dkSEdDZXZhc1hMRUpUbC1qdWJJem5Pa21RS0lZLWZlbllUeFY1UjFPT0txTG1DTi1LTG5FQnJhdlB4a3Z6LWdERzZGdTd5UWF3a2Zaakh3bnFZU0lCdk5QeDdJTTI?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T16:53:14Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "5655c06f047409",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-08T15:38:00Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "ae09d235780308",
-   "title": "Fed poised to raise interest rates despite Trump's demands for cuts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbVhFY1BnX0o4UjFERnA3RTJXd1N4Q2pIU3ZLZlJ0c1NJd0p0TWhfWUZTUk1GaWNOdVJ0TGtwdjR2S05MR29WY2xyandmLWs0bGN1V3dXR2JQLXI3TkV2bGVucEVlb0VDdkZya2NicTVxTFBERGZ5MXNVc2FLSFR5RTRxZUhTbXpqUHMwNl9hc3pYOWJNcV9jTFN5NU9GUnM?oc=5",
-   "source": "WTKR",
-   "date": "2026-12-08T15:37:21Z",
-   "score": 5,
-   "category": "Fed y tipos"
   }
  ]
 }
