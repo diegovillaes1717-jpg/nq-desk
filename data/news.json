@@ -1,15 +1,55 @@
 {
- "updated_at": "2026-12-08T16:59:31Z",
+ "updated_at": "2026-12-08T17:04:18Z",
  "items": [
   {
    "id": "d8359043d26e59",
    "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-   "summary": "",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "source": "CNBC",
-   "date": "2026-12-08T16:58:01Z",
+   "date": "2026-12-08T16:59:24Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "ec4a7699d7b329",
+   "title": "What to expect from this week's Fed meeting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQTdlZmE5c2pCWS13QzdsTjJ0OEtIUjk5c05tWEpZUVlYSlZMQkcxTW5nY09FblBDeGxiMDN0M1NjVklEVkpqOE5fc3Bma3hQZDhGSDAydjRmTTdmVHRVTUNMVDFWX3Fwb2xGNnJ3?oc=5",
+   "source": "Axios",
+   "date": "2026-12-08T16:59:22Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "686386ff9d8e48",
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVRkZXlTa2hub1FBeHZTbGpya25KcGJDQjVzWlRUSTA2aUYxUUE3a2ZJeVpJSU5FRC1ja09ZZmVCMVhKYXhhY2tDdWpSazZfaTcwMmk1Z2JMemRwV2w4cGdpQm53RFRjcXRfQ0trSnlweU5pTEh1a0duSnN2X0U2RU9CUEI5MlJmUU1tNFAxOGpNXzZOS0lLTzVrVVUyMzNTcm5KOTVzT01xVmhqMmViT0dZdlNhekctSThkUg?oc=5",
+   "source": "NBC News",
+   "date": "2026-12-08T16:59:16Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "64e68192ad82f0",
+   "title": "Stocks Reverse Early Gains as Nvidia Falters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelpyN2FWeU5WVUVraUVJS2hFZHlITjdEeHJQNjNyRGRURmdPb3RwNklHVHFiN09PSHFlelFtSzFTVWZScnZtTDNjMVRrQU1YTGVQa28tVUVWMG45OUo2MFF3U05KR1gyMmZtMzRNbzZQbGwxN1Jnd2IzZ05pLUNrX0t3dGZDQmRsd0dwSEtLOU5JTHhkMmhWUnJibERYSlJsZ2ZGVk5HWS0?oc=5",
+   "source": "Schaeffer's Investment Research",
+   "date": "2026-12-08T16:55:58Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "08d6f8526e03a0",
+   "title": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+   "source": "CNBC",
+   "date": "2026-12-08T16:54:37Z",
+   "score": 4,
+   "category": "Mercado"
   },
   {
    "id": "f6f10f23568dca",
@@ -82,6 +122,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "1b964153ce4fce",
+   "title": "Fed Expected to Hike Again This Week; Wall Street Fears Repeat of 2018 Selloff, but Barclays, HSBC and UBS Say AI Has Its Back This Time",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTjA0WllaVGlDQ05UNWZqNm56WVVrSWc1NmlGbmxMUEYtZTMxOGdiRFRyWW5wbkNtd29iWDExWnFkYWZkVFhEX2F4bllsSzB6bnUtVlBUb0QzT1pUMmFVcUlpcGpFZXhOZHlUZDRIYjVPNXFWVmc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-08T16:35:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "1f122707178be7",
    "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
    "summary": "",
@@ -90,6 +140,16 @@
    "date": "2026-12-08T16:30:22Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "4ad34606bd89ea",
+   "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+   "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
+   "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-08T16:27:27Z",
+   "score": 7.5,
+   "category": "Fed y tipos"
   },
   {
    "id": "7f60095e06adb3",
@@ -130,6 +190,16 @@
    "date": "2026-12-08T16:03:10Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "a6bb7694168fd6",
+   "title": "Hanford's Faraday Future faces NASDAQ delisting again | Around Kings County",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObW44by1tRXhGX21RSWVjd2FoaGpqNGkyTFBuMHF3dms5Yl9WTHV2ZWlXTzRleGRXX2xwSlRCTk9vamoxTjV6NmxWNDhJWmJSM2hEMUpUdEJfRmhhTklubFBFX0tnNFVnUTZUMWwxRHVmdUw4V2FwTzVNQlItZEVCUF8tUndsNjBqLVkya2p4TFZuQVpvMVNNMk1Db0UyNkpWWW1DcWt2TC1tNTlpNFNpbkhlVFJtZ2RUbVhpbDVYbHJiRmkweEMzMjlNUFRZYUJfTU4wSTBPVDR3V0F4bVhmeF9sM3RjblBEbDlUYkpGQTPSAfYBQVVfeXFMUFdZSFpEcjNTNkVoTlBBdEhBOXYxRktOREpFTC1SSnhuaG1hY05WWFpYY0wzWHRJaHAyNzM3MTBkY3JMcWRxNVY1WHNjZU4tbzFZT1I5WVVyX2p2bkV0VTk3MjBMaExZWXhkaFo5QkYwR1kxb2dfbGxXdEUzRE9wel9UOXFpNFZXVjY2SmtNT05iVjdYangtcEY1UGlBWFBPckJRUzQ4M2xvb191VXlzb2dkM3diT01JNlZXek1rb2o1cHZtb05WNjVtWUVoYTN6M25MUkFyWWt3OC1wRkxqUHFqdEl2TVlpVjRpXzFQRFh0VVJkMzV3?oc=5",
+   "source": "Hanford Sentinel",
+   "date": "2026-12-08T16:00:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "7ac78515a976d9",
@@ -592,10 +662,20 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "19a0eb3c547b3c",
+   "title": "Zacks Investment Ideas feature highlights: Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNk1xb1lHdXIwRUVkbUtFMEJ3MGRwSEZVc1NGd3dGeFN4ZFNtSVo1VWt4cDNweXkzLWwwcFFyem1WbmI0VTFMNnpFaThPc3lvUlhZS01Ea0Q0cktldFE4Qm1zTWtRdTJpWkVKSkZkZmJ1c1VkMzQtWGJBVTJtSmR3bnVTM1VPOHFvTVE?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-08T14:00:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1854d06d3581f5",
    "title": "Customs releases seized bulk Scotch, as tariff dispute with UK nears resolution",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmtPYWVjUi1FVU91MnVBMTFSZU1JTHl3V0pyeGtnMDlKTmxZdkhieWNfUE8zSjI4T01YUDZyZUg4V2FqSC05R0FIeTczbUJXOGphUGNHZm9USFdWbnV2Rkk1VHIzcWh0SlFGTnZMd2dnQ3FJcU5QLS1GOVQ3M1h0QlpJbU1xZktLWklvTi1fN0tUMnZvalpIUlhkZDB3SEE2Sk4ycFV4clQweWQzZ0lsMFRvX0dSbmdpQWRDUm91Y1U2YnhJTW5MN0RrVjBPM3du0gHXAUFVX3lxTFBBWEs2SXJSOEFpZFczYjZjQUszb2YwSkR5SUtNQkVfcTlXSVpUZnBUVVEyV2NVbmRELU83aThaV2hOV0RfTE13anZrUloxNjFQTmtXQVRKNHctbE42Yi1pM1hzdEJWY3lNYW5zMU81YnFNc1dRbnZuZ3c1NTNhenZkc0FFdEFBeGVOV01US3NXRzhtMFJ5YUpueGxHNDlabnZ1emw0N0xmX192YXhXS2pIQmhUQUVneTdLRkxZV3lfdGt4NXlVaTRIWlN4ZzIzVndtQmN6S1NJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVhLNklyUjhBaWRXM2I2Y0FLM29mMEpEeUlLTUJFX3E5V0laVGZwVFVRMldjVW5kRC1PN2k4WldoTldEX0xNd2p2a1JaMTYxUE5rV0FUSjR3LWxONmItaTNYc3RCVmN5TWFuczFPNWJxTXNXUW52bmd3NTUzYXp2ZHNBRXRBQXhlTldNVEtzV0c4bTBSeWFKbnhsRzQ5Wm52dXpsNDdMZl9fdmF4V0tqSEJoVEFFZ3k3S0ZMWVd5X3RreDV5VWk0SFpTeGcyM1Z3bUJjektTSdIB1wFBVV95cUxQQVhLNklyUjhBaWRXM2I2Y0FLM29mMEpEeUlLTUJFX3E5V0laVGZwVFVRMldjVW5kRC1PN2k4WldoTldEX0xNd2p2a1JaMTYxUE5rV0FUSjR3LWxONmItaTNYc3RCVmN5TWFuczFPNWJxTXNXUW52bmd3NTUzYXp2ZHNBRXRBQXhlTldNVEtzV0c4bTBSeWFKbnhsRzQ5Wm52dXpsNDdMZl9fdmF4V0tqSEJoVEFFZ3k3S0ZMWVd5X3RreDV5VWk0SFpTeGcyM1Z3bUJjektTSQ?oc=5",
    "source": "The Financial Express",
    "date": "2026-12-08T13:57:46Z",
    "score": 3,
@@ -1118,86 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
    "source": "Bloomberg",
    "date": "2026-12-08T12:29:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0205a0ad0dda0b",
-   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-08T12:29:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9b917af59d5af4",
-   "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS21DMmRfTFpZTEZmNktyWm1Id0lKc3VOblQ0QUZYM2kzWnZ6d1h1NTdjWHktS0VWZFo3VUw2c01xeFNZck9qVi1oN0FEaVdSQUo3QWRuM1VJR1l2SWw3dklLdUQ0Z0NsMkhfTE1McVRfQXV0TzBvUnQxUW5OOVFscmc0d2NIWTlKY1hZdVhVN3JrN0xPb3lVVG43VW1sUkNLYXdmSk42SzF0UGF3WldYS3I5ejRVaHNhMjZoYlBuRm9CRGdjRmZiVzBWRHQ5dzBPVFM2bTdTcw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T12:26:08Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "164a9093d13cae",
-   "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEFXTW5UZTJSUEI0TWFQclIzdkRmdFRWUmRHZFI1VlJIWHRWZV9Kb0ExTFRGZC03UGdGRjlLOUZxeDJPOXhrY01VM2g4LTJkR1RreFBlM3Z3YVBNRmpuc19ZZF9aQ1JiQ3NabWhWcTE1MmFucm1TT2FBLVo4dHlnZDh5M2N4d1BmMmJnbmRLcnAxanRqdEc3RlNR?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T12:26:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "64bb17bdf49d6c",
-   "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-   "summary": "Plus, why one analyst compares Apple’s stock to Walmart’s, and what a government shutdown could mean for your travel plans if Congress misses Friday’s deadline.",
-   "link": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-08T12:25:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ac2350b2d0945a",
-   "title": "U.S. Stock Preview | All three major futures are up, with the Nasdaq rising 0.67%; finance chiefs from five U.S. states are calling for a delay in Anthropic's inclusion in U.S. stock indexes; NVIDIA is up nearly 2% in pre-market trading, as reports suggest it may su",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG1VTC0zTnR6RGFGcVdVYkcxaDZxWHBpYmZJYlNkWlZvdE54WUM2enFyQVRMWE1XZVNUeS0tV0Y4OGZSQmlSUndjTUNUM01Gb2NISWg1RlZBWkxEaERUTzdiR0VkWVpodkg2TzJNMl9kODBMU2pkTWVIelBLT2pPaWpxVURTZHdnWmplSFZYZFh1SXVIUU5OMzZYaw?oc=5",
-   "source": "富途牛牛",
-   "date": "2026-12-08T12:22:00Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b105b8e4f6a76b",
-   "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTkstUUdMT2RIU1BLMXZ3SWx2N2t1UThqbVZJRWh3c0xjcmRTTmlrYzZuLVJERGx5WElicGxyeTJEMS1HejlCd0NZSEQ2MVc0SnNpRWlKZVZmbjNVWlAtV2lOdVVZdGFwODdCS2dMTzJXeVdZNHplYkhGNWVnc1pLaDhJVi1JUVhmZ25kSFlJaUwtWVJHWmZqQldwcGpTWEFYcGtRMjNZSTNoVllnT0E?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-08T12:22:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e28e445b58542a",
-   "title": "Experts agree: The Fed might halt the US Dollar rally",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1ZEa2k3TFFqUHFZT0pXN1pwRFVJX0pNSjZFMGxDZVVTQUtZSDFVWWVHeWc2dGNGZFFyc2tXdFg5aGlZSDVBSU1hNTZFUi02cUZkcDRPUHJndWtPVTVEM1hfQkVtMWp1QUdtS2RlcXZjQkZYWXFTY1N5NXBVaWpnMTR6Y01wMElzX0JGckNIejJmLWN0UWpIV0gxZw?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-08T12:21:10Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "5502eb10f34f29",
-   "title": "Nick Timiraos: Warsh’s Remarks and Fed Dot Plot May Be Key to Rate-Hike Decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3ctQ3N2akNiS1NGRGswb1JGMFRuR1N0VXlfdzZrbG00eHpzWWh3bUZtTHQ4bk9OTTM5ZEFaRy1hbkNUNmFXZ0xtazRfRkh6d1Y0RmtsLUlKbGlqQkdvaldscHlMWW5seUZKV0djRnBlVlZwXzBnZUt5NXVrN0pzV1JZVXlCa2ZVSVpBZ2l6Y29fMmROMDJUZFU4Vk9Tbk5nUVpJam1ua2ZvWkJSTzFPNDFNVWUzVmdKaTkzcV9PNFFXUzdVVGpOUi1EZDJ3ZEZpSENhWnlUS282QQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-08T12:20:48Z",
    "score": 4,
    "category": "Fed y tipos"
   }
