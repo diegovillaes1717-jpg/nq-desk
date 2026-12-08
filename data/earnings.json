@@ -285,53 +285,61 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un panorama mixto con fuertes sorpresas positivas en gigantes como Nvidia, aunque el mercado experimenta presión bajista por caídas recientes y preocupaciones sobre chips. El Nasdaq reacciona con volatilidad a la espera de los próximos reportes del sector tecnológico.",
+  "resumen": "La última presentación de Nvidia cumplió expectativas con un sólido beneficio por acción, aunque el mercado ha reaccionado con preocupación ante retrasos en informes regulatorios y dudas en el sector. En general, los resultados mixtos de las grandes tecnológicas han generado cierta cautela y volatilidad en los futuros del Nasdaq.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Resultados sólidos con presión bursátil",
-    "resumen": "Presentó un BPA real de 2.68 superando lo estimado, aunque la acción enfrenta caídas y problemas recientes de archivo.",
+    "titulo": "Supera expectativas",
+    "resumen": "Presentó un beneficio por acción de 2.68 superando lo estimado, pero la acción sufre presión bajista por problemas regulatorios y retrasos en su informe.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
-    "empresa": "Alphabet (Google)",
-    "titulo": "Decepción en beneficios",
-    "resumen": "Registró un BPA real de 2.12 frente a los 3.00 estimados, decepcionando al mercado con una gran caída en la sorpresa.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Meta",
-    "titulo": "Fuerte tropiezo en el BPA",
-    "resumen": "El BPA real quedó muy por debajo de lo esperado por el consenso, marcando una fuerte contracción en las cuentas trimestrales.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
+    "empresa": "Palantir",
+    "titulo": "Sólido crecimiento",
+    "resumen": "BPA real de 0.44 frente a los 0.41 estimados, impulsando la confianza de los inversores en la compañía.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "30 sep",
     "empresa": "Microsoft",
-    "titulo": "Superación moderada",
-    "resumen": "Reportó un BPA real de 4.89 superando ligeramente la estimación de 4.72, manteniendo la estabilidad en el índice.",
+    "titulo": "Resultados positivos",
+    "resumen": "BPA real de 4.89 superando ligeramente la estimación de mercado, manteniendo un impacto favorable en el índice.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Apple",
-    "titulo": "Cuentas en positivo",
-    "resumen": "Superó las expectativas de beneficios por acción con un real de 2.1 frente a los 1.98 estimados.",
+    "titulo": "BPA por encima de lo previsto",
+    "resumen": "Reportó un beneficio por acción de 2.1 superando el pronóstico, apoyando la estabilidad del Nasdaq.",
     "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Alphabet",
+    "titulo": "Decepción en beneficios",
+    "resumen": "El BPA real de 2.12 quedó notablemente por debajo de los 3.01 estimados, generando un impacto negativo considerable.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Meta",
+    "titulo": "Fuerte decepción",
+    "resumen": "Reportó un BPA de 3.83 muy por debajo de los 5.42 esperados, castigando fuertemente la cotización.",
+    "resultado": "Decepciona",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
-  "que_vigilar": "Vigilar de cerca los informes de semiconductores, las tensiones con los chips de IA y la reacción del mercado ante los próximos datos macroeconómicos y de la Fed.",
-  "sig": "94bb9309ee2fc2",
-  "generated_at": "2026-12-08T01:54:21Z"
+  "proximos": "Los próximos resultados clave son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
+  "que_vigilar": "Vigilar de cerca la evolución de los informes regulatorios de Nvidia y las próximas publicaciones del sector de semiconductores para evaluar la reacción en el Nasdaq.",
+  "sig": "62c1377fcd13ba",
+  "generated_at": "2026-12-08T04:55:50Z"
  },
  "updated_at": "2026-12-07T23:45:48Z"
 }
