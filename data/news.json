@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-08T14:20:41Z",
+ "updated_at": "2026-12-08T14:25:28Z",
  "items": [
+  {
+   "id": "d1c91b666b1083",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "source": "CNBC",
+   "date": "2026-12-08T14:24:19Z",
+   "score": 5,
+   "category": "Macro"
+  },
+  {
+   "id": "ff3f36d7b25ffe",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "source": "CNBC",
+   "date": "2026-12-08T14:21:12Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "bc6b8ef8681feb",
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
@@ -10,16 +30,6 @@
    "date": "2026-12-08T14:15:00Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "ff3f36d7b25ffe",
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "source": "CNBC",
-   "date": "2026-12-08T14:13:23Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "ec2e90065af83d",
@@ -632,6 +642,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "7961856af426fa",
+   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUE4aWx0ei1lbkxfV0VDRTVHMmstTmhwWWs4NUFTT1V5V0swbFd0Q0dMZGtFYmZqNjFVVkliM0tuUjBreVFkbFBmVVpYZzFrT1VlTTN5VlFkNXNJQTRYbjQyLXhlWlk1RjBBZzhxQjBLaHNqQTlzeXdiSXFTOEpQa0NGbEhxX1dIQi1SUEwzWHlJc2EyaGI3eHkzQkYwS1d3NzE4WnlldmFqT25naDJRSFpB?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-08T12:11:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "c143d91f57322a",
    "title": "Analysts’ Opinions Are Mixed on These Technology Stocks: UiPath (PATH), Apple (AAPL) and Box (BOX)",
    "summary": "",
@@ -680,16 +700,6 @@
    "date": "2026-12-08T12:02:00Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "d1c91b666b1083",
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "source": "CNBC",
-   "date": "2026-12-08T12:00:01Z",
-   "score": 5,
-   "category": "Macro"
   },
   {
    "id": "99aec2f1f25a4d",
@@ -749,16 +759,6 @@
    "source": "CNBC",
    "date": "2026-12-08T11:52:24Z",
    "score": 7.0,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7961856af426fa",
-   "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here’s What Happened When SpaceX Did the Same Thing.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGFtNHRQZG5ibkFFOVZYNEhmNV9ZeUxYbmV6RUtDMHdpR3pYV1ZJSVRiTnBDSU9tMzJic0poRkh0UzVGOXBWOXViREdyc2t2MlRUNlFFRGVyTm5iTS13OTh1Mzh2VDdjcTljaWZlR05Qa1haOVBuVTBOQm5hMkgxNi1DY1NfLWxkZjlocDVNZzh1bjM0MzdQN3RTZzd3OGttcDBBeDdRRzhpbm9idlNoTGo3TGs4SjR5U2RTamYzbFVFR3RwajIyVHBkcVgtTWRm?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-08T11:51:01Z",
-   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -912,6 +912,26 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f42f766c2b4e26",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTHZqM0R1TFVqUzRuMmdlS3VMYmh6TW1vQmQycHhFVVRxTEF1T0NCdHF0cjFkdXdRYW52RURRU1NqdzNjcXdpTTRvTlZ4TXFqUUFLaE1CXzVFSGRXaFBtTGVWeEdzcTdZbUEwZVdScm5YVi1tZl8tQXFjUFRjMl9sby1neVBiU0JfQkk1TUIwZ2LSAZYBQVVfeXFMTU14XzVVLU90VEQ2X2Q4Vm53d2JxWFBDdkstYk14NFdNU3FwcmFFRmJ5d2Q2b2hHWnlxZER4akN3SzFXZ28tZmU0OFYzWDM1cDBmY1l1dHJQTUwyMnBjSWtFRmZVbGY4YzNYcXkyd2x2SThja0wyVjZfVWtZNW9Wb1dQcEFNZmU4bFkwZGV3eHN1b2VOclJR?oc=5",
+   "source": "Forex Factory",
+   "date": "2026-12-08T11:31:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ff5a246f7c5d7d",
+   "title": "Nvidia Stock Prediction 2027: Can NVDA Reach $252?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHRTS2FkRE94QWRBckhGaWVxX3BXOXAyQnhoWUNwUFQ5WG9hMVRVTTdXNVZsQ3dGbGVzNXRyaHc3dy00YTVoOXoxVWdyMkdqM3ExZVN5bVVJUl96UTRuTFg4TDduaFhwblpwZnZvUThMaXl4NFhnbTQyYmRTVUlMZl9LWklQUFRCMGZwbzQ5RVrSAZYBQVVfeXFMTUVHTE1Vb3M4V3R4UFB4Y0tVc2VKcEhNSEFVNDFybkd3VHNoWWlfWDVGbXBlV2pkUWJiWTh0RWpfQkk1VG5EczluZjVvUGNNTU9XdHRDa19SR1liZ1l4VE10Y2VXVFF5ZWlEeUtKLVZQcnNUWTNOaVJqWEY4OUFyaFEzZXFjaVByUE9Hd3hycEdrU0Q2MmRB?oc=5",
+   "source": "Coinpedia",
+   "date": "2026-12-08T11:30:19Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7ade0f9d1434eb",
    "title": "AI Stock Jitters Are No Reason to Prolong Too-High Inflation",
    "summary": "",
@@ -1040,16 +1060,6 @@
    "date": "2026-12-08T11:04:27Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "ff5a246f7c5d7d",
-   "title": "Nvidia Stock Prediction 2027: Can NVDA Reach $252?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHRTS2FkRE94QWRBckhGaWVxX3BXOXAyQnhoWUNwUFQ5WG9hMVRVTTdXNVZsQ3dGbGVzNXRyaHc3dy00YTVoOXoxVWdyMkdqM3ExZVN5bVVJUl96UTRuTFg4TDduaFhwblpwZnZvUThMaXl4NFhnbTQyYmRTVUlMZl9LWklQUFRCMGZwbzQ5RVrSAZYBQVVfeXFMTUVHTE1Vb3M4V3R4UFB4Y0tVc2VKcEhNSEFVNDFybkd3VHNoWWlfWDVGbXBlV2pkUWJiWTh0RWpfQkk1VG5EczluZjVvUGNNTU9XdHRDa19SR1liZ1l4VE10Y2VXVFF5ZWlEeUtKLVZQcnNUWTNOaVJqWEY4OUFyaFEzZXFjaVByUE9Hd3hycEdrU0Q2MmRB?oc=5",
-   "source": "Coinpedia",
-   "date": "2026-12-08T11:03:19Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "690698d640a554",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-08T10:42:32Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "5737ad6d19bd9d",
-   "title": "India Relaxes Scotch Import Tariffs Amid UK Trade Dispute",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3YwUGN3MHJnVW40cm00VG9tbUR2ZkpnRmtYVnJIenZpQ25wZGFVOE01aHZMTGpSWXhhYmJvaTl5UlBfOVhkMG1qV1dXSy1TVFB1SHNCbmc1c2lzeEtpQmNKb05jQjZ6RzctbDlXVloyVTVZS29GbEpnMzV1NGdUYmZxQ29aaERORlRaeWVBdE1rV0ZtUnNXWXJxd0U2TjlHTXc?oc=5",
-   "source": "Global Banking & Finance Review",
-   "date": "2026-12-08T10:36:15Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
