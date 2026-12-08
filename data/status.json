@@ -7,23 +7,23 @@
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-08T01:35:04Z",
+   "at": "2026-12-08T01:43:40Z",
    "errors": 0
   },
   "noticias": {
    "ok": true,
-   "at": "2026-12-08T01:35:07Z",
+   "at": "2026-12-08T01:43:43Z",
    "items": 120,
    "feed_errors": 1
   },
   "fed": {
    "ok": true,
-   "at": "2026-12-08T01:35:07Z",
+   "at": "2026-12-08T01:43:44Z",
    "items": 45
   },
   "trump": {
    "ok": true,
-   "at": "2026-12-08T01:35:08Z",
+   "at": "2026-12-08T01:43:44Z",
    "new": 0
   },
   "resultados": {
@@ -33,13 +33,13 @@
   },
   "resultados_ia": {
    "ok": false,
-   "at": "2026-12-08T01:39:01Z",
-   "error": "Gemini: Unterminated string starting at: line 7 column 14 (char 457)",
+   "at": "2026-12-08T01:45:50Z",
+   "error": "Gemini: HTTP Error 503: Service Unavailable",
    "last_ok": null
   }
  },
- "gemini_model": "gemini-3.5-flash",
- "updated_at": "2026-12-08T01:39:01Z",
+ "gemini_model": "gemini-3.6-flash",
+ "updated_at": "2026-12-08T01:45:50Z",
  "demo": false,
  "gemini": true,
  "finnhub": false
