@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:29:14Z",
+ "updated_at": "2026-12-08T18:34:01Z",
  "items": [
   {
    "id": "45d59391732151",
@@ -7,7 +7,7 @@
    "summary": "",
    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
    "source": "CNBC",
-   "date": "2026-12-08T18:27:22Z",
+   "date": "2026-12-08T18:32:18Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -129,6 +129,16 @@
    "source": "Gotrade",
    "date": "2026-12-08T17:46:00Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f249e80ba8b90c",
+   "title": "US accuses Chinese CEO of funneling Nvidia tech to China 'on behalf of' Megaspeed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFM3dHFsMTAtel8ydkVqTWw2NHJYaVBKX1puVTk0d1RGMTZJSU1hT2hZdHpxRTZTNXEzTjNkcmszSlQ4aGlkblpWamt3SEpZVm9jdkZQYlhmTmhsSWpzU0hpSFViX3VVTXRVZ0t1WC00dVpJWFpXelhBVHJycWhNRFlVM0Z5LVlYcHJ1TGlkYS1qenVsbHh5RHBsSGxmeEN4ZkhZ?oc=5",
+   "source": "Business Insider",
+   "date": "2026-12-08T17:44:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -592,6 +602,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0a455e3f2bcf4c",
+   "title": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ0tzUkJjYkI3cjJJRGxYekEyM1hMNGlWa0tJMlJod0JyUllHeXQ0MXFVdFRLVkZpNW9mcjNpZ1FzRVBRSXMwVjhXRVVaamhLUUtXVWU2NDNjdjl0QzdlY3dVV1NpZUxyMThhWFYtRlNfSW1YUVhURlZKSmVVcm03NHNpLUthZUxWVm1kOU1LWXBncUFnNmZOVUE1R2lONG1pY1l6bDJpS2xhZmc0QzZEbVNSbVp4cm43MWVUZ3ZzN2FYWDhWRjFRUEFkZ2lzc05TYlRPajd5bzlFTTd5bzlCMG5JSHJGQUxoZGc?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-08T16:30:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "4ad34606bd89ea",
    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
    "summary": "Traders expect the Fed to raise rates this week, but with a stock market on edge and AI capex growth set to slow, some market experts expect a bond rally.",
@@ -610,6 +630,16 @@
    "date": "2026-12-08T16:23:06Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "21fbeb50aeda28",
+   "title": "Jay Hatfield on S&P 500 9,000, the Fed and stock picks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNak1JUXJJR3lEV19oNERFMGVCM1pqNjdBNW9ETmZGWmZFS1RpYjdKNFZKUm1BbnM3RDdiSGdiYkd4VVZhRTZtaTdRdEYxQmhpR2ZPOTdBMFpqRVJrZXpRUlhhQVBoam1lWjdCOHhaOGVRV1VIdmxPS3p4djNvSkhmWTNsOUF4V29SZi05RFp3UGF6Si1Ed2h4ak5HaVpnbWZ0NlJRSENjb0VabzQwc2lHbW9IYw?oc=5",
+   "source": "Opening Bell Daily",
+   "date": "2026-12-08T16:11:32Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "1c4aba153b0177",
@@ -1142,6 +1172,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "dfec0d36b16bd8",
+   "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE55amlvUHNfLVdpNTNQOFdYQzd0WE1VRWlEOTg2M3Q1QTN1U0Qya3ZpNW0ybGQ2SHNnNllB?oc=5",
+   "source": "Howl.Link",
+   "date": "2026-12-08T14:06:58Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "951f575bf0aa2f",
    "title": "Higher Rates Now, Emergency Cuts Later (NASDAQ:TLT)",
    "summary": "",
@@ -1158,46 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-08T14:02:01Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "19a0eb3c547b3c",
-   "title": "Zacks Investment Ideas feature highlights: Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNk1xb1lHdXIwRUVkbUtFMEJ3MGRwSEZVc1NGd3dGeFN4ZFNtSVo1VWt4cDNweXkzLWwwcFFyem1WbmI0VTFMNnpFaThPc3lvUlhZS01Ea0Q0cktldFE4Qm1zTWtRdTJpWkVKSkZkZmJ1c1VkMzQtWGJBVTJtSmR3bnVTM1VPOHFvTVE?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-08T14:00:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1854d06d3581f5",
-   "title": "Customs releases seized bulk Scotch, as tariff dispute with UK nears resolution",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmtPYWVjUi1FVU91MnVBMTFSZU1JTHl3V0pyeGtnMDlKTmxZdkhieWNfUE8zSjI4T01YUDZyZUg4V2FqSC05R0FIeTczbUJXOGphUGNHZm9USFdWbnV2Rkk1VHIzcWh0SlFGTnZMd2dnQ3FJcU5QLS1GOVQ3M1h0QlpJbU1xZktLWklvTi1fN0tUMnZvalpIUlhkZDB3SEE2Sk4ycFV4clQweWQzZ0lsMFRvX0dSbmdpQWRDUm91Y1U2YnhJTW5MN0RrVjBPM3du0gHXAUFVX3lxTFBBWEs2SXJSOEFpZFczYjZjQUszb2YwSkR5SUtNQkVfcTlXSVpUZnBUVVEyV2NVbmRELU83aThaV2hOV0RfTE13anZrUloxNjFQTmtXQVRKNHctbE42Yi1pM1hzdEJWY3lNYW5zMU81YnFNc1dRbnZuZ3c1NTNhenZkc0FFdEFBeGVOV01US3NXRzhtMFJ5YUpueGxHNDlabnZ1emw0N0xmX192YXhXS2pIQmhUQUVneTdLRkxZV3lfdGt4NXlVaTRIWlN4ZzIzVndtQmN6S1NJ?oc=5",
-   "source": "The Financial Express",
-   "date": "2026-12-08T13:57:46Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "82d27dc82a97b0",
-   "title": "Nasdaq at Goldman Sachs conference: growth drivers stay broad By Investing.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWEzcjlvd1h1andZcmRjVVU4XzhaNkdYZzhFVGtBRFBrQVJETG1ydE53dm5Sb1B5ZXhtTVlEaE81dWszUFdycEI4WEN3SGxZS19WTjFlaFZNVnJuWFRZVDF4UVVYelB0aVlvMTJpYW9TeUJWODN4NFF1VXA2UlNpeVprOTN6R1hOTEo0RHYtY0RQUUEyajNreEwxQTVMYTJ6eFlPNkdVRU5OS3V0NEJtc05pX2dlNnNKTmlSMkVn?oc=5",
-   "source": "Investing.com Canada",
-   "date": "2026-12-08T13:51:50Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c58ede4a81843e",
-   "title": "Apple Is TSMC Arizona’s “First and Largest Customer,” Says Tim Cook. That Locks In Apple’s Chip Supply",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObURXdFNldWhDNFFiYjU1LU1hY0h0YkswZFBlYUhCU3RoTEJmVFNxdUxNSHhWRzhUQm5tUkhUdktpczhUNmlXSDY2b3dJVFpYX3N0SU9yakJnUjV5S09mcGI0dmR4Mi13dm50ampqSmgyXzZlR28zVENDcDFfSE53OFpsMGF3WkdFT3pSaUczSndRYnRGZ21IRHg4X0ctZw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T13:50:34Z",
    "score": 5,
    "category": "Tecnológicas"
   }
