@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-08T18:19:40Z",
+ "updated_at": "2026-12-08T18:24:27Z",
  "items": [
+  {
+   "id": "3b2f769d756ebe",
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "source": "CNBC",
+   "date": "2026-12-08T18:23:41Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "47f1df01631a8b",
    "title": "Gold price slips below $3,800 as Fed's 2027 rate path looms",
@@ -19,6 +29,16 @@
    "source": "BigGo Finance",
    "date": "2026-12-08T18:05:00Z",
    "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ec581f700b95a8",
+   "title": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkpqb1BZRlRkZDlva2F3R2x5QzAySkpuVHNYb1NJQzNGMHktSDdnSWtvYzRxVGdGSkhBV1hwRW9Jal83MHBKaTk2ZjVabEJDNEtodkJDMXl4c1EzNE5oOFJWUlFtY3hWTFFldExrbEMyd0pQSVdqQTd2UDVKb2txVG9ueW1jNjJER1E?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08T18:01:01Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -90,16 +110,6 @@
    "date": "2026-12-08T17:41:52Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "ec581f700b95a8",
-   "title": "The Fed Meets Dec. 9: Here Are 3 Things Investors Should Watch",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjRXY1I0S1FkNFFVSWFHX0o4Rld4V1RnNWt6TFEzdUcxNkl0RVdpRDNZSnZYQzJWTWs2ZE9td1ZqVEVyUlNVWXlqU1ROMWVPZjVHWkpUUnozT2hNaWpwM19JYTZZc0VKdHoyenhpTmZtVThVRlU3aVRpUlBOeVhHUmxyRHJQT1UxT2d3SW1kUkJiTkNENUIwbmMxTHo5QlE4NlZpcFBn?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-08T17:41:01Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "b867814a790c95",
@@ -179,16 +189,6 @@
    "source": "TradingView",
    "date": "2026-12-08T17:21:10Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "3b2f769d756ebe",
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "source": "CNBC",
-   "date": "2026-12-08T17:20:05Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -550,16 +550,6 @@
    "date": "2026-12-08T16:27:27Z",
    "score": 7.5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "7f60095e06adb3",
-   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-08T16:24:22Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "4f505816fce965",
@@ -942,6 +932,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "7f60095e06adb3",
+   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-08T14:41:28Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "aed1980acfa5d6",
    "title": "Goldman warns AI becoming major disinflationary force amid Fed policy talks",
    "summary": "",
@@ -1125,7 +1125,7 @@
    "id": "1854d06d3581f5",
    "title": "Customs releases seized bulk Scotch, as tariff dispute with UK nears resolution",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQVhLNklyUjhBaWRXM2I2Y0FLM29mMEpEeUlLTUJFX3E5V0laVGZwVFVRMldjVW5kRC1PN2k4WldoTldEX0xNd2p2a1JaMTYxUE5rV0FUSjR3LWxONmItaTNYc3RCVmN5TWFuczFPNWJxTXNXUW52bmd3NTUzYXp2ZHNBRXRBQXhlTldNVEtzV0c4bTBSeWFKbnhsRzQ5Wm52dXpsNDdMZl9fdmF4V0tqSEJoVEFFZ3k3S0ZMWVd5X3RreDV5VWk0SFpTeGcyM1Z3bUJjektTSdIB1wFBVV95cUxQQVhLNklyUjhBaWRXM2I2Y0FLM29mMEpEeUlLTUJFX3E5V0laVGZwVFVRMldjVW5kRC1PN2k4WldoTldEX0xNd2p2a1JaMTYxUE5rV0FUSjR3LWxONmItaTNYc3RCVmN5TWFuczFPNWJxTXNXUW52bmd3NTUzYXp2ZHNBRXRBQXhlTldNVEtzV0c4bTBSeWFKbnhsRzQ5Wm52dXpsNDdMZl9fdmF4V0tqSEJoVEFFZ3k3S0ZMWVd5X3RreDV5VWk0SFpTeGcyM1Z3bUJjektTSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZmtPYWVjUi1FVU91MnVBMTFSZU1JTHl3V0pyeGtnMDlKTmxZdkhieWNfUE8zSjI4T01YUDZyZUg4V2FqSC05R0FIeTczbUJXOGphUGNHZm9USFdWbnV2Rkk1VHIzcWh0SlFGTnZMd2dnQ3FJcU5QLS1GOVQ3M1h0QlpJbU1xZktLWklvTi1fN0tUMnZvalpIUlhkZDB3SEE2Sk4ycFV4clQweWQzZ0lsMFRvX0dSbmdpQWRDUm91Y1U2YnhJTW5MN0RrVjBPM3du0gHXAUFVX3lxTFBBWEs2SXJSOEFpZFczYjZjQUszb2YwSkR5SUtNQkVfcTlXSVpUZnBUVVEyV2NVbmRELU83aThaV2hOV0RfTE13anZrUloxNjFQTmtXQVRKNHctbE42Yi1pM1hzdEJWY3lNYW5zMU81YnFNc1dRbnZuZ3c1NTNhenZkc0FFdEFBeGVOV01US3NXRzhtMFJ5YUpueGxHNDlabnZ1emw0N0xmX192YXhXS2pIQmhUQUVneTdLRkxZV3lfdGt4NXlVaTRIWlN4ZzIzVndtQmN6S1NJ?oc=5",
    "source": "The Financial Express",
    "date": "2026-12-08T13:57:46Z",
    "score": 3,
