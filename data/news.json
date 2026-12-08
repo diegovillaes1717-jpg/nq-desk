@@ -1,15 +1,45 @@
 {
- "updated_at": "2026-12-08T18:24:27Z",
+ "updated_at": "2026-12-08T18:29:14Z",
  "items": [
+  {
+   "id": "45d59391732151",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "source": "CNBC",
+   "date": "2026-12-08T18:27:22Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "3b2f769d756ebe",
    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "source": "CNBC",
-   "date": "2026-12-08T18:23:41Z",
+   "date": "2026-12-08T18:25:40Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "faaa3f332045e7",
+   "title": "US Dollar Edges Down Against Canada's Loonie as Treasury Yields Fall",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUxaRk8xUjZxdXVWNjVaZlNQRWhjZFNTbGJPOEo3ZEpxbFVHRFpsaVNmakJzem43WHZrR3ZsdTJBTnNCU2pCRTRoN213N2p6SDEyb2tGYjJOLWR4WnBmOG1wbE9SaEVTVEMtVXhWLWRLZ1kwOEJJMEx2MHJtNFpfdEtsYnNXaUpFZUt2cnFVRURvM05HdWlRNUkwZTlYeWFxMUs1NmxxLTVFd0Y2d3hlcXNLdmlMbUh5V2Z4OVhR?oc=5",
+   "source": "www.marketscreener.com",
+   "date": "2026-12-08T18:21:38Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "bb2387721d75ba",
+   "title": "Federal Reserve likely to raise rates to keep up inflation fight",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OVFp6SmdwQXlhSlMxZDZQZzZiVDJHZzluU0lSWDRBSUo2UUpIWFd5TjdxajEzSUJ4QWh1YTlJZXlZRkNXVlVLdkZXcktWSWd5akxGQUNmeHpHNFZkaXpyTWoycks2UGdad3JuSHZ6Q21xZUNWRjZ30gF8QVVfeXFMT2lHZzdfYjlaQ3NmNFV6dkJIbUJrcWZGN00wTm1BVGVxS2tGbkd3YUpNd0pxZVJKdkFfM0taNS1QQ1oxVzZPTkkyUG95bjIwTzI4NS1EQ1ZTSzZEdzMtaDVlQWl6cEtiNXJDM210LWVWamVGelNJOFRZcjdjUg?oc=5",
+   "source": "The Hill",
+   "date": "2026-12-08T18:19:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "47f1df01631a8b",
@@ -79,6 +109,26 @@
    "source": "MarketWatch",
    "date": "2026-12-08T17:48:00Z",
    "score": 5.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f83dba7c1aa800",
+   "title": "Nvidia Stocks Fall 5.72% as Delayed 10-Q Flags Material Weaknesses in Controls",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRzNSZFV1QUN4cXprQ1VHMzRLd1BKQW1zakNWd2RqSDU3WENHSzNmZUdYV1d0ZW95RF8wdVpzXzFQbl9qcC1pNWFINjJ2dHJVNmJuSFM4NlpSUDdVWWdRYUp4OUNvb3ZUTDhxVzV6WEJrTU1HV2JrclpxMkxlMVdMYkJaeDFxLXk4RDYxZWFkYUppT2h1MnNoVUhlOWJEZ2dxYUNGSGh1NHMwUEpiaUZnajB6NEpDQUNRM1Q3WXFTQ3NKV19BNnkyTzlUT3BvT2VuQk9j?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-08T17:47:38Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "eb6d841772fa9f",
+   "title": "Anthropic Stock Faces 5-State Push to Delay Nasdaq-100 Entry",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTF9DR2VZVHJ1Ul9FWWx2OFJpR016N0UwQXFlME9vT1phNjdkSkZsNVg5T0pXR2RWQ3ZSVFlXV1FCd3dUdEROdnlQUk9fNENWX01pNThkcW95TUlXQU9yUHB4RHVlU1U1cklUVC1SMTFPRDRHM3U5RXR0WlR6NHlWYU1RQ2cxNnJaYnFlY3UyYzViUnhp?oc=5",
+   "source": "Gotrade",
+   "date": "2026-12-08T17:46:00Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -1148,56 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObURXdFNldWhDNFFiYjU1LU1hY0h0YkswZFBlYUhCU3RoTEJmVFNxdUxNSHhWRzhUQm5tUkhUdktpczhUNmlXSDY2b3dJVFpYX3N0SU9yakJnUjV5S09mcGI0dmR4Mi13dm50ampqSmgyXzZlR28zVENDcDFfSE53OFpsMGF3WkdFT3pSaUczSndRYnRGZ21IRHg4X0ctZw?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-08T13:50:34Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "09c760d7975775",
-   "title": "Nasdaq Futures Rise as AI Trade Steadies -- Update",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWhNMURwQnMwdVJWdS11aWRsLXpSVG1RYWQ3M2RYaWczb09mTkRLN0tlT0VTM2F3c2EwTDh6ekxDM05ocDA5eGExYW1FZDR3RXQwTWtmZzlSWjY2YnBNcGJMYUZQa0xpNUNlTHdXNnQ0aE9CMlFFRWxCcG9Qc25qazh6clZqM1k0X2t1TEJCaG1LemhNRlJFb2FHZ0RWbHZGU3c?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-08T13:50:22Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2f044a80c78aa5",
-   "title": "TD Securities Recommends Buying 10-Year Treasuries, Sees Yields Falling 20 Basis Points",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRzItaWx0eTMxb2ZicGpUVVcyN19OTUJTRnhscEhnVXZQN1ZQRlRjZ0V2dGpsTWNqNjZhV2FHZEVObmpINDNGM2pqMUZ4Tl9BS3VwZldleGtBUGNDOXJja2F2MUJyVTUzaHl1M01rYl9zQlRMVnY3T3VOV2dmdlUzSWExbFRuNEtHWVBiRmNsUG9LYW1TVmZsSk1PU1lNM2lWV2ZQZUZDX0FSMVhfbXRUR1cyWE9XTHFFTHhLV2dSeENib2lyR0xTUTdpY1FiVXFvZGlJd1pYRldjZ00xVERLd3hGRQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-08T13:47:23Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "df6f3184a92dd8",
-   "title": "Euro zone bond yields dip, German Schatz attracts high demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjNIRHE3cTMzOTJ1Ym1WRXE1ZWZFX3dfVEI4UFVvR1pKbmxqejZacERHeXBhd0lVb2YwZGhab3duTlhCOFN3YWQzZk1Tb1ZLV3Y3NlZKNEtCeS03Q2luWUh5WGxJZ0xoWVUxY0RnemlzVDZxSzdIdjMwNHk3YVl1cWtBSzd3d2RoR3BWVkJRaTFnMlRIWkpyaTVkLVlaZ3pBbndSM2JKR21kOEcxWjFFWkZ5a1M?oc=5",
-   "source": "The Standard (HK)",
-   "date": "2026-12-08T13:47:04Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ca5fb70525a5ab",
-   "title": "Nasdaq-100 Newcomers Anthropic and SpaceX: Which Is the Better Long-Term Buy?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPby1GUGJyNm9UNHdmRldNR3F4Rk9yZElRTW9nT2RadTd5SEdkN3R6WDVpX1dPZ0d6Rzl1WE5SNU1abThvSEpMY3BKU282ei1BM1BSTnlnMTRob21fX1dDOXF1OExkanRlRVIzd2pKUEZLQWV6QWJQV2tHRmpDZnR6Q0hBVmhLdnZxUXA4akZPRy1kYy1hR09rZnh4cGNfYUlvbWhNaXhjSTBENFc5?oc=5",
-   "source": "NAI500",
-   "date": "2026-12-08T13:46:21Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "58c68ee4a674f6",
-   "title": "NVIDIA rebounds in pre-market trading as three major U.S. stock index futures rise together",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3dEUU9udlViSzVUYWRIWlFMZWtJOHhLYWFxdUVZVElNYXBrMWZBLTZRYlNRVUhYTzN3RlUyeTBxNjl6d1pEbERrZUZ5TWllOG5FZ0hNdFBVVWtEQ2VjODZ0d29mXzVjaEZsalpkbzhLNE1uUGwwaXpmczNnNU04dlpUUDNiTDBXdWVESmpBdTNQeFg5ckFkOVFqWVdLcHhZ?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-08T13:45:48Z",
    "score": 5,
    "category": "Tecnológicas"
   }
