@@ -2,28 +2,28 @@
  "sources": {
   "calendario": {
    "ok": true,
-   "at": "2026-12-08T15:18:18Z",
+   "at": "2026-12-08T15:47:06Z",
    "events": 31
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-08T15:42:28Z",
+   "at": "2026-12-08T15:47:15Z",
    "errors": 0
   },
   "noticias": {
    "ok": true,
-   "at": "2026-12-08T15:42:32Z",
+   "at": "2026-12-08T15:47:19Z",
    "items": 120,
    "feed_errors": 1
   },
   "fed": {
    "ok": true,
-   "at": "2026-12-08T15:42:32Z",
+   "at": "2026-12-08T15:47:19Z",
    "items": 45
   },
   "trump": {
    "ok": true,
-   "at": "2026-12-08T15:42:33Z",
+   "at": "2026-12-08T15:47:20Z",
    "new": 0
   },
   "resultados": {
@@ -33,7 +33,7 @@
   }
  },
  "gemini_model": "gemini-3.6-flash",
- "updated_at": "2026-12-08T15:42:33Z",
+ "updated_at": "2026-12-08T15:47:20Z",
  "demo": false,
  "gemini": true,
  "finnhub": false
