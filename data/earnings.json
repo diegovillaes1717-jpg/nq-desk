@@ -285,53 +285,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia, aunque el mercado ha reaccionado con cautela y caídas debido a la incertidumbre y nuevos riesgos regulatorios y de gestión. Para el Nasdaq 100, esto se traduce en alta volatilidad a la espera de los próximos reportes del sector de semiconductores.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un panorama mixto con fuertes sorpresas positivas en gigantes como Nvidia, aunque el mercado experimenta presión bajista por caídas recientes y preocupaciones sobre chips. El Nasdaq reacciona con volatilidad a la espera de los próximos reportes del sector tecnológico.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólido beneficio pero con alta tensión",
-    "resumen": "Presentó un BPA real de 2.68 superando lo estimado, pero la acción sufre caídas recientes por retrasos en la presentación de su 10-Q y controversias de gestión.",
+    "titulo": "Resultados sólidos con presión bursátil",
+    "resumen": "Presentó un BPA real de 2.68 superando lo estimado, aunque la acción enfrenta caídas y problemas recientes de archivo.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
-    "empresa": "Amazon",
-    "titulo": "Ligera decepción en beneficios",
-    "resumen": "El BPA real de 1.89 quedó por debajo de lo estimado, generando un impacto negativo del -3.5% en la sorpresa trimestral.",
+    "empresa": "Alphabet (Google)",
+    "titulo": "Decepción en beneficios",
+    "resumen": "Registró un BPA real de 2.12 frente a los 3.00 estimados, decepcionando al mercado con una gran caída en la sorpresa.",
+    "resultado": "Decepciona",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "30 sep",
+    "empresa": "Meta",
+    "titulo": "Fuerte tropiezo en el BPA",
+    "resumen": "El BPA real quedó muy por debajo de lo esperado por el consenso, marcando una fuerte contracción en las cuentas trimestrales.",
     "resultado": "Decepciona",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Microsoft",
-    "titulo": "Resultados sólidos y estables",
-    "resumen": "Reportó un BPA real de 4.89 superando el consenso de 4.72, manteniendo el soporte en el índice.",
+    "titulo": "Superación moderada",
+    "resumen": "Reportó un BPA real de 4.89 superando ligeramente la estimación de 4.72, manteniendo la estabilidad en el índice.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "30 sep",
     "empresa": "Apple",
-    "titulo": "Cifras positivas para el gigante",
-    "resumen": "Superó las expectativas con un BPA real de 2.1 frente a los 1.98 estimados, impulsando ligeramente la confianza.",
+    "titulo": "Cuentas en positivo",
+    "resumen": "Superó las expectativas de beneficios por acción con un real de 2.1 frente a los 1.98 estimados.",
     "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Meta",
-    "titulo": "Fuerte tropiezo en beneficios",
-    "resumen": "Registró un BPA real de 3.83 que quedó muy lejos de lo esperado, marcando una gran decepción trimestral.",
-    "resultado": "Decepciona",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave son los de Adobe y Broadcom el 9 de diciembre, y Costco el 10 de diciembre de 2026.",
-  "que_vigilar": "Vigilar de cerca el impacto de la reunión de la Fed, las tensiones con la IA y los próximos reportes de semiconductores en la volatilidad del NQ.",
-  "sig": "e3512cd7e5d347",
-  "generated_at": "2026-12-07T22:34:27Z"
+  "proximos": "Los próximos resultados importantes son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
+  "que_vigilar": "Vigilar de cerca los informes de semiconductores, las tensiones con los chips de IA y la reacción del mercado ante los próximos datos macroeconómicos y de la Fed.",
+  "sig": "94bb9309ee2fc2",
+  "generated_at": "2026-12-08T01:54:21Z"
  },
  "updated_at": "2026-12-07T23:45:48Z"
 }
