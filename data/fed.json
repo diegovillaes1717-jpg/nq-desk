@@ -1,6 +1,22 @@
 {
- "updated_at": "2026-12-09T18:58:39Z",
+ "updated_at": "2026-12-09T19:03:31Z",
  "items": [
+  {
+   "id": "4552db5d4cca34",
+   "title": "Federal Reserve issues FOMC statement",
+   "summary": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Fed · Política monetaria",
+   "date": "2026-12-09T19:00:00Z"
+  },
+  {
+   "id": "c668d19a86ce84",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "source": "Fed · Política monetaria",
+   "date": "2026-12-09T19:00:00Z"
+  },
   {
    "id": "8d6c251f99f01b",
    "title": "Bowman, Supervision and Regulation",
@@ -242,22 +258,6 @@
    "date": "2026-07-09T19:00:00Z"
   },
   {
-   "id": "e0200a1feafb33",
-   "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-   "summary": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-   "source": "Fed · Política monetaria",
-   "date": "2026-07-08T18:00:00Z"
-  },
-  {
-   "id": "ce870bd488bf84",
-   "title": "Federal Reserve issues FOMC statement",
-   "summary": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-   "source": "Fed · Política monetaria",
-   "date": "2026-06-17T18:00:00Z"
-  },
-  {
    "id": "fc0bb2b1a0ac3e",
    "title": "Bowman, Supervision and Regulation",
    "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
@@ -323,48 +323,27 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal se centra principalmente en modernizar la supervisión bancaria, ajustar los requisitos de pruebas de estrés y analizar factores económicos globales y tecnológicos. No hay mensajes recientes orientados a modificar los tipos de interés, manteniendo la atención en la estabilidad financiera y el impacto de los choques internacionales.",
-  "tono": "Neutral",
-  "tono_explicacion": "un tono neutral significa que no hay señales claras sobre cambios en los tipos, por lo que el NQ dependerá más de los datos macroeconómicos que de las palabras de la Fed.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a una economía fuerte y a una inflación que sigue elevada. Además, ha publicado sus nuevas proyecciones económicas tras la reunión del FOMC.",
+  "tono": "Halcón",
+  "tono_explicacion": "Una postura restrictiva con subidas de tipos suele pesar en las valoraciones de las tecnológicas del Nasdaq 100.",
   "puntos": [
    {
-    "fecha": "30 nov",
-    "quien": "Bowman",
-    "titulo": "Modernización de la regulación bancaria",
-    "resumen": "La Fed avanza en la revisión de umbrales regulatorios, reglas para bancos comunitarios y el marco de pruebas de estrés.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "25 nov",
-    "quien": "Bowman",
-    "titulo": "Supervisión bancaria internacional",
-    "resumen": "Se discutió en Brasil la necesidad de que los supervisores anticipen riesgos futuros y aprendan de fallas pasadas en el sistema.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "24 nov",
+    "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Actas de la tasa de descuento",
-    "resumen": "Se publicaron las actas de las reuniones del consejo sobre las tasas de descuento aplicadas a las instituciones depositarias.",
-    "impacto": "Bajo"
+    "titulo": "Subida de tipos y comunicado",
+    "resumen": "La Fed subió los tipos de interés en un cuarto de punto hasta el 4-4,25% por unanimidad, destacando que la economía y la productividad se expanden con fuerza pero la inflación sigue elevada.",
+    "impacto": "Alto"
    },
    {
-    "fecha": "20 nov",
-    "quien": "Cook",
-    "titulo": "La economía de EE.UU. en contexto global",
-    "resumen": "Se analizó cómo los choques geopolíticos, el comercio y la energía impactan tanto a nivel internacional como en la economía estadounidense.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "18 nov",
+    "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Actas del FOMC",
-    "resumen": "Se publicaron las minutas de la reunión de política monetaria de finales de octubre.",
+    "titulo": "Proyecciones económicas",
+    "resumen": "Se publicaron las tablas y gráficos con las nuevas proyecciones económicas de los participantes del Comité tras la reunión del 8 y 9 de diciembre.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Próxima decisión de tipos de la Fed y proyecciones económicas el 9 de diciembre.",
-  "sig": "8daa3104042a46",
-  "generated_at": "2026-12-08T22:15:52Z"
+  "que_vigilar": "Próxima cita clave: Rueda de prensa del FOMC hoy a las 20:30.",
+  "sig": "9812045c259646",
+  "generated_at": "2026-12-09T19:03:40Z"
  }
 }
