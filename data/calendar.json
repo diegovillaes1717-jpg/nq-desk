@@ -351,9 +351,9 @@
    "actual": "4.25%",
    "source": "Forex Factory",
    "type": "Banco Central",
+   "actual_source": "Noticias (IA)",
    "_tries": 2,
-   "_tried_at": "2026-12-09T19:36:59Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-09T19:36:59Z"
   },
   {
    "id": "b7897d59d5375c",
@@ -468,7 +468,7 @@
    "type": "Discursos"
   }
  ],
- "fetched_at": "2026-12-09T19:27:24Z",
+ "fetched_at": "2026-12-09T19:55:41Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
