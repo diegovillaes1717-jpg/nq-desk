@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-09T00:19:32Z",
+ "updated_at": "2026-12-09T00:24:16Z",
  "items": [
+  {
+   "id": "3b2f769d756ebe",
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "source": "CNBC",
+   "date": "2026-12-09T00:23:14Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "e9e82fd1d2c3c7",
    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
@@ -45,8 +55,18 @@
    "id": "decb0fe882cc2e",
    "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOREVjRXhwdkpWZkhRNkU3TmdpV3Z6czlwT0o2WVpjX1g1QXVyT0VTaUFTSWl0Rzl6YjlnaUJfN2VnWm13MDNXZHNtOTRsamo0V0U1QjlqWFh0ZmRRVGJtb1drelV5Y29RNWpSSVQxb3BydEJCS2JaTE1IMXJvMkNWbll2b1c?oc=5",
-   "source": "AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
+   "source": "NBC News",
+   "date": "2026-12-09T00:00:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d3bc2736bc8059",
+   "title": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjJUT1JLQ1MtWmI0cjZhbEd6ZUFkVlE2eHdVckZFODU1VFBQREZrMnpDNzVPeFAweUUzM2NSUlhWNW5uNE1pNGxmNGwzYkYzellreW4xUTk5NnkwMHNUdzZFeTZuS29LOGhFMkpzVDIwanpwaHgzQlR5QUhsR0o5LWxkcUtpSUl3d25FRE1zdi01WnlXRUMtbl9TRm5jY3dDcGRqdnlNbDQzM1pvZUd4TDlYSQ?oc=5",
+   "source": "Bloomberg.com",
    "date": "2026-12-09T00:00:00Z",
    "score": 4,
    "category": "Fed y tipos"
@@ -100,16 +120,6 @@
    "date": "2026-12-08T23:31:32Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "c79607f3a38bfd",
-   "title": "Trading Day: Tech rebound doesn’t include Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdxcUUyRkhUX05NM0JLUU9aQXphZUxTN1FxVy1PQ09hR0dwYjBNdFhHLWE4ZFpaWW9sYVFXTUE0UHlPMWhJV3JKS09pNFZKYllsMXJZRERmdU9PTmxIWEdyZHBCOG5zOFVlbzNzSTFBRnpFVENoMllOU3RWTklJdQ?oc=5",
-   "source": "WDEZ",
-   "date": "2026-12-08T23:27:38Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "e379577a4467c2",
@@ -202,16 +212,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "3b2f769d756ebe",
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "source": "CNBC",
-   "date": "2026-12-08T22:38:45Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "431af1ee7f3298",
    "title": "Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21?",
    "summary": "",
@@ -229,6 +229,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-08T22:35:26Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "c79607f3a38bfd",
+   "title": "Trading Day: Tech rebound doesn’t include Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3JGTFhjNFFLc2piYlFJR2hIa0xCOEhUQm1kNmpPYkZSdEZpdll6OGZ0RFBYMGltZ2xGeWtraDJuV1NZcWJ6TG5GTHdMclBuVmZCRmdVVU5mNDUtbnJnV2JOem1JblBfbkRqX3NBQ1YwR3BnbjdCdTctWXZnN3NneW9oOA?oc=5",
+   "source": "WTVB",
+   "date": "2026-12-08T22:35:08Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-08T19:05:00Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "6bcc72237b60f4",
-   "title": "‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSmloME1DMWtuNnpGQ0ZMY2pVdExGZ294Q1dmbF9SY1pmc3hPUkZsUnY0OTUwWERuNnVMS21BU1g3d3BzMkc2OGpydUNEUFI4bEgwN0VmQ2o5MGowY21lSkI5SndjcHNMak9EUC1XOXNBTXNtOEY0OTBqUW9PV25YcjBCV2NoNlBEZldEbXRwR0RKQQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T19:04:47Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
