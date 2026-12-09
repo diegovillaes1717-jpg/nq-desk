@@ -1,15 +1,35 @@
 {
- "updated_at": "2026-12-09T08:47:30Z",
+ "updated_at": "2026-12-09T08:52:13Z",
  "items": [
   {
    "id": "d5914039aad2b0",
-   "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI says",
+   "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
    "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
    "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
    "source": "CNBC",
-   "date": "2026-12-09T08:41:12Z",
+   "date": "2026-12-09T08:47:51Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "d36f3f9089543a",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "source": "CNBC",
+   "date": "2026-12-09T08:47:35Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "185654414827f2",
+   "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-09T08:40:22Z",
+   "score": 11,
+   "category": "Fed y tipos"
   },
   {
    "id": "072dc17c569c3d",
@@ -59,6 +79,16 @@
    "source": "KSNV",
    "date": "2026-12-09T08:28:31Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d6282afabd9c50",
+   "title": "European shares open higher on strength in defence, banks; Fed in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT2lDSWhWT1pOYkRDdzF6VG1VR0NSRER1cVJ3ZXBpRVNTUU9Nc0s0aVItUjNJRWsxX25MWmxyZXJZbUw3anFQbGVtdzZGSkdfWlFRMlBHOE1HMk1vc1BpRVBzVGRyM2JPSkkwVVM5UUd4RE5zeF9BZ29tZDdnaHdMUmFBVDgzQjFzanhRWDIzeDVtYldoekhtUUpBWWtWVW43UkJQS0JqX1NrX3RM?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T08:27:42Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -132,6 +162,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "be7fe4058fd65b",
+   "title": "US Fed expected to raise rates in battle against sustained inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk4tMFNPNzJYemVCb1RJbFlpeEc0WmhyTUgySUFnZHliNVcwQWw2Z2NPYUtmQ0tWbFNEOFQtMUVmZ0pTTXpLY3lyWmpzdzgxRjlsSGZCeE52MVRlN0p6R3NuNzFlc3NzR1dqbjMwYmoybkRFbkd2Ym5IOTRjbEpHMDJkb0hJVzFFaHM0ZDBB?oc=5",
+   "source": "AFP.com",
+   "date": "2026-12-09T07:25:15Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "70ed8a22528846",
    "title": "RBA Keeps Rate at 4.85%; Trump Opposes Fed Hike | 8 Dec 2026",
    "summary": "",
@@ -190,16 +230,6 @@
    "date": "2026-12-09T07:12:29Z",
    "score": 6,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "185654414827f2",
-   "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-09T07:12:00Z",
-   "score": 11,
-   "category": "Fed y tipos"
   },
   {
    "id": "42984e019c14c1",
@@ -272,26 +302,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "be7fe4058fd65b",
-   "title": "US Fed expected to raise rates in battle against sustained inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFZoV0ZUY2VwNU9RV0UyOV9hZW1HOVNtZ3hmTkFPZjhFZklOelN0MXIwc0ZraDB6WUdfMDJ6Z1NDeGZvdXY3eTRDT21OQmFDWjZiS2VHZFFSNzN5Q2V5T3JiZFRPc1MyWUZIMkdPNTMwUzFtRl8zaER3MUlkTFdSa21LcG1abE9TSVpoX3o3eE5sRGRtU3Q4?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T06:45:00Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "7d8de3e4aee327",
-   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTB0VnFmTlFkWGhFaE5mVkc2MlNXUTRKMVZXdWF6VEJvQlJzZDhaY0JuMVBjdkNreEc4d1hNNTBDb0RsWkJ3cU94RUJMdEZGMTF3ZjhVTmpzd1NvNU5ZTTRJNnhUNTNoWU9NcEhfc1lQYV9XLVlha0x4ejY0UDJ3UThrTEJaakdvTjg5TXZXVlBlSU5ySzJ1cVRqcFkzVFU1bzRVVUFwM0dBSm8wbTl4WHpyUlhjRDTSAbcBQVVfeXFMTkkwdFZxZk5RZFhoRWhOZlZHNjJTV1E0SjFWV3VhelRCb0JSc2Q4WmNCbjFQY3ZDa3hHOHdYTTUwQ29EbFpCd3FPeEVCTHRGRjExd2Y4VU5qc3dTbzVOWU00STZ4VDUzaFlPTXBIX3NZUGFfVy1ZYWtMeHo2NFAyd1E4a0xCWmpHb044OU12V1ZQZUlOcksydXFUanBZM1RVNW80VVVBcDNHQUpvMG05eFh6clJYY0Q0?oc=5",
-   "source": "Coinpedia",
-   "date": "2026-12-09T06:43:38Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "e35e81cf2b7fdb",
    "title": "Gold subdued with Fed rate decision on tap",
    "summary": "",
@@ -315,9 +325,9 @@
    "id": "f9e6057976c55d",
    "title": "Watch Federal Reserve Seen Hiking Rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkpJNXRqWGVIV1RhM0JKeFlSS2s4QVR6bDEyR0g5TUJobnZnc09qYnFaRnBqa3hVRmVodV8zMEwtWm56TGtJZmVyVUpMRzhmdHNONUVuNGVRYUlDX3B1Q1dFS3pXLUY2RVp4dEVINzd3WXNXUEdVakExOVBFbFdNalByMUxVTGhmS3pjODgtdm4wc1NYWm1pQW9Vek9NeDNvQ2hZZ0plYzZ4ak1OaDdR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTI3QWxIdmxTV3p3S3VleHJHaGJ1d1MwdUZtbkU4cGlRN3FkeExVR0ZsdmdoVHV6amxHbEVVYVJ2X3J4LUw1UmlXYWZyM3lBNFdXb0lCbElMVzhSTjdmRTdESkYxVThNVGJZRUV4M0lkMGNnMzg0UkhkSHRCWjFqczh0YUlZM3NtcDJQVkt6VlFhZw?oc=5",
    "source": "Bloomberg",
-   "date": "2026-12-09T06:36:22Z",
+   "date": "2026-12-09T06:35:08Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -329,6 +339,16 @@
    "source": "Breaking News, Latest News and Videos",
    "date": "2026-12-09T06:33:45Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d885443bdee758",
+   "title": "Wall Street sees the Fed walking a tightrope on rates after hikes By Reuters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOempIalc0UTJscncxa3NsbklRQXE1dTB3SWcyQ0Zqd3k3anMxVUxxYzc0bGZjZUpiX29DUy1QZGNCZ2tKaFJKcnZLbWI5RTQ3a0drelpWOWVDWlk4SUJkTkRPRUtWMmtuNHVQcFViRWZuVHVIU1g3RExpeW5BdnNGa1VrUEltT3VwNEhyYzVsTUlXbVRDY3pBMWduS3haVlpXT2NlTm1pd0JxVHEteEdRVEZEUDdoUTdz?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-09T06:33:45Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -369,6 +389,16 @@
    "source": "Wisevoter",
    "date": "2026-12-09T06:27:00Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "7d8de3e4aee327",
+   "title": "FED Rate Decision Today: Donald Trump Demands Rate Cuts as Markets Expect 25 BPS Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSklGcDVsTVVIb0FuVm5YTWU4Um9SdkhXdF9FVUo0aWdPdy1QRGJXNFY1RG5yaWpwdm5BWnJPd1hBLXhPOTRfWnZBeERZeDU3ZFJGMFhUMUdDb3pEX2hMV3JiMjRPaEM4bGxFZlJJUVJtdjFuUGQ2eXAtYlFISUo3NWUtLVdTdG1vYlE4Tld1ZVVkR1dPRWpFdDdjM19NQmV6VVhZLXhzVnZrUEF6SWdiNVZR0gG3AUFVX3lxTE5JMHRWcWZOUWRYaEVoTmZWRzYyU1dRNEoxVld1YXpUQm9CUnNkOFpjQm4xUGN2Q2t4Rzh3WE01MENvRGxaQndxT3hFQkx0RkYxMXdmOFVOanN3U281TllNNEk2eFQ1M2hZT01wSF9zWVBhX1ctWWFrTHh6NjRQMndROGtMQlpqR29OODlNdldWUGVJTnJLMnVxVGpwWTNUVTVvNFVVQXAzR0FKbzBtOXhYenJSWGNENA?oc=5",
+   "source": "Coinpedia",
+   "date": "2026-12-09T06:26:54Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -490,16 +520,6 @@
    "date": "2026-12-09T06:07:58Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "d36f3f9089543a",
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "source": "CNBC",
-   "date": "2026-12-09T06:03:11Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "d00e5577af741f",
@@ -1179,26 +1199,6 @@
    "source": "Quartz",
    "date": "2026-12-09T02:56:49Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ea0e129bce0cd9",
-   "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-09T02:55:00Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "df34e637e03e0b",
-   "title": "Gold holds near three-week high as investors brace for Federal Reserve decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVVVUT2gxaHZzc2dob1N1ejhnWUJxczVnUUZwMnBqcm1pa0V4TkI0d2t1aXc5X1pmTHQwSGRpc002MlFHVHE0cVplRkw1MzhlSURLUnlFeFpjYkFEWmd1ejNJU0JRWHVyYjhfVkVlU2JRY3c0NHU1eFk4bGdPNnFEbA?oc=5",
-   "source": "Yahoo Finance Australia",
-   "date": "2026-12-09T02:54:00Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
