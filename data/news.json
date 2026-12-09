@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T17:50:50Z",
+ "updated_at": "2026-12-09T17:55:38Z",
  "items": [
   {
    "id": "f6084a7564f255",
@@ -29,6 +29,16 @@
    "source": "CNBC",
    "date": "2026-12-09T17:41:15Z",
    "score": 3.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "34c50ecfc61ed5",
+   "title": "Trump urges Fed officials to lower interest rates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWhFYk9Tc25IRVZ2Yzk3d1BoTEZpdEYwNG5tZy1Zc0JVUmJzVWtqcHFmelBCSkRTakxCbDB3TnJibVI2N1g5OWcyNGM4S1lpYktJZmgyYVRxTmR4akkwTTNXeTNMUTZsemZtV3d6QnJmSU1HNTlEQVFreHNqcEdrZzJWUHdGTGZhSGNpb3BaanpuZw?oc=5",
+   "source": "CBS News",
+   "date": "2026-12-09T17:41:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -209,6 +219,16 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-09T17:07:00Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "afaec684d5234c",
+   "title": "Wall Street steadies before Fed; chips offset tech weakness",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-09T17:05:37Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -485,9 +505,9 @@
    "id": "f8427e2baefb06",
    "title": "Anthropic Will Join the Nasdaq-100 on Dec. 21. History Says This Is What Happens to Stocks Before Index Inclusion.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREJyU005Q3ZTUHgwbXVkWnlKeVFvdk1zVGZXbklNdWl4Qlp5djE0VHRDNjFkVjZnVWMyeTRXTndSclBmbUtJWUp5ZHRHbHRRTFhzX2VkckE0WFFTekQxUTJxb1J6VTBraklNLTdJSDdxVUtNS3lPZHhkV1RxMzEwMVB4RzVQMFZXYkxGaTZNUTg5azJUUnM0LTRn?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T16:20:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazUzSkRMQlN5VkRWOHptVWtWakc3R2dlS2VKR1VhdFVMRnhTSENXVnNPeDdxN1FOTS11WlZOakxCVG9iNS04S3Ayb2JpWG5zWHdkX1JIS2tnRms4YzZ4UV9WM0ZsRlZkU05WU0FNUFJCcnl0aXR0N21oMzRTa18xbm8yWEJFRUw4SUo1akhSQ2lxSjBURXpJa2k1NE1iaUNGSnQxRTNjN1hiMk83MGN1X19nU1ZZcWZ3dEE?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-09T16:20:00Z",
    "score": 6,
    "category": "Tecnológicas"
   },
@@ -1180,26 +1200,6 @@
    "date": "2026-12-09T14:33:44Z",
    "score": 11,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "109ba15c3c5c06",
-   "title": "US stocks dip as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZkpISEM2M0EtMUVuN2FPOS1CQzZJcjhFY2RYN3A2dDhCR0hqMTJJTU80dHlFb1MzOXBjZktvV1h3M3lCZkJYSGpjbThjQS15SWtHSF9WVlY3RHBjLXBGMTNiQ0NfbFlYSTk3NWtkMldoRHQ5NGx6MlBjRzlEWFNSZnRBTEoyNTBzNm14c296RV9aU0JPYk4xWEo4WVg3cTc0YkdVZ3MzRW1LRDhXSkxybVZ4dVN3blh4WGM1aUJkb2JOQXNadzNVR3F6ZzVJdGxzQXl6amV4LTl5aGlXNjY3V3YyOXIwQ1ltbWkzbk4tQl9fWHpRZjJVMUR1eWNBSjRMUG9nRlhhOFZaZEhhX201Uw?oc=5",
-   "source": "Idaho State Journal",
-   "date": "2026-12-09T14:32:33Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0cfeebc4ee11d8",
-   "title": "Most Americans call Trump’s push to reinstate Nvidia CEO inappropriate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFdoR2R4Rms0eVNaVFhlbU1sSnBDQmxHN2QxMmN1eVRTTlQyb2czdlJZMzA5MHBINUdiR1VybEZBeFliY0FuX29IYXJKQzRZX3ZxZnJzR1FtMVAxV0hNSjFCdUZLbldlUUpKX1B4bTNUbVpGdl95Wk56M1U5aWk4REltU2RiZ3NsX1BJbTA4WU9IbmpheFBtZzIwRW5NSnFwcmMtb0t2RW8zdjR5NFhRMTJVQVkyNDlS?oc=5",
-   "source": "The Washington Post",
-   "date": "2026-12-09T14:32:13Z",
-   "score": 4,
-   "category": "Tecnológicas"
   }
  ]
 }
