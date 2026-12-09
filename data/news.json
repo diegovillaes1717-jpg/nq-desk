@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-09T14:31:28Z",
+ "updated_at": "2026-12-09T14:38:28Z",
  "items": [
+  {
+   "id": "d36f3f9089543a",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "source": "CNBC",
+   "date": "2026-12-09T14:35:28Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1bb855743f7bf8",
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+   "source": "CNBC",
+   "date": "2026-12-09T14:31:10Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "b2f7d522bbf3e0",
    "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
@@ -20,16 +40,6 @@
    "date": "2026-12-09T14:28:15Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "1bb855743f7bf8",
-   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-   "summary": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
-   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-   "source": "CNBC",
-   "date": "2026-12-09T14:26:48Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "950da386be5f6d",
@@ -83,10 +93,10 @@
   },
   {
    "id": "6a99021588d664",
-   "title": "President Reportedly Pressures Fed Over Interest Rates - 1310 WIBA",
+   "title": "President Reportedly Pressures Fed Over Interest Rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOFd3UmM5QVNOQ0t0el8ySHd2NjZaM3ZfY1hCQW1wWXlBMWZnVGNVQlhpcDI1NFdFa1g5UWtVT0h3c0x4RlNRMHBSNVZPdVhjMkxFSkRnNjc2Rk5JSlBzNjNlT28zTndSc2JUYWFCOE1oQkxiNXk4YmhXZmtoQTlNWlBJZi13alFJYlJIc0c1RU83eWg3UUtVWlQzY21wU0U?oc=5",
-   "source": "Madison's News/Talk Station",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXBaWWZHbEFPV19ZTXNoaHZjSGE2cFZrR1VVdkJUbEt2YlFJX0oxc0R6OEFZNTJGYXFnVFhHRWJsVHM1aTBnVmVVeVRLYTEtTjQxcWdyR29taEhHbmlqZEFJeWJoRnl0WGh6TUlILVdVNHVpM1IzdHNjTElLUl90TkNVRTVHanZBZERKc2U2bkZmRzZVSU1OeUpqcDA1b00?oc=5",
+   "source": "Newsradio 600 KOGO",
    "date": "2026-12-09T14:15:00Z",
    "score": 4,
    "category": "Fed y tipos"
@@ -100,6 +110,16 @@
    "date": "2026-12-09T14:14:55Z",
    "score": 3.5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "6a0c2c57c03c24",
+   "title": "Fed expected to raise rates again on Wednesday - FOX 9 Minneapolis-St. Paul",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Mm9XbnVwMzVKY3BKMVQyOWtTUzRibmp2bl9vcGJCNnh2SFF0eFVpTU5NR2diWWY5LW9UVVUySHpscEtQZFkxZXY4bnYwaW9ORkE5TWhFSGxQdkXSAWBBVV95cUxNckhDMzBpS2otWEdXMmdZZU9sVF9lNTV3S2JPTmNZaXVjWDFQT3drbWF6ZmhKNlljOWc4cW15NjZ5eUxNcDJZLUxOc0JxNHVjRGVwRXo2TzFyNGY4VWJSRF8?oc=5",
+   "source": "Google News",
+   "date": "2026-12-09T14:14:08Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "11984b9c3b0fc5",
@@ -732,16 +752,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "d36f3f9089543a",
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "source": "CNBC",
-   "date": "2026-12-09T12:26:13Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "ddcdcadc76e385",
    "title": "Could Overnight Declines of 0.4% to 1.1% in Nasdaq 100 Futures Signal a Softer Open for Invesco QQQ Trust (NASDAQ:QQQ) Before the Fed?",
    "summary": "",
@@ -842,16 +852,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "b24bf4a41fcbbc",
-   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYVY0Nmt1VGVsVnM4SFdUaXJNQW1TMG5vcjV6d0N1b1UtODlqR1dpdml2X0dmejh5Z1FxaGlNVVVzT3V3al9OQ3BxaFZKY1piWms2alpYSEt3Tm9XcVp6NTdxN04xaUhGdTZSOGxkWG9UX1VXWi0wTTNQZnNSUVo1Ug?oc=5",
-   "source": "Trentonian",
-   "date": "2026-12-09T12:16:18Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "938272b505d176",
    "title": "Fed rate hikes could crush stocks: Barclays warns inflation fight may get much uglier",
    "summary": "",
@@ -902,6 +902,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f74ad9f905b585",
+   "title": "Nasdaq Falls Ahead of Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWtEYVJoaldhM0FFcjUwVkY4aWtsMTlaMjFXWWVnMGtpbUx5bDc2ZWJMdjFBMEg0TjlXSTBDYTVnRURBRnJkRGxhdmlOeXYydVFxczF0Xy0zNUIzMHpoTGxnUXUxYklrUkc2S2VnZkk4c3B6Rmp1YmtjQTlOM3JzUlVtZV9VX3FUel9F?oc=5",
+   "source": "XTB.com",
+   "date": "2026-12-09T12:09:52Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "f930d09a5916f2",
    "title": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
    "summary": "",
@@ -909,6 +919,16 @@
    "source": "Benzinga",
    "date": "2026-12-09T12:04:32Z",
    "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "b24bf4a41fcbbc",
+   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "source": "AP News",
+   "date": "2026-12-09T12:03:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -929,6 +949,16 @@
    "source": "WJBF",
    "date": "2026-12-09T12:01:38Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "7319c378b4f671",
+   "title": "Dow futures plunge ahead of Fed decision: 5 things to know before Wall Street opens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFpSQ3hpS1R4UkdnMEQ1UDl1cVNzVktwY0owamRHemtuQW5qQ0lSdWplR0d6RXVvd3RxVDlYVFYta1gtUkUyR3ZFT3pzbGpGV3JFdjF1ZE16Y2txRU9icV9xSDA1T1hJRjBIdTlZVmFVcjNtUktFRC1GcEY3M0M1WDdJQlFtb1VlVk5YUEFTcl81a1g0QndaZUlETEVrWW13Q1d4VXdtYUNaaVBGMHVheWV3anJoelR4T3cyVi1n?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-09T12:01:23Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -1092,26 +1122,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "f74ad9f905b585",
-   "title": "Nasdaq Falls Ahead of Fed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lYXhqb3VmaTVfR3NqTWNrNDUzS3I3VGZ4djgtODVIOWgyZHUzNC1KcEIzUm9QVDhWOUlTd2dzV01jeGVVNU81TDdBZnBHMFhIN21PQnNndk5OdEpCVTI4SFRpcGdwTWxBamhvd0NzRElJQQ?oc=5",
-   "source": "XTB.com",
-   "date": "2026-12-09T11:47:48Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "7319c378b4f671",
-   "title": "Dow futures plunge ahead of Fed decision: 5 things to know before Wall Street opens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGFtWVNIZlc1clVWazgtc2lCVGw0TVRJZFMyUzJkc1F5MHBDSHpQQkpOR0sydTRnTjZZMVhkVGVMdWZEZFBJS0dtWFJiZHlFdkliZ1poRURLUWRVV1o5ZDFZb1pETUt1bWJnc1E5U2RpdXNFV25UdXdqbDNPN0s1b3ltS08wRWo4MlUwcm13MFdzTU5rTHZPcDJheW42NlNjazBzcGVZUzN3ekF6Q0tzYXlrNGxLNVdYdGdzWXdB?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-09T11:47:20Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "e0e68d31dd3425",
    "title": "Bessent Says Iran Has ‘No Oil on the Water’ as Treasury Adds Sanctions",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-09T11:33:21Z",
    "score": 7,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "2c88c8d81ef897",
-   "title": "Why US stock futures are falling today: is it a warning of a rough day for the Dow, S&P 500 and Nasdaq as",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQVV82bXYwU2JpMER2cHlPU0xRUU5xb0NlVWstTXRlbXllbFgyZ0xRNXBUbmt5V2ktZFZCQW5zWGtmamQxczFfTmQ5NkdGaUxjU1R1QlJZYjhyZ2JnU1ZsV1ZmZDlEYUlGQWY4ZXU4S0hTek5ibHpmckwtbVdMLXR0VEVYU29mU0tFZC14ZW5Zak56ZHhqYVF0SmVQZjk5VzZpcnV1clJ4Ni1pRHRzS1BycU5yZGZ4akZKWGUyMVpEd3o2ZnZKYm5yekxDSzluOHI5Q21qZ3FjVzZneDNlbUtUTzZRaHdaaHV5d3ZSSk1jeWl5aXVvOHFlelBvX1czUUpGZ05Wc3FKdGwySVJjVXBrUjVveFNsNXJJVXJObXpCUHE3dzlsTGVuV1dSMk12a1JDMzEtVlN2SFhBdnJtWXZ3SThvVXgzRHZOUC1mX052bk9sWjhZV1padFlmbFVMdmlaNkpSY3VXclHSAe4CQVVfeXFMUDQtQkxxQUd0XzZrUl9wRXJBVFlSSGR4NS1KcXEtdWNEMGJxcEt5RFgwQkdWNnFKVGhZWW1RbGxnRGV6RnNhSE1ZTjljOWhVd296cDNuNG1BYnh5bW5mRkhGand1S3FqTjhzWE05dkN0eWt5M1ZoWVhpdWNseDM4c1N2bnhtY3Z5MXAzdkhJWENYQTlHRHRjM2J3V0U1OS1XMnFwWXhhSnVEc1pfampEcWhDMVprSWE1Ukluc18xa0dGTE9YdjZlb2VZWDg2NzQyalJ2ajF3azFTQUUzWi1rRjludWZzQVFjZXNuelpnZzZYYzNKWEZZMlFPZE9DM2lWN0ZJdmQ5Ykw3eGRZa1hjUjM3dHFqLXp0SEUtVVBLeG1zV0drVVdieDliWFhXQklaUmNlNkhGYmxONGxDSHFQSi01OXYwVm43QlpJNzFYSTI5Z3VzbU5zeG9Mc181MkpBMDlPS19MV2dNWkRYeTBn?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-12-09T11:32:22Z",
-   "score": 6,
-   "category": "Tecnológicas"
   }
  ]
 }
