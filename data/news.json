@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-09T18:44:11Z",
+ "updated_at": "2026-12-09T18:48:58Z",
  "items": [
+  {
+   "id": "967339a1be9485",
+   "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+   "summary": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
+   "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+   "source": "CNBC",
+   "date": "2026-12-09T18:46:44Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "07cdbd4e46dcc0",
+   "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of market hasn’t caught onto yet",
+   "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t caught up to.",
+   "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T18:46:00Z",
+   "score": 6.5,
+   "category": "Macro"
+  },
   {
    "id": "2cc6917ac24533",
    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
@@ -9,16 +29,6 @@
    "source": "CNBC",
    "date": "2026-12-09T18:34:12Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "967339a1be9485",
-   "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-   "summary": "Palo Alto Networks CEO Nikesh Arora said companies face a major post-quantum cryptography migration as AI sharpens cyber risks.",
-   "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-   "source": "CNBC",
-   "date": "2026-12-09T18:33:24Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -289,6 +299,16 @@
    "source": "CNBC",
    "date": "2026-12-09T17:41:15Z",
    "score": 3.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "171f6f227d7e95",
+   "title": "US Stock Market Today: Nasdaq, Dow Fall Ahead of Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRTdkT0FleGVCM1RZWnk3TjVMdUFtTjVTeU5HYTVuWDYzQmQ5QWtOWUViVnlCU1A5a2t4UzhfbHRUOXNqX1lXZlZvTTV5cWVPT3FVVEZaZHk1TWk5NTU4bjd2NUVFNDhtY2NmTE9qNmZTUjVIT1d2dEluWkJSeVZZZkU4MjE3WFNqQTljOHB4WTdWVUlZYnBSOFh5NGhkanhvbUZURFVRelhCWVlfNkgtYkI0WWlkNUlYbjhuTlVwRS1jWWtQS2hWLVRlQzVyTTNZbWstSkxVNWVza3c0SElsenVmUWk2LTFreTgwZk16RzU?oc=5",
+   "source": "HDFC Sky",
+   "date": "2026-12-09T17:41:12Z",
+   "score": 10,
    "category": "Fed y tipos"
   },
   {
@@ -592,6 +612,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c899ffe66a8e07",
+   "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUG11czBqWFpKa2pBMDREZlQzdzdlMWNiTnhEQUdULVZIRzVocWtXckVIMDlwMk0xN3czbGNTOWZ1VlVqR2dJVjk1U0VsOE5qUDdncEVlUzNlUjhIbnNsdHZ3SzV0TUNLMDlhYmEwLUtaUUZvOHRiekNjNTRXLVpTY3ZVdDg1Y21FZW5WclFHZDQ1OGdTQnNYZ1Z1LWlGczByd1EzV1VObDJOWUZqZ1RlNU5USk5qQVNOOWMzMWFPX0FRRlNlWENsSmd3XzNWUHhrd1ZPQl91bHhqdw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-09T16:53:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "24b38034bc52e0",
    "title": "Gold gains as dollar takes a breather, investors await Fed verdict",
    "summary": "",
@@ -682,6 +712,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "f965b7191dc933",
+   "title": "Argus Cut Its NVIDIA Target to $175. It Still Sees 31% Upside",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkJSV1JhSDByRS0tOWhmek1DRS1xT00wQWNVek9VcGJ2ZFk5YlUtMGdRZ2JLTDFfdlhVMkNqRlJYbGtSWGVFVkkzajV1TWRXWDJRaHcxZTZDMVg3QUZkTlhSUU9oeUlQMkZHUU5VVzVFZVVvZW0yd2c2U1BGd0VxSE9GRGtZaHZMSHU4bw?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-09T16:40:25Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "c2cc2e0261b926",
    "title": "ANF Lifts Its 2026 Outlook. Can Growth Outlast Tariff Refund Benefits?",
    "summary": "",
@@ -690,26 +730,6 @@
    "date": "2026-12-09T16:38:41Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "c899ffe66a8e07",
-   "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc1dPRWh2eWgyS2tXV0RUcF9mbG9sNDdzNmc3NFhEbnFTb0ZMNlVCOEVTZnpHWkg2VVpESTdvU3dEOWZPdndNcFJyUksxMDMyRkNMM05pai1LaWpRMDlZYzd1bjFHV3c5MkNNdlhsUERBdFNLM1YtZkVyNTZuTExlUUlialRMNUdPVEFRVw?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-09T16:35:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f965b7191dc933",
-   "title": "Argus Cut Its NVIDIA Target to $175. It Still Sees 31% Upside",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0RaajI4cS1xdE5GSDAtV3BTMWNZLVZKam56bUFTcGJOSmlMTU9oNlpXanFnaml2LTE0VzhROVM0eWY2TUpuT1RFSk13T0M1NS1sNjRyVkZQNjdTTlFiREswVWJxTFM1bWRleWlnUHNLZGxOby03bUVvNzNWZ1BWekxFM1lVVGxwQVducGZXZ0p3dG1JYmEyTnVId3B4a0MySlFCUW5kazVzYzJaMklEWHpMQmpEV0FCTnQ5VEN0RzdfaU0?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-09T16:31:17Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "11fdbf9f2830f1",
@@ -1102,6 +1122,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "d4170b85e1a759",
+   "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelplOWd0bGV0SFA0RndsaG5MX0dzY2lIV2dQSDJqS09fNWdESU50YzEwN1Q4NE91UUZsZzJvQjByT0tDQjV1dzNwSHFsbUg4cTdsX2NJZ28yUTdGVXkwVG56cF9md25Kd0V1b1ZWNVNHbjB2dXBURVppSDd0aFZJUnBlZVFoUnNqSmdQYlJLV21aeUlIRS1tQXlLQQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T15:15:35Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "5a197d7001851f",
    "title": "Trump aide Natalie Harp emails Fed officials with president’s demand for lower interest rates",
    "summary": "",
@@ -1168,36 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDA3UERBcUluRENwbDcwTXFXYmExMHpLSEJZVFBpYWlENFJwVTdJRHZEdDAxdUxacVp0aF9nNHA4WldVbmctZ1VSYVA3V2xlQ1A4dU9MVUhHaGdybWZvRXBRYUJXdGJnSG82SUJrSkFHWU8xc08tWnY0Q0tvOUJGN2FjcEhEdEE4MlZrT0FIS0NxRXZXYXplOA?oc=5",
    "source": "The New Republic",
    "date": "2026-12-09T15:08:38Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "d34ac5fdb70391",
-   "title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHI0aU9UNDVERm9lWmJSajlPM2Z5bEgwTXJBMXR0OXVPVk9XVHVMcVE2V29IUWNJOXVpSmJGWDJjZDJ4enhyS2FfRUp3NHUyTlFjcmtaYzBFdTJibnRjdk1GT0JoWUgyZUlhaVQ0Y1p6SERvOFRHMEI4SWJDNjFiTC0wd213ckdHcjJHNUVjUDFuSlpSVjZMOTRmbnF5XzhLWWN4S0RJUVA4S0o0OURhTGcyMVdpS01OTDZKakc2c0NwNWVVTzJXN2xrUQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T15:08:28Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "0c994a8a05677c",
-   "title": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVURyRWJ1X0ZZT25vWDdfMlhqX3Y0aTRIc0RRSEJDeHN2b2k4LWtsNW1wUlNJcjdyTldHWWRFSmFOTE9DcHFqZnlBMEE4dXZ1S0xMQVBWekttcXd5b1BhM3RIcXMyRGRvNnNuOW9QN2wxSExQRmU0Wk5GV2gta2NwTFlfazZTRzRPZkZRQnJiNGNTaFhVb282RUVPZVhFQWlrTkE2YXZrQ0hKUy1BYUd6aElGazNIanF2RjRYWHNXQ1FWM3JtNTc3TA?oc=5",
-   "source": "StreetInsider",
-   "date": "2026-12-09T15:08:13Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8c9959315974b1",
-   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14Q3lQVko0QTB3Y1hSQzdDUFZpaWRkRm14cGx3cGY3WUkwaFdVTUpvalh3UGN1UmI1Q0FCOF92WEJTNm9sTWJPVUVSSUloVHVvSk5XaWRCcDBGX3dOYlk1UUdvb1JtUzhnNngzMDhIUWdXRmJnclJPTEV4SQ?oc=5",
-   "source": "Yahoo News Canada",
-   "date": "2026-12-09T15:05:06Z",
    "score": 5,
    "category": "Fed y tipos"
   }
