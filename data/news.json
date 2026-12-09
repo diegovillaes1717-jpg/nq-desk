@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-09T21:25:43Z",
+ "updated_at": "2026-12-09T21:30:31Z",
  "items": [
+  {
+   "id": "897f92cbd11092",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "source": "CNBC",
+   "date": "2026-12-09T21:28:54Z",
+   "score": 7.0,
+   "category": "Tecnológicas"
+  },
   {
    "id": "b42bfe04426233",
    "title": "Broadcom beats on earnings and revenue, issues strong guidance",
@@ -10,6 +20,16 @@
    "date": "2026-12-09T21:24:20Z",
    "score": 5.5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "174f20ca3c3a12",
+   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T21:23:00Z",
+   "score": 9.0,
+   "category": "Fed y tipos"
   },
   {
    "id": "3ff8b04634ed2b",
@@ -100,6 +120,16 @@
    "date": "2026-12-09T21:03:00Z",
    "score": 6.5,
    "category": "Macro"
+  },
+  {
+   "id": "e83b04b71d05ce",
+   "title": "AI chip export controls added to defense bill with days before possible shutdown",
+   "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+   "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+   "source": "CNBC",
+   "date": "2026-12-09T21:01:06Z",
+   "score": 6,
+   "category": "Tecnológicas"
   },
   {
    "id": "d0fc3e4143ed34",
@@ -297,7 +327,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVpKd3A4M3NsUmVxdHBtcEI0MXZCRk0tWl92dUx2akgwSHYwWEMzb2RUVGFheUs2U1V0NzNKY1RnQlBJajFYQmtjYzhIcGdMaU5rTlBMMmwzR1RBOVhxMXBGa3lQRnpyQ1YzNnRBWUdOSklUWmpJOFQ3U05OVlpFc21YeFBXZVhmNzNKbmN4a19ibkhkOHc?oc=5",
    "source": "CNBC",
-   "date": "2026-12-09T20:29:46Z",
+   "date": "2026-12-09T20:29:36Z",
    "score": 10,
    "category": "Fed y tipos"
   },
@@ -622,16 +652,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a29c2b138036e7",
-   "title": "Instant View: Fed unanimously raises rates by a quarter-point",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVpRVWlIdm1naGwxVU5wSUJMMUNDQkgyRHNlNDd3TkdKVi1uUF91b2ZWOWo3Z09fdTFBdVhGaUc4dnVLWkFOZzN2YkQ5YWtGdVZVS0tDSUdPbThiZXJ4NGc4R0hzNWNkcUxrU2wtTzgxaXJKNnR5RmJGTlExaU8zcXNPamZNV21QT0IzZU91OXdKUjA?oc=5",
-   "source": "WSAU",
-   "date": "2026-12-09T19:44:05Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "60f21ab09b027c",
    "title": "INSTANT VIEW-Fed unanimously raises rates; Treasury yields pull back",
    "summary": "",
@@ -639,6 +659,16 @@
    "source": "www.marketscreener.com",
    "date": "2026-12-09T19:41:26Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "84417b26bdbcc6",
+   "title": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZGd3p6SWxPNjFUNG93bUo5WDN1bFpveS1sQlJUZnBiek8xTDByUFhlS3ZGYUZCdWlfdHFYYlRJc1FuQ1FXT0VQRzBFcm40bmY0UmwtTzZyNldmdDU1YkNvQzRmMV9XODMxT2U3Z3NFUnZ1dFVUN21wUWpwbE9kZElCNkhmOUx4N2Rrc01HWWx1OGJuMEhz?oc=5",
+   "source": "Maryland Daily Record",
+   "date": "2026-12-09T19:40:13Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -719,6 +749,16 @@
    "source": "CFO Dive",
    "date": "2026-12-09T19:36:33Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "1a8dccebe92a7f",
+   "title": "Treasury Yields Diverge as Fed Signals More Rate Hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EcU5qM2ZPeGxZOTk5VHR3bWFJcXJSOTV6b1pZSy1ia0t2SDRUUEZTMFJESjNQR09yenRBQTZmRnJ1ZXM0U2dmcTNrR2pRZDZzZ3J3XzM0SWJnenNlR3VXaHV4R3MzUFNUT05laGJOMA?oc=5",
+   "source": "BeritaJejaring.co.id",
+   "date": "2026-12-09T19:35:00Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -809,16 +849,6 @@
    "source": "Reuters",
    "date": "2026-12-09T19:29:41Z",
    "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "1a8dccebe92a7f",
-   "title": "Treasury Yields Diverge as Fed Signals More Rate Hikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pOTlxLXZLSWxJelZaVUlsRGVnbmNBSG5oUnRkc1V0ZUJNaWswdHR1Y2VMcXhoZy1fbmdEdXZmYXJLLW5qdXl1T05PbnBVajZuR0NoZzV0bE1VNFUxYUxHdnpzODM?oc=5",
-   "source": "Peradaban.id",
-   "date": "2026-12-09T19:29:00Z",
-   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -962,16 +992,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "84417b26bdbcc6",
-   "title": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTV9kX1ZpS3lZUmlaRk03a1VPa1JDVzVCdHdMb3gwSHlvWTFVNzVrcy0tSmt0WWFwNS1VVlJocVhIaHJSX2Z3alJPQVU2OGZLZVRudnpmYlVMR2VNUnlLMnA0MERRbW0zdTRPNGpxei1XSW5laEdJUTU3cTZodWRzZmpXSQ?oc=5",
-   "source": "Rock Hill Herald",
-   "date": "2026-12-09T19:17:06Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "cbc2e2b9f1c567",
    "title": "Here is what changed in the new Fed statement",
    "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
@@ -1029,6 +1049,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-09T19:14:34Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "a29c2b138036e7",
+   "title": "Instant View: Fed unanimously raises rates by a quarter-point",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWlJxMnpTWGxHUkVDS3N3NFBzb3ZZQVd0X19FZ1VtUG9GZjRYQUsxUW5QYTZzdGVMQUZmb3ZRbVVsVk5LRldERWdIcWdPREdQQVc0dFIwdkZnNGxPNkQzaTFXQUNaV3hwOFZWSlZ6UWN2U19URVNWTmNxV2NYUE9sUEZjRzJRdw?oc=5",
+   "source": "AOL.com",
+   "date": "2026-12-09T19:14:27Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -1169,36 +1199,6 @@
    "source": "NOTUS",
    "date": "2026-12-09T19:09:31Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "366b08082dc512",
-   "title": "Federal Reserve raises key interest rate amid inflation concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHY4NldhWnVKZFdGOVlPalYzcEREVktxMHMtQ1hveGt6aG56aFNDbm5faHZBQ2NjdFAwZUpNaUhpTjBOUGVaV0VVZGlQeHAwWlVxQzdFS3NCNENQTnRibXkzN1RuT2J5RUNHcU5ZSWJBSHhMRlNBc3FTSTJzWW91UHZvRGNKdkxZNEZOTGl0UlMzYnFr0gGaAUFVX3lxTE5La1NTRk4yX0o5SDV0encwWm42anhRc2ZBaS1hc2poVE40NjhZSV83NE54UTYxVE83Y3llYlo4ZlVQYjJqUWRPcXdGQ3ctTDc1dmVPWlVSVnV4RnctZXlxb1pGSHF1c0J3NVBad1E3V3ExNC15ZWJVRnBaTndXMTZ5VVdqamxrZVNzcmZKQjlCRG52bl84R2lpdkE?oc=5",
-   "source": "Fox Business",
-   "date": "2026-12-09T19:09:00Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "c89b1f5b6ba57b",
-   "title": "Fed hikes rates, signals further tightening in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjBoNmtzMklVcU9DZzBHcFZVNXBCV0VMamVlcFlKdHB4QW1aS2VlcTNDQnFDVlJpczdUQzZQZTlWMmRaWk44VUoycm9HcFYtSDNDOWFhb1lXcWI2SVRwblB4SDhWNzNRZEpzMGFZS3BLd1JQemdsSTJTOXNXUzRKX3FSZlhiazVmYk5paTZoYw?oc=5",
-   "source": "American Banker",
-   "date": "2026-12-09T19:08:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "18983d68519aa1",
-   "title": "US Federal Reserve raises interest rates in final meeting of the year",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpdw?oc=5",
-   "source": "Al Jazeera",
-   "date": "2026-12-09T19:08:51Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
