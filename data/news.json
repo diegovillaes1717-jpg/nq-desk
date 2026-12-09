@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-09T03:10:37Z",
+ "updated_at": "2026-12-09T03:15:21Z",
  "items": [
+  {
+   "id": "3a8b9d498935f4",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "source": "CNBC",
+   "date": "2026-12-09T03:15:00Z",
+   "score": 7.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d381aa20a42238",
+   "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+   "summary": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+   "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "source": "CNBC",
+   "date": "2026-12-09T03:14:59Z",
+   "score": 7.0,
+   "category": "Macro"
+  },
   {
    "id": "de9baa3676d11c",
    "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
@@ -152,6 +172,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "185654414827f2",
+   "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-09T01:59:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "f763b25e2b377b",
    "title": "Fed’s Final Rate Decision Of 2026: 25 Bps Rate Hike ‘Almost Certain’, Say Retail Traders In A Poll",
    "summary": "",
@@ -190,16 +220,6 @@
    "date": "2026-12-09T01:50:33Z",
    "score": 7.0,
    "category": "Macro"
-  },
-  {
-   "id": "3a8b9d498935f4",
-   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "source": "CNBC",
-   "date": "2026-12-09T01:48:55Z",
-   "score": 7.0,
-   "category": "Fed y tipos"
   },
   {
    "id": "1430193cd92764",
@@ -722,16 +742,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "185654414827f2",
-   "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-08T23:24:45Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "b65ffb2bea6678",
    "title": "FedEx (FDX) Seeks $3.3 Billion Tariff Refund From Federal Government",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-08T21:23:41Z",
    "score": 9,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "5a1beb8924eea6",
-   "title": "China Keen to Avoid Trade War as EU Gets Tough, Polish PM Says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdkpyUG5nb0FKcE5zQV9mUVhkSFlxa2pEMzFkVmRFVzAwbEF2a2d6eGFwLWtTekVlREdLd2I3bXpnRHZ4X2xQNHBPN0VJWnFpVGVFV3RpUi1KdVpIMTVCaU9PMklfN2pSczA3N1pTNHlsRDVzM2hBOFhfQTIzSktZQUp0WEtyYkdYX3YyVlZpSU41YTRLdTRsWVRLbEJVS282VVBrQUgxcUxyN1dOQ0FQQjZLSkpZUS16YjVr0gG7AUFVX3lxTE12SnJQbmdvQUpwTnNBX2ZRWGRIWXFrakQzMWRWZEVXMDBsQXZrZ3p4YXAta1N6RWVER0t3YjdtemdEdnhfbFA0cE83RUlacWlUZUVXdGlSLUp1WkgxNUJpT08ySV83alJzMDc3WlM0eWxENXMzaEE4WF9BMjNKS1lBSnRYS3JiR1hfdjJWVmlJTjVhNEt1NGxZVEtsQlVLbzZVUGtBSDFxTHI3V05DQVBCNktKSllRLXpiNWs?oc=5",
-   "source": "Livemint",
-   "date": "2026-12-08T21:22:12Z",
-   "score": 5,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
