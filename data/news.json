@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-09T13:27:57Z",
+ "updated_at": "2026-12-09T13:32:46Z",
  "items": [
+  {
+   "id": "39d6511fba4ba5",
+   "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "summary": "Madrigal’s shares were up after a French biotech pushed back the release of the Phase 3 results for its experimental MASH drug.",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T13:27:00Z",
+   "score": 3.0,
+   "category": "Tecnológicas"
+  },
   {
    "id": "17c5e530b23f9d",
    "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
@@ -10,6 +20,16 @@
    "date": "2026-12-09T13:25:39Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "537c5f6d7fdf7f",
+   "title": "Trump pushes Federal Reserve to lower interest rates via email",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM09Qa21JN3NjNTNPUXhuOV9FMHk3YmlaRV93NWJlYVllMWJPYXNsOWNLV2ZDekp5d3VQODNmMGF5UkpOZUJ2cC1Cd3FEc2FYX3FOWjA1QUI2SWQ1ejFzcTJsY2p2dDJfQ3E0dnJBOXBGbG5vQkhSUzc0QktLUTFTcV9XMS1STDBOa2xmM21uX2FFWkUzQk0wYnVSUHZYanVwNDJOTGZ4OWdpTmNtSWZ4QkN4QWxibkpxWVZnaw?oc=5",
+   "source": "Washington Examiner",
+   "date": "2026-12-09T13:24:37Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "7a0de5c91bb7d4",
@@ -72,26 +92,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "cedd4f0728b1bf",
-   "title": "Calamos extends growth autocallable ETF range to Nasdaq 100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVp2TThldEd5WDRpOGE3d1VwWWhtem92eWQ2cGVHUGh6dHdZbEdmVEJfSnhQRWhvLTR4R3pxQUN5VVNNZ0VzMGdRYVdELWNhMUFRT2lBVjdsMXFvamd2b0JkRlFYTFJ5ejIzOEZSWmVNekVzU1h6ek56LU9OWk9WNmZPQlo2STlQQ0R1WTRhMDk5TG0zVDA3RUxoN2twU1dhZzBsYk9lSF9nRW44MHVVd2RnRDYzczA?oc=5",
-   "source": "SRP (Structured Retail Products)",
-   "date": "2026-12-09T13:07:26Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "00abf2fd679f9b",
-   "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3JZWldCRjI1WGtXSFFkOXJfelI5c0h0aDlocFhrd1dSVEFQUEo5V05qcURpaHF0eVRfM2t6aVI3R0hLN0FEVEtXUG5KZzdSZ2J6UHZxSmdrdWx1OHZ5Ukk3d0tRWkxtdU56NVRqNW5yVlZyMENxcGNlb1NfVWJ5dFNMajlkc044VlNPSWVvZ1puTnJ2N25xQTV3ckltOEhLWXB5TnI0Q1MxYy1qYnM0UjBTa2JXTERuaTJXMnFOSS1weE1QUXgtYTh0RC1FZmRVTFZ1eU5B0gHbAUFVX3lxTFBSbXFHZnpaU1Q2bU92XzhTU01qcTBwc21UbFozMzhFOGpBLTVHY2NmbmpyOHhsYmpSTXV0dEJXLV9keFRpTXNKanV6QzBHOWZuX2RaQ3ZUdFNPY0ROb0RJRFd3bk1uWjJZdkpucTJscjFYT1dsR2V2RXJneC1hb2lmMDd5aENpbzVtY2szQmZINS1GdWMzUFdQbEhCUUtHSElVbUEzeHFxSm16MG1qWFQxLWQ1eWprNEw2bDg4LTRxVzFHUVdlS08tZzF3WWoyYk5Na2N1VWxSTXJzWQ?oc=5",
-   "source": "The Manila Times",
-   "date": "2026-12-09T13:05:14Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "e3ebda4a02e228",
    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
    "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
@@ -119,6 +119,26 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-09T13:03:00Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "cedd4f0728b1bf",
+   "title": "Calamos extends growth autocallable ETF range to Nasdaq 100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWW02VWZSS1BfUVpkN0p2bGlDc2dka2lFbWFfM1g3UkN3Sko1T2VwQ1U0TFNrSVhqNVo3MVdLanpqQ0g3SlhFeG1SUTdVSDJGX1JkMUlyRFdpcEdJRmtDS3E0WFllX2h1MWtvOEdoWWFZMmFFVVJ0ZXFxUTQtMzFrb3VINEN0ZXZZYVZtTERZZ0FSTGE4bFIyak96LTVFTC1hQ2k3Z01RRERmWjBHdEx2XzJUaW0zdw?oc=5",
+   "source": "SRP (Structured Retail Products)",
+   "date": "2026-12-09T13:02:26Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "00abf2fd679f9b",
+   "title": "Born2trade's 2027 market outlook: S&P 500, Nasdaq 100, gold and USD/JPY",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObUd3bUtkM0R0NHowSzhfZVJMdXd2LVpEV2J2R0tqc2ZpY182MVpVWUUyYkplbE9FMFFHWlZUdnVYZ3MxeUtMMlRMZndmdjc1Zy12UmRoSGFGQnk2cVJVSnhkSnhRSXRDNHN4Tk9waTB0V1UyWUhjVjd0a1p3OE5RSjltNlI4Qkh6YVRQMnNKbW1LYzhXbEhUaTdpTEIteGM?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T13:02:00Z",
+   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -322,16 +342,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a75b98974440c6",
-   "title": "Trump Presses Fed to Lower Rates in Email to Board",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3NVclhGZVVJT3JKUWc3M3hleEFJWnNtRTE2RXA0VEhrbHRZcGdxT2JUM2JpakljbnExWDFSZktyUm1hRGJXNGx0bTFpWjk1LUU0Z05ibG5RdXYwajNtNk52WGc1R2hpREJvNGtINXlod0hYcHJZMWMtSlJsTEptWWUxX2NYZFRNZ2prUHEzVWtJTkUxcV90bk5R?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-09T12:32:18Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "8953cbf16ef2a6",
    "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
    "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
@@ -522,6 +532,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b24bf4a41fcbbc",
+   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY29NUGF2MTZUYzA0dHNnSWVkS0x3VTYyTEMxRWxpSVlLd01YRmtlNU0zazhxckpoV2EzX3Q5NWVjZnpzUGVaUGtvbEJZbGpGTURISWZUeHU0MEIyaU1HVzd0bVZDUWdLNHRCUmZoci1HYkdIUi1JVEdmbkJWZTBrUENn?oc=5",
+   "source": "The Mercury News",
+   "date": "2026-12-09T12:10:03Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "f74ad9f905b585",
    "title": "Nasdaq Falls Ahead of Fed",
    "summary": "",
@@ -612,16 +632,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "53e20ac55a766c",
-   "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision - ABC News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkZGeURTcG5NaWNYUFl2UzhtWU1EdlVoR3pGWU9uV0xVaWl1b09wRFpseDBnSUxGYXNxdU1IYlNINXJPVk91elBnbWV3b2dDWDNYVV9NM2xYZWhJbFlDVkZ1LW5UbC1ONVVtWnBDQTUxS0cybEViSXp0OEdkN3dzUzVWOFUzRklxYnVNYlQ4dnpQWnFMakZ4MmhfY9IBoAFBVV95cUxPcDJfQVF0WHpNdnZrSEtvc1lKX3l6Nm1SVG8tRUMwQlVqYXFMNnhYNzUwZjBUQTdycnRvMS1Qc1djM1VQR3ZHMnJyZ2lHZkZGckVCUjh1S0I4NWEwTWJDZ2laWXdsU21rZEtHN2ZHRGUwdlJ3b2w5bDFaTFBYbl8tdHZnVkJsVW16WG90TEFNVnlJYk50VktVdElVTEtieW4z?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "date": "2026-12-09T11:59:06Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "43bc0f774c1538",
    "title": "Fed faces political pressure ahead of an expected rate rise",
    "summary": "",
@@ -640,16 +650,6 @@
    "date": "2026-12-09T11:58:15Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "f93b98aab7d2f2",
-   "title": "Return of the ‘black box’? Fed’s next dot plot could be its last",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajdzdVpMWkMyWWZkel93Q0Q0OW5CVXh0STJlY3hIM1Nud3dBY2tuVElDVk1wQ2ktM2V1dDBrY0p4bzA1OXVwUHhkUkRSWG5HbWxTWTBza1pUbWxpcllsaHNhbVNZdHZ4TFJRM1EzLWE1RnlmdXNBV3dFdFlxX2o1c3B6R2EzcGs2dzQ3LUgzWGl4TXZibEE?oc=5",
-   "source": "WTVB",
-   "date": "2026-12-09T11:56:57Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "af920d2a24518a",
@@ -692,6 +692,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f93b98aab7d2f2",
+   "title": "Return of the ‘black box’? Fed’s next dot plot could be its last",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajdzdVpMWkMyWWZkel93Q0Q0OW5CVXh0STJlY3hIM1Nud3dBY2tuVElDVk1wQ2ktM2V1dDBrY0p4bzA1OXVwUHhkUkRSWG5HbWxTWTBza1pUbWxpcllsaHNhbVNZdHZ4TFJRM1EzLWE1RnlmdXNBV3dFdFlxX2o1c3B6R2EzcGs2dzQ3LUgzWGl4TXZibEE?oc=5",
+   "source": "WTVB",
+   "date": "2026-12-09T11:42:41Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e0e68d31dd3425",
    "title": "Bessent Says Iran Has ‘No Oil on the Water’ as Treasury Adds Sanctions",
    "summary": "",
@@ -699,6 +709,16 @@
    "source": "JournalArta",
    "date": "2026-12-09T11:41:57Z",
    "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "a75b98974440c6",
+   "title": "Trump Presses Fed to Lower Rates in Email to Board",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2FfcENWVnMyT3F2WmlaU2d6VG1YVkxQcnIxeDVBbVZPNnF1T0FqbWxpOEc3S0hQdnNDYVN6dzUyRlNlSTlibUZOY3docnBObUZkbWZkUHpRUDlJZS1pWlJBY3laMm5Xcy1KTFExcHVYSEVkS0hCaVUtaWxDLU56T3lFa1hFbk8wN3NtRXdxTXBiTzAtNUJaS09VUTR5MEtEUjBsNTFn?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-09T11:41:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -790,16 +810,6 @@
    "date": "2026-12-09T11:29:30Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "b24bf4a41fcbbc",
-   "title": "Trump pressures the Federal Reserve to lower interest rates ahead of its meeting - The News-Item",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYXQzVnpTNWVXS1Zpb0N5WVF1MzZWeW5pSl9waWRmdFBTT0JNMUtLNVBuUEpSXzhyeTJ1eVZ0RHVvNjRjZmtRakFuTVhuS3U2N1RscjEtRy1pZllXLWJnMERUSWpKMUg5VTE4TlRNekdrTTB5N0FYWGMtdHN2RHBtOVFlSG5oTFdiOVdSd0pPdFZGNVFrSDFndE0xQVFGaU5JZkJSWXB3SWpQekxDMk9kanRUUDUxYjBZNU9MSUUxUFlSSllvakg5R25GbGRmbXdCdXdiMEM2Vmg3WlVJeEZKLTJ6QlpOd2YwUWxUeFhHZTcyWmFwTlRMZm5rTQ?oc=5",
-   "source": "Google News",
-   "date": "2026-12-09T11:28:56Z",
-   "score": 5,
-   "category": "Fed y tipos"
   },
   {
    "id": "afd6d033720f2d",
@@ -912,16 +922,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "be7fe4058fd65b",
-   "title": "US Fed expected to raise rates in battle against sustained inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLdlVHSG10MWF0ZmtBd1V5WTBFZ08tNUUwRUg0cDIwZFRPa0txd0RrTkJ0NjJmU1pkOS11eC10b3RFUzlUcTQzdjNHSQ?oc=5",
-   "source": "AFP.com",
-   "date": "2026-12-09T11:10:09Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "1db27cbb59e1c7",
    "title": "Treasury Yields Fall Ahead of Final Fed Rate Decision of 2026",
    "summary": "",
@@ -992,13 +992,13 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "3e9ff0f7117c5c",
-   "title": "US stock futures edge down after recovery; Fed in focus",
+   "id": "2055cc3549d87e",
+   "title": "U.S. futures slip as tech stocks falter ahead of Fed decision",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GZW9vQnhoSHRSVE1aTHZIaV9RUmxKc0NCSlRrRzhTUy11SzAwM3NFWF8wb0VkZ1ppM0JlM2Q4am9EbTJObXM3MmEwWDlLVzRmVElkdjhkbVlnaUx1U0xUMjV4eWJMaXJQZW44dDh0VFlMazBURTBLT093?oc=5",
-   "source": "AOL.com",
-   "date": "2026-12-09T10:59:18Z",
-   "score": 6,
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJxbV9lSEwzd25MME1XVnJNX09QMGw1UnlyU0ZBdnFRTGpYMzFKam9EOTJDYkY0NXJMWndKM05RWlZaVmliLWRpcXBmTy1oM3hOMndzS3lCOTJlYVE2cWJiNTExTHhadUVvQl9vT1FkeU5CaDFCUmQyeU5BZTViMkZsWjhDY3pzeGFJYXV3clI3MlNlSFkyWVk1T2NiY0k3cG1lOWh5VnY0aFMwbzJfOEJRRzNsdE8yY0E?oc=5",
+   "source": "Investing.com India",
+   "date": "2026-12-09T10:58:35Z",
+   "score": 10,
    "category": "Fed y tipos"
   },
   {
@@ -1010,6 +1010,16 @@
    "date": "2026-12-09T10:56:08Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "3e9ff0f7117c5c",
+   "title": "US stock futures edge down after recovery; Fed in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T10:55:53Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "74fd2fbf96fb36",
@@ -1142,6 +1152,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "53e20ac55a766c",
+   "title": "World stocks are mixed after a rebound on Wall St ahead of the Fed’s rate decision",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXRmQW1USWR0cGRPR0pfZTdIeDQ2ejVaQk5pNFpxOGdqOU9ER2p4cXEzMzJMMy0xelM1b0YwSm1icFJVYWlJRExYV1hLUXBnTmVMeUVORS1aYUFnRl9RVFFDTjNEanpqbUlCUkI3eXJ2VmdxQnVBaVVUMGZ1c2xjX0RRM0x0X0wza05lWUNoTlJrUlhOYkVrcnN3S3JiZlJMbXRsRlRydW9rdDZJU2tpdDNKTWRFWnltRGNhNWlsQlBmWnpURVJMWW1ZTV9PeXJMNjhHMXI0Qjlza0ZNNDJHMGxqRXNxbFVLMHh4Uw?oc=5",
+   "source": "Toronto Star",
+   "date": "2026-12-09T10:20:01Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "00315cc5871c70",
    "title": "Buoyant bitcoin tops $48,000 as analysts call Fed rate increase a big mistake",
    "summary": "",
@@ -1179,26 +1199,6 @@
    "source": "Yahoo Finance UK",
    "date": "2026-12-09T10:17:39Z",
    "score": 13,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "b55cc64d92fa01",
-   "title": "Nvidia's Enron problem: Why JPMorgan says the comparison goes too far",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ1lPRVBSajY5N2RJNzhwbUZsT1RVQkNsZ3dhMVdFcUk1R0VPd1JweHBUV2d5WXJtMF9NZFFLV0p6SmhkbDZmZi1qTDRsRUJGVjFHWjZtblZnOGVrSFgyNzRqVlNVVW5XdVNxak81ODF0UE02OXJ3NWxfaGc3LVBMcjJtSWNUOXVaeGNZeXBpSVF2N0EzRmJmWllHemZUNXdQRXY0X0xaQkh6cXhDbnQyQ3B6MTVxUmRONHdDNmlzbkI5TF9IWERPZUp2aw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T10:16:24Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "0d2e39b0967b0a",
-   "title": "A Crucial Question Hangs Over the Fed Meeting: What if Oil Prices Plunge Next Year?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DNGZ5b0x4Qkg0RHBOMGRFR1JYTE9LWlRIbmRtaVdicnRlZF94ODg3WGFrakhIZ2E0RzFNdVZaSC04RktWNGJkNnBVcFExeXRlM1BMc3B5VzFGUTNJeUlvNWhHbGVPaVV3YVVjYXZQMkFkVmNj?oc=5",
-   "source": "Barron's",
-   "date": "2026-12-09T10:15:00Z",
-   "score": 5,
    "category": "Fed y tipos"
   }
  ]
