@@ -1,14 +1,24 @@
 {
- "updated_at": "2026-12-09T01:21:17Z",
+ "updated_at": "2026-12-09T01:26:01Z",
  "items": [
   {
-   "id": "05f9faa7c5a5b0",
-   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "id": "3a8b9d498935f4",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "source": "CNBC",
+   "date": "2026-12-09T01:24:08Z",
+   "score": 7.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "166d5d9f4193e5",
+   "title": "Trump Scolds US Federal Reserve on Eve of Expected Rate Hike",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T01:08:00Z",
-   "score": 9,
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-09T01:09:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -22,6 +32,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "05f9faa7c5a5b0",
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcEdBMEdzZy1oWmNnRkRqS2s1OE5rRHduQzM5QmlGWDBSMkxWTUpaOEpRQlhNTGxpaGw0RGZSUDJtaHBOc1UzUUliM1FmV3phbE5PM1VpVTQwUlliLXRWemg2Qi02ZlUtQWdXNV84X0ZRSUZmR3QwMHNaeHdabUZaR0J1SDYtNkhWYi1fdk1JNUliZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T01:08:00Z",
+   "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "0d93ccc4b46289",
    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
    "summary": "",
@@ -30,6 +50,16 @@
    "date": "2026-12-09T01:06:26Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "a1459d9f61f52e",
+   "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here’s How Many Shares You’d Need to Earn $1,000 a Year in Dividends.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQODhaWVRLMy1TVmFpVkE1emV3RFdhUFFDZjhsb2QxQ0tOYUlCQkpaUG9uRDI2cUpIQmh2dmVaQWowaEJ2WFMweUw5OU1nWThFTThpZVhfS1l1MWQ5cU4xMWoycEtfbWdGM2JNSEY3cEJvWHRhYXhtd1NRSFJnYlBtVmo1WlR1UGRWdHNiNG0yQ3BBdnZyWjczcGFUd21VY1JHOUVJSFZKRm91Y1RwZ3FuUzlWWG5MVlo2UFhUeHdqSE9SRlppTzBuX0RpUUJKZWdSNmpaNGtWbE9IUGR3TzZUYXFfLXJzbmc5SHFtNlhiTzhFM21aVXBsWTNDb0hLQ01BWVByV2NnT3VnYWJ1Yy15S2p1ZnVlMTZUeEE?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-09T01:05:00Z",
+   "score": 8,
+   "category": "Tecnológicas"
   },
   {
    "id": "f54851a7dd58f4",
@@ -342,16 +372,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "c79607f3a38bfd",
-   "title": "Trading Day: Tech rebound doesn’t include Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNjdxcUUyRkhUX05NM0JLUU9aQXphZUxTN1FxVy1PQ09hR0dwYjBNdFhHLWE4ZFpaWW9sYVFXTUE0UHlPMWhJV3JKS09pNFZKYllsMXJZRERmdU9PTmxIWEdyZHBCOG5zOFVlbzNzSTFBRnpFVENoMllOU3RWTklJdQ?oc=5",
-   "source": "WDEZ",
-   "date": "2026-12-08T23:27:38Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "865c057a82a8b3",
    "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
    "summary": "",
@@ -432,16 +452,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "0d2915df4dc72a",
-   "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFFRQXNwa0lTYlN0YzFoWFZBaEN1UVlsSS11eDFOMm5KVkRJQUY0UWx2enVJcmJvNEdSMk9hN2c3UFlGZEVhR0ZIRm4zOGNMY1lHRVBXTUx0X0Jqdm01Skx4VDRyMXRwYUd2QzRUNEQ5bVZ2cnhXN1BhNi1QX2dFR1UxWEFwR2pYUUlFVXJpTUQwMEtuUnpPZ1A3S2RIWUhoU1VCd21LQXFURE5Yb0pWZWlTaUJCVHh2emUyRnJlZw?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-08T23:03:16Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "d41aa2c16500c4",
    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "summary": "S&P is reviewing Nvidia’s AA credit rating as governance scrutiny around CEO Jensen Huang weighs on bonds and credit spreads.",
@@ -489,6 +499,26 @@
    "source": "Barchart.com",
    "date": "2026-12-08T22:35:55Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0d2915df4dc72a",
+   "title": "Satya Nadella Says “AI Safety Can’t Wait.” Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmpRYTNzS2xveGx4dkNVVTZBQ1BtTHBrV01pc1ZmS3ZNcVRLcEtEX0hHNEdCUXBWdG12Z0dxczI4VXFYZFB4eF9GRUxqSENzVk5KdG16M2NsU3hpSHR0OEM3VnQ5OThRdzd5Unpvd1J4ZHJObkFQeHBIY0Q5ek5YZ2hibmhtRl83SGNxWldOV1RyaDZzcG00?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08T22:35:26Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "c79607f3a38bfd",
+   "title": "Trading Day: Tech rebound doesn’t include Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3JGTFhjNFFLc2piYlFJR2hIa0xCOEhUQm1kNmpPYkZSdEZpdll6OGZ0RFBYMGltZ2xGeWtraDJuV1NZcWJ6TG5GTHdMclBuVmZCRmdVVU5mNDUtbnJnV2JOem1JblBfbkRqX3NBQ1YwR3BnbjdCdTctWXZnN3NneW9oOA?oc=5",
+   "source": "WTVB",
+   "date": "2026-12-08T22:35:08Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1168,36 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSXdwQURVd0s2Z0kzbkJPZ1I2cl9KZG9qRGlrNVpaTXhBTVNPX25RUnkyVTV2dlZLVi1seVlVbjlHb3RPdU5ydV9UbkZBandnc1kzb2NYN1otZFlpWDFtcGlrS2YtbGZya2dpVXo1STk2dm04NUVrNldZQ3k1VkRiM3dLTXJSa2dZTFFUdmRkVXB0WFNrem1TNjltUWFLT1g1Q1d5bV9jZy0yWWRlN0NLVGZ1ZnZxYnhwNWpDWXVQaThBQnZDYmlQdEdxcmVnMW13MHc?oc=5",
    "source": "NewsBreak: Local News & Alerts",
    "date": "2026-12-08T19:54:41Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "45d59391732151",
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "source": "CNBC",
-   "date": "2026-12-08T19:52:12Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b53d98f2074584",
-   "title": "ISHARES NASDAQ 100 INDEX ETF (XQQU.NE) Seasonal returns chart",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yZmk4VzItTHdwd3RjVjlBTzh1bU05S3NnX0ozZ3FzSE5hWS1DbHVqU0JFbFJieFFJODRjdmxqS1JSTDVSaGtJTzZQVGx1RF9EU1BKT0s2bWJONEc0UEVsb2pUVjRfZw?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-12-08T19:51:27Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "51659097c1668c",
-   "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08T19:45:34Z",
    "score": 4,
    "category": "Tecnológicas"
   }
