@@ -131,78 +131,78 @@
    "tries": 0
   },
   "2026-12-07": {
-   "sig": "b4c1929a0fd21b",
-   "generated_at": "2026-12-08T14:49:26Z",
-   "resumen": "Estamos ante una semana de altísima volatilidad para el Nasdaq 100 centrada en dos grandes focos: la decisión de tipos de interés de la Reserva Federal el miércoles y los datos de inflación del jueves. Si la Fed transmite tranquilidad y la inflación baja de lo esperado, el mercado de tecnológicas tendrá un fuerte impulso al alza. Por el contrario, sorpresas al alza en la inflación o un mensaje duro de la Fed provocarán caídas violentas.",
+   "sig": "87647718a302c2",
+   "generated_at": "2026-12-09T19:37:16Z",
+   "resumen": "Semana crucial para el Nasdaq 100 marcada por la decisión de tipos de la Reserva Federal (el banco central de EE. UU.) y la rueda de prensa en curso este miércoles. La atención se desplazará el jueves a los datos de inflación (IPC), donde cualquier sorpresa en el coste de vida determinará la tendencia de cierre semanal del índice.",
    "items": [
     {
      "id": "dfe6ccef6675ec",
-     "estado": "Pendiente",
+     "estado": "Publicado",
      "resultado": "Pendiente",
-     "explicacion": "El secretario del Tesoro comentará la situación económica general y las políticas de gasto del gobierno. Si transmite confianza en la estabilidad económica será positivo para el NQ, mientras que dudas sobre la deuda o impuestos generarán cautela.",
+     "explicacion": "Se esperaba orientación sobre la política fiscal y deuda de EE. UU.; si sus comentarios transmitían estabilidad económica beneficiarían al NQ, mientras que alertas sobre déficit o gasto excesivo generarían cautela.",
      "efecto_nq": "Depende"
     },
     {
      "id": "35ebecb35dfbf8",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Muestra cuánto cobra el banco central a los bancos por prestarles dinero, esperándose una subida al 4.25%. Si los tipos encarecen más de lo previsto perjudicará al NQ al dificultar la financiación de las tecnológicas, pero un dato menor o igual dará alivio.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "En línea",
+     "explicacion": "La Fed subió los tipos de interés al 4.25%, coincidiendo con el 4.25% previsto frente al 4.00% previo. Al estar completamente anticipado por el mercado, este movimiento suele tener un impacto inmediato escaso en el NQ.",
+     "efecto_nq": "Neutral"
     },
     {
      "id": "b7897d59d5375c",
-     "estado": "Pendiente",
+     "estado": "Publicado",
      "resultado": "Pendiente",
-     "explicacion": "Son las estimaciones oficiales sobre cómo evolucionarán el crecimiento económico y la inflación en los próximos años. Si prevén mayor crecimiento sin inflación impulsarán al NQ, pero si anticipan frenazo económico o más subidas de tipos lo penalizarán.",
+     "explicacion": "Muestran las previsiones de crecimiento e inflación de los banqueros centrales; si proyectan tipos más bajos a futuro impulsará las compras en el NQ, pero si anticipan tipos altos por más tiempo provocará caídas.",
      "efecto_nq": "Depende"
     },
     {
      "id": "f525528fe55f1d",
-     "estado": "Pendiente",
+     "estado": "Publicado",
      "resultado": "Pendiente",
-     "explicacion": "Es el documento escrito donde el banco central explica los motivos detallados de su decisión de tipos. Un texto suave que anticipe futuras rebajas favorecerá al NQ, mientras que un tono duro advirtiendo de más subidas provocará ventas.",
+     "explicacion": "Es el documento oficial donde justifican la decisión; si sugiere que frenarán las subidas de tipos animará al NQ, mientras que un mensaje rígido contra la inflación presionará al índice a la baja.",
      "efecto_nq": "Depende"
     },
     {
      "id": "701fbdba5a6889",
-     "estado": "Pendiente",
+     "estado": "Publicado",
      "resultado": "Pendiente",
-     "explicacion": "El presidente del banco central aclara dudas en directo ante los periodistas y suele mover mucho el mercado. Mensajes optimistas sobre el control del coste de la vida subirán al NQ, pero cualquier muestra de preocupación desatará caídas.",
+     "explicacion": "El presidente de la Fed explica en directo su postura monetaria; si adopta un tono conciliador y optimista el NQ reaccionará al alza, pero si insiste en mantener condiciones duras provocará ventas.",
      "efecto_nq": "Depende"
     },
     {
      "id": "7edd90a0751f52",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Mide la subida mensual de precios de la cesta de la compra sin contar energía ni alimentos (por ser más inestables), esperándose un 0.2%. Si sube menos de lo previsto el NQ reaccionará al alza, pero si sale más alto de lo esperado habrá caídas.",
+     "explicacion": "Se espera un aumento mensual del 0.2% en los precios sin contar energía ni alimentos. Si sale por debajo será positivo para el NQ al mostrar menor presión de precios, pero si supera el 0.2% generará caídas.",
      "efecto_nq": "Depende"
     },
     {
      "id": "3fb61558f9ac35",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Indica el encarecimiento de los precios en el último año excluyendo energía y alimentos, con una previsión del 2.9%. Un dato inferior a la previsión será una excelente noticia para el NQ, mientras que un repunte avivaría el miedo a tipos altos.",
+     "explicacion": "La previsión apunta a que la inflación subyacente anual suba al 2.9% desde el 2.6%. Si resulta inferior al 2.9% favorecerá al NQ, mientras que una cifra superior aumentará el miedo a tipos elevados y dañará al índice.",
      "efecto_nq": "Depende"
     },
     {
      "id": "2cad14c943df98",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Refleja el cambio mensual del coste de la vida total, estimándose una caída del -0.1%. Si los precios caen más de lo esperado beneficiará al NQ, pero si se encarecen por encima del pronóstico presionará a la baja.",
+     "explicacion": "Se prevé una caída mensual del coste de vida del -0.1%. Si la cifra cae aún más o cumple lo previsto impulsará al NQ, pero si sale en terreno positivo alertará al mercado y provocará descensos.",
      "efecto_nq": "Depende"
     },
     {
      "id": "b7257c5b28846f",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Mide la inflación total acumulada en los últimos doce meses, esperándose que se mantenga en el 3.7%. Si el dato real cae apoyará las subidas en las bolsas, mientras que si sube provocará ventas de contratos en el NQ.",
+     "explicacion": "Se espera que la inflación general anual se mantenga en el 3.7%. Un dato por debajo del 3.7% sería un fuerte catalizador alcista para el NQ, mientras que cualquier repunte por encima castigaría al sector tecnológico.",
      "efecto_nq": "Depende"
     },
     {
      "id": "640f6c9dd9928f",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Un miembro relevante del banco central dará su opinión tras conocerse los tipos y la inflación de la semana. Si muestra una postura favorable a abaratar el dinero el NQ subirá, mientras que si pide cautela frenará las subidas.",
+     "explicacion": "Hablará un miembro con voto de la Fed tras digerirse los datos de tipos e inflación. Si sugiere futuros recortes de tipos impulsará al NQ, pero si defiende mantener la dureza monetaria provocará retrocesos.",
      "efecto_nq": "Depende"
     }
    ],
@@ -259,5 +259,5 @@
    "tries": 0
   }
  },
- "updated_at": "2026-12-09T19:32:26Z"
+ "updated_at": "2026-12-09T19:37:16Z"
 }

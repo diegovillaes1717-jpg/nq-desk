@@ -348,11 +348,12 @@
    "category": "Fed",
    "forecast": "4.25%",
    "previous": "4.00%",
-   "actual": "",
+   "actual": "4.25%",
    "source": "Forex Factory",
    "type": "Banco Central",
-   "_tries": 1,
-   "_tried_at": "2026-12-09T19:13:01Z"
+   "_tries": 2,
+   "_tried_at": "2026-12-09T19:36:59Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "b7897d59d5375c",
