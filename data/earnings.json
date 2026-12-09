@@ -285,61 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidas sorpresas positivas en gigantes como Nvidia y Microsoft, aunque con fuertes tropiezos en beneficios para otras como Meta y Alphabet. Esta dualidad ha generado volatilidad en el Nasdaq 100 mientras el mercado evalúa el ritmo del sector tecnológico.",
+  "resumen": "Los resultados recientes de las grandes tecnológicas han sido mixtos, destacando el sólido desempeño de Nvidia que superó expectativas aunque enfrenta caídas recientes en bolsa. El mercado muestra cautela y volatilidad en los futuros del Nasdaq ante las dudas sobre el ritmo de crecimiento en Inteligencia Artificial.",
   "puntos": [
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólida superación de beneficios",
-    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 esperado, superando estimaciones en un 8.3% y demostrando la fortaleza de su negocio.",
+    "titulo": "Supera expectativas",
+    "resumen": "Presentó un beneficio por acción real de 2.68 superando los 2.47 estimados, aunque la acción mantiene presión en el mercado.",
     "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Meta",
-    "titulo": "Fuerte decepción en el BPA",
-    "resumen": "Registró un BPA real de 3.83 muy por debajo de los 5.41 estimados, lo que supuso una gran sorpresa negativa del 29.3%.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Alphabet",
-    "titulo": "Frenazo en las ganancias",
-    "resumen": "El BPA real se quedó en 2.12 frente a los 3.00 esperados, marcando una de las mayores decepciones del trimestre con un -29.5%.",
-    "resultado": "Decepciona",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Microsoft",
-    "titulo": "Crecimiento estable",
-    "resumen": "Superó ligeramente las previsiones con un BPA real de 4.89 frente a los 4.72 estimados, aportando estabilidad al índice.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Apple",
-    "titulo": "Buenos resultados trimestrales",
-    "resumen": "Presentó un BPA real de 2.1 que superó en un 5.8% las estimaciones de los analistas de 1.98.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "30 sep",
-    "empresa": "Amazon",
-    "titulo": "Ligero tropiezo en beneficios",
-    "resumen": "El BPA real fue de 1.89 frente al 1.95 esperado, quedando ligeramente por debajo de las expectativas del mercado.",
-    "resultado": "Decepciona",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre y Micron el 17 de diciembre.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de los ingresos por inteligencia artificial en los informes de semiconductores y el impacto macroeconómico en el gasto tecnológico.",
-  "sig": "eb49309940e7be",
-  "generated_at": "2026-12-09T02:18:35Z"
+  "proximos": "Los próximos resultados destacados son los de Adobe y Broadcom el 9 de diciembre, seguidos por Costco el 10 de diciembre de 2026.",
+  "que_vigilar": "Vigilar de cerca la evolución de los ingresos por Inteligencia Artificial y las reacciones del mercado ante los reportes inminentes de semiconductores.",
+  "sig": "71ed63945ed6a8",
+  "generated_at": "2026-12-09T05:23:12Z"
  },
  "updated_at": "2026-12-09T00:00:35Z"
 }
