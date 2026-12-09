@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T21:49:37Z",
+ "updated_at": "2026-12-09T21:54:24Z",
  "items": [
   {
    "id": "eaa586f54e2e11",
@@ -7,9 +7,29 @@
    "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
    "source": "CNBC",
-   "date": "2026-12-09T21:47:54Z",
+   "date": "2026-12-09T21:51:33Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "fb8cbd50db1338",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T21:48:00Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "334812c4e5c3bf",
+   "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-09T21:47:01Z",
+   "score": 9,
+   "category": "Fed y tipos"
   },
   {
    "id": "ea5c58ebff370b",
@@ -80,6 +100,16 @@
    "date": "2026-12-09T21:38:39Z",
    "score": 7.0,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "f0cc386125060f",
+   "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU3gxMG5lRHNVM2dEU0hkNVdaR2xJbkJOdG5ValBSbVJOUVhlNFk5dmtpYmszLUdHM1lFYVZxV25RUHdVLXc5WnA4anZKclFzVGwyczJqWEpUSnd0d0I0dE9RRHlOUDFvQjZOMFVpWDliWDllam56c050czAteHJjcURjaVRzOVo5WW15UWNDSzRESVZvWlE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T21:38:24Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "3971e8722edd69",
@@ -272,6 +302,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "8b6e97bbea30eb",
+   "title": "Fed hikes interest rates, rudely defying Trump's assistant | Opinion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWZFbHJleXVUVGVGZjM5c0FWTlNlMXppdmRYenBsX3hlVXJwdG9aSDBWVGpSdlBIQm9yeHU5Z2EzUjQ3QjBkcjRxMnZMMlNiWGdDdDV6eXVOMWZOS0RLRy1EUTRtcERLdTBlTjBKRVFya0J5X0RuY1psSGNoVmhtc3haNXZzNElpWGMwcnZSb1VlUFhxeWhab1loNkVvLTY0ZE9XRTFLMzVrVVV4RjBPcw?oc=5",
+   "source": "USA Today",
+   "date": "2026-12-09T21:05:00Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "60ee9bd68bed2c",
    "title": "Fed unanimously raises rates; stocks, Treasury yields pull back",
    "summary": "",
@@ -367,7 +407,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNk9BVFF5SE5VSUVsX0x3ODlINHZVSmN3cER0dE1iRmFIcnYxUndlMVZpQVB3eHJSOUc2cjBBRlp0YXRVaWs0TjhVN3VCYTNScy1PV3VkRnkyTUFTalJLWDNrUjRYd28wWlh3elFHNEdNQm9pbmE3R1pndGVHOC1VaTlWVkZvLU9vS3ZYSA?oc=5",
    "source": "The Washington Post",
-   "date": "2026-12-09T20:41:39Z",
+   "date": "2026-12-09T20:40:36Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -1158,46 +1198,6 @@
    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
    "source": "CNBC",
    "date": "2026-12-09T19:17:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "fbe82bd62594af",
-   "title": "Federal Reserve Raises Benchmark Rate as Analysts Forecast Two More Increases in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMlpDMl9KbnozWmlYckRxeHhBNkN2ZUVoYmRBMmJCMmthNnYtZFhkZVY4S2ZRLTEtOUtGVzVnNTJZTkhwVTBKNmxEWkI5TGpCclIzV19PcWduZ0dzX2tFU24xZzFGeEF6T3JkZ05wck1lRmJNS3Y4emtmQ1hJMUhEUg?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-09T19:17:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "c672e184435215",
-   "title": "Federal Reserve hikes interest rates in defiance of Trump",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNellMWkhQTFZpN1YwRW1qLXZLb3pMWEZjYlJRdi1MTTdpNXlpSUtLLVNnRW5teDZGcG1yMDBldURGWml6ZU9VNTBMQWtVQmpPZlQtUlRpZ2VfbERDRXBCSHhVSVJneExsdXhpQzVwQlV3NmRMdnpkcXpfN2k5Qnh1NTFxQjRqM2F1cTlEdXFESVNpTmNfTnJVXw?oc=5",
-   "source": "Sky News",
-   "date": "2026-12-09T19:16:52Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9c110459924569",
-   "title": "Federal Reserve raises interest rates — despite Trump’s demands to do the opposite",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVZWYURqTlY5cGlJYlRFRkNCamVpY2NoZHFWT1RSUl9Xd3FaaWlrU2pBX3dWMF9mOXMwOWZvMUgyY0JRZ0tfWC0ydkZiX1k2dkN0MmdpTHM0dGJZYXY2ajNIeUdUUnJtQm1IbDNxdzhLamJqNDVjM1NrLUlRMVhBamFJZzJIU2FBbFc5XzNneF8zVS1YYkFsR2txM3oxN0ZPVTZKd3drdFhTcDFlWFExYUlRZzZDdw?oc=5",
-   "source": "Scotsman Guide",
-   "date": "2026-12-09T19:15:23Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "92965fc97c024b",
-   "title": "Watch live: Warsh speaks after Federal Reserve hikes interest rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3lEWTAzYkFRUDZHckVhQzZzYmRwOV9jcWZkb3A0Tnc5QmoxQXFOZlpFYUZNM1Vqb1pnbEc4aTNDWEZ2dnNXelRsNVNQN3Y4ZDlBQXVVRV9fRGhlWFljTUJGVDdZdFhUZEhaQ1JmY01vN2RoLUlUeEpCQzRPTHJLMXFPU0lBRkhQZFhTajFWVXJXV0hBMFAxY1JPbWN3cVdKWFpJZXdPQ19Ha3PSAbABQVVfeXFMTjhsT0hYQ2JCV2x5X1BDNjdLRWtwekxxWFV0ZkxEUHpaeHd0X3ZuTGQyUnA0NDhyVENvOThqMWtvT080MXV1NjJVamxwdUc5R2FFeHhJR1l0Z3ktOURLUEZXYW9ocm9acXoxTk5MNmlJa0p3MDVNUzVkbGRUVDcwUmJpQXM2MnFfUmxaYl9jTzVRV1Z3VDE1RElDcjlHbm16bi1rQW5tWFlVdUJCN19pV24?oc=5",
-   "source": "The Hill",
-   "date": "2026-12-09T19:15:00Z",
    "score": 4,
    "category": "Fed y tipos"
   }
