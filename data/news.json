@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-09T22:27:49Z",
+ "updated_at": "2026-12-09T22:32:35Z",
  "items": [
+  {
+   "id": "d0fc3e4143ed34",
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "source": "CNBC",
+   "date": "2026-12-09T22:31:06Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d204a612cceb92",
+   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC",
+   "date": "2026-12-09T22:30:24Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "897f92cbd11092",
    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
@@ -12,14 +32,24 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d204a612cceb92",
-   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "source": "CNBC",
-   "date": "2026-12-09T22:25:19Z",
-   "score": 3,
-   "category": "Tecnológicas"
+   "id": "48cb71980164fa",
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T22:27:00Z",
+   "score": 9.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "023015901c92a6",
+   "title": "Trump blasts Fed for trying to ‘kill’ the economy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWRYRXdVcmFVZlZMb1NxdUpfTEtSZFgwNnZGdmNlam9ELXZqTnptUUI2MTlOM25OVVVMLXpEXzhDTWcyXzg1cFlxTjZWNWJxcXE0RUQ0MHVZeUluaXlkWU5lbVFBTFdKajlJSkdxamZPc1ZvYkFYT295eWNGbUI3enJ1YljSAYoBQVVfeXFMTTY1cmVURnM1X2JheHRDUE1TSTlabzZidW5MdnpaUldIaVQtU2tXTzJrSEJkY0ZjNWVlSGpqdVpxb0VxWTJpODNYNkcwZ0RjUXdHSUk3NmJEYVpaX2dUM2ZiaS02V0RnX2VUeVRWblBKMEF5ZjJEcWlTd3ltSXN0anFiOThRTkVQS1ZR?oc=5",
+   "source": "The Hill",
+   "date": "2026-12-09T22:25:00Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "10b91faec7fd10",
@@ -120,6 +150,36 @@
    "date": "2026-12-09T22:14:28Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "1dd29745a8c6eb",
+   "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-09T22:13:54Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "79939d636717de",
+   "title": "US Fed raises interest rates by 25 basis points and indicates two more next year",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORktJQlJmRncwWF9FWXFVTGhMQ21xa05vZklKeFhJclFGd29TMTU2TkV4M25ySkFiMkdUdjliMHVlMWtscUpkTmdJRE5iSlhuUGNLeWt0Q3RLTExZRTE0N2JOeWVuOUJwRDRNdF9qeUpNLUJIeXgzX1RjX21VdXpIX0pMTHQ5aGNTUnNlRV9XMFZUTl95?oc=5",
+   "source": "The National",
+   "date": "2026-12-09T22:13:35Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3fb98c990ebd95",
+   "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5",
+   "source": "NBC News",
+   "date": "2026-12-09T22:13:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "79fc5877f11824",
@@ -262,6 +322,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "f59b97a570e257",
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T22:05:05Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "97736de9a270f2",
    "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1",
    "summary": "",
@@ -302,16 +372,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "1dd29745a8c6eb",
-   "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-09T22:01:31Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "b427b47ebd4d71",
    "title": "Nvidia Files Its Delayed Quarterly Financial Report",
    "summary": "",
@@ -325,8 +385,8 @@
    "id": "c4d7b56f06ffbd",
    "title": "Fed raises interest rates despite Trump's pressure. Here's what it means for your money",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTW1sZ3BXbVFQRDBodkowVTU3NlYyV3VvR2JKeDRjVEZLUFIya04zdDdPbmRXRDZNcm9XZDlIVlV1Q1FQdlVzcG5LX2hqcEw2REk3M2RhZ29lWDNLWC0ybVl2WG5VVUlXWW5SVkRHVlJIemE0QkxGQ2EwMGl0WVhtdmppdnVWRWduM01MR2pvR2lnaEVYblBZ?oc=5",
-   "source": "WJCL",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlZINkZqdnhMQy1reWJjd181ZHFRaDFxWWFKV0RWRDVRNUd1U1Mzb2Y0QXRSeGw1YnJoVEtpX3VEZmVyNHJfaUwxajMwZVdwNko2eUl2NURmbmZDYjhXWEhqNjlXcktwY2I5QjVZbVdvQjZTVjl1em1BN25ROWJHYzJLYUNYcUExQVdLemM1RVFiczI3bE5r?oc=5",
+   "source": "WPBF",
    "date": "2026-12-09T22:00:00Z",
    "score": 5,
    "category": "Fed y tipos"
@@ -360,16 +420,6 @@
    "date": "2026-12-09T21:58:11Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "f59b97a570e257",
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to CEO Jensen Huang and Megaspeed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVHE2NzZXRTZ3V3dEazZUQ3FDRlVxVTJTQVBkeDRIR19nNllRdG1SMFlxd2p0YUpvNjg2Z0xNV2RIOFZvM3RhT19keHpSb0lObkJGU0VyWVJkU0VyMHFnTEZEVkpOVVYtSzExZDctdHd2Yi1oOGFDS0FpUzBmbDVHelZfQ1M2bzFfaElXSXo3RkljOUthaHlBTmpWTlhsQkk3TmdyeV9OZ3FUZ2FCcnAwOGM0MHo4dTlmb1pqZEtMdEt1MlhIbEdESzZZWnR3UHZkZ2JmVkpNRGNpelVPbkxqZTBrbE1LVnVXWmNv?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "date": "2026-12-09T21:57:06Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "6f29f02d6956b8",
@@ -490,6 +540,16 @@
    "date": "2026-12-09T21:42:59Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "e10ce8c51ba507",
+   "title": "Fed Hikes Rates Again and Signals More Increases Are Likely",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-09T21:42:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "1b97e021276de4",
@@ -664,11 +724,11 @@
   {
    "id": "174f20ca3c3a12",
    "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.",
-   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDRFN3d2eGpadFI5SnBlM2NObjhQQ0xHOThheGJ2VGFXN0I2NV96eXFOVWU1LWRTa2lSVl9ubDBQVDBMWFp6bHk4b2tqdm1ENHBUUHNjNFVGUnhmck5mdkJWM09tbHJSWlpFaG1qS05SamJROUljR0RWUGhSdXJidTNMYXF0VlQ0aTBtaWF5ZXkyY0tWc0lycHBuM3ozSXBicWp3eWZObDBwZm9DdDRPNG5kYUZtYm5BY0RjLU5YOFVmeXAzQ1JxYWY2N0lwWXM?oc=5",
    "source": "MarketWatch",
    "date": "2026-12-09T21:23:00Z",
-   "score": 9.0,
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -730,16 +790,6 @@
    "date": "2026-12-09T21:06:00Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "efd3382d318c15",
-   "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2ZiOXk1akh0VmV6SU1rSkdpWDNCTUNON2pRZUdUeU92d0dsTXZqQ2hNSzBOeU0yNmxEOGZqRWdjQ0tJVWFBUGhaU21Wa0JQUGxMM0M1T0pvT3lTMGdibUZLdWNtTlZMZ2pDd0MyN0VvYXJKVmJuSVJnRVJuQzdWa09VeXpvTE9qQXNWTEk0QkhUMnc?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-09T21:05:53Z",
-   "score": 7,
-   "category": "Fed y tipos"
   },
   {
    "id": "8b6e97bbea30eb",
@@ -812,16 +862,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "d0fc3e4143ed34",
-   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "source": "CNBC",
-   "date": "2026-12-09T20:57:44Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "7c2599c6a36144",
    "title": "TREASURIES-US yields drop after Fed raises interest rates",
    "summary": "",
@@ -840,6 +880,16 @@
    "date": "2026-12-09T20:52:41Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "50018339cc31c6",
+   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1rZVNGRGpJMGNlc0ZRbTRqR04zcnJXQmxEcF9vTDI2cnV1OHhUdHVOY01xa1JjSG1rQnlXUGFiTnF6MVVkRm5kQ0RwWU5ibm41VUdhVXVncVI0V1BhQ2ZmM2JsLS1ud3F4Nm4zVmVtc0RacnN4TFJsWS1LcjVZT3ZFcXRPWFI1?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-09T20:50:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "bf5d33863d5d0a",
@@ -972,16 +1022,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "50018339cc31c6",
-   "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR29Ma1BHaVNmRkVVdUltMDR0X0x2bmdtd2hnckVHY0h3dEZPalVBLXBQcFFTcDQ2djEzdFFEYm1pVjMwczhjUGhBUi1QZXZFdExBSFR3V2RlZk5GcmhDNWRPZTI0YUxTQjVLcndScVV1ZE0zY3lLTnBxNUtNTkRLS0l2NWxoNVkzbWpNOURWWnlDS2RnZUtZajFFdFdScUg3Ym9DdnNEbmtuQQ?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-09T20:30:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "d3e39d098da426",
    "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
    "summary": "",
@@ -1072,6 +1112,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "efd3382d318c15",
+   "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdU5VV2diQXRWNmFXUHZZZnZLUEJXU1dKMUlWcVAzUHB4eDlibTNSb0ptdDFvOGI1UjVrejRtMlc0UEM2Z2tGVEpVWGVUYVNWNXVDMUFIRy1nM282MDZnRVp1SE1INHJtSnJmWTh3Q0VZSGtaT3NSbHR4M3UxMFphbV8wUEEyZUk2NXB1Z2JvV2FkV3FtdDJJZ2Z3ckdlb01zM0xjaDYtZVRhQkVueFo4al8xdUVvaXpWX0UyanA5NENyZEVkRGVvUFZvaWpqcGc2bnc?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-09T20:22:00Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "2ad4edc9960654",
    "title": "Fed hikes interest rates again to tamp down inflation, defying Trump’s push for a cut",
    "summary": "",
@@ -1148,56 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lLS1aY0pQSE1WX2w5YXQ2a1luaW5neXRBZlk2UlJVdG44TDkyU05xR09tUE9UUDdTckZB?oc=5",
    "source": "Howl.Link",
    "date": "2026-12-09T20:10:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "be261c516aec3b",
-   "title": "Federal Reserve raises rates by a quarter point despite pressure from Trump",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGQwakZnd1lmTFlzQTZ2MTMycjM4aE5oT0NaR3VrYk8yaFcwdTB2NFU5NXFTeThfZU9NU1RmX1FoZzQ4WWx4QWNrREYwN3NxdFZZZWdEMUNLTHBtVEJJR1BmQW5rMU5ydzN1RnFfMnJoT2V1eWxPUGNfb3NKWmh6blhKTGJRaEs3MEJiY2JfNzh3cWNiVUxZNlRZUjY3czcxLV9GN0cxSUVPNE1nVGJXWDRIcHd2aDNNYkNGZkQtbFJNczR2dUl4dmE4MUFMb1dpT05qa2RR0gHqAUFVX3lxTE5FT3RNT0lobGhaMnBEa3lPOTVOR2FyWkJFX21TVXptY0tmQWlpbHVhT3JWRldGbVE2clRmNkxjNVBUV3BvcFFpU0NvaVV4RnkwQkVqR2dBN2VLcWJZbndfRzBOU2VpN2ZCTG84QzBiMVJSWFBsOFV3THNJQXVLbEM4eHB2Q1p4OEw1TmxkVjBNcmhLRU9JVFRjeFByYWdlaF9ROWxpWm5mS0FyZ2U3TGdPaDJJenVqQW9NZVZvOE9JWWt3OXkwc1pobDdlQUVhWWdKMFgxNDZxNlZBV2JRQkdKRGU4dnlKVzJTdw?oc=5",
-   "source": "EL PAÍS English",
-   "date": "2026-12-09T20:05:20Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "1e533c6591778b",
-   "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0hpWmE4NWkxVUNsbE1TWnpQeXNCeGVNUXl3VVVFS3BIRjBWMjh4QXVRTFVfNl9jRGdVYmR6ZkNyUnJCd0lRY1BZN3duLXBILWJmcnZjbFNsZTJZN1QtbG5QblVaRmFyVUNUTTBHS2FvS0QyVzFPT2VtUTFUeFJaRWhldUFaeXI3Z3dlOVM3enJsM2xuM0w5bENzeF9LU2pYWTJMT3MtOFF4ZGdKZUVKb0hzOGxQV052d1loMTctWQ?oc=5",
-   "source": "WHEC.com",
-   "date": "2026-12-09T20:03:38Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "8a06acaf5c6706",
-   "title": "Fed raises borrowing rates, projects more hikes in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56d1VSMVl0Y205MzR1TVZfRzN5aDhveGlKV0ZDNWJVcDJnUWFaSXJxdC1TODBIWnY3SjliVWZXX0FzUFFjN1pvZGFmNDR1VzFIdjV1WWYtcnotSU82LUFVWHR1dVpwRUpSMi1Kd1VaaW1rVl84NkZj?oc=5",
-   "source": "Crain's Detroit Business",
-   "date": "2026-12-09T20:02:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "8e3c977056a309",
-   "title": "Microsoft AI Control Concerns Spark Call for Legal Limits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGhoa20zbGhfaG54UzFkTUxneDE4WVZGZUgwZVJnbm1BVzVGX3E5VjlsOC1mSzVaS24tOUM3NFg0dF93TDdsUE0tbXRuM1czdWwxQ244RTNKVUE5cDF3TV9ZaEhQaXNkb0ViWUk3MTNONVJLRV9jaGF5ZmxWWnI2WldyejZhVEUxbFNyLU9VR1dkQ1BBcFdaczdoSkN3MEl6bzNBaFhSVTc?oc=5",
-   "source": "Bitcoin Foundation",
-   "date": "2026-12-09T20:01:52Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f4a4ab80194b51",
-   "title": "Federal Reserve raises interest rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkNrbmhNNW53VjkyQjZVUmQzM0l5QzlsQXU3Yk0yd2RDanowaUxpanlPTWtINW9sMGNEQUpFdmlMY0NOWlNVMDdYN1ZyMGJWQkdHM0pldVJTeTFOQTAzVVpSUjFSdkZjVFh6Y2pQSEY4d3dQLUt4RC1fT3czNFNsMnBMeXR3LWhuV0dHbTdldXE?oc=5",
-   "source": "NBC News",
-   "date": "2026-12-09T20:00:57Z",
    "score": 4,
    "category": "Fed y tipos"
   }
