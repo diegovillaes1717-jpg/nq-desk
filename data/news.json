@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-09T18:19:48Z",
+ "updated_at": "2026-12-09T18:24:35Z",
  "items": [
+  {
+   "id": "2cc6917ac24533",
+   "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
+   "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "source": "CNBC",
+   "date": "2026-12-09T18:23:39Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "95aa7f033ce434",
+   "title": "Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTRmd2RwR2R1YlFwVUNpQVpIdFFaS1JReHh3WEQ1dGhSMkhQcVhhTFU3RVFMU0l6MWRCVkxLWEV1WS1TT1duRW12Y2Q2RE5jQVZxTUk3TFBrbVBoYzdZYVozSF9fbzRaTTBFdVEtWDBwblB3VEdtNEY0TkQ4VnhhTUpZVEVqenhEMW1WN01SYUJ6T1hiZGJfWEhHdmswdGctYURDaEptWUtxMU13aDBSdFVDVk54Y3lz?oc=5",
+   "source": "FXEmpire",
+   "date": "2026-12-09T18:17:52Z",
+   "score": 13,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "6684ca69dab317",
+   "title": "Microsoft Shares Slump on Wednesday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUVYc0JLMVd2a2ZuTnRHaV9acDlaY3FYSzJNVHo2bUdsMHpTb08wazBMejlYQW81MnhyWlViQ0VQaXhOZXhWUmFURE04bW16cHQ1eXFta1htYzQ3R2xndGRMYnM5TzRTTm9xT2tQb3dwRlVScUtOZkN4YjVMaWVtdjJ2SFJuWGRKM1ZFY0ZNNWZ3RTYxMEhMcDVn?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-09T18:17:10Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
   {
    "id": "fd242671ee0b03",
    "title": "How Trump Is Again Trying to Sway Fed Rate Decisions",
@@ -9,6 +39,16 @@
    "source": "Bloomberg.com",
    "date": "2026-12-09T18:16:29Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "28a144c8b51e7a",
+   "title": "Stocks Higher as FOMC Decision Awaited",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wblo3QjI2Z3Jmb2dkQUl5WG5CdkdWdk9sMkc2NVBGTXBINUVoWXhlSWx6RjY1UFFERU85T01lOU81WXdkSGNpVFpBRWo1N0Rvc0h1bWJwWkEtNkxxaWVmekxiUlNqUUdsMmF6Tm5VOGhhdGFobkE?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-09T18:15:00Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -149,16 +189,6 @@
    "source": "Chicago Tribune",
    "date": "2026-12-09T17:44:59Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "95aa7f033ce434",
-   "title": "Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWTRmd2RwR2R1YlFwVUNpQVpIdFFaS1JReHh3WEQ1dGhSMkhQcVhhTFU3RVFMU0l6MWRCVkxLWEV1WS1TT1duRW12Y2Q2RE5jQVZxTUk3TFBrbVBoYzdZYVozSF9fbzRaTTBFdVEtWDBwblB3VEdtNEY0TkQ4VnhhTUpZVEVqenhEMW1WN01SYUJ6T1hiZGJfWEhHdmswdGctYURDaEptWUtxMU13aDBSdFVDVk54Y3lz?oc=5",
-   "source": "FXEmpire",
-   "date": "2026-12-09T17:43:14Z",
-   "score": 13,
    "category": "Fed y tipos"
   },
   {
@@ -482,16 +512,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2cc6917ac24533",
-   "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-   "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
-   "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-   "source": "CNBC",
-   "date": "2026-12-09T16:52:43Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "24b38034bc52e0",
    "title": "Gold gains as dollar takes a breather, investors await Fed verdict",
    "summary": "",
@@ -572,16 +592,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "28a144c8b51e7a",
-   "title": "Stocks Higher as FOMC Decision Awaited",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wblo3QjI2Z3Jmb2dkQUl5WG5CdkdWdk9sMkc2NVBGTXBINUVoWXhlSWx6RjY1UFFERU85T01lOU81WXdkSGNpVFpBRWo1N0Rvc0h1bWJwWkEtNkxxaWVmekxiUlNqUUdsMmF6Tm5VOGhhdGFobkE?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-09T16:39:00Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "c2cc2e0261b926",
    "title": "ANF Lifts Its 2026 Outlook. Can Growth Outlast Tariff Refund Benefits?",
    "summary": "",
@@ -610,6 +620,16 @@
    "date": "2026-12-09T16:30:00Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b090a605aae979",
+   "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZmdVQkMxWFpMUGJkaFJMek1SVmhOSzkyNEJEQWRVM0dmM2RYTklMbHRmMGZLcUdnQXFEZHdaak15M3hxb1h2SUNMUXVYT01KSVRUY2hzeG9ickNLUGxuLUhvSEtoekI5YUVlYlhIN0ctWGF3NHpKTG8xaHkzY0tOY1N1VVF5aXlWMV9nWTJzQzdNVFZrT2ZMN1NsTllkTXVvb1pMUnU4UklLVnFfdUhROUV3NFE?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-09T16:30:00Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "55f87cec006e26",
@@ -672,13 +692,13 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "b090a605aae979",
-   "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
+   "id": "2e4f9ab7c788cb",
+   "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0hxY1EweXZxTkRwVl9SSWVHYUFqc0ZMZHVnMzNIekF1dlhwSHEwODk5Rm5Bd2hiQk4tbi1nWklYV0YyQ2NrV3NNOElQRGo2NzNUa2p4SG44Mlh1ajBSd2piaWVNdUpRbFloblJEZ3ZGbWlha053Y2toaHRvVnlWTWwwTnR4QTZQSzA3NWxqMUozVmJuR0pwS090SGo1clVXSFN5NS0zREZkVUhOajRn?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-09T16:10:02Z",
-   "score": 7,
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRjk1ZXYzT09pdHBjS25SdnR2Mmh1SktMVExDYVgtLUpTLXNTN0FtcHhWNEVuOXNjazFlbllIbU9VUURubHRncnpKZ29pV1pQRVlwLU11OE9nTjdmNHh5MDBqTFFwdmROQUdocFVYUWRmTDZYZ2s5cWFnVDF1X1JSN08xSXd3amlmLTNwRzdPaEhQMHJpc05yUjBiVjhWb3loUTdUdEgyeWkxb3Jka3MxVEpzNjJYRjNWckwxdlQ5Zy1tVVliZkNWVk9zVkc3OENOZjlkckZZUXJFNndlQ2o0R2Y2TG1qa19HY095VUpFaDhJakFBNXVoeFRiQ2RGWklxeGh2MDJiaXJsams3X1VCdC1mZERhSFVSRUFwZERQc3ZmTFE?oc=5",
+   "source": "LancasterOnline",
+   "date": "2026-12-09T16:15:37Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -749,16 +769,6 @@
    "source": "National Mortgage Professional",
    "date": "2026-12-09T15:52:52Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2e4f9ab7c788cb",
-   "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNmltaGpZcURSUk5wMU9wRDFVVW1uSlVSbUstTG5tdVFfOXgxb3REa0l1VTZIRHUxRC1CZHd3RTdLdlo5NmpCWm5vbGlKNkRlRHZPNlV4WjU1WU5ZOWhFTzJKc2VMTGxfVWRJVU9LXzAzQ1RJZWxYTUFQQXVfU1dXSE5Ga1U2OWdLNE1RRmFXTzFlZ1VNX2E4SnIzYzdneHU5RlVJMWxvS0ZDVkwwU0N3akxteGludGQtX1NwNDhmQU1mWTNPTUFRZWViRE1kSTZ3MDNUT2g5OWJfMjl0OTBrTzVBUWswS1ZxYTZEYktIQnhmV0FWQ3E4Nk5UR1R3Y21NTzk4?oc=5",
-   "source": "KXLY.com",
-   "date": "2026-12-09T15:51:23Z",
-   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -870,6 +880,16 @@
    "date": "2026-12-09T15:27:41Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "048025cde13f27",
+   "title": "Federal Reserve set to raise interest rates despite drop in November jobs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNWpJNGVQdVh1Y1VjXzVMN3lKd1FlRVByZTRVSmlubHNtZmZ3dU00VGhlMFVPSGhnUjZ6LThONzlKNC03RFplMkI5WUdNelE4NHA3Nk9ZdVBTa3FURXJhVG05ZWFzT1ByZXowUVBtRUVyQ0JaQnJYeW9jdmlVM2VPamJTRGhPSkZrVlhJNExrX3k5dm9NTnFpbmxEVC1MckRoMzhNWDVtWlplX0UzWktIY3N2bGZtSFA3b09lbnUwRnhmallsOHNpX2lZR3dodmdaN1dZQi13?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-12-09T15:27:30Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "4903042949b065",
@@ -1142,16 +1162,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "048025cde13f27",
-   "title": "Federal Reserve set to raise interest rates despite drop in November jobs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZndVbU9tVm9QQWhLRWFsWVU4dy1Mc3JGX0Z4QUsxamNYekh0djR2YVJDMlVNY29XRjU2bjZpaF9rTDliTU1jN0tLM085TTQtODVXQUtURndobktXa014WmNOQnd5Tkx0N3RpV0NxTXpiMUE1eGpXRlppRWJ0eVBMTDFFaGN3ak81SV9lXy1yNE8ybVdZUmUtMmlGcWxzbHVwdDhvRzNxTnlabVpJeGM5RXdHMFVTRE0?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-09T15:00:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "badaa90ac45c0f",
    "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
    "summary": "",
@@ -1188,16 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQamVrQUVZdWI5c1RRMEFCbjdPS2gxQkJsM1N4dDlSbnkzT3RhRlBEQzIxUnBGdnZrWlNBZFZDREFYcFBqdl9HNmJlNi0ySUxEZU1TckZDbkM4QUJPeVRzRU83Z195MkdaeVYzRGZvNTF0WmVGQW5fTWx6bWFGZi0tYUNfSk1yVGdDOGZyVlo2a0FvOTRJRENPc2FYU2FzdjJNX2lB?oc=5",
    "source": "StreetInsider",
    "date": "2026-12-09T14:54:22Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d3047fff90c9ef",
-   "title": "Why is NVIDIA stock climbing today?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHQ0aWI2UVFTdGtBNzd0Y2dVenZhYUtfMnZjMDZRSkphLXlfMjBsUVN0Mkx2blRUekN1ekZ0cVVxd1ZjUm9rRnZTeEhUU0NxakdyRTJRWlZSNTV2VjMtNGY5UTVfeldRR21NMFFyR0hQUFdxNXBrWHdOOGpod3N2X3NsYkFSV3RDSmwtelctUzNXRkNDVHloNjVoUlQ?oc=5",
-   "source": "Investing.com",
-   "date": "2026-12-09T14:54:14Z",
    "score": 3,
    "category": "Tecnológicas"
   }
