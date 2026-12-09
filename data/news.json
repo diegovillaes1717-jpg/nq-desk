@@ -1,15 +1,35 @@
 {
- "updated_at": "2026-12-09T22:03:56Z",
+ "updated_at": "2026-12-09T22:08:44Z",
  "items": [
   {
-   "id": "69edaca3f31789",
-   "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+   "id": "eaa586f54e2e11",
+   "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC",
+   "date": "2026-12-09T22:07:57Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "de166c42e74e8b",
+   "title": "US 10-year Treasury yield falls below 5% despite a Fed rate hike",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWgwU09sZFV6cGU3MUhMd1I1aGllVy15NkVyTmpkZnFDQjNSSTY4ZkNPekNob2UtaU53c3pHVTByc1FpdnRyeFRLRzhUT2ZGSVJCQzQ1UkJUTTNDMDRnMms5Rm4tZjRkbVZOY0dvbXl2MGJQT2hCVUdrdEdOTFRpc09kNHRDcUFLajROX1E4TXBzdw?oc=5",
-   "source": "AFP.com",
-   "date": "2026-12-09T22:03:04Z",
-   "score": 5,
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FCM2p5N3B6TC11dU1Oa0llTUNUVFE1QzA0NzRnekRmdHBGX0RWQ1RFS3BJV1JVUk9IbFhZaVo1M3VhRjNYQ25vMEJOaDZSMEVmRHBfYTZ6Z010QkFGZ0J0RGlFa3NEN1FNTnpqUlZmQWRtVldfSmZlekV6aXhSTGlxOHZQcGlVU2MwRmdtcjFRNi1iRHRwNDRpd1hrSXNOMG5zVA?oc=5",
+   "source": "Pluang",
+   "date": "2026-12-09T22:05:34Z",
+   "score": 7,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "97736de9a270f2",
+   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T22:05:05Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "4016fbcf479926",
@@ -42,6 +62,26 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "c4d7b56f06ffbd",
+   "title": "Fed raises interest rates despite Trump's pressure. Here's what it means for your money",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTW1sZ3BXbVFQRDBodkowVTU3NlYyV3VvR2JKeDRjVEZLUFIya04zdDdPbmRXRDZNcm9XZDlIVlV1Q1FQdlVzcG5LX2hqcEw2REk3M2RhZ29lWDNLWC0ybVl2WG5VVUlXWW5SVkRHVlJIemE0QkxGQ2EwMGl0WVhtdmppdnVWRWduM01MR2pvR2lnaEVYblBZ?oc=5",
+   "source": "WJCL",
+   "date": "2026-12-09T22:00:00Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "73075263689d48",
+   "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-09T22:00:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "f0a8de6299201d",
    "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
    "summary": "",
@@ -62,12 +102,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "a5b5787ef0147e",
-   "title": "US Fed raises interest rates again despite intense Trump pressure",
+   "id": "0153f7c482c519",
+   "title": "Trump hits out at US Federal Reserve after interest rate rise",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjV5VUE2UjlQUEtaVGdiZkJmd1F0S3p2NUhsUFRPRVRhRF91cDROYy1aVnRTVGdIcE5fSGlfemtXdWZNcVgtX2xXY3o0YXB0aFFOTWlzZnNWSVQ4eGxiMExiUUZQampHb2xwTjc4SnkwbXNkb0t4OFByRWMwaktLRHlKQzJmYUo3WnZJcjBFaDJnSkttaHVFblBKX3FDUk9GUjdoSGVpeWpxNTRYQndSN1Z1LXQ5alRsZG1UZElXTHFDem1BbHJZd2oyeTU1elBTbWxXSnRSamg?oc=5",
-   "source": "Le Monde.fr",
-   "date": "2026-12-09T21:56:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNellMWkhQTFZpN1YwRW1qLXZLb3pMWEZjYlJRdi1MTTdpNXlpSUtLLVNnRW5teDZGcG1yMDBldURGWml6ZU9VNTBMQWtVQmpPZlQtUlRpZ2VfbERDRXBCSHhVSVJneExsdXhpQzVwQlV3NmRMdnpkcXpfN2k5Qnh1NTFxQjRqM2F1cTlEdXFESVNpTmNfTnJVXw?oc=5",
+   "source": "Sky News",
+   "date": "2026-12-09T21:56:15Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -82,12 +122,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "17c0fb2d8262c8",
-   "title": "10-Year Treasury Yield Falls Below 5%: Can Bitcoin and Stocks Recover?",
+   "id": "a5b5787ef0147e",
+   "title": "US Fed raises interest rates again despite intense Trump pressure",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJrTEFncUVOZk1JTllQb3JEUzBLMDNZU3NVdmFOYjRZaEVBZVExcmRVOVZkbnlQenhYclZLYVJCeW9WdTMwbUZPTWpVZVliOVdXMkFnQkdFeXExMnlLYzE4bnp6LXhPVGNuX09qdHpTNEVZdk9ieDFZR0tRc3k4N1Z2OVZXXzRxRzM1TGtmb1JUMGd2Z0ZCZV9Tcw?oc=5",
-   "source": "Coinpaper",
-   "date": "2026-12-09T21:54:34Z",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjV5VUE2UjlQUEtaVGdiZkJmd1F0S3p2NUhsUFRPRVRhRF91cDROYy1aVnRTVGdIcE5fSGlfemtXdWZNcVgtX2xXY3o0YXB0aFFOTWlzZnNWSVQ4eGxiMExiUUZQampHb2xwTjc4SnkwbXNkb0t4OFByRWMwaktLRHlKQzJmYUo3WnZJcjBFaDJnSkttaHVFblBKX3FDUk9GUjdoSGVpeWpxNTRYQndSN1Z1LXQ5alRsZG1UZElXTHFDem1BbHJZd2oyeTU1elBTbWxXSnRSamg?oc=5",
+   "source": "Le Monde.fr",
+   "date": "2026-12-09T21:56:00Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -102,6 +142,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "17c0fb2d8262c8",
+   "title": "10-Year Treasury Yield Falls Below 5%: Can Bitcoin and Stocks Recover?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJrTEFncUVOZk1JTllQb3JEUzBLMDNZU3NVdmFOYjRZaEVBZVExcmRVOVZkbnlQenhYclZLYVJCeW9WdTMwbUZPTWpVZVliOVdXMkFnQkdFeXExMnlLYzE4bnp6LXhPVGNuX09qdHpTNEVZdk9ieDFZR0tRc3k4N1Z2OVZXXzRxRzM1TGtmb1JUMGd2Z0ZCZV9Tcw?oc=5",
+   "source": "Coinpaper",
+   "date": "2026-12-09T21:53:42Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e4f431298dba5a",
    "title": "Here's how the Federal Reserve's latest rate hike could affect you",
    "summary": "",
@@ -112,12 +162,12 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "eaa586f54e2e11",
-   "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "source": "CNBC",
-   "date": "2026-12-09T21:51:33Z",
+   "id": "4b2ccb6550d001",
+   "title": "Nvidia (NVDA) CEO Jensen Huang’s Salary Cut to $1 With No Awards Through 2028",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-09T21:52:47Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -172,6 +222,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "69edaca3f31789",
+   "title": "US Fed raises interest rates despite extraordinary Trump pressure",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFZoV0ZUY2VwNU9RV0UyOV9hZW1HOVNtZ3hmTkFPZjhFZklOelN0MXIwc0ZraDB6WUdfMDJ6Z1NDeGZvdXY3eTRDT21OQmFDWjZiS2VHZFFSNzN5Q2V5T3JiZFRPc1MyWUZIMkdPNTMwUzFtRl8zaER3MUlkTFdSa21LcG1abE9TSVpoX3o3eE5sRGRtU3Q4?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T21:40:19Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "f23694090dcb45",
    "title": "Audi tariff relief proposal advances Georgia plant investment",
    "summary": "",
@@ -219,6 +279,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-09T21:38:24Z",
    "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "72473866a2cdd7",
+   "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
+   "source": "NBC News",
+   "date": "2026-12-09T21:36:35Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -732,16 +802,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "72473866a2cdd7",
-   "title": "Federal Reserve ignores Trump’s demands, votes unanimously to raise interest rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5",
-   "source": "NBC News",
-   "date": "2026-12-09T20:23:50Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "2ad4edc9960654",
    "title": "Fed hikes interest rates again to tamp down inflation, defying Trump’s push for a cut",
    "summary": "",
@@ -1032,16 +1092,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "45252dc723e74a",
-   "title": "Fed Raises Rates Amid Inflation Concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMy1hTWtTbnBMa09NaFhjczhzRllvTDhpdFlLa1FFTnB5b1RuQjMxbVllaDNVLUpaZ2tIUVNNRkt2Zjl2MERJUmtFclVocFIxeVZqMGJMalQ4Q2VaeEp1VThRaUlpRVFuUjdHVU5EZlcxV2tfTnduU2JVLUtVWVMxZVh1WGdCSUc2Undr0gGTAUFVX3lxTE1xMm9IMGV2ajRLM3d3bFc4cVhOMEVTSWoxOWdFOC13RVpDRjl1V3lkTzViRXBnUzJ6MWNEN3d1XzA4R3hYbWhBazlqaXFKNmx2U1hmR215bGF4UUx2aDAyRFBiZzNzXzMwVlRIei1iajFfeWdzc3pTdmlPU192RFZfa0U4X0FGS1RDdFBxNVFmR2pWMA?oc=5",
-   "source": "iHeart",
-   "date": "2026-12-09T19:38:03Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "55e20e03c7fece",
    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
    "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
@@ -1150,56 +1200,6 @@
    "date": "2026-12-09T19:31:27Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "2d0d3afa44f39e",
-   "title": "New Nasdaq-100 ETF CAGQ Promises Tax-Efficient Growth, But Risks Remain - Calamos Nasdaq Autocallable Gro",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeEVTTTYxUVZTT1RGa1MxSDRCNXpkU0Etcy1sblQ2QUdFeTM3YU9FQURXdkRyUlpxLUVJVlBBRXJEbXRwcjN6ZURQVnEtSVVWRHgzSzlOQl9Uek1KdndHclFYTnBwLWtxRVc2aVdxelFFSEpzQ1hGaEhsS0RmbmlReUVCMWFraVZGMWpING1XNUJhQ3ZPVWdsNVRvcW1mWmhLazlvTnVuWXFpTDU4ckhzaVhqbHQ3alY3WmQtb3BzZkdLYXcwdE5UVk1TQTNKeUlpa2V6M1h0N1hkVHRIblM4?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-09T19:31:27Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "a9b079e0a57705",
-   "title": "Federal Reserve Raises Interest Rates by a Quarter Percentage Point as Inflation Remains Elevated",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmNTbXBkREl1dEtXRlNqVG5PLTNIcnY2S1BNRVBaaTlEbXVwaUo4ZWMtckN2R1ByRmdPSFQwZEt0U3E5aDFBQl94ZEVLelQzdWZTbUNmb2lwa2tLNXQtNG5rRFRjeDlTMXE4M05kcDJMMVFYdXE4NHZEcU1wdExlTy1tNWJXWG5ZTU80akJTVjZSUQ?oc=5",
-   "source": "Limitless Media News",
-   "date": "2026-12-09T19:30:07Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ac4d532a8d47bf",
-   "title": "VIEW Fed unanimously raises rates by a quarter-point",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-09T19:29:41Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "1bdbd516c1c2ec",
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajhMX3NYXzNQdkREWnJ3N0FmYU5pQVViRUE4cWpfejQyUWkyd2ZpM2VpQ1Zad3VfSEhadkk4RU13Qk14NFEzTEQ1YlFJN0JUdW04OWJZSFJJa1lnWHl3TDYwdWRqS0g2cjF5amJjckZ0V1FrMTRYbHlpcXVuMlRWLTZ3dkYyOTloSzc5WVdkNHM5QTRZMHR1bnA0OU5ITTA?oc=5",
-   "source": "KPLC 7 News",
-   "date": "2026-12-09T19:29:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "3f298ccac288a3",
-   "title": "Watch Fed Rejects Trump and Raises Interest Rates by 25 Bps",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2Z0ZjFZOWhmT3pnTzFQLWpyMlN3bGd2YWxxS0RiNEJMU2hpSWEzbFR4dldTNGw3V3RrbkV3NlI2cUtNemUtdlMyV0wzTjh6dHEtNnNVbUpoYjNuRkF4UnJYOWdkNVpxaGFTbTdiRnlkaW1NOUIwUHYtR3l1bDZwd2tpV3VwamhYYnFnV2pzWEktYXJFVFpQdXl5SjNGRU9HTjhvWkhZbUVqZ1Ra?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-09T19:27:23Z",
-   "score": 5,
-   "category": "Fed y tipos"
   }
  ]
 }
