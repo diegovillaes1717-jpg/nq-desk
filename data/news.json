@@ -1,15 +1,35 @@
 {
- "updated_at": "2026-12-10T22:53:08Z",
+ "updated_at": "2026-12-10T22:57:52Z",
  "items": [
+  {
+   "id": "95cbe36cc65647",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10T22:57:36Z",
+   "score": 4,
+   "category": "Macro"
+  },
   {
    "id": "e98959556e2ab4",
    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
    "summary": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
    "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
    "source": "CNBC",
-   "date": "2026-12-10T22:47:37Z",
+   "date": "2026-12-10T22:53:34Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "aab0fa50d8971a",
+   "title": "Opinion | Trump said the Fed is trying to 'kill' the U.S. economy. He's got it all wrong.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRDZVVG5Bak95b3FoWnAyWlg0MlVvcHpSZ2lJVzBDVzdydU81NkJjSl8yN25KUFNEUE9DcF9JbGRxT2xaazFNNzFrQUJLOXIwT2pZMUdGME9xQWRib29QN3d5WEZVTjYzX0NWWVdB?oc=5",
+   "source": "MS NOW",
+   "date": "2026-12-10T22:51:09Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "96a95a999eb210",
@@ -82,16 +102,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "07988c3c56e9ef",
-   "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQjhVRmF2ejhtWUtGSXhFeFdxOGsxX0tiVW1taGt4Vi1YdnIzLTVBcHMycW5oY1FMTmdXUnJYQUJJa29SQ0VDUFZRelY1WXNGQmRHZ1oxbG04S2ZSN0h2VjFvWUM0YXB2STNNY0RaUERYZjVSM0FyR0hVWGE5T3ZuUlJPNVNEdWVxdG0zSnU4WmxhdXNp?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T22:15:14Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "47bf1b0ae76c1a",
    "title": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation",
    "summary": "",
@@ -122,6 +132,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "ea0207aa5622ee",
+   "title": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ0FvZHpTV0k4MkhEalpzN21wZWlENHE3anpGeHcwNDNpSTZWeUR3V2dhZVFaZHRkQ19mQXIxN1ZKZTdHWnAtdUF6VnhNWW0yWk00SUQ4b3V5TUt3WG9EcXZSTkUxdlp2WXg1V2xSYXZ1aU5iRWd1bW5xTURINFZxdzJKWU4zUTFEcl9Ea2VaSWNRYlpFaS16Z0FnaFVVZm43MmhhTDFobGtiZjJRUW1FS2hOa29ZdmdnYjFrMm1pLWhQVHNNWUlvX3JHOWxnZDdlVTVNUDJfMU1UWG9DY1E?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-10T22:05:54Z",
+   "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "7ca5457ecc08e6",
    "title": "Interest rates are going up. Here’s what that means for Wisconsin households",
    "summary": "",
@@ -140,6 +160,16 @@
    "date": "2026-12-10T22:04:44Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "c45761bb8f99a9",
+   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-10T22:02:57Z",
+   "score": 6,
+   "category": "Macro"
   },
   {
    "id": "f43edac6955ad5",
@@ -162,6 +192,16 @@
    "category": "Macro"
   },
   {
+   "id": "535dc9cf0c9369",
+   "title": "Housing market plods along as mortgage rates hold, inflation eases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORm8yV2tPeko5RzlPZ3g2UG9mMDFhY1JFNDBxamN6OGt6RkNRX2dmQk5iNnp4N3Vjb2ZIVDhXZm1VSUtFdVhtcFFNRnhXcmoxRWhYdkJnbVdQVDdtb3BEWEtzOG9jZzR4eXRRZ09SS1ZKZ1NEN1RfRnRwOEYwUEYzN04xUTRIR3A1dTJRT2NyN3REWnk3cUVlczBlUmdyZDV5X01UQXBFMnQyaGM?oc=5",
+   "source": "RealEstateNews.com",
+   "date": "2026-12-10T21:59:14Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
    "id": "5c27e658a13ecf",
    "title": "Wall Street Fears Market Rally Will Be Collateral Damage in Fed’s Inflation Fight",
    "summary": "",
@@ -179,6 +219,16 @@
    "source": "Law360",
    "date": "2026-12-10T21:57:03Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "07988c3c56e9ef",
+   "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEN0eTRPSWFTQnBka2dFN082ZDdjcUxyd3hHbnUwU0dxMFFYT3FYRTdRcEZWdVdnM0s4SlUxRzJveXFaZTB3UnlqQzNBRTEwWjlscXZNaU1oTFdDd0JLUjRzQXJTY2ZUeWw5NmhPeXhIM0ljSEtFaEFyTTBYMmdoYmFXNXl3YWk4VF9FeVBDanV2Q1BncGpmb0J1LWFSZHlFN25RWGxvOEhMUzNGUmEyVkhiVnJmLW1uZjBQVlpvczhqNGRQSWR4dC1TNzdpMG84M1VBOXNSSFoxYjZ6NkNzTkN0OWtodFlpM0VnVw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-10T21:55:14Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -232,6 +282,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "06ce1f6f979240",
+   "title": "Broad selloff in US stocks and other asset classes as markets digest higher rates.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmJqRWxkTkdmQm1KdmNRVDQzOFlXTU9vMmdpTzVNVlZiZkNXdDctTWk2ZzFVY20yY1RDNVkxemRvWEFQSnh6cmFUZVQ2NW91M1VlZTJKQThyOUlycGpTcl9PcmZpU3dHMzF2c2VkZFN3MDlzd0h2LUREY25PaDkwOUxsczdnNnBZbGFQMk5QZ1Z4MjgtUGtDcnlUdk1lZVlpSkVLYTFrS2lYNXV6VGdCMg?oc=5",
+   "source": "investingLive",
+   "date": "2026-12-10T21:40:05Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
    "id": "50c54adc892eb0",
    "title": "Nvidia stock price continues to drop, wiping out gains from Huang's return",
    "summary": "",
@@ -282,6 +342,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b7e70aa6ddff88",
+   "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0Y2UWFiYXBPX2dOUi1uWW13aDBhM1A3a2VYQnRqdkc1dWNfdG9nZUFOX3JVNVJBU3lGeUJTTkxFTDNCZmVwWjlqbVRzc3FHeS1fTjZ4Q3NtN1EyRUxFYTFUYkZRS1ZweTRxOWt3OG9uLWJGLXg4OXpMejVfdjZqSkZGX1J4SmlLOWpzOHNzM1NzTy1KcWExZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T21:33:40Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "057426159efde6",
    "title": "Fed Raises Rates as Cramer Warns Hikes Won't Fix Tariff and Oil Inflation",
    "summary": "",
@@ -289,16 +359,6 @@
    "source": "Briefs Finance",
    "date": "2026-12-10T21:33:00Z",
    "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "b7e70aa6ddff88",
-   "title": "The Fed Raised Rates Again. Here's How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhhUkVHRzBETVJ1bjNNWTJBYTdLdFVFdzRWbm5GOVA5bW5teTVWcjBsVzl5YzZXeFdUYUo2NjBPRzNVQU9VdldnUlhWc3N2MVlYdURlZkVpNHZZME1OSnNSQjNqUXdJNm81Q0R4YS1QMlkwSFFuX25QTEFhclhnU3FNRUhQR1M4MEc0aU14MWE2ZlB4WWtvblpGd2lPV0l4UGJtYmFUVlctWmI5NmtNeVZ3c0VoNjZlWXJOYlVoS0cwTEJVd0xrMUtnc2Vtd3JsQjRJ?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-10T21:33:00Z",
-   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -370,6 +430,16 @@
    "date": "2026-12-10T21:21:18Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "102fcbee150da4",
+   "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-10T21:21:00Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "2b4e0c7ad9f71b",
@@ -1130,76 +1200,6 @@
    "date": "2026-12-10T19:03:00Z",
    "score": 7.0,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "71f4b784fd2e10",
-   "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlNScFcySlpHNUd6eE91dk1kSV83RUI2WVU2b29DTkF5bFpvM2plM2loMWtsUG45ODQ4cEI0dFl3X191eUdxQU1YRmxza0VsVFFiMWZfVmpMZXNTSXQ3Y214RDN6N2JYTVY5WEVmbElUNzFTeG9ja044TzJGaV9mZllmZTY3Z251YmR1NDNIS084SVhzdVFHTE10MmxhbjFnc0REUmNoWE01cXJaQ2FCZQ?oc=5",
-   "source": "PBS",
-   "date": "2026-12-10T19:00:12Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0e5e0e5bfbd651",
-   "title": "Jim Cramer Says Nvidia Stock Will Decide Jensen Huang's Fate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNck5jSUxmNWc4VGh5c04xX2huLVNISFoxMHM1X0xfeTNPZnVmOXl4YndUNEd2ckpIdmY3MTdhcVFrWWJGVWQ2MmF1Q2VFSktUUU04NlBKLUlOcnpKdXJON25yV0dnT0hpMFJEOVVRbHRSQ1pLQ2M5cW1Nc0RzZkNXMDA4M3dDRGhpZUE?oc=5",
-   "source": "Gizmodo",
-   "date": "2026-12-10T18:55:38Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6e77a0231c068f",
-   "title": "Here’s what the latest Fed rate hike means for mortgage brokers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSll3bWhNVWFUTlZvU1d6NmVTQUNtcWJ2MzkwMGFfemYwcEtfcGZleVNDb25CZUpxN1BRZVIyRk0wQTRvS2E5VURMeVUyNHhiZWZ0bzlUS0JqWGo2dXFpSnE0N3dJR2JzSjV1ck4zMFNneDBfN0FKbFhxaEU0VDVORzFfQjRodVNnN01DVDFsZUFmUjdDZXd5b3BoWURhdW9EQ0ZsUHk1ZHM5a2RLZUxLY3A4V0FtQmJZY2FienNwNTlPSzU5MzUwXw?oc=5",
-   "source": "Mortgage Professional America",
-   "date": "2026-12-10T18:54:01Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "faf4f59cabf54e",
-   "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T18:52:26Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b9b2edc369116b",
-   "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
-   "source": "The Defiant",
-   "date": "2026-12-10T18:51:09Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e4cac6a6bd0c7f",
-   "title": "Late Nvidia filings reveal year-old subpoena, internal failures and $1 CEO pay",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEE4N0tpYllpcEZCdEdpVDNYcjhncGFGVmRjeklldkduSjhEdXVaUXJzeEczOGVNNkRVZG1OcW5OdEJsdTR3OU9yenBQSnRoYUFfcGFKUlQ2bnM4NFc5WWJNSi1YUGUxN3RGNWQwaXdKY1BZUXVEeXNGYU90RlJ4V0l0bjhFdzg3VnNmeXQ5MWJ1S1FjZlNtal83azRYM0RQTGpBd0tCZFd6UnZOTkVnOS1MS3RlM1pKeU9MT1pJaw?oc=5",
-   "source": "Denver7",
-   "date": "2026-12-10T18:49:56Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1408557a541a84",
-   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-10T18:48:30Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
