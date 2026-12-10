@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-10T16:34:13Z",
+ "updated_at": "2026-12-10T16:38:57Z",
  "items": [
+  {
+   "id": "95cbe36cc65647",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10T16:34:49Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
+   "id": "8d7c76849af304",
+   "title": "Nvidia filing calms investor fears over restatement, but worries linger",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlc2NTdfVDlLcUQ2SERrLXVVbnh4WlV2Z0hERHhyazJnbFRqNUxKVTlSaTR3R19WNC11c2t0bXhFQzZveFZ2dndUZlRGeGs2LXRpeF9aZng4aUhnbUxiajhhQnFmODBOQ01wajRiWTNJb2V1ejhpT1RLMXl6cVludkhBZlladXQzR1VrNzNxZC1hRVhCbll1d2ljdFFLSjF3ZE9LemoyRHR5OHgzRHF1eg?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-10T16:24:34Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "518b38b83d8f97",
    "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
@@ -382,16 +402,6 @@
    "category": "Macro"
   },
   {
-   "id": "07972f00786ae1",
-   "title": "Nvidia chief Jensen Huang's salary slashed to nominal $1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODZWSGhsQmZQMVVDWVNENVRBWDQ4VXlFWmhrOVgxRFJIUHAyZWtqNWlnSVFEd2NhLWMzM0dGRDJQNGUwM1NwVTBmdVVKY3VOWUltNzNDS3dsNTNIemlVRW90MjNyWEJhcFExRi10YW1lWGM2Y05Va3pzS1BONGNGSC0teVJiQdIBhgFBVV95cUxNU1duaVcwRnZkMUVFVzZMS3B4WURNNXpGSDVuR1dzRklPQURzaXdZMm9jLXFQYU8yNkxlcnNEaVE5VDA3QWN0djdOMHJIam0tdGJyc0NkVzlmOXlLbnpWTmo4WlNvV0FSdXh0eGRIb3lhODBnWF9ESzFHX1k0bnZzbFlWMExOUQ?oc=5",
-   "source": "DW.com",
-   "date": "2026-12-10T15:12:53Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "3b5539eaca98e8",
    "title": "US inflation remains stubbornly high as consumer prices rise",
    "summary": "",
@@ -530,16 +540,6 @@
    "date": "2026-12-10T14:41:04Z",
    "score": 11,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "95cbe36cc65647",
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-10T14:38:40Z",
-   "score": 4,
-   "category": "Macro"
   },
   {
    "id": "ebbe4e43deec47",
@@ -799,6 +799,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-10T13:59:27Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "154af95e93ec79",
+   "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXpyanFmRjAyb3ZvZThRNlFnamdiQnRJbS1pNzVBUFN6Y1JKNlMtajVKOFFRT0NTWnlqbWliWjNnN0FQbUVSRkstbDR4T2hGWXc0YjFVdWFvMXVmM1RLQTdXMHR0SVd3UC04ejQ5UGJDZlIyY3VuV1BxcXhYNXBOcmR6OXB3bHM2eVNxblRVblJCd1BXdXR2TVk5ZlhXb05sa3F4czJaTmVwbGlMdGVMbkpsNDZncWQwZUU3Zw?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-10T13:55:00Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -1189,16 +1199,6 @@
    "source": "Investor's Business Daily",
    "date": "2026-12-10T12:59:00Z",
    "score": 12,
-   "category": "Macro"
-  },
-  {
-   "id": "630c424431d76c",
-   "title": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU2V1dElEd0ktYjZYcVgwVlJ0UzVrZllCS3YweHEzMy1kOHMwMThBdHZ0Y0tXLXVPXy1mZ09qZjdHMEp5ajJqaDZjYS1hNUdQbFRVTkNzLS1RX0V2ODBKd3otSTE4eV8wUGJRNVhIVk40TkZPQTVMN0FhTFpBM1pzYnhYQlRGOWJEbzRGaUZOUlNqSFlvMkE5YVJ2cUh4XzFDSnQzTmJ2VUNjRERnS0o0T0pqT2ZTSU9QUVE?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-12-10T12:59:00Z",
-   "score": 11,
    "category": "Macro"
   }
  ]
