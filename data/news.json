@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:43:47Z",
+ "updated_at": "2026-12-10T06:48:32Z",
  "items": [
   {
    "id": "63df89f6c17526",
@@ -112,6 +112,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0f707c3f2aa003",
+   "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-10T05:52:00Z",
+   "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "6582b04dda8599",
    "title": "Apple Stock After the Fed Hike: Earnings, Rates and Options Context",
    "summary": "",
@@ -182,6 +192,26 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "3bbbdb3e09c448",
+   "title": "Gold falls from 3-week high as markets assess Fed decision",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVVlMc0R6NGFtY3FDekNXRm1sV1pHUlFvRmp5Nzh4VDZtWjNuS1RSR0U3ZUNZdGl3TGFJWnM2eU9vcU5Gdi1XYkFXcXRmM1g5V0lmd3o4eVlmVnpndlRlb3Z1S2FLT3JQc3ZYeWRPSUJHd2syRkpiSmhZLS1jd9IBgwFBVV95cUxQUlhUNWo3UXk3WnhUZHlnMlYtcHF3NzNLRlpjYUNua3R1aWdlRUFORE1zYjJLYUprS0xPY3NmMG9tNkozNWtZR2NJVDFvZjFTNFlaQlhCOWdral8xb2wydTdQZzBPeGJ5UDB1Z2ozNXdaeHhvaXFGQzlpSUJSaFpxQXNCaw?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-10T05:22:03Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ab76d7a13c7b33",
+   "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzk3X2FPbWJoTG1lc0lnMGFoVkVSRVlEUFJUVmFBTTlveTVHQko1dTZlRzhVbHBKVU11a19PN1h4bl80bk54N1JYeTl5M2lWY21ubWFCUHQ3TTNuRkNyQVRNY2JtNGtQSFItY2pEVnFJS2xxU0NlXzQ5Z3dVUFJ5YVJfQjltS1ktNGVUTWdtdjNNWk14VEVZVzBxMTZUMGhnRzl5eVlnSjBoc3NkNjh5LVhycVV3V19tekp0a2RTcWk2NGs?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-10T05:20:08Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "554222e42b807b",
    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
    "summary": "",
@@ -189,16 +219,6 @@
    "source": "Reuters",
    "date": "2026-12-10T05:19:07Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ab76d7a13c7b33",
-   "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkFuLXg4TDRJbWFFMGJDWURUTF9lWWg5M1JFTWtmOWZqMVA1eVBxcmhfU0lwX3R5dFp0R0NEb0RlLU5YNFozbERlTEc0UTFYRGktV2NZMGlYVXVjWkktaElIMDhCVnRuRnNZbTduNEV2RzRaVEs3bVdzNVlPMnl2NmxiZnFiaW9sdDc3cURhcFp5RmxIWnFyS2lCMA?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T05:19:00Z",
-   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -225,7 +245,7 @@
    "id": "c81379bbd93fe9",
    "title": "Japanese bond yields rise ahead of five-year debt auction; BOJ rate outlook in focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNelZwWDRrQVpfS3N2RjJaY2JmeUM1dkd0WW9Ec2VhOUNNTDFIZ3JfRkI1bGQwUllpb1ROZ21UVktFREFJN01iT3lrZkRFMDJOQS0wek44clA2eFQ0S1NEb29JcnVYZzBIN2gzMUFiVFo1MXE1aE1MMXBmREZMZWxxYll6VzI4OGt6Unc5dUU4Mzc3T1ZNbmtJNkVISW5vMC1kVTlKNGFKSktvaEJNcVFzeEVBWXYyMGtkcWU4Y1dpaHdRd3YzVzBFTGI1SnFhY2NDYWtJNkRlZFExd182ZnB5SDlCdzJrU1h1WGlvWE9xcTVFNVU0dUg1Ny1qaHIwUdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeGlDN2lQWDloMG9FZUVRSUlqLUFOTG1GZFR1T0FIbDhrdUJKU2ZQWjhuMjAzTVdKWlN0U0VsN0lTZWJHd3U3bldPeTlyeWt6LU16MGxId1l3OGl4WGpOWGIweTlJdEdJY2F1R1VHbmZmNkdDU2gyNFFRb0JDb0pMREZPSmhBZHloT01mWkE4QmJHNEVHVENkUzFiMml6WVpVRF9kazFPb2V3R0tuUmRBbDFWcXZORmFjbXQ3MkpuM3VtMmVySUNEVmFCMzN0aVVRTk1MQV8wbWlZVFZ0QnJDeVVhV1JGU2ZYaHpiaW8xeEx4UdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
    "source": "The Economic Times",
    "date": "2026-12-10T05:01:46Z",
    "score": 3,
@@ -239,16 +259,6 @@
    "source": "Bloomberg",
    "date": "2026-12-10T05:01:27Z",
    "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0f707c3f2aa003",
-   "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-10T05:01:00Z",
-   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -355,9 +365,9 @@
    "id": "9f05dd209ee155",
    "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVXhUMWlPNnRua1NncGwxZ19Wdlo5Z002OENCN0FGck01Sk9Vamh2aVNJNmRqanhLVl9DVmthUW1OWWVrcGpHWmx5SklLeGtJVVhxN2ZsR1RmUFIzMEhVdVFLVGQ4MEVlYjMzOTFsWW1SWUNPQkMyMlNHYkx6aG1mQzhFZF9WdWU3UmxmMTZTcGE1Z3drdVVpVU4wbEF2M3FtR1F0UXlQVmNfTThEZnJPYmtDeE9DV2pYSDQxMHRocmhISDlHWk9FaDhXbGNaaWpHNXpFdjVWblV4bjhpTWFLbmE2TTl1c0J6U0FFZnpDSUtINVBjZ3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
    "source": "TradingView",
-   "date": "2026-12-10T04:24:00Z",
+   "date": "2026-12-10T04:24:57Z",
    "score": 14,
    "category": "Fed y tipos"
   },
@@ -412,6 +422,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "e7dbe0bb9a1b8c",
+   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-10T04:08:00Z",
+   "score": 12,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "c77eaaee1e2764",
    "title": "Nvidia Stock Will Slide Below Post-Jensen Huang Exit Lows? Crypto Bettors Are Wagering This Outcome",
    "summary": "",
@@ -440,16 +460,6 @@
    "date": "2026-12-10T03:59:52Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "3bbbdb3e09c448",
-   "title": "Gold falls from 3-week high as markets assess Fed decision",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-10T03:58:58Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "c1ce91af6da0ad",
@@ -500,16 +510,6 @@
    "date": "2026-12-10T03:36:00Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "e7dbe0bb9a1b8c",
-   "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-12-10T03:29:00Z",
-   "score": 12,
-   "category": "Fed y tipos"
   },
   {
    "id": "c555a2a6c91b42",
