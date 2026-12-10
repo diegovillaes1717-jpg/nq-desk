@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-10T01:06:01Z",
+ "updated_at": "2026-12-10T01:10:46Z",
  "items": [
+  {
+   "id": "5b7688ca9c0a35",
+   "title": "Opinion | The Fed answers to its mandate, not Trump, with rate hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNk9BVFF5SE5VSUVsX0x3ODlINHZVSmN3cER0dE1iRmFIcnYxUndlMVZpQVB3eHJSOUc2cjBBRlp0YXRVaWs0TjhVN3VCYTNScy1PV3VkRnkyTUFTalJLWDNrUjRYd28wWlh3elFHNEdNQm9pbmE3R1pndGVHOC1VaTlWVkZvLU9vS3ZYSA?oc=5",
+   "source": "The Washington Post",
+   "date": "2026-12-10T01:05:05Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "10b91faec7fd10",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10T01:05:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "fb8cbd50db1338",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-10T01:04:00Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
   {
    "id": "dd5d767ab3b377",
    "title": "Nvidia stock jumps after Jensen Huang's pay slashed to $1",
@@ -12,14 +42,24 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5b7688ca9c0a35",
-   "title": "Opinion | The Fed answers to its mandate, not Trump, with rate hike",
+   "id": "574fd7db317ebe",
+   "title": "Nvidia gives scandal-ridden CEO Jensen Huang a lump of coal for Christmas",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNk9BVFF5SE5VSUVsX0x3ODlINHZVSmN3cER0dE1iRmFIcnYxUndlMVZpQVB3eHJSOUc2cjBBRlp0YXRVaWs0TjhVN3VCYTNScy1PV3VkRnkyTUFTalJLWDNrUjRYd28wWlh3elFHNEdNQm9pbmE3R1pndGVHOC1VaTlWVkZvLU9vS3ZYSA?oc=5",
-   "source": "The Washington Post",
-   "date": "2026-12-10T01:01:37Z",
-   "score": 5,
-   "category": "Fed y tipos"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQWF5SlozWFB5SzdEeUU0NFJwdlk2U3B3eHRlVkVuNkMwd1BkTDVBUG9Nc1FYSExPemNDeVdqRE56Y3JXVnVyZEVGVjVpSjFpZFR3VGNUdElIYVBQS1ZUMF9fRjgzRmVXS1psOW83eFRvZVBqOFNqV2ZjSWk5QVFXWXNSenB5dS1XSnJjQ0F3a19pY21pbkE?oc=5",
+   "source": "The Mercury News",
+   "date": "2026-12-10T00:59:26Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1408557a541a84",
+   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-10T00:55:16Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "17527a8fff75de",
@@ -49,6 +89,16 @@
    "source": "dw.com",
    "date": "2026-12-10T00:40:56Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "69b8066c9cddd2",
+   "title": "Fed raises rates again as inflation concerns outweigh job market risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTlKckU5Z0Mzb2pmaVJhNFBnSGRwMGx2XzNrMnA0X0tPa3BkMFhDWVkwT1BfXzVWMWgyRk9VaWNOSjhDaDBmd0RlbGZPNkplVlpRSTBQbG90Q3FaM0ljRkxIRk04LTZ3VWV6Ym0tcXpQUmoxTmhFb3hjenZPYVBxVE1Pc3dXMnBHRFVTUlRsRU00cDZFVzFMWEZNUVZza1JuZmR1MzN5ZzBZVExDZFE?oc=5",
+   "source": "Scripps News",
+   "date": "2026-12-10T00:40:05Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -382,16 +432,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "fb8cbd50db1338",
-   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-   "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
-   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-09T23:41:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "3fb98c990ebd95",
    "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
    "summary": "",
@@ -502,6 +542,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "73075263689d48",
+   "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFVoaUZtTnI3MEM2QzNkTDBXNnIzd3FGMjMtS001RVBjVWJCWk5aT1I3YTUtSFY4RXA5d1hDSDNXMm84Q1FKRUlqbTRCbGNjY3dwd2hvOXg3QWgxR1diU3hvUERURDJRNWtHeS1iSDlETkFoWlZ4Skd4aDNsV3YtSF9YX2FpV0R1UGZzeGt3WDc?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-09T23:11:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "13ac340bdcc33b",
    "title": "The Fed Signaled That More Interest Rate Hikes Are Coming. Here’s What You Need to Know",
    "summary": "",
@@ -550,16 +600,6 @@
    "date": "2026-12-09T23:06:00Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "10b91faec7fd10",
-   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-   "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
-   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-09T23:03:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "6be623413ddb15",
@@ -690,6 +730,16 @@
    "date": "2026-12-09T22:43:22Z",
    "score": 9,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6cf9baea2e602e",
+   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDF6eW5HaVlQc0FFUDNtbFRsS1FPTlg3WGRVMW5jclQ4VG9KRVo3SXRka1l5NzdEV29UVldPQkRCX0ptRExWRnNnUzQ4UHpNaU1GM0JjLVRpT2Z2bGp4R3k3cDYyazF6d2gyWTl2R19TRVpPQjJram9yS3JzdzJGZGFTZXRtTlYtQjY3dEpkX01rSTkwZUJmakhoWkw1UF9CRHc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09T22:43:01Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "b151dd5203fc48",
@@ -892,16 +942,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "6cf9baea2e602e",
-   "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb1RFQXBMcUFlNFJONE5jbTcyMFdRTGItVXVQX0VCRHRBSW8tUzlpLXJtdGVabFhZYW9GMGFpcGwwa1dqZW1zNWp4cFp5OTVLNDFqTXJiQzVtNlZwYWxiT0s1WVIxTDFFSUNNQkFHQkwwZUU1YWpRV3hmOUl5Q0FyZWIyMDNPdVRGNTJYY3hfUzZ5bWJnNHhMeUd0Tng5T1ZkbGRqQ0ZNbzAwc2JCVWpDdlRIOUdLdm1FZnFyU0VCVVFiQV9CdWxaeXpwRlZTQQ?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-09T22:23:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "b8cf4adf030be7",
    "title": "Fed Raises Rates Again and Plans for More",
    "summary": "",
@@ -930,6 +970,16 @@
    "date": "2026-12-09T22:21:45Z",
    "score": 7,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "d14ab355b5447c",
+   "title": "Nvidia's delayed quarterly report squeaks in under the deadline, confirms SEC probe",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORl9vbmcxdXRmUFp0UEwwc25lQmpJTTJIendBUmFzOWJHRTFfNXJKdVFNbFp5cTA0MGdTU3JtRmxlM1duTVk3aExBV0FBZnh1UVIxMTdDNHZERjFCaUlsemdDejAyWjBwdkwzZy1EY1kzMkpLc0l2NHlWOGFxU3hLYTdpU28wdDJY?oc=5",
+   "source": "Business Insider",
+   "date": "2026-12-09T22:21:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "284c507572c673",
@@ -1082,16 +1132,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "b971bd3bfc19ee",
-   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
-   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-09T22:10:00Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "9d260181963d51",
    "title": "Fed Raises Rates and Projects More Hikes in 2027 as Treasuries Rally",
    "summary": "",
@@ -1102,13 +1142,13 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "2647d797036238",
-   "title": "Fed raises rates, sees more to come in '27",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdUphRlg3bF93TU5jNjFaelQ5LU1QVmxOTlg1bGhKQkR6ZEpaM3NwNmh4NU83bU1ObjE0WERpWW5jYVlzVFFlSk5qcUFSU2JLLTZBRFNIYXdLN3FYS0ZxYWNxUGQ?oc=5",
-   "source": "Axios",
-   "date": "2026-12-09T22:09:19Z",
-   "score": 4,
+   "id": "b971bd3bfc19ee",
+   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.",
+   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-09T22:10:00Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -1142,62 +1182,22 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2647d797036238",
+   "title": "Fed raises rates, sees more to come in '27",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdUphRlg3bF93TU5jNjFaelQ5LU1QVmxOTlg1bGhKQkR6ZEpaM3NwNmh4NU83bU1ObjE0WERpWW5jYVlzVFFlSk5qcUFSU2JLLTZBRFNIYXdLN3FYS0ZxYWNxUGQ?oc=5",
+   "source": "Axios",
+   "date": "2026-12-09T22:08:09Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "cf5f2e92325348",
    "title": "[U.S. Stocks] Fed Raises Benchmark Rate by 0.25 Percentage Points; Indexes End Mixed",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wUGM2NnlJb1dkalZTWXVZR0sxbmpkcVh5VksyZjJzMXlwS3hzaXAzUFNTbDhLTG9QbXpkcmVmaU9NdXA1QmhERXVISHM0bjF4eV9ZRFJERlotMVhJTUF6WjUwa3E?oc=5",
    "source": "아시아경제",
    "date": "2026-12-09T22:08:03Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "7488fdfda908cc",
-   "title": "US Details Proposed Tariff Relief for New Audi Plant, Republican Senator Says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzNkcGFFTGVpS3BFZExrX3VtdjFTdy1PY2NTX08yb2NBbDg2bUMwN1hxTGY2S3JoMXphNjFJbVQ3TFZzTnk5LUJDWC0wMVdISEhWUVJpNVdSWW13bkU4VUlXUnhFcF96LWJJTTh0ZGxpZk1pdDYtaW00dTFDV2ZDSjhySjI2T2VfVmF6UEEzdkhja3l3RElmOHl2WXZPcE40S3cxUm50eHRsd0RTV05nZ0ZTcnQ5Vm9GV0hqdTd5QTAzR1NoSi15WjJNVzM3UFdNYnc?oc=5",
-   "source": "US News Money",
-   "date": "2026-12-09T22:05:41Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "de166c42e74e8b",
-   "title": "US 10-year Treasury yield falls below 5% despite a Fed rate hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1FCM2p5N3B6TC11dU1Oa0llTUNUVFE1QzA0NzRnekRmdHBGX0RWQ1RFS3BJV1JVUk9IbFhZaVo1M3VhRjNYQ25vMEJOaDZSMEVmRHBfYTZ6Z010QkFGZ0J0RGlFa3NEN1FNTnpqUlZmQWRtVldfSmZlekV6aXhSTGlxOHZQcGlVU2MwRmdtcjFRNi1iRHRwNDRpd1hrSXNOMG5zVA?oc=5",
-   "source": "Pluang",
-   "date": "2026-12-09T22:05:34Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "f59b97a570e257",
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRHNIaUcwd2ZVNjdoZnozSHJIbWRmRHBLX0FmVXJBY1M1TXpZMHNvbGZzSjI3cGEzc0Y5WmF2blZTbTgxMlQzbklvRkF5VXdWQlZzU2xOYm9SMnlRT1BvSDY4YUJ0eHdSdVVFYXlrLVR5QURiSnlsdVR0bnpmdlV3aEFfakNLMFBMN0ZzTUFMMzI5dmNOUzA3UEhNMFhLc1p0djZyam1LYWZ5NjJRMWxPREtVcnlrY1o2Rng2eFVNMUxSc0JJb3AtcHVLUUF6WFdIdm54b3IzbU1XT2ZUV0x6Q252ajU2Qlc0S0htTnZEbFpjOWxheU1LcGYxTzhfWGhuUzRMekFmdG4?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T22:05:05Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "97736de9a270f2",
-   "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' to Megaspeed, Jensen Huang's salary falls to $1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUDhIZ2pPM0FBMWhtTml4aTVLQTg4M1JZOTBTRDlRV3VWRndlR0lyS0RkeF90OFBYdWVQdzlVMWdkcDlIWV9ma0NYWDd5Q081VEkwUmpCWHp0QjAxc3lIcXltenEzOGUzSEdKQWJEcHlzbTkzNkNFNEpxSG12aE92QWxlM0RESGVSYURpN0VSbU9ZMlh4Zzh6WXgtLTRwdjVhZUNGX3pkZDN6RHNRN3VoR1lJMzcwUkJjOTNTc0lYdkRlZ1NmQjJodjZGODZzdk1wTzcweVRjWWJqc0h4VHRNX091MFFJeU5UM3Z0dXQ2V01QMXlJcm50ZTRxWm1Hdw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09T22:05:05Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "56722dc8630c68",
-   "title": "Fed Raises Rates, Says More to Come in 2027 | Economy | U.S. News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUVlOFVQdV9SUGxodFdMb1NGbVg0UkNEbUdTd3VYaWhrVHdlTUVsdko0ZEx4cjBUXzIwa3g0dlZkVmx0ak5LU2hxVUpaODh1X1FxTVR2ZlBhVXlBMHdlUkJtWmRMMzBXbXpsclRxWGFJenVPTDJrSmFjRnU2OU5UX2JUSWdDdkk5ZzJINVpmVjllMVZQVEczajJPM20tVW8?oc=5",
-   "source": "U.S. News & World Report",
-   "date": "2026-12-09T22:04:38Z",
    "score": 6,
    "category": "Fed y tipos"
   }
