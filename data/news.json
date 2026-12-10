@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-10T06:19:58Z",
+ "updated_at": "2026-12-10T06:24:44Z",
  "items": [
+  {
+   "id": "17c5e530b23f9d",
+   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+   "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Assistant Director Jason Bilnoski told CNBC.",
+   "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+   "source": "CNBC",
+   "date": "2026-12-10T06:20:30Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "3b7515af75dbce",
    "title": "Fed raises interest rates a quarter of a percentage point",
@@ -49,16 +59,6 @@
    "source": "Phemex",
    "date": "2026-12-10T05:50:50Z",
    "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ab76d7a13c7b33",
-   "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBleVlnNmtUeGpfZE1xYnVjbHlScVVCX2dIVE50SF9Nd0xmU3JBSGZOSy0xTUdXdmdpQWhNY0lYTTh1NUZWRDltVTA5eHJTQ18zR3k2V2NpNTl4WmE0VlJxQUFINDZaSkUtY2JDVFZGSVEwOHp3RWUwRE5xMVFObk0?oc=5",
-   "source": "Bradenton Herald",
-   "date": "2026-12-10T05:49:06Z",
-   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -132,6 +132,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ab76d7a13c7b33",
+   "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkFuLXg4TDRJbWFFMGJDWURUTF9lWWg5M1JFTWtmOWZqMVA1eVBxcmhfU0lwX3R5dFp0R0NEb0RlLU5YNFozbERlTEc0UTFYRGktV2NZMGlYVXVjWkktaElIMDhCVnRuRnNZbTduNEV2RzRaVEs3bVdzNVlPMnl2NmxiZnFiaW9sdDc3cURhcFp5RmxIWnFyS2lCMA?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T05:19:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "875da5ed7e5e44",
    "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
    "summary": "",
@@ -155,7 +165,7 @@
    "id": "c81379bbd93fe9",
    "title": "Japanese bond yields rise ahead of five-year debt auction; BOJ rate outlook in focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNelZwWDRrQVpfS3N2RjJaY2JmeUM1dkd0WW9Ec2VhOUNNTDFIZ3JfRkI1bGQwUllpb1ROZ21UVktFREFJN01iT3lrZkRFMDJOQS0wek44clA2eFQ0S1NEb29JcnVYZzBIN2gzMUFiVFo1MXE1aE1MMXBmREZMZWxxYll6VzI4OGt6Unc5dUU4Mzc3T1ZNbmtJNkVISW5vMC1kVTlKNGFKSktvaEJNcVFzeEVBWXYyMGtkcWU4Y1dpaHdRd3YzVzBFTGI1SnFhY2NDYWtJNkRlZFExd182ZnB5SDlCdzJrU1h1WGlvWE9xcTVFNVU0dUg1Ny1qaHIwUdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeGlDN2lQWDloMG9FZUVRSUlqLUFOTG1GZFR1T0FIbDhrdUJKU2ZQWjhuMjAzTVdKWlN0U0VsN0lTZWJHd3U3bldPeTlyeWt6LU16MGxId1l3OGl4WGpOWGIweTlJdEdJY2F1R1VHbmZmNkdDU2gyNFFRb0JDb0pMREZPSmhBZHloT01mWkE4QmJHNEVHVENkUzFiMml6WVpVRF9kazFPb2V3R0tuUmRBbDFWcXZORmFjbXQ3MkpuM3VtMmVySUNEVmFCMzN0aVVRTk1MQV8wbWlZVFZ0QnJDeVVhV1JGU2ZYaHpiaW8xeEx4UdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
    "source": "The Economic Times",
    "date": "2026-12-10T05:01:46Z",
    "score": 3,
@@ -1189,16 +1199,6 @@
    "source": "DW.com",
    "date": "2026-12-10T00:40:56Z",
    "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "69b8066c9cddd2",
-   "title": "Fed raises rates again as inflation concerns outweigh job market risks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTlKckU5Z0Mzb2pmaVJhNFBnSGRwMGx2XzNrMnA0X0tPa3BkMFhDWVkwT1BfXzVWMWgyRk9VaWNOSjhDaDBmd0RlbGZPNkplVlpRSTBQbG90Q3FaM0ljRkxIRk04LTZ3VWV6Ym0tcXpQUmoxTmhFb3hjenZPYVBxVE1Pc3dXMnBHRFVTUlRsRU00cDZFVzFMWEZNUVZza1JuZmR1MzN5ZzBZVExDZFE?oc=5",
-   "source": "Scripps News",
-   "date": "2026-12-10T00:40:05Z",
-   "score": 8,
    "category": "Fed y tipos"
   }
  ]
