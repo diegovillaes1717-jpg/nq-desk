@@ -1,91 +1,87 @@
 {
- "edition_key": "2026-12-09-cierre",
- "edition": "cierre",
- "edition_name": "Resumen del cierre",
- "generated_at": "2026-12-09T21:01:47Z",
+ "edition_key": "2026-12-10-manana",
+ "edition": "manana",
+ "edition_name": "Edición de mañana",
+ "generated_at": "2026-12-10T06:00:16Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "La Fed sube los tipos 25 puntos básicos por la inflación y anticipa más alzas en 2027",
+  "titular": "La Fed sube tipos y anticipa más alzas mientras el NQ reacciona a la baja a la espera del IPC",
   "en_pocas_palabras": [
-   "La Reserva Federal, el banco central de Estados Unidos, ha decidido subir los tipos de interés un cuarto de punto para frenar la subida de los precios.",
-   "Esta decisión se ha tomado de forma unánime y desafía la presión del expresidente Donald Trump, que exigía bajarlos.",
-   "Además, el organismo ha señalado que prevé realizar dos subidas adicionales de los tipos a lo largo del próximo año 2027.",
-   "Los mercados y las bolsas han reaccionado con caídas moderadas ante este endurecimiento imprevisto de la política monetaria."
+   "La Reserva Federal (el banco central de Estados Unidos) ha subido los tipos de interés, que es el precio del dinero, y ha avisado de que podría volver a subirlos.",
+   "Esto importa porque unos tipos más altos encarecen la financiación y suelen castigar a las empresas tecnológicas del Nasdaq 100.",
+   "Además, los mercados procesan la presentación de documentos oficiales de Nvidia y el fuerte optimismo en los resultados de Broadcom.",
+   "Para terminar de marcar el rumbo, hoy se publica el IPC, un indicador clave para medir la evolución de la inflación o subida generalizada de precios."
   ],
-  "resumen": "La Reserva Federal sube los tipos un cuarto de punto por la persistencia de la inflación y avanza más incrementos para 2027, provocando un retroceso en los índices y en el futuro del Nasdaq.",
+  "resumen": "La subida de tipos de la Fed y el aviso de más alzas para 2027 hunden los futuros del NQ, que ahora miran con máxima atención al dato de inflación (IPC).",
   "tono": "Negativo",
-  "tono_motivo": "La subida de tipos de la Fed y el anuncio de nuevos aumentos para 2027 generan presión bajista sobre el NQ.",
+  "tono_motivo": "Los futuros del NQ caen con fuerza tras la subida de tipos de la Fed y sus previsiones de endurecimiento monetario.",
   "claves": [
    {
-    "titulo": "Subida de tipos unánime de la Fed",
-    "detalle": "El banco central ha elevado el tipo de interés principal en 25 puntos básicos, situándolo en el 4,25%, debido a una inflación que sigue siendo elevada.",
+    "titulo": "Subida de tipos de la Fed",
+    "detalle": "La Reserva Federal ha subido los tipos de interés al 4,25% y ha señalado que prevé más aumentos, ignorando las presiones de Trump.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Deseret News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd2tOSnRqWXF6b3pVLWxmWjdyQXhMaGRBel9hSFJSa1dGNF9UUE9CMTdMWTY3dTZsZkxhMXlEa05pVVlLby1fVFBiVzktMjBIZEFQRVJLRWFxa2NoRGpuUEdjNkl5ZHVvZzQ4bS1qQ1AzRnhjZHhMOWZlNkRQS3hEcEtXNTRENDJScnpmT3JNcUxpZW1TdWhDYWlWd3d2WDZiTkROV2NLbUZLcGN6RlE2dDNNUks1dEsxYXBZ?oc=5"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+     },
+     {
+      "title": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Presión sobre los futuros tecnológicos",
+    "detalle": "Los futuros del Nasdaq 100 reculan con descensos cercanos al 1,7% tras asimilar el giro restrictivo de la política monetaria.",
     "impacto": "Alto",
     "links": [
      {
       "title": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEhVOTlqaVBnSEVtakZ5VldyNVBRLXVNdlRrYWZHb2dKb2lZRWh2SktsVDE4ZUVMWU5FTVFiNnZwYm5zN0xjeXFYVU1fSGlyMjFmcHZjYjQ1UjIwUFpCMnczVXZhQTB2MlRoenIwdXM1TjUzNk1JeWEzTkxnWkVBd1Y5cGV3MnFnMFY0TjZZN0VjR0U?oc=5"
      },
      {
-      "title": "CFO Dive",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkR5SEFtZ2p2bGhJb0gtX2JhVjBCZnZFNEtuZkJGU0xDTjh6TTBKdTdsY19iZUE4TDBRN1VqblpDeHFpMVk0YXRMU2ppa252dXNWMDBIYTJnNzYtYk82THZjOFl6OVJOc0I1Ymd1S0ptS0htR0dJTU1WOHctTEloZGNGb2JlRV9RUlNmOHdZbmtwdUdUX1JPcXkxTE56VmRQb09Z?oc=5"
+      "title": "FlipItMoney",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzFOa2RIV281QktLaEktNFowMl9EdDBacEwxTUFMVHlQdXNCYTk2a1dGUXR1MkRjUlNqVkhSaEVNYmdWOXItaHJ3YWx6WF96OG1sMnM1UHVZU015ZlM5d1hPRERPQVpHZVR5UnpnVkwzVmYyR0JVLUZsZUNnUzRWaUJmbW1sYnJ3ZE44Z2YwejJqLUptbEo2SkRjV2xLMUREd2xEclRB?oc=5"
      },
      {
-      "title": "Limitless Media News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmNTbXBkREl1dEtXRlNqVG5PLTNIcnY2S1BNRVBaaTlEbXVwaUo4ZWMtckN2R1ByRmdPSFQwZEt0U3E5aDFBQl94ZEVLelQzdWZTbUNmb2lwa2tLNXQtNG5rRFRjeDlTMXE4M05kcDJMMVFYdXE4NHZEcU1wdExlTy1tNWJXWG5ZTU80akJTVjZSUQ?oc=5"
+      "title": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWXhUX2NYcmpvTjdSQXNaeTRmUUxFZ2dRaWlfS1BsLS1aX216amt1STQ2WWR1M1FsTHpaOVlmcFhlOXYxZzNRcUpsZjk1T080NmVjTWVxUEozUkFyS1Y4ZTF3ZVBWaVVsZHY2ck1TMjE2QlF2d05KRU9OTGZxRl9HWkJnenFMUmN4dEZzV3RrMGFPOWpCMFg0dEtlNFZjdFpqVXJZOGxKRDNxRi1wZTQ0Wi1ZYV9RZDNva0YtdzE3NFJOWVB1X0E?oc=5"
      }
     ]
    },
    {
-    "titulo": "Señales de más endurecimiento en 2027",
-    "detalle": "Las proyecciones y declaraciones del FOMC apuntan a que habrá dos subidas adicionales de tipos el próximo año para alcanzar la meta del 2%.",
+    "titulo": "Nvidia y el sector de chips",
+    "detalle": "Nvidia registra movimientos tras presentar su formulario 10-Q y noticias regulatorias, mientras Broadcom brilla con previsiones muy sólidas.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
+      "title": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
      },
      {
-      "title": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVlocllEMWZrMUNEb0JxbG0yMTZqZmpqQks2eDF5a3ByZ1Y1VHkzTUpPMlRtSnBNSnlJRE5JejFlV2lJNHV1emNGUVk4ZEE4dVhxLTMtdXhPTl9weU1qb0Jnak5QNXRZY3JCWEJtd2RhSE01dTkwNUdyb09kWFVNYW9GMlYxeWtyMHhaUTJva1BtWC1nOVBMZ3MxV19CZmlCRGxjMXVSWGpGOC12NTRqNW9DdnQ3X0U0RGNYelVxRUpGVGk1UElOYkRrRWdVWngtMWVxSzBGWjNwWTdJeEg4?oc=5"
+      "title": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
      },
      {
-      "title": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUVlOFVQdV9SUGxodFdMb1NGbVg0UkNEbUdTd3VYaWhrVHdlTUVsdko0ZEx4cjBUXzIwa3g0dlZkVmx0ak5LU2hxVUpaODh1X1FxTVR2ZlBhVXlBMHdlUkJtWmRMMzBXbXpsclRxWGFJenVPTDJrSmFjRnU2OU5UX2JUSWdDdkk5ZzJINVpmVjllMVZQVEczajJPM20tVW8?oc=5"
+      "title": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5"
      }
     ]
    },
    {
-    "titulo": "Desafío a la presión de Trump",
-    "detalle": "La decisión de la Reserva Federal se ha adoptado ignorando por completo las demandas públicas de recortes de tipos solicitadas desde el entorno político.",
+    "titulo": "Cruce de declaraciones con Trump",
+    "detalle": "Donald Trump ha criticado duramente a la Fed por frenar la economía y subir los tipos en lugar de rebajarlos.",
     "impacto": "Medio",
     "links": [
      {
-      "title": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5"
-     },
-     {
-      "title": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5"
-     },
-     {
-      "title": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Reacción mixta en grandes tecnológicas",
-    "detalle": "Mientras el NQ cede ligeramente, valores como Nvidia y AMD registran ganancias en la sesión bursátil a pesar del contexto de tipos.",
-    "impacto": "Medio",
-    "links": [
-     {
-      "title": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
-     },
-     {
-      "title": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
+      "title": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjZ2VXJEX0k5VVBHTnF5ZWV0Wk9CS3RqNTk3aktqb29oeUZrMl9NRjdPTVNpcUhOVldCNzkwd05oa05ZMGpHOUdUdGdzQ0JXd0RLcUwyT0d4UTZXZzlESTFSZTdTZ2tOaVpkbk5iXzVyMkRKOXQ4RWpuT1M3eTIzTG12VVR3M3h1SUItMtIBjAFBVV95cUxNcGdIYU5tMV9HSzEzQTQtVjUyU0V1MUtzUTh0WkZyN1NqaDF2WUJ1QUNmWXI4alNMeGx1LS1DWUljaXBTX0d1X29NWlJab2hNUlZaa1RjTmxIem80NmVvU09JcTZmSDhjdWRTSndxdTZMRU1KYWxDWjJFZ1ZIenNqNHAtUkxJdVhFS0V1TQ?oc=5"
      }
     ]
    }
@@ -95,32 +91,32 @@
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "La Fed subió los tipos al 4,25% por unanimidad y el presidente del organismo defendió que la medida ayudará a reconducir la inflación al objetivo del 2%.",
+      "texto": "La Fed ha situado los tipos de interés en el 4,25% y las proyecciones del FOMC apuntan a dos subidas adicionales de cara a 2027.",
       "links": [
        {
         "title": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEhVOTlqaVBnSEVtakZ5VldyNVBRLXVNdlRrYWZHb2dKb2lZRWh2SktsVDE4ZUVMWU5FTVFiNnZwYm5zN0xjeXFYVU1fSGlyMjFmcHZjYjQ1UjIwUFpCMnczVXZhQTB2MlRoenIwdXM1TjUzNk1JeWEzTkxnWkVBd1Y5cGV3MnFnMFY0TjZZN0VjR0U?oc=5"
        },
        {
-        "title": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVlocllEMWZrMUNEb0JxbG0yMTZqZmpqQks2eDF5a3ByZ1Y1VHkzTUpPMlRtSnBNSnlJRE5JejFlV2lJNHV1emNGUVk4ZEE4dVhxLTMtdXhPTl9weU1qb0Jnak5QNXRZY3JCWEJtd2RhSE01dTkwNUdyb09kWFVNYW9GMlYxeWtyMHhaUTJva1BtWC1nOVBMZ3MxV19CZmlCRGxjMXVSWGpGOC12NTRqNW9DdnQ3X0U0RGNYelVxRUpGVGk1UElOYkRrRWdVWngtMWVxSzBGWjNwWTdJeEg4?oc=5"
+        "title": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
        },
        {
-        "title": "CFO Dive",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkR5SEFtZ2p2bGhJb0gtX2JhVjBCZnZFNEtuZkJGU0xDTjh6TTBKdTdsY19iZUE4TDBRN1VqblpDeHFpMVk0YXRMU2ppa252dXNWMDBIYTJnNzYtYk82THZjOFl6OVJOc0I1Ymd1S0ptS0htR0dJTU1WOHctTEloZGNGb2JlRV9RUlNmOHdZbmtwdUdUX1JPcXkxTE56VmRQb09Z?oc=5"
+        "title": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
        }
       ]
      },
      {
-      "texto": "Los mercados descuentan ya un escenario más restrictivo tras las proyecciones que indican nuevas alzas de tipos para el año 2027.",
+      "texto": "Las advertencias sobre que la inflación sigue demasiado alta alejan las expectativas de un rescate rápido por parte del banco central.",
       "links": [
        {
-        "title": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
+        "title": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
        },
        {
-        "title": "Investing.com India",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmxkQWdlMXdCU1JmbkM5c0FJdnRvX19ObVJ4OG41STFHdUlkb1VwalM1aWxhRllUZFBNYnBKcWRpaEF4czBUcDViWHd3NDE5dkM3X09odFkzekQ1R0tDcGxGTHA1VHJkUUx1R2c4Mzlza0k5c1RVR2cxTUFMbnNiVDNrYm8zR0pXb3daR0FTZXBiZnlxWDBkM0RVR0U0T0xPNVRlME1jczQ?oc=5"
+        "title": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXhTVDlKR0kyVjBac3Jjdy1OcjAxT1R3clhHM21mZ3VET25oRUNxSlAyVDhVekktY3h0MHIxRXktR2RoaGRzRHlOMFB2WlBBQ2MyU0Z5Q1pZVHRWX25DN2k3a2o1UVVpY3FXUVA0R3FidEZxM1VlQUlpb2VOZlZjYVVhSUpFMG1waWFKZTFLdW5ZdW1wY3l6aDRmQ0pib2pqcUREVXctVVE5SkZDaDV1TWVYRVR4QQ?oc=5"
        }
       ]
      }
@@ -130,7 +126,158 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "El sector tecnológico cotiza a la baja arrastrado por el endurecimiento monetario, aunque firmas de semiconductores como Nvidia y AMD muestran resistencia.",
+      "texto": "Broadcom ha impulsado el optimismo en semiconductores tras anticipar que sus ingresos podrían duplicarse gracias a la fuerte demanda de chips para IA.",
+      "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "texto": "Nvidia concentra la atención de los traders tras completar la presentación de sus documentos financieros y registrar variaciones en bolsa.",
+      "links": [
+       {
+        "title": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
+       },
+       {
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDk4OHN0R0dTZUpOSTgtRUpBcUdzT3Bjell4dmxHajUtcnF4eXI1bkVFVmxWOUl6VVd3djJfQkkzQnA0SlRkMi1aaWxINTFqcWkzNXIzZ1VRNFFqYkhWa0ExbnFtUTFzSHhWZDVWUnUyV1RUVVJMUmxDWXdjNWtyMFdfaEp2TnRGblBlZTVaZU9QZ1hjd2tV?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Macro",
+    "puntos": [
+     {
+      "texto": "El rendimiento del bono estadounidense a 10 años retrocede por debajo del 5%, situándose concretamente en el 4,937%.",
+      "links": [
+       {
+        "title": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUk1oQjJWYThfNV9wT0JUWjA4UXZFSUFvNWxMQk80QjBrYTl6aVJvY0hnWFdNWC1NMWhPbGdNMS1BcE9MOV81Q1RHdFl1cTNfSXpyNTRrSElOTGU0cEVkV2hDOXVLWVNmMUtyb0JMb1BUTHBpY1I5elV3dkJ2QnROSmFxY3QxVFB1Uzc3YWRIaXZaMkd0N3QybXVzdXM0YlZHQ0RjYmlB?oc=5"
+       },
+       {
+        "title": "CryptoRank",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1hDekdVTE1Rb29iR1R6NmtPUThkenFlMTh5NTdjWkt5dUg2S2tJeWFNalNXbk1fVko5dzJmdkxkNmFrZGo5NWRiOF93U2RSUDkybGdISWJiUjVGbUt6d0l1ZUY3alVyV0pmcGNyek8tOC0tWVEtcXU2UXZuMTNHRmQzWWZPQVpuN2pSLUFrMGhBeHVHMldSS1FrVVJFbDBucUZNMnhLR2I?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Trump",
+    "puntos": [
+     {
+      "texto": "El expresidente ha cargado públicamente contra la Reserva Federal, acusándola de perjudicar a la economía estadounidense con su política de endurecimiento.",
+      "links": [
+       {
+        "title": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjZ2VXJEX0k5VVBHTnF5ZWV0Wk9CS3RqNTk3aktqb29oeUZrMl9NRjdPTVNpcUhOVldCNzkwd05oa05ZMGpHOUdUdGdzQ0JXd0RLcUwyT0d4UTZXZzlESTFSZTdTZ2tOaVpkbk5iXzVyMkRKOXQ4RWpuT1M3eTIzTG12VVR3M3h1SUItMtIBjAFBVV95cUxNcGdIYU5tMV9HSzEzQTQtVjUyU0V1MUtzUTh0WkZyN1NqaDF2WUJ1QUNmWXI4alNMeGx1LS1DWUljaXBTX0d1X29NWlJab2hNUlZaa1RjTmxIem80NmVvU09JcTZmSDhjdWRTSndxdTZMRU1KYWxDWjJFZ1ZIenNqNHAtUkxJdVhFS0V1TQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "hora": "Jue 14:30",
+    "evento": "IPC subyacente y general (CPI) en EE. UU.",
+    "por_que_importa": "Es el dato de inflación fundamental para calibrar los próximos pasos de la política monetaria de la Fed."
+   },
+   {
+    "hora": "Vie 20:00",
+    "evento": "Intervención de Waller (miembro del FOMC)",
+    "por_que_importa": "Aportará pistas adicionales sobre la hoja de ruta de los tipos de interés tras las últimas decisiones."
+   }
+  ],
+  "riesgos": [
+   "Un dato de IPC superior a lo previsto que consolide el escenario de tipos altos de la Fed.",
+   "Titulares regulatorios o corporativos adversos en gigantes del sector de semiconductores como Nvidia."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-09-cierre",
+   "edition": "cierre",
+   "edition_name": "Resumen del cierre",
+   "generated_at": "2026-12-09T21:01:47Z",
+   "content": {
+    "titular": "La Fed sube los tipos 25 puntos básicos por la inflación y anticipa más alzas en 2027",
+    "en_pocas_palabras": [
+     "La Reserva Federal, el banco central de Estados Unidos, ha decidido subir los tipos de interés un cuarto de punto para frenar la subida de los precios.",
+     "Esta decisión se ha tomado de forma unánime y desafía la presión del expresidente Donald Trump, que exigía bajarlos.",
+     "Además, el organismo ha señalado que prevé realizar dos subidas adicionales de los tipos a lo largo del próximo año 2027.",
+     "Los mercados y las bolsas han reaccionado con caídas moderadas ante este endurecimiento imprevisto de la política monetaria."
+    ],
+    "resumen": "La Reserva Federal sube los tipos un cuarto de punto por la persistencia de la inflación y avanza más incrementos para 2027, provocando un retroceso en los índices y en el futuro del Nasdaq.",
+    "tono": "Negativo",
+    "tono_motivo": "La subida de tipos de la Fed y el anuncio de nuevos aumentos para 2027 generan presión bajista sobre el NQ.",
+    "claves": [
+     {
+      "titulo": "Subida de tipos unánime de la Fed",
+      "detalle": "El banco central ha elevado el tipo de interés principal en 25 puntos básicos, situándolo en el 4,25%, debido a una inflación que sigue siendo elevada.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+       },
+       {
+        "title": "CFO Dive",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkR5SEFtZ2p2bGhJb0gtX2JhVjBCZnZFNEtuZkJGU0xDTjh6TTBKdTdsY19iZUE4TDBRN1VqblpDeHFpMVk0YXRMU2ppa252dXNWMDBIYTJnNzYtYk82THZjOFl6OVJOc0I1Ymd1S0ptS0htR0dJTU1WOHctTEloZGNGb2JlRV9RUlNmOHdZbmtwdUdUX1JPcXkxTE56VmRQb09Z?oc=5"
+       },
+       {
+        "title": "Limitless Media News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmNTbXBkREl1dEtXRlNqVG5PLTNIcnY2S1BNRVBaaTlEbXVwaUo4ZWMtckN2R1ByRmdPSFQwZEt0U3E5aDFBQl94ZEVLelQzdWZTbUNmb2lwa2tLNXQtNG5rRFRjeDlTMXE4M05kcDJMMVFYdXE4NHZEcU1wdExlTy1tNWJXWG5ZTU80akJTVjZSUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Señales de más endurecimiento en 2027",
+      "detalle": "Las proyecciones y declaraciones del FOMC apuntan a que habrá dos subidas adicionales de tipos el próximo año para alcanzar la meta del 2%.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVlocllEMWZrMUNEb0JxbG0yMTZqZmpqQks2eDF5a3ByZ1Y1VHkzTUpPMlRtSnBNSnlJRE5JejFlV2lJNHV1emNGUVk4ZEE4dVhxLTMtdXhPTl9weU1qb0Jnak5QNXRZY3JCWEJtd2RhSE01dTkwNUdyb09kWFVNYW9GMlYxeWtyMHhaUTJva1BtWC1nOVBMZ3MxV19CZmlCRGxjMXVSWGpGOC12NTRqNW9DdnQ3X0U0RGNYelVxRUpGVGk1UElOYkRrRWdVWngtMWVxSzBGWjNwWTdJeEg4?oc=5"
+       },
+       {
+        "title": "U.S. News & World Report",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMUVlOFVQdV9SUGxodFdMb1NGbVg0UkNEbUdTd3VYaWhrVHdlTUVsdko0ZEx4cjBUXzIwa3g0dlZkVmx0ak5LU2hxVUpaODh1X1FxTVR2ZlBhVXlBMHdlUkJtWmRMMzBXbXpsclRxWGFJenVPTDJrSmFjRnU2OU5UX2JUSWdDdkk5ZzJINVpmVjllMVZQVEczajJPM20tVW8?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Desafío a la presión de Trump",
+      "detalle": "La decisión de la Reserva Federal se ha adoptado ignorando por completo las demandas públicas de recortes de tipos solicitadas desde el entorno político.",
+      "impacto": "Medio",
+      "links": [
+       {
+        "title": "The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5"
+       },
+       {
+        "title": "NBC News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUlya1BlYUFobjd1RUlZcWx4ZzFfR3ppV2lFeDg3SFdJdUstMFlDd2tvN1VmRnkxeW1Qc21pWFFORnU5UXBKM2w3NXc3bXFRQTNxWjVxTlh6dF9xeER4UE8tZm1tSUNrak9xYmZ2bHVKYTZJWEFJMXdhZTlLbEtERjdGVXk5Z1lqemsyQzlfZDRmTkJQ?oc=5"
+       },
+       {
+        "title": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Reacción mixta en grandes tecnológicas",
+      "detalle": "Mientras el NQ cede ligeramente, valores como Nvidia y AMD registran ganancias en la sesión bursátil a pesar del contexto de tipos.",
+      "impacto": "Medio",
       "links": [
        {
         "title": "Bloomberg",
@@ -142,45 +289,98 @@
        }
       ]
      }
-    ]
-   },
-   {
-    "nombre": "Trump",
-    "puntos": [
+    ],
+    "secciones": [
      {
-      "texto": "El banco central siguió adelante con su estrategia de subidas desoyendo las críticas y exigencias de recortes por parte de Donald Trump.",
-      "links": [
+      "nombre": "Fed y tipos",
+      "puntos": [
        {
-        "title": "The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5"
+        "texto": "La Fed subió los tipos al 4,25% por unanimidad y el presidente del organismo defendió que la medida ayudará a reconducir la inflación al objetivo del 2%.",
+        "links": [
+         {
+          "title": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5"
+         },
+         {
+          "title": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVlocllEMWZrMUNEb0JxbG0yMTZqZmpqQks2eDF5a3ByZ1Y1VHkzTUpPMlRtSnBNSnlJRE5JejFlV2lJNHV1emNGUVk4ZEE4dVhxLTMtdXhPTl9weU1qb0Jnak5QNXRZY3JCWEJtd2RhSE01dTkwNUdyb09kWFVNYW9GMlYxeWtyMHhaUTJva1BtWC1nOVBMZ3MxV19CZmlCRGxjMXVSWGpGOC12NTRqNW9DdnQ3X0U0RGNYelVxRUpGVGk1UElOYkRrRWdVWngtMWVxSzBGWjNwWTdJeEg4?oc=5"
+         },
+         {
+          "title": "CFO Dive",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkR5SEFtZ2p2bGhJb0gtX2JhVjBCZnZFNEtuZkJGU0xDTjh6TTBKdTdsY19iZUE4TDBRN1VqblpDeHFpMVk0YXRMU2ppa252dXNWMDBIYTJnNzYtYk82THZjOFl6OVJOc0I1Ymd1S0ptS0htR0dJTU1WOHctTEloZGNGb2JlRV9RUlNmOHdZbmtwdUdUX1JPcXkxTE56VmRQb09Z?oc=5"
+         }
+        ]
        },
        {
-        "title": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+        "texto": "Los mercados descuentan ya un escenario más restrictivo tras las proyecciones que indican nuevas alzas de tipos para el año 2027.",
+        "links": [
+         {
+          "title": "FXEmpire",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVXp4Z051VEU5bkNSZy1oQWNBSVFPSWtSb2hZR1ZsRlhTbUU1ZDNtLU9scl9YQUZ6aGZLTFNFTm5VQ1BQQ2M3Z0V1TDhxT2Vjbl92cEpiN3Jvam91ajg0MkZkbThjUnN1cVphR21XVkh0Sl9CcmFka3N4RFJ2RmEzbENtZVdPb2ZrZDB6aHVKMVJlVXBHYkNaTmM0NktocEtZYXFNaFpQZ0NLcG9FeVpxa1hqcnZ3Q0N6TVVadDUtbHZOZ0VydWFJVVZidVEtRXJQcThyc0JocXhmTHZuUnR0NkxWSHk?oc=5"
+         },
+         {
+          "title": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmxkQWdlMXdCU1JmbkM5c0FJdnRvX19ObVJ4OG41STFHdUlkb1VwalM1aWxhRllUZFBNYnBKcWRpaEF4czBUcDViWHd3NDE5dkM3X09odFkzekQ1R0tDcGxGTHA1VHJkUUx1R2c4Mzlza0k5c1RVR2cxTUFMbnNiVDNrYm8zR0pXb3daR0FTZXBiZnlxWDBkM0RVR0U0T0xPNVRlME1jczQ?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "El sector tecnológico cotiza a la baja arrastrado por el endurecimiento monetario, aunque firmas de semiconductores como Nvidia y AMD muestran resistencia.",
+        "links": [
+         {
+          "title": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
+         },
+         {
+          "title": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "El banco central siguió adelante con su estrategia de subidas desoyendo las críticas y exigencias de recortes por parte de Donald Trump.",
+        "links": [
+         {
+          "title": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEJEYm1JR3JRZ1haUlNRa2VzVnNBQmJtV0xQNm55d05XNTRKUTE0RlBac0E2ejNmN2J2RmJzLWR3aVBfU05KNGV5TDdsVk5pYjVsU2F6Z1RvQXRITURTQU9RR3YyQWo0YUN2cTJISks1ano3SURJcy0wNkNJVFlza1dsNEFOOHdYTDk0akxzOFF2Ri1FVktIVEtXN01XXzU4dTViOQ?oc=5"
+         },
+         {
+          "title": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
+         }
+        ]
        }
       ]
      }
+    ],
+    "agenda": [
+     {
+      "hora": "Jue 14:30",
+      "evento": "IPC m/m y a/a de Estados Unidos",
+      "por_que_importa": "Los datos de inflación mensual e interanual confirmarán la presión sobre los precios y condicionarán los siguientes pasos de la Fed."
+     },
+     {
+      "hora": "Vie 20:00",
+      "evento": "Intervención de Waller (miembro del FOMC)",
+      "por_que_importa": "Aportará pistas adicionales sobre el ritmo de las futuras subidas de tipos previstas para 2027."
+     }
+    ],
+    "riesgos": [
+     "Unos datos de IPC peor de lo esperado este jueves que refuercen la necesidad de tipos altos durante más tiempo.",
+     "Nuevos mensajes agresivos por parte de los miembros de la Reserva Federal que sigan enfriando el apetito por el riesgo en Wall Street."
     ]
    }
-  ],
-  "agenda": [
-   {
-    "hora": "Jue 14:30",
-    "evento": "IPC m/m y a/a de Estados Unidos",
-    "por_que_importa": "Los datos de inflación mensual e interanual confirmarán la presión sobre los precios y condicionarán los siguientes pasos de la Fed."
-   },
-   {
-    "hora": "Vie 20:00",
-    "evento": "Intervención de Waller (miembro del FOMC)",
-    "por_que_importa": "Aportará pistas adicionales sobre el ritmo de las futuras subidas de tipos previstas para 2027."
-   }
-  ],
-  "riesgos": [
-   "Unos datos de IPC peor de lo esperado este jueves que refuercen la necesidad de tipos altos durante más tiempo.",
-   "Nuevos mensajes agresivos por parte de los miembros de la Reserva Federal que sigan enfriando el apetito por el riesgo en Wall Street."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-09-preapertura",
    "edition": "preapertura",
@@ -1664,229 +1864,6 @@
      "Una postura monetaria más restrictiva de lo esperado por parte de la Reserva Federal en su reunión de tipos.",
      "Lecturas de inflación del IPC superiores a las previsiones que incrementen las presiones sobre los activos de riesgo.",
      "Mayor presión vendedora y continuidad de las dudas sobre los valores de inteligencia artificial y semiconductores."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-05-semanal",
-   "edition": "semanal",
-   "edition_name": "Resumen de la semana",
-   "generated_at": "2026-12-05T09:07:03Z",
-   "content": {
-    "titular": "El NQ salva la semana (+0,65%) pese al desplome de chips por Nvidia y OpenAI",
-    "en_pocas_palabras": [
-     "Esta semana los gigantes tecnológicos que impulsan el Nasdaq sufrieron una fuerte sacudida el viernes debido a dudas sobre la rentabilidad real de la inteligencia artificial.",
-     "La empresa líder de chips Nvidia cayó casi un 8% tras retrasar un informe financiero oficial obligatorio (el formulario 10-Q) y por noticias de que OpenAI no alcanzaría sus metas de ventas.",
-     "Además, los datos oficiales mostraron que en Estados Unidos se destruyeron 6.000 empleos en vez de crearse los 92.000 previstos, lo que asustó a los inversores sobre la marcha de la economía.",
-     "Para empeorar las cosas, el mercado teme que la Reserva Federal (el banco central de EE. UU.) pueda seguir subiendo los tipos de interés para controlar la inflación.",
-     "Todo esto provocó que el futuro del Nasdaq cayera un 2,6% en un solo día y la volatilidad aumentara, dejando al mercado muy nervioso antes de la reunión de tipos del próximo miércoles."
-    ],
-    "resumen": "El futuro del Nasdaq 100 despidió la semana con una ganancia acumulada del 0,65% en los 26.937,75 puntos, tras sufrir un desplome del 2,6% en la sesión del viernes. La caída estuvo liderada por el retroceso de Nvidia (-7,81%) tras posponer su informe 10-Q y las dudas sobre los ingresos de OpenAI, en una jornada donde las nóminas no agrícolas salieron negativas (-6K) y el VIX se disparó un 17,39% hasta 21,67. La atención de la próxima semana se concentra en la decisión de tipos de la Fed del miércoles con el bono a 10 años en el 5,022%.",
-    "tono": "Mixto",
-    "tono_motivo": "El NQ conservó saldo semanal positivo (+0,65%), pero cerró con un severo castigo diario del -2,6% arrastrado por semiconductores y un informe de empleo negativo.",
-    "claves": [
-     {
-      "titulo": "Venta masiva en chips por Nvidia y OpenAI",
-      "detalle": "Nvidia se hundió un 7,81% tras aplazar la presentación de su formulario 10-Q, mientras un informe apuntó a que OpenAI podría no alcanzar sus objetivos de ingresos del cuarto trimestre, arrastrando a AMD (-8,01%) y AVGO (-7,82%).",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-       },
-       {
-        "title": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
-       },
-       {
-        "title": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3pqVkxLNVRuZFVUdE02U2FqYmNCMmc5V0UwVEx5Smw3QTFqWndtXzBfblhRdHJ4ZUt5UVc3TzZObzZmcXVoSkVyX3lGTmNJYWlKOVBjbFZlRElRSVIyNE9oUFhRUncyRDc1NlIzR3VaYUNnUGtJREdJUUJ1Z1RaYlFBREkxY2sxYTVhbHM4MmdYa0lyeXlFZ3ZLS0swdnZwTmhvZ2pjUHUxY2ExaXh6WHZwdE4yQnRQ?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Contracción inesperada del empleo estadounidense",
-      "detalle": "Las nóminas no agrícolas de noviembre cayeron a -6.000 frente a las 92.000 esperadas, con un desempleo situado en el 4,0%, reavivando el temor a un parón económico.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
-       },
-       {
-        "title": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Disparo del VIX y tipos tensos a las puertas de la Fed",
-      "detalle": "El índice VIX escaló un 17,39% hasta 21,67 y el rendimiento del bono a 10 años cerró la semana en 5,022% (+8,6 pb semanales) entre especulaciones de subidas de tipos por parte del banco central.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
-       },
-       {
-        "title": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-       },
-       {
-        "title": "https://www.indiagazette.com/",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Posible entrada de Anthropic en el Nasdaq 100",
-      "detalle": "Con una valoración de 1,7 billones de dólares superando a Tesla, la posible inclusión de Anthropic en el Nasdaq 100 podría generar hasta 12.000 millones de dólares en flujos de compra obligada.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5"
-       },
-       {
-        "title": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkJUVTdnRnNLOXhpTWRBMVcya213a3VfV1dnM3RUNGgxWUtKNmZuYmt5RUNuZGh4VmdzRHdHNWtieWxhYnVjbXYwREZCSG0ySVY0MjB5YU5yVGpJY3ZGa3R5MjZVVlFPWUxDQ3pXdGxHbFYxRW8tNW90SWRDeHdRd1lKU191VnRQdzUtOXNQc0R1a2FFWGdIUw?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Nvidia retrocedió un 7,81% tras demorar su presentación regulatoria 10-Q y acusar el impacto de audiencias públicas que aumentaron el nerviosismo sobre el gasto en inteligencia artificial.",
-        "links": [
-         {
-          "title": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-         },
-         {
-          "title": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xM3h3dmJuemFCZ05tTUd2YnlscXcyQ1p4dTFSaFNraGRnRDlja1BTVFZ2bmFEM3dBTEk3Z0MyV0hiOFAtQzkyMW5VVGloSkR6Sk5HMUpEMVRGbEYwRFNvX0xiVEtOYkVLZkh5b1pEa2tyRkZUcXc?oc=5"
-         },
-         {
-          "title": "Courthouse News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEVPRVkxc3dvTUxHN0NRZEdHNVRseklBeTZ1MUYzaVdiOWdBdUctb3NaMlAzY2gtNXo3eUxNa3NaMzF0VzhZTEFaZGJkS2FTWVY4TEVocFVkTmFPV1BjUTFFNHl6OW01am9NcGRNQ2NmR19FXy1mVHlQdGd2TkxJbmFDeVVnXzVHUll2SA?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "El informe de WSJ sobre debilidad en los ingresos del cuarto trimestre de OpenAI afectó a los proveedores de infraestructura y semiconductores, con desplomes en AMD (-8,01%) y AVGO (-7,82%).",
-        "links": [
-         {
-          "title": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkdWWk5vYXpUX1JpMUpLZktmRVhrdW4wTjZrZEFDTXdnMmNVc0pnTXBjMXF6SG0yVkZoWlhUVDdtM0ZsVC1hazBRd0pXRXdKWE9IR0pXQVJ1M1BYWmZYYVZKSVpFZnN1T2J0Y2xfaVhTcGctbHd1dGNfUGVYeHhPRDFtYTcxNlAyeHJfS2owVVFsdFA0TnFMR1l4aGxYWVNuckdTR3pZTmpvN1pKelY0cHZvSVJSU0JCelFGRlNKSHd5Yi1VdVltVDB3?oc=5"
-         },
-         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-         },
-         {
-          "title": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGxWbG9HZjhiaHpibXlhb3g4Y2RqdGg4SUxGV3NFdE9jcTQ0a2ZWZ291cUNvREhoYUhCT0cxVGVEQWRQOG00UzJtRWdTTEVaeDFaR1d6Z0RCdW8tUkdOVWh1VXhpUUhLb0FQaDB3Ti1PcWlCSWRtYUZiMWNwR2p4RnRxbUJhNFhxaGMzcTQyZm4?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Anthropic alcanzó una valoración de 1,7 billones de dólares, superando a Tesla, y su eventual incorporación al Nasdaq 100 podría desatar compras por valor de hasta 12.000 millones de dólares.",
-        "links": [
-         {
-          "title": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5"
-         },
-         {
-          "title": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkJUVTdnRnNLOXhpTWRBMVcya213a3VfV1dnM3RUNGgxWUtKNmZuYmt5RUNuZGh4VmdzRHdHNWtieWxhYnVjbXYwREZCSG0ySVY0MjB5YU5yVGpJY3ZGa3R5MjZVVlFPWUxDQ3pXdGxHbFYxRW8tNW90SWRDeHdRd1lKU191VnRQdzUtOXNQc0R1a2FFWGdIUw?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "Crece el debate de cara a la decisión del FOMC del 9 de diciembre sobre si la Fed mantendrá una postura restrictiva e incluso acometerá alzas adicionales ante una inflación persistente.",
-        "links": [
-         {
-          "title": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
-         },
-         {
-          "title": "ActionForex",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbHQ0WnZIeTNYbFFUT0F6YzB0d05ZX3ducUJnZGR0MGVkY0lEYlNKci1zOVdQajFSUWIxaUhUY2d4M0owV2RPNHNHclZvVXdKVVdJWnhlTWl0UFhjMjhBaGNiUHI1YWtiOGo3MzdLemtLUDVrbGxZMjV5MkJwRFhMUHRwaXhycjE4dmREZE83ZjBac3pwY0UzUHlzZUxMSzUyZlZHRkRoNnpTVjhVLVdPNnlZWmVndU8xbDNXbjNqVUlwR2sxMmc?oc=5"
-         },
-         {
-          "title": "https://www.indiagazette.com/",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODV4VlhvV3JOM2lnbGxjQnlmS2w4ZGtqUEpOZ0JIZS12ZzhDc0hnVDhCaUl5aGJjMXNnYUk0YUNtbWVkZ3o1QlhoTExqWUlxdU8yT3gtUGRzZmtEc3FXdWpJakN1V21qZ0pXYzZMZU9faDFGSC1sTVgyd1hMRDc0RURJNm5DSDFsamFJOVpqcjYwMFBJZHVZR2xibjh4ajZIcUd6ZzBYV3ExTFJkbkNR?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "La rentabilidad del bono del Tesoro estadounidense a 10 años sumó 8,6 puntos básicos en la semana hasta el 5,022%, presionando el coste de capital para el sector tecnológico.",
-        "links": [
-         {
-          "title": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQb1BBdjdEdnl4VVdFbHVJQWROT3ktUnl4SVRVb21aSGViQVg1SE9hQnEwNTVwMnFzb2hja1A0SnNBVGRDZWpZSHJZeE1RSml1QmRXcmpsRzFRN2FZNDY3OWVSM3Jsek56MVlKWWNqODZ2cE1HeWR5anhpU2RNTjhLampvbW1reXdVd0w2cDRUVi1ISG1uWG1NVVp1VUZVaGVPZHdtWUhjanR4M1hTTjdYalpiQnVmSDNMekxycElDU2lFUG83RC01SF9kM19DZ215ZWxoRHFEQmFYczJSMFlKUU9HNWxieFhlek9QV3E2aXRlUDRhbGxn?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Macro",
-      "puntos": [
-       {
-        "texto": "El informe laboral de EE. UU. arrojó una pérdida de 6.000 nóminas no agrícolas frente a la creación prevista de 92.000, mientras la tasa de desempleo se situó en el 4,0%.",
-        "links": [
-         {
-          "title": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5"
-         },
-         {
-          "title": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "Trump advirtió que las empresas extranjeras podrían enfrentarse a aranceles de hasta el 300% si no construyen plantas en territorio estadounidense.",
-        "links": [
-         {
-          "title": "bloomingbit",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZk85dFN1eW9qQVdXN1dFQWRNQ2VxTFFGTmZyR203em1zTjhPakFGajhKWGhvN0xMcXFkSUJ1MmlDR2V3Q1VBNXB3X1ZadklaWDBzNQ?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "El expresidente anunció su presencia en la inauguración de las obras de TSMC en Arizona, destacando una inversión de 265.000 millones de dólares en fabricación local de chips.",
-        "links": []
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Mié 09 20:00",
-      "evento": "Decisión de tipos de la Fed (FOMC)",
-      "por_que_importa": "Determina las condiciones monetarias de EE. UU., un factor de primer orden para las valoraciones de las grandes firmas de crecimiento del NQ."
-     }
-    ],
-    "riesgos": [
-     "Incertidumbre regulatoria y contable en Nvidia tras la demora en la presentación de su formulario 10-Q.",
-     "Dudas continuadas sobre la rentabilidad del gasto en IA tras los informes de debilidad en ingresos de OpenAI.",
-     "Decisión de tipos de la Fed del miércoles con el rendimiento del bono a 10 años anclado por encima del 5,00%.",
-     "Amenazas de aranceles de hasta el 300% para empresas que no fabriquen en EE. UU., con potencial impacto en cadenas de suministro de hardware."
     ]
    }
   }
