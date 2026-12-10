@@ -442,9 +442,9 @@
    "actual": "-0.1%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-10T13:43:20Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-10T13:43:20Z"
   },
   {
    "id": "b7257c5b28846f",
@@ -459,9 +459,9 @@
    "actual": "3.7%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-10T13:43:20Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-10T13:43:20Z"
   },
   {
    "id": "640f6c9dd9928f",
@@ -478,7 +478,7 @@
    "type": "Discursos"
   }
  ],
- "fetched_at": "2026-12-10T13:33:50Z",
+ "fetched_at": "2026-12-10T14:02:41Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,

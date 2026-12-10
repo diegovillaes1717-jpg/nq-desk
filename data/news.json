@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-10T13:58:08Z",
+ "updated_at": "2026-12-10T14:02:53Z",
  "items": [
+  {
+   "id": "95cbe36cc65647",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10T14:00:05Z",
+   "score": 4,
+   "category": "Macro"
+  },
   {
    "id": "44bf5bc50a92dd",
    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
@@ -9,6 +19,26 @@
    "source": "CNBC",
    "date": "2026-12-10T13:54:23Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "5cfecc31defadb",
+   "title": "US futures fall after hawkish Fed as inflation test looms",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-10T13:54:12Z",
+   "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "f9a5feddfec9a3",
+   "title": "US Treasuries steady after Fed rate hike: have bond yields peaked?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdzFTcFJXWkE1NHF4Wjd3MFQ3ZndQLTZjSGxHTlpJMHlUdFNxcEJmbHpVdy1rd1NsMnRMU19STVc1SjRLYXRwNEJsOHJONGhFeVE4RkszWHVmMG8tOGhxZ2VkMk9KWU0wUEM4akY2VjRpZ3VwNDQ0OU5kQkJvU3ZsSTZuVHRMWG9Xc1ZOMTRWcUNiMkl0OFlmbWdnQ1c0b0duT0NqQVln?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-10T13:53:31Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -25,20 +55,10 @@
    "id": "76c1af53730be8",
    "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYWc2cjZFakRieTZ0Y3Q4NjNtSkctNi1KTXI5WXZmT21IZFk5aE5vcHNldl9Ka05xOWRmdG9vblVyOHBkV19mX2MxT3ZWOXJGMmkzbEhhaDBTd1Z4R2xLS1psRUI0Wm9EVkdQaHAtejJYTUsxNmVOUFd4QTVyNHFJeE96MVU0UUVOcllDOW9TU0pqTndSNTRBdmpPeFVoanlQb0ZrWXQ3eWkxbEVEeU84TlNrNWhVWEhS0gHMAUFVX3lxTE1VLTY1T0V6Z20wOFBLZkFIZHQzTzh4TExCV21HUGJERndCLXFTeVpLMjd1SHlkel8yVEI2LVY1Vm1BZC1uZ2xLZWhXQXZXQzQ2ZlBScmZNRmNCejFCZFdLRTRIZWpReTZzNGdBNnZONC0zV0RQUmNKODc2emJZTUM0bFkzWlpwMDBjNXZjVmd0ZlZaYnNPY0R5d3FmOFdKLTNYdnJVb0FtSWJUUjloX1ZCVlpIWjYzQzdRMXhDc09penZ4SkJ5Q0dJcUZ2cw?oc=5",
-   "source": "WKYT",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGs1TUJqSU5wZ1RSc2F1bjhUY0JPclhqRVZleFczSTFOV2lBV2ZBeUxnMEN1QktSLXF6MmQwZlIxOUF0RzB0TV9zdUVWVTRHYmUzYXFsZFRKNUMzdGdaMU8wWjJScEdGSHlDVkRfQ2hWT3g0ZDNWY0xfQVpRMVNOYWQxb18zQVRSamFDQTFLMlhLX2R1anplMHRMc1hvaTAzU1RpVjQ5SGZwbWxfUnp6VTVBczJZRm5YREFN0gHPAUFVX3lxTE1WLVdJeW84SV9BaGhONmJhdE93cXJiLVZoZkQyM2NsdjMwRWNTbXNYTzJIS1lveVpBdVdSOW5zaVMtY2o0Q1ZSZXFKZ2ZHbXkwdmxKNkp6RUNCYm1XOVQ5TzMtQ3FZdnMzRUViWl9ickJ2Q19KMVhWWlRqVlJuSzhyR19KR3FfZDBwY0JJendVX2hLRWpWOVY5emsxeE90Q0NLb0FjTWdJT0R4Qzk2bXlRbUZWSGF3Yk5nRk1La3hmRGowS2RGSndwTHRKcHEzZw?oc=5",
+   "source": "WWNY",
    "date": "2026-12-10T13:50:00Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "f9a5feddfec9a3",
-   "title": "US Treasuries steady after Fed rate hike: have bond yields peaked?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW05bHNIV3NweEJ1MkxzOGdNejZWdDJSSXdCNnF6RVFhRzdyd2Mxc0xQdldMMXZKcVlvRU9TYV96c29rVWlCV1RHdmtuVG5kcW9GNFVpQ1QyYk4zOUVjNTRVR0pMT3JMcy15RHJfaFhRWFlweDRRcFZHR1RLVEsyb19vdFFnQXBpOHRUc1B0WmNuT1hSWWstQUszVmYzU2VnWEpaTUF3?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-10T13:49:31Z",
-   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -92,12 +112,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "95cbe36cc65647",
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-10T13:42:08Z",
+   "id": "62992a87713735",
+   "title": "Inflation stayed high in November even as gas prices fell",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObUdiUDloMWpkc0p1OHQ2M09EeGNiS0xwRTh0eGl3MU5fS1ZvQ1JTOTg1Q2o0RjdLZnY5RVRFbExmQ243U2pjaTZJNGE5VmUwdEQxQjZLN1ZkTmNZM0tSaFZhSFhRcXgtTHVtWWdRSnFaTmdjUk9DSUxwU1dIYmhQVTVIZzlPZXQyUzc4M3JIUkxGbm1sMXdsX29nSVk2d2xfM0J0YlcwS3Q3cVREZXRTbDRxTdIBuwFBVV95cUxPeHlaV3BvWlZHRm1jSzY5U3ptVGc1MnNUUUZJczJGWTNxeGJZYzN5czZxcEo3YXZnOUNYTld2bkFkSGRDdWIwX0pSaEhNVXd2eWVRbjJRSFFHV29JaWRwRWp3TkJZRm9RZmdYVnBqLTZlemRlUDVGazN1MVNPMms5WmM3MzB5NWhEaWF5N25xY29lc2g1elROZDllUl9tcnRaTnJFWDhMd3U0TUhRQXRJdUo0U1poQUNkcHg0?oc=5",
+   "source": "NBC4 Washington",
+   "date": "2026-12-10T13:41:57Z",
    "score": 4,
    "category": "Macro"
   },
@@ -192,16 +212,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "fded9ac0806d07",
-   "title": "Nasdaq futures slide ahead of CPI: 5 things to know before Wall Street opens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcGRrMEdEa2swbFZ0SHdKdTNtdElqLUJqaDFBMzBOdFNrUXhQYTJ0MDdNTV9rUUJZQ0ZzYVgybU9nck0tZXphbTFzYXd2UERPX1VyQW1TZlIyWmZvRzBISjc5TlpYVW10WlFKZ2VQVEw0M3FSd1BjNXc5SThacWlLRi0xc3ItSjJtc1o1VE8zNnYwR2xsUlhONzVZVnA3eWJIRmtfNVJ2VGZIVmNOVHVlOXZOM2NNMWhV?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-10T13:25:23Z",
-   "score": 10,
-   "category": "Macro"
-  },
-  {
    "id": "df9dc272fa355c",
    "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
    "summary": "",
@@ -219,6 +229,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-10T13:20:59Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "46f845a81ed6d1",
+   "title": "Nasdaq Futures Fall as Nscale Pauses Data Center Work",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXMyZlBDbnZxSjhHaTNCcktZZ3p1eFVVN1dNMURBdzRfbFVVbjh1R0NrRVpBUzhpYWZROGNlSUlqWEk0VmZ2LUR2b0NQaUZnWHoybDZ4NXZWYVdURENrQmwzUEJaTkE2UHVJYTM3WU9XeVdoYm13YWpQc28zWTF5bDNjQ056bm9NU1hUamQ4Q1o?oc=5",
+   "source": "JournalArta",
+   "date": "2026-12-10T13:20:20Z",
+   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -270,16 +290,6 @@
    "date": "2026-12-10T13:11:29Z",
    "score": 6,
    "category": "Macro"
-  },
-  {
-   "id": "5cfecc31defadb",
-   "title": "US futures fall after hawkish Fed as inflation test looms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPalROcnR2dU9wS2RPblZoY0t5M3AyWDdrR0NLTno1a0hrU2ktdGlVdE91NWUzal9LMjJmbThqMnJpaHZRMGlaSmpvZVNoOHJwcjFCSlVuMkFjMEs1UVoxcG80NU5iaS1YcmhTQW5VYkQxOW1qMGJLOFN0UHAzT1VkWW9qTko5QUZkNUhiem4tbndMdUxSQm5tRjlpZXdIV1hEMmM2T1RR?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T13:08:05Z",
-   "score": 10,
-   "category": "Fed y tipos"
   },
   {
    "id": "9a619460332e7f",
@@ -370,6 +380,16 @@
    "date": "2026-12-10T12:40:57Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "fded9ac0806d07",
+   "title": "Nasdaq futures slide ahead of CPI: 5 things to know before Wall Street opens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb25mczQteHBKTld1MDNPdG5GazhDUldIZ0swWG1zTDRXdUZyYTFKYXg5bEJaZHZWdXZlc2l1M2RGcnNreUxPaWs2RmpRcDNlMXRjdzdqVzRBQWJkbGdhXzY2YkdBbXlXMXJDaTQ1RHUweEhIWXZDVlZZbkNwU1JXZDNlRUVYeXY2M2pVTmdQS2NGYnFNdno5alh1WjVVeGxITEJOcWdDYmdfTnZNMDVWVV9NQS00MEVZRUNqOWhDdTZ5bVBwREdnVkx3M0Y?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-10T12:39:23Z",
+   "score": 10,
+   "category": "Macro"
   },
   {
    "id": "a72886e3f26a99",
@@ -682,16 +702,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "eb67b898326689",
-   "title": "COMMENTARY: AI is forcing the Fed to break things",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-10T11:46:14Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "d9f8a9f29eb328",
    "title": "Dollar Index reverses gains after Fed hike. Is the rally running out of steam?",
    "summary": "",
@@ -899,6 +909,16 @@
    "source": "Bloomberg.com",
    "date": "2026-12-10T11:01:43Z",
    "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "eb67b898326689",
+   "title": "COMMENTARY: AI is forcing the Fed to break things",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlRDRW9ZendjdXdObnFuU0EyMWdJRXRFQ1F1el9MYmZNekdCcWFqdGE5LU5Ecm9VVmtPa28xVWl6TlR5SUZyU2N0di04WnRXelNGcDNKOHhpbko3QWtkQi1Ibm52WHhUaG9pbFBvRFJsdElqeHBhSVpTWm9ac096eWxPNTBDMzRoc2xwQkNqSFphMXZvV2dna1A5blpFYU40bV93NXRKN0ZXSjh2ajYw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-10T11:01:18Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -1180,26 +1200,6 @@
    "date": "2026-12-10T10:07:25Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "0099e3a8dd4469",
-   "title": "US Treasury Yields Rise Early Thursday as Fed Projected Two Rate Increases in 2027 Without Sight of October Inflation Print",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSXktOGN3SEFIRUxiWFJuOGtkbkRUZGdKNldvVjdHMHdYVWNhdGVSaWVIcFdjazBnUW9PeXYzOWNPQ1VvcmRvczdfNTFoUDNlV0xNMU5FV3VjZnp4NVcyT0h4MjZleFBpalFNci1hcVdleWJPR0J2ZnpDS2VkNGV6NE1vR2tzLWVKY0E3RkJQYi16WWpWYjlhdzZ5TENzQVdLRGU1Y05ROFN0YmRGcXBQLWJZMFRPbnphWllJdlJvM0N0X05sT0lnNHR3aS1DX0NfNlNFYWFPUENuRjlaeWNrSGc5emRaLVU?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-10T10:04:25Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "562cd2a0dbcd12",
-   "title": "Eurozone bond yields edge lower after US Treasury yields decline",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMFV1NHBhT1NRVWg1UVNKX0V0amxJLVg2OTg5YzgtaWFRRXZJMklNcmsxdDQtWWVSUkJBVktnOWwwYUJhX0xna2s1T2oxZm9jUmo3Z1haRm81dUtfSGxXMFhDcXJ2enh0STdfR3VqUklPYkJxaVBhWWtfTmlSSzFtaEV2M3ZySVhhWE0xanYzbmtOVThzNE03cmt0T0xkZksxdUtKMGQ4U1RMZ1dSYXJRbmtfdlFnTVl1Q0xkUFlJQkNic0k2MFhXcWU4d2ppM2xiN3B4edIB2gFBVV95cUxQVFR5UGxhRFpnOV8wUmcwWTJpYU12LWJ3M2F2ZDJJVHFSYkRWeUJUWnNTQTdlODk0djU2ei10ZEY0UjJLUDZUVFJKakp6YUx5MnBfdncweU9LSk5SZGZqaTF4QXU4MjJreXNDNHZCVDM4U2RZcDUwUkJSNUpLelIzVWNNZXJIZzhkUUE0R0xROEZ0bDFrNXlzejNrTllfZkpSY3pTcEZpeXc2akZ2OUxrclREd3FQa3BuR0Y4UU9XbXJUQ3FFWUZSTDhqbDUxd3VyYkI0TkdjcWowQQ?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-12-10T10:03:31Z",
-   "score": 3,
-   "category": "Fed y tipos"
   }
  ]
 }
