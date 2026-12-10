@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:01:50Z",
+ "updated_at": "2026-12-10T15:06:35Z",
  "items": [
   {
    "id": "9f4c31da4448ad",
@@ -7,7 +7,7 @@
    "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
    "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
    "source": "CNBC",
-   "date": "2026-12-10T14:56:24Z",
+   "date": "2026-12-10T15:03:57Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -45,7 +45,7 @@
    "id": "1fbeafdb193aee",
    "title": "US inflation inches down but remains above Fed’s 2% target",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMndMamVnZjM3MXFWNXRTV3ZycWNmLV9uTk1yMWQxSnFLNmpsNGVCcXlQNlJkWjJ2Sy02TXNqWlJ4WW02SzJYY3FTOWpRMjVMMG81SU5kdnRWeXROV29qekl6QTlBMG9XWk9vdHhJOGJWVFhwWk9JQUNibFVCQV8ycFhaSVVTQnZIbDMyekNQMjZRd3U5bFVhU2haQ1h4eUtTbXlhSzd2QUR6OVJ0MGhyUzFaNzZlUzRBYnhQbklqR2t5TFBEY0hvVjBnV3IwZ2ZUdExqU0xHNzZhd1dLd2JSdHFnZjJkZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcG5wMWowYkJCV1gyOEV4empUVS15Y3lhdjRUSF82N29NenZkaUQtZGtfYlljdVdZLWZ6VHBtc3JCUmNtY1ZYRXcwcXZwYkVOUjFfcVQ2Sy1BbzNHX2o4eXVTWW00Y3B2WWI1TWp0SkdXSWstT25CSk9YWkQ5UVMwZWVXZE81QmNjekRqLXhZc1dlMmM2MVpCTXpfTXNzWlAyLXlYT0NvTDBTQVRWeXUtUnQweGVSV3pOSS0yM3lB?oc=5",
    "source": "South China Morning Post",
    "date": "2026-12-10T14:51:20Z",
    "score": 8,
@@ -79,6 +79,16 @@
    "source": "Invezz",
    "date": "2026-12-10T14:47:53Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "7d01384cc2abed",
+   "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXFld3ZrRlY5VUcwbE1EU3k1Mk12S2ktWE9Hc0lmLXpBa2FCTWhpaGh0MTlDS0s2MmU0dWFZVDZ4cTUwRzJ1dGNOR0o0U1gwOUwtU2c0aW5Fdk1PY1N3Q1AtWjNqSFB4SGsweFlrYUd5SlpObjEzTW10ZmlKdnVfWndlY2g3a25EZ2p3Q2xWVlc1WXRDaTJTOEU3WHFpOHkyQzVJajNvTUkybDVtTFVwQzJDVXA1dW5pOXJSZUljX3BlUTBBVUZXWkFBNWo?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T14:45:21Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -390,6 +400,16 @@
    "date": "2026-12-10T13:44:23Z",
    "score": 4,
    "category": "Macro"
+  },
+  {
+   "id": "93bbb61d8c83a1",
+   "title": "November CPI Inflation Steadies at 3.7% as Gas Prices Ease. What It Means for Fed.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3ZMV2w4UU9tRXlsd2JJb19OUHJHTlJXVlpGbkMwSUctYkdJRlZWQW4xblV5YzJyV3JtOW5jbm4wT3JHbHBYaVRBaWVrbU8wWTVTbmpEbndJNWtMeWs1QUMtN0w1VWlhQmFYbDAxLVgycWU2N1ViNlB4RUQ5R0ZuZGRnTWptdw?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-10T13:44:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "df19e922f91b3b",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-10T11:15:04Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "502df82e6d08aa",
-   "title": "Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFtNGhiWnZ1TUtJU2FBS3NmbkJjVmNkaVNyMXYtV3h1M3QtaEtqM252d0ZuYUhueXNWWFFNVXBrM2p4eXNyTTJ4c1k1ZjlXSnRoblcxSUE4LWdHMVdwX0UyQzNUSGFQb1dhTzd6cmozVncySWdiSHdOckxKd1UwR215UVpJMEJ1dHJEempEeXpkMXNxQ1BxN2RB?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T11:13:28Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "71cf1fe1576c6b",
-   "title": "Lower gasoline prices likely provided some relief from US inflation in November",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-10T11:12:07Z",
-   "score": 4,
-   "category": "Macro"
   }
  ]
 }
