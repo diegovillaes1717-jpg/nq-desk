@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T19:00:32Z",
+ "updated_at": "2026-12-10T19:05:20Z",
  "items": [
   {
    "id": "4552db5d4cca34",
@@ -323,27 +323,27 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a una economía fuerte y a una inflación que sigue elevada. Además, ha publicado sus nuevas proyecciones económicas tras la reunión del FOMC.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4% al 4,25%, señalando que la economía sigue fuerte pero la inflación continúa elevada. El Comité sigue enfocado en devolver la inflación al objetivo del 2% mediante esta medida restrictiva.",
   "tono": "Halcón",
-  "tono_explicacion": "Una postura restrictiva con subidas de tipos suele pesar en las valoraciones de las tecnológicas del Nasdaq 100.",
+  "tono_explicacion": "Una postura halcón significa tipos de interés más altos durante más tiempo para combatir la inflación, lo cual suele presionar a la baja las valoraciones del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos y comunicado",
-    "resumen": "La Fed subió los tipos de interés en un cuarto de punto hasta el 4-4,25% por unanimidad, destacando que la economía y la productividad se expanden con fuerza pero la inflación sigue elevada.",
+    "titulo": "Subida de tipos de interés",
+    "resumen": "La Fed aprobó por unanimidad subir el tipo de interés de referencia en 1/4 de punto hasta el rango de 4 a 4-1/4 por ciento para apoyar el retorno de la inflación al objetivo del 2%.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Proyecciones económicas",
-    "resumen": "Se publicaron las tablas y gráficos con las nuevas proyecciones económicas de los participantes del Comité tras la reunión del 8 y 9 de diciembre.",
+    "titulo": "Publicación de proyecciones económicas",
+    "resumen": "Se publicaron las tablas y gráficos que resumen las perspectivas económicas actualizadas de los participantes del Comité.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Próxima cita clave: Rueda de prensa del FOMC hoy a las 20:30.",
+  "que_vigilar": "Próxima cita a vigilar: el discurso de Waller este viernes 11 a las 20:00.",
   "sig": "9812045c259646",
-  "generated_at": "2026-12-09T19:03:40Z"
+  "generated_at": "2026-12-10T19:05:22Z"
  }
 }
