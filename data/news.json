@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-10T17:25:19Z",
+ "updated_at": "2026-12-10T17:30:03Z",
  "items": [
+  {
+   "id": "6c561cc3fa23eb",
+   "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+   "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "source": "CNBC",
+   "date": "2026-12-10T17:25:08Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "dad10c101d9fcf",
    "title": "Stocks Fall on AI Funding Concerns",
@@ -12,22 +22,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "6c561cc3fa23eb",
-   "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-   "summary": "Lawmakers on the House Select Committee on Intelligence are expected to grill Jensen Huang on his relationship with a suspected Chinese spy.",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "source": "CNBC",
-   "date": "2026-12-10T17:16:48Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "f469b781c9726b",
-   "title": "'The Single Best Buy Here Is Apple,' Dan Ives Says. He Calls It a $450 to $500 Stock. Here's What That Would Mean for a 67-Year-Old With 500 Apple Shares",
+   "title": "‘The Single Best Buy Here Is Apple,’ Dan Ives Says. He Calls It a $450 to $500 Stock. Here’s What That Would Mean for a 67-Year-Old With 500 Apple Shares",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRnFQb3duQUYwaEdabF9XQW1EVHlUcWwyeVRfVnNOV2oyZmZjWEhmSnJqUmtVUnhIUWJEQ2d1WjdiblM1c3E1OVJFeUgxUV96SDhORU1iTmsza3REeVo1SVpxQUZsQ2M2am13aDlzX2podkVwVTQ3NkZsYVhXU1JjaW9sX3VLRUE0dk5sVGRvY2F4eEt0cnBLLVd0X0pJM2F5WnluVlF4dEJNRDBfM0N3a3VBWU5abEF0OUd0SUVTaTFjbWdhWnVxNTlnbi12b0RWMFIzY2dzbUxnZVgyOTd3dHJ5TUZ1XzNGTUV6NUhRUm9PQVY3anU5a285azJhMlU2U2QteUhuRXM0YlhadWIxZWpXNEhaUGRY?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-10T17:13:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN29Uak9EclJ3WXFXNjh4UEVXbXJvdFR4X1RMdExYQ2FFYWFCWDdPNzV6aTRqa1BXN0FtNFpFSmpkWk5tNlZna2ZlY0lYLTk0aGhfZTcyUXBFNlU2V20ya1hsdjV2ZnRqdTA5RDBoTk0xd1N1MzhNMmlISDFxUVFPMnRkdTgwYTBNb0VnNDh0MGU0YTZV?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T17:13:15Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -238,6 +238,16 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
    "source": "Bloomberg",
    "date": "2026-12-10T16:38:32Z",
+   "score": 9,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "bca7fb17df3cfc",
+   "title": "Kevin Warsh’s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGxoYTQzVmJHSUVFVjlvM1Z1T05qcF9wREVJZWNUdEQ3Nm5xT0ZWaEVtcDE2RTVnVFZPSmtYcFp1LWFHRW1iU1o2TDFoZkp4MzFHLXpKdDI3a0cyVUhQT29CbmpaOXItaXBpSlphaVNqRVExVm9tdDY3eVlEOC12TERXaldxeXNTUnluN2pucGx6MF9raXdVSA?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T16:36:19Z",
    "score": 9,
    "category": "Fed y tipos"
   },
@@ -1190,16 +1200,6 @@
    "date": "2026-12-10T13:54:07Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "fcb583487b59a5",
-   "title": "November Inflation Holds at 3.7% as Cheaper Gas Pulls Prices Down",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQempRRDR4RkNqUENXaDNmV3I1bGNHY1poMmRJemFyNFhjUGVXMFh4NGJ2REh0dXlwSGtTTVVDc2dmc1hPdW1DZFUtYk1iUFlJZDEtV00yWWpPMnBqYWV4c09ndmY3TklHRV8zaTI3TVFPWklGNC1icGNCajgyWHNsWnFUQUNfQy1qTXdXdl91cHo0a0Z3RTlVdEhyR0dfenhoYVE?oc=5",
-   "source": "Investopedia",
-   "date": "2026-12-10T13:54:07Z",
-   "score": 4,
-   "category": "Macro"
   }
  ]
 }
