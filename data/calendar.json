@@ -426,9 +426,9 @@
    "actual": "2.9%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 4,
-   "_tried_at": "2026-12-10T14:55:49Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-10T14:55:49Z"
   },
   {
    "id": "2cad14c943df98",
@@ -479,7 +479,7 @@
    "type": "Discursos"
   }
  ],
- "fetched_at": "2026-12-10T14:31:27Z",
+ "fetched_at": "2026-12-10T15:01:31Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
