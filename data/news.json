@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T00:37:31Z",
+ "updated_at": "2026-12-10T00:42:16Z",
  "items": [
   {
    "id": "5b7688ca9c0a35",
@@ -9,6 +9,26 @@
    "source": "The Washington Post",
    "date": "2026-12-10T00:35:12Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "a020edc36c3017",
+   "title": "Fed raises rates a quarter point. Trump says they are too high.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdrNnRWNWRHSUw0VVFyQ0cyMlFzd1JFVWd2RE1DX1pzbGpyWUN3blAzaDRoMVR4emptMnhna2ZRb3F4djZDZTlxQkpNa3YxbDBzUkM2Yk1Nd0V0NmNCSUFaQURSZks1UzQzU2JQeEhGSzdvT0RsM1loWk9hU2x6N09TeVFyTHhVU0xJaWM5RkRHalZnVzR6Q2hwcW1Vb3psMDhnNg?oc=5",
+   "source": "AZ Family",
+   "date": "2026-12-10T00:28:00Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ab9e1d94cf04b1",
+   "title": "US stock futures rise after Fed hike, Nvidia gains",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTJWS2xjeVRwd21sZzlzcEFuOXdLdmFtNGIzTTF0X2ZCRDg2Vkc2WE91ZXphMFRlYzY5Q0F3MVZSRzVIcnJnNGJZbDQ1Sk5RTHlFQVZvQ3Bpb0pDbEhRdmhNdWlDemJETlNsRC1lNWNpNUZIdThFeHBuRTk4SlBVNGtPU05YV3dFMGFKX1hGMHhENlNCZEZIdUNEWHAwUQ?oc=5",
+   "source": "The Edge Singapore",
+   "date": "2026-12-10T00:26:32Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -148,6 +168,16 @@
    "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
    "source": "CNBC",
    "date": "2026-12-09T23:53:13Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1aa8fa00565df6",
+   "title": "Nvidia outlines sweeping federal, state probes in new filing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLWdfMGRjTUtWOGNtQXUxZXowU0lOZ2JjS2cwTHRCRGVwY3ZDc0ZOcTJIMUVfZFZtNG5QN3F5aUk4dFFwU2lwLWlObXV4cldlS19zZ2FtOUlsWjV0OE9paGdiZmZlaWtJRFJSSzlYZHpnWEpabnlZN3VKa2JBZzNHZjFHTDJSeU9nb3JMLXY3TXVPek9NcVl4OUJB?oc=5",
+   "source": "Politico",
+   "date": "2026-12-09T23:50:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1170,36 +1200,6 @@
    "date": "2026-12-09T21:52:47Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "425d0c0747efc8",
-   "title": "Business - Federal Reserve defies Trump with second rate hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekRyNGlqVmdCSkkzcDk5VkNLeUdxU0FUY2JqSWs2UV9rdEROMGd1RjFtWUZZMU1ZVVZBbUQ0Sm5sT2tPd2dmZjJJdlhIUGE1eWVkd3l3b3pXQXBlVkxJejRYbFhtRWIwUkRLWmlOOHk2VURNMGxubWZkRE9LVVN6MVdORUk?oc=5",
-   "source": "France 24",
-   "date": "2026-12-09T21:50:39Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "e099db5b14d588",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnFyelQtVVFpMk5NaVZJWXBqc0lDWFBJYm9mZ1pEeFN0a1RkeTc0N1NjWko5OFVCT3FDOHVVeVdRLUVTdDhSTjlBOEg1czROR2huRF9iZkJDOTQ0elhoY3FMZkhZU2NhM3Z4U0M3cC11b0Y1Z1hXWWhjWGhUTV96QmlmSDhtUQ?oc=5",
-   "source": "TechCrunch",
-   "date": "2026-12-09T21:48:56Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "334812c4e5c3bf",
-   "title": "Trump Says Fed Has Inflation ‘Yips’ After Defying Him On Interest Rate Hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-09T21:47:00Z",
-   "score": 9,
-   "category": "Fed y tipos"
   }
  ]
 }
