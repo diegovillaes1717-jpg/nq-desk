@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-10T13:29:17Z",
+ "updated_at": "2026-12-10T13:34:04Z",
  "items": [
+  {
+   "id": "95cbe36cc65647",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10T13:31:11Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
+   "id": "f9a5feddfec9a3",
+   "title": "US Treasuries steady after Fed rate hike: have bond yields peaked?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzRzbUdBNF85QTN0TENwVWRYTU1XUzd4cEcwTWszbmdVdTBRZk1jTUxBUURiTUo2enVYTGZHOElUeHA5dk03aXFxd003Q3pWb0RFbFd0blc5bjZORjBlZEJudk5zVWp4czdDR0tfZ2J6cHY4eXN5UXZHUFExTUlLZncwdTIwSjFoakhUck1KSlRtYmtRb2dpbHFtcUtrTzhZMnc?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-10T13:30:32Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
   {
    "id": "2a45e3bfc63256",
    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
@@ -22,6 +42,16 @@
    "category": "Macro"
   },
   {
+   "id": "df9dc272fa355c",
+   "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVU2bEc2SFZUdV9rUlpVbVFFd0tncEFWc3VZeEhXUExwM0lkMGFrdHEzVkR0bVBrTERwZ2QwcG1Kbmc1bHZ6TkZBdmNWbWREdnFOdzFuQ0l0NFhKN2Fad0RCVlFCMmZ1R3UtVE5uc0taTU1VVVNKcGs1c1hrWHEzbzdUeWtDeEZIcVFJWmVaWmZlN1BHNC1kVWpLSWRsU0JKS2tkdW9FQ016U2pCTXdRSHR3ZkZSSFJaTmJ0RzM5WDZOQUJGaWZkQm9ReDFaX3ZwWG5wZzN3?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-10T13:24:00Z",
+   "score": 13,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "70e51418c536bb",
    "title": "Congress races to avoid shutdown as Fed raises interest rates",
    "summary": "",
@@ -39,6 +69,16 @@
    "source": "WPLG Local 10",
    "date": "2026-12-10T13:14:08Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "61bd8c1e94a9f3",
+   "title": "Stock index futures slump as a hawkish Fed dot plot sinks in",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OeDRLTUIyQVhPUHhiQVVPUnhkUDNYLXhKUFljNU1qMWZka1BSWnBrM0x1a0tndEZxWjE2NEhnT2tlQ1l3ZGlwVTBZMEpOOG5TQzh4d09hTEdmbWR4NTJXSUY5Z19tLWxWM3hNT1RPdFlzdmFZTWphOUpIaVBjZw?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-10T13:13:54Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -212,6 +252,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "12178a7670ab45",
+   "title": "Nepra approves Rs1.195 per unit quarterly power tariff adjustment",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTQwVDVmWXV3T2xxS2RwdFJRVVVQY21RQnBaX3dCc2NiSUJwRldOelU3NG85VUpDSzZwbDZISGFhRTM5V1lsdFhVc19kZmZsa0xiMGtvN091UC0tNjFKSFBTZkl5azlqcER2VUtwWDlvSFZ6U3JReExGbk80cWhWbFo5TUVpaUFiTExQLVRTUnN3TWNrZEoxbkstRGNpRnBzVTBRem4xQ01OSENi?oc=5",
+   "source": "Investify",
+   "date": "2026-12-10T12:25:00Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "44bf5bc50a92dd",
    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
    "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
@@ -275,7 +325,7 @@
    "id": "2ed4f0fae6e0a9",
    "title": "Indian bonds inch lower ahead of new 10-year note supply",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQd3pGNG5kOEhTUndyRTAydmNzNTl5Z2NGOFJkVHBVTHJlM1ZtNGVvbGo3UUQ3VVpBMnFDY3J6SU1UV0drU3lrZWt1MTFqUFI3R1FLbjU0ekVXdkpRclZ5VlRtb1ZHcEVZbHJGOUhLTDFMc1hqdzhCWVRLREFIQ01zeXpVVkVQbEo1LXE4V1Rib0hkNy11a0g2ZE1WMjhBTC1FdnZxNXNlTXdQVW4yMU9aUVgtWE42NEZ0T2FCVDQ2cklFRFM5VlZEU3BLODBEMWoxV2U3eURQd09ydW5fUGZ5R1BWTlcxN3AybWpGY2swLVZtQVBwRXNIWWtzaFJ6YldYcl9jbUNnUFRJd2V4bXY5OWFiUjlPYVR5MThlNzFic9IBxwFBVV95cUxOVG45d0pjcEo1YjdoR01pWE9qWE50cFFzNFhtVnAyanZwTEJoVDY0cUYxdXBzNTJaNzh5VWVXcU9QcXFaZ1pDX21tRWRjX2lWRzlBYVRibGJLVXZWZ2E1V0o0QWE2emFxQklGM01EMElRRVhzOVdMQ3N6dFhmSV9ObHlUNEd3Q0ZNODU3bi12M3hTY3JBR3FzSXU4VHU0S2c1YUZoMHcxRVRBelIzNlhPYi1ZQkV6dzZzbGVKcXZSOWpNLVdmNlN3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnU2RnBsd0FUZlhEOU5zaW5Kd05RZzBadUhwYTlROXctNDhLeUJjdU5ZaS1zZTZMaHZYVFgyWm9GdE1laDREMUxOY3dZcXp5T2NNY0xRZnNuOVVtSVZKYUM5VDlOZ3ZVZ05LSUhCTWJyNHhnN09tcmh3ZzBOajVHQzlMUDVLUFVjQ0JIZUh3VkN3VDRuTUNKYmVxV0tEYnFaUE4tY1hDTUxndWo2alBBUWxGem5uQnQ2dnNEd0FaVTBNUdIBxwFBVV95cUxOVG45d0pjcEo1YjdoR01pWE9qWE50cFFzNFhtVnAyanZwTEJoVDY0cUYxdXBzNTJaNzh5VWVXcU9QcXFaZ1pDX21tRWRjX2lWRzlBYVRibGJLVXZWZ2E1V0o0QWE2emFxQklGM01EMElRRVhzOVdMQ3N6dFhmSV9ObHlUNEd3Q0ZNODU3bi12M3hTY3JBR3FzSXU4VHU0S2c1YUZoMHcxRVRBelIzNlhPYi1ZQkV6dzZzbGVKcXZSOWpNLVdmNlN3?oc=5",
    "source": "The Economic Times",
    "date": "2026-12-10T12:18:38Z",
    "score": 3,
@@ -322,6 +372,16 @@
    "category": "Macro"
   },
   {
+   "id": "125d230908fa7d",
+   "title": "Stock Market Today: Dow, S&P 500, Nasdaq-100 Futures Sink After Fed Raises Rates and Signals More Hikes Ahead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTNkTnZxV3NvZXJON0ZjbTF1U2hHOURYNlhTVm9Fb2c1eWl1ODZlMXpLM1llcW9HR3Vxc0Rwa3BmUWRzUkVVRnhpcGRqX0NXZldyNldhbjY3RnhFLWFXY192WU0tYXkteHAwMzZ5cmFDYktLR1RFQzN5SEU5dmNWRE1vQi1zenhtZTdha3pzVGxubG93MnpkYk9fYTA3UFZvZ0NIYURNTkI5cnBDaEhveElObXhCNFlLNzVqc3JyMzJlZHotM0hOWWpxaWRib2Q0cWVXZ1VlblREdw?oc=5",
+   "source": "CoinCodex",
+   "date": "2026-12-10T12:08:00Z",
+   "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "8663d8bdf09757",
    "title": "Investors brace for growth risks as Fed signals more rate hikes",
    "summary": "",
@@ -349,6 +409,16 @@
    "source": "CNBC",
    "date": "2026-12-10T12:02:22Z",
    "score": 4.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d6c7f916e60914",
+   "title": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-10T12:00:15Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -619,16 +689,6 @@
    "source": "Bloomberg.com",
    "date": "2026-12-10T11:01:43Z",
    "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "61bd8c1e94a9f3",
-   "title": "Stock index futures slump as a hawkish Fed dot plot sinks in",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OeDRLTUIyQVhPUHhiQVVPUnhkUDNYLXhKUFljNU1qMWZka1BSWnBrM0x1a0tndEZxWjE2NEhnT2tlQ1l3ZGlwVTBZMEpOOG5TQzh4d09hTEdmbWR4NTJXSUY5Z19tLWxWM3hNT1RPdFlzdmFZTWphOUpIaVBjZw?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-10T10:58:14Z",
-   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -1138,66 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1RWSUNleE1URDM5YUpJdmgxRUkzYUNsMURndjkzdjJWYmtPdmFXVS11b2hBUDBidU1wbUhYZWRxTFYxLTJLbXd5WHhOTGFOSjVJd3lVUWFQTWZXeTlwTHItTU50UzlpTWpZQ08wU2NRNENwME9FakZLMWpJdGNqWjVONXZvWk5XX2JvcmlHYkNFb3NTUENMc0htLTA?oc=5",
    "source": "Seoul Economic Daily",
    "date": "2026-12-10T09:01:20Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8f28963730284f",
-   "title": "The Federal Reserve ignores Trump and fights inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORll2cmRzYXhEMFdOcUhYUWU5dmxkaWlmMExOaGJIVkJnTW15YlhiRWZCbGloU0dST1c4MTJ0ZXNuMVFyOHpCU0tReWFIdDNFdXJaanZrY1FHX1FfVEkxNzAtak1rY24xU1VoX1k3eTVxanRyQWxpVGVkd3U1S2pVNU9vZkt1XzRNOXBNYXprS0NFNlNzTndRR3pB?oc=5",
-   "source": "New York Daily News",
-   "date": "2026-12-10T09:00:38Z",
-   "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0528cac8b8fbc9",
-   "title": "Marco Rubio Says He’s ‘100% Confident’ His Team Fulfilled Its National Security Obligations Amid Nvidia S",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYk96ajR3WUhlZlRzWVhBUlhsTEgwQl8wbk1XN3BMVWtSQkhmMVVDUnZEenRSWjQtMWFkSHFXeUVuS3BMdmFYRUI1b0Jhclp5YzlYWEx2Wk1UR2RQNUtQSlYtb0JMeVRIWFFzaUQ4Y0M4NVk3eHlUd0wtWTB2WW54SE5zME9pSEhFLVlMNFQ5OU91YkNqVHNDQ1lmdUV4OUFIdEVVdERUWFFmWUg0VXRTWlBCWm1abkUyOG1ERTRSSVJFd3lJWkR5ekoyYVFxRmtra0tHV2ZWdHJtTF84dVlPQzZoY2ZMdlI0TFd4N2RmWXJCZ1ZWeFZpLWp6VHZMQkk3S29sZWsyYjdUTVBtQk5PNW5NWWhHcXl1R0Nqc3FIVDg?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-10T08:59:55Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "fa2707eae05e48",
-   "title": "Has the Fed underestimated dangers of rate hikes in debt-fuelled AI boom?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGx3dGQ3c2FfMm10dV9BSUZ1bjEyUmxoMVpBMHFBd0JEdHRNcGRUN3RQMzcwSzZ6ejlPM1NVRDVDSUdGamc4VVpSOVlLZHJGQkRjYUFyUFltV01kTkxtX0hfSnJoYVcxWHZlbGlrbXdua3hxb0NOUWg4bU1Wc2hRQjBrMTVNdWhONjRLTG80SmFDZ0oySURBUU1NblZYN0FicVVXeUlSMHotY3ltV1h4UVVvUQ?oc=5",
-   "source": "The Business Times",
-   "date": "2026-12-10T08:56:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "44e6b1b080dbe2",
-   "title": "Buy the Nvidia Dip: Jensen Huang Congressional Hearing Noise and Delayed Filing Doesn't Change the AI Bull Case",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjVHUXFMa2VYN0JaYlpzTktqT2VmYjFLZm5fMUxWbzV6MGhhclZ2UFpodS1WMzBqT01NbjhnNi1EMW1VTGdwdVF3YUVWNFQzMzY1NU9rN292aG5Ia1FCcXpBMWJOaGxtUElJWDRvZERwTFplY3UzOVBpcGNqY2V1bU9FVlFVMUpUbk9ScVlFcmZRUWxUSUYwMzVsaXRvZDl1WkpMaGF6eHlPREVXclFaNVNIXzJ3REQ3emg3Ti1iVm5YOC1Wc3Q1dURhakxhdw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-10T08:55:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b7c52ec49fe64d",
-   "title": "Global markets trade mixed after Fed hikes rates, signals further tightening in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWJMbFJzNC1YYWRiNEthR1NpNmlWZFg5QUdSajRUaUpfVEpkZzNQNE9zZ2dMaS1OWm55Z3NkRmFaZG9za2lwNFU4QkxocjU2QkY3Nmt1M1A2elpaSERDUE9IT0ZRYWY5OERYZGM2U0tkZDVWMzg1LXlTOEdKNjROQVVWM3pCWXRYQ1liUjJkNDRsVlhJZmZwUU94M3k4UjJPdUhsak5rM25LcXVSRXdVU3l2SWs3bUVvcFJJeA?oc=5",
-   "source": "Anadolu Ajansı",
-   "date": "2026-12-10T08:51:34Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "c046eccfd58247",
-   "title": "TQQQ Faces Resistance as Nasdaq Risks Pressure Outlook",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBheFZEX3RqSE9kZjVHSUdWQ0xqOHVrVXduaUJmYnRXc3dKTVY5WjB4dS1JM3ZubHpjX0drYVZxRzgtRThudWFXT3RlcWRsLWxGb0IyMkFkaG9uMldiSXRsQzBfbGRGVG0wcjhEUHdZUXI1UQ?oc=5",
-   "source": "Limapagi",
-   "date": "2026-12-10T08:44:10Z",
    "score": 4,
    "category": "Tecnológicas"
   }
