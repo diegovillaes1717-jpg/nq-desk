@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T06:00:11Z",
+ "updated_at": "2026-12-10T06:00:45Z",
  "items": [
   {
    "id": "bd770a7d3cba67",
@@ -62,6 +62,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "6e64ee4cae7003",
+   "title": "Federal Reserve raises key interest rates for second time in 3 months",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56blNVOGRLUUJqcHlKQ2JtZkNYdkhmMUpkS2FaS0QxY0xNRnA4MUczVXh4NF9oMzhjR1FiUlVVQWttM0pFRDV5QlQxbF9ZZGx3Wi1jZ2RGNjVXdWk4cTZjaUpiUDM0Z9IBa0FVX3lxTE1IRkZqQXQ2WkNJakVSQ1BDLThMMWxDV09WcUhuYWFMbUd3MVY4X1l3eEpPR0VYSUY3UWZpOFNQbHNUNHZoQTFyaWVVSGlsZzhnSVhScFV0MWpRMWNWUjI4YURGNGJWZTI2cVhj?oc=5",
+   "source": "FOX 13 Seattle",
+   "date": "2026-12-10T05:31:41Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "bff88906c3560f",
    "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
    "summary": "",
@@ -99,6 +109,16 @@
    "source": "FlipItMoney",
    "date": "2026-12-10T05:03:43Z",
    "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "c81379bbd93fe9",
+   "title": "Japanese bond yields rise ahead of five-year debt auction; BOJ rate outlook in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeGlDN2lQWDloMG9FZUVRSUlqLUFOTG1GZFR1T0FIbDhrdUJKU2ZQWjhuMjAzTVdKWlN0U0VsN0lTZWJHd3U3bldPeTlyeWt6LU16MGxId1l3OGl4WGpOWGIweTlJdEdJY2F1R1VHbmZmNkdDU2gyNFFRb0JDb0pMREZPSmhBZHloT01mWkE4QmJHNEVHVENkUzFiMml6WVpVRF9kazFPb2V3R0tuUmRBbDFWcXZORmFjbXQ3MkpuM3VtMmVySUNEVmFCMzN0aVVRTk1MQV8wbWlZVFZ0QnJDeVVhV1JGU2ZYaHpiaW8xeEx4UdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-10T05:01:46Z",
+   "score": 3,
    "category": "Fed y tipos"
   },
   {
@@ -1179,26 +1199,6 @@
    "source": "Nasdaq",
    "date": "2026-12-10T00:33:00Z",
    "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9ba6ff37b873c8",
-   "title": "As market digest the Nvidia fallout, what has the fallout meant for the Nasdaq composite/Nasdaq 100 indices?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeDluTGlDZ3JuNWljTnk5Z1JZMVUtWTBMdE9tdklXN3M5THNyMDVtc292cFFuUFdQdjByRHRSR3VGWVlNWGVDMEcwcjdHRjVKdEhxUTJETW5lWVpFbzZyeWU4bXRyT3dPR1k4dnJlUDhRNGotUDFCMXowVW1RY0d2RlpVXzRyTHA2XzBNSlhLQ2xzVmlGTEtUX3pvU0l2M3MzZm5HZk55d3lGR01Lc2FXWGxTaXVscFJkc1VXNllaeDZwU2YzamFiV2VqRHp1c1NKX0FCaDdoaw?oc=5",
-   "source": "investingLive",
-   "date": "2026-12-10T00:30:40Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "a020edc36c3017",
-   "title": "Fed raises rates a quarter point. Trump says they are too high.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlFjcmxZM1NmOVhkZ3p2M2RSNWJsMTJKWjFENlhWZmFqcXVXN3Q5OTZ5eklwa0lOTWMya1BzT2ZRMXhIX3BUSlg5N2M2ZUlBTG9aUDZ4d29DODNZZDAtRGhza1JweDZlU0dXUEkwbWdJdVZkQldmSzduUVI3bTlKWjhoNkNLQ3BMNkczOXhJbUdIZnRLekJkUzBaT3NIaGs?oc=5",
-   "source": "WBAY",
-   "date": "2026-12-10T00:28:00Z",
-   "score": 5,
    "category": "Fed y tipos"
   }
  ]
