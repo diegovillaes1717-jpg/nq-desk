@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T22:57:52Z",
+ "updated_at": "2026-12-10T23:02:35Z",
  "items": [
   {
    "id": "95cbe36cc65647",
@@ -102,6 +102,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0b47729ca92fdc",
+   "title": "Dow plunges 1,500 points as inflation and rate hikes squeeze AI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTZvSWQ3QU1GM1R2cXlHaVJPSHZBVlpkTjVYc2RpbGxxUi1ZRUhfTFlpLWM0M2Rmbmg0YXdJRU5MTUhFVWtkZFBlRVVVT3kyZmZnaVZ4NFdhVWVLR3BPY1k1WTBoUm12ZV83UmJfUHM5MllDNjVobEt4d3EwbE0tZG1oNzBoSHc1SHREX3Z3aVp2cGpCcDZ2X2w4ZXQxS1JLcTJ4a3NpSkFFR1dIYkE?oc=5",
+   "source": "USA Today",
+   "date": "2026-12-10T22:16:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "47bf1b0ae76c1a",
    "title": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation",
    "summary": "",
@@ -160,16 +170,6 @@
    "date": "2026-12-10T22:04:44Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "c45761bb8f99a9",
-   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
-   "source": "Boston Herald",
-   "date": "2026-12-10T22:02:57Z",
-   "score": 6,
-   "category": "Macro"
   },
   {
    "id": "f43edac6955ad5",
@@ -342,16 +342,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "b7e70aa6ddff88",
-   "title": "The Fed Raised Rates Again. Here’s How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0Y2UWFiYXBPX2dOUi1uWW13aDBhM1A3a2VYQnRqdkc1dWNfdG9nZUFOX3JVNVJBU3lGeUJTTkxFTDNCZmVwWjlqbVRzc3FHeS1fTjZ4Q3NtN1EyRUxFYTFUYkZRS1ZweTRxOWt3OG9uLWJGLXg4OXpMejVfdjZqSkZGX1J4SmlLOWpzOHNzM1NzTy1KcWExZw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10T21:33:40Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "057426159efde6",
    "title": "Fed Raises Rates as Cramer Warns Hikes Won't Fix Tariff and Oil Inflation",
    "summary": "",
@@ -360,6 +350,36 @@
    "date": "2026-12-10T21:33:00Z",
    "score": 11,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "b7e70aa6ddff88",
+   "title": "The Fed Raised Rates Again. Here's How JEPI, SCHD and Treasury Bills Stack Up for Income Now",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSnhhUkVHRzBETVJ1bjNNWTJBYTdLdFVFdzRWbm5GOVA5bW5teTVWcjBsVzl5YzZXeFdUYUo2NjBPRzNVQU9VdldnUlhWc3N2MVlYdURlZkVpNHZZME1OSnNSQjNqUXdJNm81Q0R4YS1QMlkwSFFuX25QTEFhclhnU3FNRUhQR1M4MEc0aU14MWE2ZlB4WWtvblpGd2lPV0l4UGJtYmFUVlctWmI5NmtNeVZ3c0VoNjZlWXJOYlVoS0cwTEJVd0xrMUtnc2Vtd3JsQjRJ?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-10T21:33:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "9e1d09b6302b7f",
+   "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVJUSE9rVWhfcGY5Ny1HMUNCYmZoNkhycVFlSHk2bDBEWFlqU0gzaUVoSmQ4dEpMbktwc203NF92bjNVUlY1cElZalRzeWpxczNnM0hRSHhFZDAwUWhTaDFOcVhCMFBJdjJnYmtMNkdyTm9taVVEcnA3ekN6dVJSQlRhcmpsbHV2dGtpZ244QnFhVDA4ZGQtSjFwdDI3cTBLQVE?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-10T21:31:00Z",
+   "score": 9,
+   "category": "Macro"
+  },
+  {
+   "id": "c45761bb8f99a9",
+   "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0JNbjFIbjBYcGlxZzJLc08wanp3M1hWeFR2Qno4ZzQ2M2Z4ZGRVUlRTZEtndjRPLUxKRUZfSzRkUnM1Um9pU2xWbFVnTnZhd1RUc092RDFGc1YtNWNxQ05DVERaM3Y0Mk1KYU0wekpBZjdQbm83Q2xCY0QxUnJmSVJzajJiWXFpTmpidW05OTZzcVAtemxzTUoxdkF6QUNwNU82Si1Ta1Bmdw?oc=5",
+   "source": "Spectrum News",
+   "date": "2026-12-10T21:29:00Z",
+   "score": 6,
+   "category": "Macro"
   },
   {
    "id": "869d2255ce1381",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-10T19:05:08Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "496a657551e902",
-   "title": "Opinion: Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2tVN1IzV3R2VXRuazR2dXdhbHljZ1owVWdsY1g3dW92Vkd0OW1BMWhEOW9rSXg1S1REdmo5bW9HU0dJa3FKMHVZUVJ1dmNaZzlSUHJlTkdFOXJSUUxHbEFRVjZ1dzM2UDFiM2F2bUVTN3U2aXhMV0x4YTJDN1J1cVZSRFlfNjRiMVZWQS04MUV4eWhpbUZtSDNZSEU2UllTQzYyZzcxTkJYVk5NUFpFSEN4dWtkbW9JNDFENnFwVmx5WjJKQzhJ?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-10T19:03:00Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "095c30e4fe0342",
-   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-   "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-   "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-10T19:03:00Z",
-   "score": 7.0,
-   "category": "Fed y tipos"
   }
  ]
 }
