@@ -285,37 +285,21 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un sólido comportamiento general, destacando el impulso de la inteligencia artificial en gigantes como Nvidia y Broadcom. Esto ha dado soporte al Nasdaq 100, a pesar de que algunas compañías sufrieron caídas por decepcionar en beneficios.",
+  "resumen": "Los últimos resultados empresariales han mostrado un comportamiento mixto en las grandes tecnológicas, destacando el fuerte impulso de la inteligencia artificial en líderes como Nvidia y Broadcom. El mercado ha reaccionado de forma selectiva, premiando a los valores con previsiones sólidas y castigando a aquellos que han decepcionado.",
   "puntos": [
-   {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom supera estimaciones",
-    "resumen": "Presentó un beneficio por acción de 3.32 frente a los 3.238 estimados y elevó su previsión de ingresos por IA, impulsando fuertemente el valor en el mercado.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32884 estimados, mostrando estabilidad en sus resultados trimestrales.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia lidera con fuerza",
-    "resumen": "Registró un sólido BPA real de 2.68 frente a los 2.47508 previstos, consolidando su dominio y provocando un fuerte impacto alcista en el NQ.",
+    "titulo": "Supera expectativas con IA",
+    "resumen": "Presentó un beneficio por acción real de 2.68 frente al 2.47 estimado, superando las previsiones en un 8.3%. La acción mantuvo un fuerte interés del mercado por la demanda de chips.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave corresponden a Micron el 17 dic y a Netflix el 19 ene de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda de chips de IA y las orientaciones de ingresos para 2027 en los gigantes tecnológicos.",
-  "sig": "f8b80d05465085",
-  "generated_at": "2026-12-10T02:45:44Z"
+  "proximos": "Los próximos resultados importantes corresponden a Costco el 10 dic y Micron Technology (MU) el 17 dic.",
+  "que_vigilar": "Vigilar la evolución de las ventas de chips de IA y las previsiones de crecimiento para 2027 en los gigantes tecnológicos.",
+  "sig": "647779f417e235",
+  "generated_at": "2026-12-10T05:45:58Z"
  },
  "updated_at": "2026-12-10T00:08:30Z"
 }
