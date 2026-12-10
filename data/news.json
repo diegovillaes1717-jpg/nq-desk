@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T03:23:41Z",
+ "updated_at": "2026-12-10T03:28:25Z",
  "items": [
   {
    "id": "eaae5029123a3f",
@@ -69,16 +69,6 @@
    "source": "Benzinga",
    "date": "2026-12-10T02:54:40Z",
    "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6b9367f837345f",
-   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXRQMlBnT2FCUVQxU3BuVzhFcnNhYkdhZTZjZk1TYnRVbXpnV3NvdGJBRllpaHlScU11U2J1eHVuOUt4eFJrOHJibC1COTZXQzcyU0h3U3hIN05qcWhMUlZMbWtNYWxrTVlLVEUxb01ubVNOcThQNmM1eTM2cVVSc0s4QkUyTWI0ajVWOV9la2Q1QkdOek1WZElPVmdTdDBTeDA3VHQ5eVdxUTBuZDd6QV83TXpCbzh0VXNn?oc=5",
-   "source": "Morningstar",
-   "date": "2026-12-10T02:51:19Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -160,6 +150,16 @@
    "date": "2026-12-10T02:33:00Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6b9367f837345f",
+   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnNia2J0cHh3R2pqWHJKOC1kU0F1VzZfcm9SbTFmazdVR0tLa0dRYXpmc3l5THlfQi1SbjVxLWxiV1REcGFNNm9hbGRTcGp0amFpZDlwY21yaWQwZzY4RHo3Zi00aXp5LVl5RFQ2Z0JaUlBkalBGdjVnTHJ3ZFpoWFdnRXFFaU5pLUlUUEp1dTJxY0VxT3NaRHZZbnJuZWRSYUs5YWNETFNtUkJUTEhMTWFJWHQ4dHdZQmFR?oc=5",
+   "source": "Morningstar",
+   "date": "2026-12-10T02:32:44Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "5b7688ca9c0a35",
@@ -382,21 +382,21 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2974558258b939",
-   "title": "Nvidia cuts Jensen Huang’s salary to $1.50 with no bonus",
+   "id": "631df9d825b67c",
+   "title": "Jensen Huang forfeits US$189m in Nvidia stock awards after resignation, returns on US$1 salary",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0JyUlQzUnBhRVVTLU8yblhqUV9UY2xxUW9IMnYtazhZdjZFdVFlbXFWNHNWTE5LZmV3NmZ0VVRpR2Z6bVBXMG5ZbC1jWEV6bF9RODJsVXQtWHJWa3piUGl4STRURDFJdW1pMXZQbmhsZEh6WFByQUJoaENjM2VxU2hhS1luTDFZMThBRV9tRnNnU0VLZG9yMXpENjJsSHJpZVBoSWlIMU5GTmdLMlg5Rw?oc=5",
-   "source": "AFR",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0VEakpfOUE0dE5iMkxvaXoxcVE2RkhReFNtZ3ZEc25Da0FqTFhBRzBWZE9RYmZVQTR1MlN0WHZjeVlGYTFJQWNuRnpYTUVQVDNULWM2WnVkc0RCbzVwUjEycnR5TkRqSlRSNGZVNllRMmNud2FvekNsSzFISFJHb3d5Y0g5cDR5VnFzWEFjR0xXdF96Q3pGYkUzSFd5WDl5S1FweHlPZTc1WVFQYVdZYzhOQ1I0WWc?oc=5",
+   "source": "Newswav",
    "date": "2026-12-10T01:29:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
   {
-   "id": "631df9d825b67c",
-   "title": "Jensen Huang forfeits US$189m in Nvidia stock awards after resignation, returns on US$1 salary",
+   "id": "2974558258b939",
+   "title": "Nvidia cuts Jensen Huang’s salary to $1.50 with no bonus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNHJaX0UtT1gzelRjTHVvaGpGV09wNk8yWV96TWx2dGthd0VfYTZlMW5VdTVIdlMwZ0dDcHdESDNiNkxhdUdXMTZrOGQ3OGRNY1V5WlBtSWZMV2ViUUtaSjZSVy0wLVFJTWYtVWExVndrWGdOX3NsVk5ocVJPcFREQ0JCNUFzc09yd2xyOTRPNThJVXh6ZjAxTFkzU2dyTWRFS0M5VzdOWU5ieGdHbXdfUjNZeUZ1VUNoT3h6dFpvVzM0VEVBdmwwbWNweU1wU2lvTnlkeA?oc=5",
-   "source": "The Vibes",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0JyUlQzUnBhRVVTLU8yblhqUV9UY2xxUW9IMnYtazhZdjZFdVFlbXFWNHNWTE5LZmV3NmZ0VVRpR2Z6bVBXMG5ZbC1jWEV6bF9RODJsVXQtWHJWa3piUGl4STRURDFJdW1pMXZQbmhsZEh6WFByQUJoaENjM2VxU2hhS1luTDFZMThBRV9tRnNnU0VLZG9yMXpENjJsSHJpZVBoSWlIMU5GTmdLMlg5Rw?oc=5",
+   "source": "AFR",
    "date": "2026-12-10T01:29:00Z",
    "score": 3,
    "category": "Tecnológicas"
