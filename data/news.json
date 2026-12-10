@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-10T14:07:56Z",
+ "updated_at": "2026-12-10T14:12:40Z",
  "items": [
+  {
+   "id": "95cbe36cc65647",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-10T14:08:02Z",
+   "score": 4,
+   "category": "Macro"
+  },
   {
    "id": "f9a5feddfec9a3",
    "title": "US Treasuries steady after Fed rate hike: have bond yields peaked?",
@@ -22,14 +32,14 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "95cbe36cc65647",
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-10T14:00:05Z",
-   "score": 4,
-   "category": "Macro"
+   "id": "0054fa5d734b47",
+   "title": "Asia's AI Story Faces New Headwinds, But The Broader Growth Narrative Remains Intact",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUWdKeVNhYTBHSmxTakFwNWxVTmpaYWlObWhmU2lxUzllMm9acWFsenZ1UGZKWExNLTdHVldPUUdSemtXa2VaZEZZd3N4NUh6ZXFLR0lDYkc5bmMxUzhidkVOd2NiY2JDYll3bHIxR3JCQmxfY2pGQjNvMklUQktXMHFjWHRqWVhiWkZzQ2JHeWtBaHlYSi1OX0QtNUVFZUp2WTA2UHFodVRsdVNXZ2pjY2FxbXI?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-10T14:05:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "5cfecc31defadb",
@@ -39,6 +49,16 @@
    "source": "Reuters",
    "date": "2026-12-10T13:54:12Z",
    "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "e12486bb73c44f",
+   "title": "Sticky core inflation reading for November keeps Fed's focus on further rate hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjQ5aXdOaWZUNEpTQlRHd1VBUXhveVJPMUNjR1J5Wm1MdFhCNTBZaTJfVFV6OXY3NHY5X1BnWDdSUnN3ZmI3RnhVZGswRWJwanBuRU85cFBGenRCcHBaaUtxS3NyZFdidUdxSTF3cm9wcDV0WVJUQ3lPNWJfaXBGVnZ0ZWNrdzRKOHotQlVoTUpfb2JPeE1wbDRIejRXM2tJd0ZOcHY3QW42S0NLbEo4RzRaSEk3LWQ2eVlRNVJqNFVxWHZ2SmZkdkl6NUZDWXU1U2RrUnpzN3V1S0dCc3c?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T13:52:09Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -222,16 +242,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "fded9ac0806d07",
-   "title": "Nasdaq futures slide ahead of CPI: 5 things to know before Wall Street opens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcGRrMEdEa2swbFZ0SHdKdTNtdElqLUJqaDFBMzBOdFNrUXhQYTJ0MDdNTV9rUUJZQ0ZzYVgybU9nck0tZXphbTFzYXd2UERPX1VyQW1TZlIyWmZvRzBISjc5TlpYVW10WlFKZ2VQVEw0M3FSd1BjNXc5SThacWlLRi0xc3ItSjJtc1o1VE8zNnYwR2xsUlhONzVZVnA3eWJIRmtfNVJ2VGZIVmNOVHVlOXZOM2NNMWhV?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-10T13:25:23Z",
-   "score": 10,
-   "category": "Macro"
-  },
-  {
    "id": "df9dc272fa355c",
    "title": "Stock Market Today: The Fed, Inflation, NVIDIA, and Jensen Huang Set to Make For a Volatile Morning",
    "summary": "",
@@ -410,6 +420,16 @@
    "date": "2026-12-10T12:40:57Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "fded9ac0806d07",
+   "title": "Nasdaq futures slide ahead of CPI: 5 things to know before Wall Street opens",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb25mczQteHBKTld1MDNPdG5GazhDUldIZ0swWG1zTDRXdUZyYTFKYXg5bEJaZHZWdXZlc2l1M2RGcnNreUxPaWs2RmpRcDNlMXRjdzdqVzRBQWJkbGdhXzY2YkdBbXlXMXJDaTQ1RHUweEhIWXZDVlZZbkNwU1JXZDNlRUVYeXY2M2pVTmdQS2NGYnFNdno5alh1WjVVeGxITEJOcWdDYmdfTnZNMDVWVV9NQS00MEVZRUNqOWhDdTZ5bVBwREdnVkx3M0Y?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-10T12:39:23Z",
+   "score": 10,
+   "category": "Macro"
   },
   {
    "id": "a72886e3f26a99",
@@ -1179,26 +1199,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-10T10:24:34Z",
    "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "da6b960a47b08c",
-   "title": "Inflation report will land a day after Fed hikes rates - ABC News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
-   "source": "Breaking News, Latest News and Videos",
-   "date": "2026-12-10T10:22:28Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "5b229c9623c64e",
-   "title": "Nasdaq 100 forecast: AI worries and rising yields test tech recovery",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTExrZkVtZU9IQS04cENNSHlXMXNOa25RdWdvcjczSTJBZjFoR1hzRllqR1dibDJhdDR5WF9FVkpkQ0RHOXcyeU55WnE0RUZHUmR6cGVJZnlRamdpa1ZROWxKcklqVy11RlZlbnNiWC0xdVFHR2hNMnFPX3A3Z2RZcXowY0tCQWd1UGVfODZ0WFplazJkb3hKeGNqSjZsZU8wLUFOd2FHQk1xckNrSWpkN1F5Z1c?oc=5",
-   "source": "FOREX.com",
-   "date": "2026-12-10T10:22:11Z",
-   "score": 7,
    "category": "Fed y tipos"
   }
  ]
