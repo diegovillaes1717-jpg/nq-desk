@@ -410,8 +410,8 @@
    "actual": "",
    "source": "Forex Factory",
    "type": "Inflación",
-   "_tries": 7,
-   "_tried_at": "2026-12-10T16:03:49Z"
+   "_tries": 8,
+   "_tried_at": "2026-12-10T16:27:37Z"
   },
   {
    "id": "3fb61558f9ac35",
@@ -479,7 +479,7 @@
    "type": "Discursos"
   }
  ],
- "fetched_at": "2026-12-10T15:59:05Z",
+ "fetched_at": "2026-12-10T16:27:37Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
