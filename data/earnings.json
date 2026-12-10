@@ -157,8 +157,8 @@
    "date": "2027-02-24",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 2.86984,
-   "rev_est": 130267793180,
+   "eps_est": 2.86961,
+   "rev_est": 130266440960,
    "eps_act": null,
    "rev_act": null
   }
@@ -279,6 +279,16 @@
  ],
  "reported": [
   {
+   "sym": "ADBE",
+   "date": "2026-12-09",
+   "hour": "amc"
+  },
+  {
+   "sym": "AVGO",
+   "date": "2026-12-09",
+   "hour": "amc"
+  },
+  {
    "sym": "NVDA",
    "date": "2026-11-17",
    "hour": "amc"
@@ -301,5 +311,5 @@
   "sig": "647779f417e235",
   "generated_at": "2026-12-10T05:45:58Z"
  },
- "updated_at": "2026-12-10T00:08:30Z"
+ "updated_at": "2026-12-10T06:10:26Z"
 }
