@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-10T15:40:20Z",
+ "updated_at": "2026-12-10T15:45:04Z",
  "items": [
+  {
+   "id": "b023566bde57e8",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "source": "CNBC",
+   "date": "2026-12-10T15:41:20Z",
+   "score": 4.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d5aac555225995",
+   "title": "Treasury Yield Curve Spread Narrows to 13 Basis Points, Tightest in Two Years",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3I2TzZaNE9mZ29qRllQdWYyT01pLW5aeTlYdjBYMXBCU0cydDVyMXpHY3ZxT29nNmFPX2UydENOckRSZ2hNX3NOMXB2QW9aNjdteU1pYm1jM2JSdXRvTDZSLWRibG9LMzR6WE5pY2JkMjhHUU9ZSG0yYXY0S2R1OWlyazd0cHNVYnpRSg?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-10T15:38:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
   {
    "id": "758f0eef0b335f",
    "title": "Mapping Nvidia's China problem: A visualization from the indictments",
@@ -595,8 +615,8 @@
    "id": "76c1af53730be8",
    "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZHFoamVoejNzZ2JjRWU1WmlMZlc0a1hJV2VsT3kwdi1FR3M1aS0zMU4ya25xeEljMDMtRjJCQnA0YkdJTjZuMTR2elZzeVQ2cEh3UzUtd1BzbDFlZDg2ZGx1LXRyVkE5OTYyalZnUGhHN2c3SGxvdHdzTTd6ZC1qMTRZVUx2ZkxRNmlLbGJCYjZ3M0dLM0NMNUh6dDhOTDQ0ZWpXMHRyTVNpZHhqbEJUVXpyeXBtRlVl0gHMAUFVX3lxTE1OSnNTa2dxQ3hQWkhIQXVEQTFEc0JneDB0ZDkwWklXVFltdEhoLWlQWkYwSTNjUjFtZmVpT2JOTHpWTmRuVHZOWGhnU2NFVmVtbmJONXNLSEtQUDd4UzN2QVp1SGg5dlF6elFBSkNQNkxoREdpZGk1ajNrbnp3c2RNcTRuNndCVjQ4UXFTb0RmMHB2bzVVc3F4c1YzT0NlVy1hSWxySTVWMHFJR29KWnRLRXkweG92bFR4bm9Mb0k3Wk9hUTdIQlQxSkR3OQ?oc=5",
-   "source": "WSFA",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcHZUaFI5NUNMWDhGcHEtQVZSRGpHMDdpbk1ZX0gzREVabXFZRExVWFkxNGJ5Tjl4aWZ1RWI1emJob18taWw3YVY4RnljWkx0TjBWVFVDY3ppTUZ1SnpKbzBBaWV6TklWenRnenpJb0xzTmlIdVRMUEZULWphRDZ0Vl9qWmJHTWY2WW84WldJWVJxT1EwbW5uWE92UHBWZ2JLemVuX3pWVUVOTWZFcmJ1VHRXVnFjdklE0gHMAUFVX3lxTFBLUXNvNDlzRjNIX0NST3oxbzZ2SEotZVRzMlhRRC16cGF2WENOYXVQRlBLZVRYNUV3WXQzdWx4bldZWVNGYnh0NGtXQVZWemxZV1dzd2loaWJCWlBLTmNmTXVza2lfQVEySmpGUWxsV2s4SEsxX0xFUEF1N2tGS2VVa2Z2WjRKT0ZkOS1rZDdPY18yMlNRX2hXNWlLbHlTUWRINzN6c1RQbnVnRks5dG1DRkJFS1FuOFBqXzlZWklYVDlRUEdzN19Ta0N3Wg?oc=5",
+   "source": "WSAW",
    "date": "2026-12-10T13:50:00Z",
    "score": 8,
    "category": "Fed y tipos"
@@ -1179,26 +1199,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-10T12:16:28Z",
    "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "e03450fc191404",
-   "title": "Federal Reserve Raising Rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTDV4YjF3NGo2VEo4Zjd2UFRBWWs3WkRiWkFpRkw1NHhYdTdvekoxd0FqZmN0SFZsYWdsYlh0OXQ2cm1XbS1teFFnQlNwOTVLN0l0RXdBbGdLS2VUdTFYSEFvOWN1ZlFvV09vS3c3THdDbjR2dEVpRXpjV01hNWwzT3hWMGFlWGhkOElKZkhjQjQ3b0haeXZENW01U2pkYnlHWTYtcjJkak04X00?oc=5",
-   "source": "news8000.com",
-   "date": "2026-12-10T12:14:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "1445d9ba126f1a",
-   "title": "Trump Blasts Federal Reserve as Interest Rates Rise Again",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU0xGakRqQkt1c3FKX0MyY0llb3l4ZWNQeVlGdmxYb0pDZTFIbTlIaXZOc21LLVk5WGdtYV85T3lYU2ZwRmRrQ2Jnd3RWNGhicWhTQVZBaWpNN1JkYWJfT2xxS3RwUkNQSGNnY0VtdlFpRXRZdW5acW5lc3BiUTZMalZibzFWaWFUSkdtdmlJc1dGc2swcnc?oc=5",
-   "source": "The Source Magazine",
-   "date": "2026-12-10T12:13:56Z",
-   "score": 5,
    "category": "Fed y tipos"
   }
  ]
