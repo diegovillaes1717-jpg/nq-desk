@@ -285,37 +285,37 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sorpresas positivas en gigantes como Nvidia, aunque con disparidad de impacto en el Nasdaq 100. Las acciones han reaccionado positivamente a los informes más recientes impulsadas por la fuerte demanda de inteligencia artificial y la superación de expectativas en chips.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un sólido comportamiento general, destacando el impulso de la inteligencia artificial en gigantes como Nvidia y Broadcom. Esto ha dado soporte al Nasdaq 100, a pesar de que algunas compañías sufrieron caídas por decepcionar en beneficios.",
   "puntos": [
    {
     "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Resultados y guía optimista",
-    "resumen": "Superó las estimaciones de beneficios e ingresos gracias al auge de las ventas de chips de IA, impulsando al alza la cotización de la acción.",
+    "titulo": "Broadcom supera estimaciones",
+    "resumen": "Presentó un beneficio por acción de 3.32 frente a los 3.238 estimados y elevó su previsión de ingresos por IA, impulsando fuertemente el valor en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "9 dic",
-    "empresa": "Nvidia",
-    "titulo": "Presentación de informe trimestral",
-    "resumen": "Presentó su informe trimestral 10-Q demorado sin reexpresar sus ganancias del tercer trimestre, manteniendo la estabilidad regulatoria.",
-    "resultado": "En línea",
-    "impacto": "Alto"
+    "empresa": "Adobe",
+    "titulo": "Adobe cumple expectativas",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32884 estimados, mostrando estabilidad en sus resultados trimestrales.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera previsiones del trimestre",
-    "resumen": "Reportó un beneficio por acción real de 2.68 frente al 2.47 esperado, logrando una sorpresa positiva del 8.3% que respaldó al índice.",
+    "titulo": "Nvidia lidera con fuerza",
+    "resumen": "Registró un sólido BPA real de 2.68 frente a los 2.47508 previstos, consolidando su dominio y provocando un fuerte impacto alcista en el NQ.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave incluyen a Costco el 10 de diciembre y Micron Technology el 17 de diciembre de 2026.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda de chips de IA y las orientaciones de ingresos de los gigantes tecnológicos de cara a los informes de enero de 2027.",
-  "sig": "4e618e4757b191",
-  "generated_at": "2026-12-09T23:44:28Z"
+  "proximos": "Los próximos resultados clave corresponden a Micron el 17 dic y a Netflix el 19 ene de 2027.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda de chips de IA y las orientaciones de ingresos para 2027 en los gigantes tecnológicos.",
+  "sig": "f8b80d05465085",
+  "generated_at": "2026-12-10T02:45:44Z"
  },
  "updated_at": "2026-12-10T00:08:30Z"
 }
