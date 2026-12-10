@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T05:45:55Z",
+ "updated_at": "2026-12-10T05:50:41Z",
  "items": [
   {
    "id": "d0545d71a215de",
@@ -20,6 +20,16 @@
    "date": "2026-12-10T05:41:52Z",
    "score": 5.0,
    "category": "Macro"
+  },
+  {
+   "id": "33d3eb9b321aef",
+   "title": "Morning Bid: Nvidia to Jensen Huang: 'Bah, humbug!'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXp2ak56bjBweS1OY3R5RTRBR1N3OFNrQW5YWDBaTkVobm9BZWFmTEE2LWpUcU02VWRUM3hDQ1UweF9zYVAxdzk4d3VJYjBtM0FIV25WWGs0V1RoUVgtWnB0eTdrWWdySjhRYlJKbkZDa21KSS1HQkswbnpUZHVvUEpvU2w4OHljOUh5VW1IRjJZNUVocXhteS1HYTI?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T05:33:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "bff88906c3560f",
@@ -392,16 +402,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "20ca5e3c101121",
-   "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saDZmQ1lYSDNCSUotdUxCZmtFWTV1VHJpSi05RFEzVHRQQkw0RnQ1dkU1MUhFd2RWUnYzMTlUSkFNcndramlTZHVQaG1DT1NsbDUzNVFmSGY5SGg1TmY4bmRZSnY5dVdw?oc=5",
-   "source": "BeInCrypto",
-   "date": "2026-12-10T03:05:00Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "cbc1e06b75a17e",
    "title": "Delayed Nvidia 10-Q Is Finally In: What It Shows and How Stock Reacted",
    "summary": "",
@@ -410,6 +410,16 @@
    "date": "2026-12-10T03:05:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "20ca5e3c101121",
+   "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUZiNDdiN29KdzJPeDJHQnJ2UzBqeXVhNGlFRUZkdTJ4bGRFZjJVY1B3ZVZFNkdEaTVNNFQ5VV9TaHZOYXF3cG9odTViMVVtM1cyQUtYajBZSGRzc2J3QmlhbU4zYmVWNTRXV0Y1YzQ5VTFhVk0tWmZHLWI5dEJ0NThqbU9fbDU5eEIzT3prYmtGOXdfbmRz?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T03:05:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
   },
   {
    "id": "046fb9e32f7d6d",
@@ -459,16 +469,6 @@
    "source": "Benzinga",
    "date": "2026-12-10T02:54:40Z",
    "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6b9367f837345f",
-   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeXRQMlBnT2FCUVQxU3BuVzhFcnNhYkdhZTZjZk1TYnRVbXpnV3NvdGJBRllpaHlScU11U2J1eHVuOUt4eFJrOHJibC1COTZXQzcyU0h3U3hIN05qcWhMUlZMbWtNYWxrTVlLVEUxb01ubVNOcThQNmM1eTM2cVVSc0s4QkUyTWI0ajVWOV9la2Q1QkdOek1WZElPVmdTdDBTeDA3VHQ5eVdxUTBuZDd6QV83TXpCbzh0VXNn?oc=5",
-   "source": "Morningstar",
-   "date": "2026-12-10T02:51:36Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -530,6 +530,16 @@
    "date": "2026-12-10T02:33:00Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6b9367f837345f",
+   "title": "Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnNia2J0cHh3R2pqWHJKOC1kU0F1VzZfcm9SbTFmazdVR0tLa0dRYXpmc3l5THlfQi1SbjVxLWxiV1REcGFNNm9hbGRTcGp0amFpZDlwY21yaWQwZzY4RHo3Zi00aXp5LVl5RFQ2Z0JaUlBkalBGdjVnTHJ3ZFpoWFdnRXFFaU5pLUlUUEp1dTJxY0VxT3NaRHZZbnJuZWRSYUs5YWNETFNtUkJUTEhMTWFJWHQ4dHdZQmFR?oc=5",
+   "source": "Morningstar",
+   "date": "2026-12-10T02:32:44Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "b2f7d522bbf3e0",
@@ -679,6 +689,16 @@
    "source": "Benzinga",
    "date": "2026-12-10T02:02:05Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "4bfaeb7a821e20",
+   "title": "Nvidia Cuts Jensen Huang’s Base Salary to $1 After Benefit Deductions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ05sYW9mVGxGeTFzd2ZUS1lnVzM0UUxRc1FYRHdFODYyUVBUMU1aRG9VeEJwTUdBMTNRdW43aHltQlBTMExhSG5JVWlFVzlQLW0yR0RoRVhkb1QtTWZyNWp6NFV4R1pjZlhNTzQtMm9oMWFxWmtNclJlVnJ4cXlzQnZnX2RJcHFRRjBNVzJLZlpHdlVCdUZtRXlIa1RjN0EwUzcyRA?oc=5",
+   "source": "The Defiant",
+   "date": "2026-12-10T01:59:25Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1180,26 +1200,6 @@
    "date": "2026-12-10T00:20:57Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "e83b04b71d05ce",
-   "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-   "summary": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-   "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-   "source": "CNBC",
-   "date": "2026-12-10T00:19:35Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1bdbd516c1c2ec",
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1JTUGNsUUZ6VURqNjFPcHlHN2pSa1hVUF9RQTBsYVphdlRWQ0JpcnRLUkFqQlBGOVpxM1JfTFNIT0lJUDBVRGFBSVBXeWp1LWFCTHpBc2FQemYtNmR5Y05GZUFsc0JJVEZDTUJvTVVnaHE2TDFtUnNINlE1ZUZTTDRJMThfMzFXa0JGeUJ6MHZoVE1GdlZFSjlwRFZsa3pfckYzX2xEWHZCbzMx?oc=5",
-   "source": "ABC7 WWSB",
-   "date": "2026-12-10T00:16:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
   }
  ]
 }
