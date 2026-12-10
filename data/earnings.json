@@ -3,26 +3,6 @@
  "source": "Yahoo Finance",
  "items": [
   {
-   "sym": "ADBE",
-   "date": "2026-12-09",
-   "hour": "amc",
-   "estimated": false,
-   "eps_est": 6.76897,
-   "rev_est": 7072289940,
-   "eps_act": null,
-   "rev_act": null
-  },
-  {
-   "sym": "AVGO",
-   "date": "2026-12-09",
-   "hour": "amc",
-   "estimated": false,
-   "eps_est": 3.82818,
-   "rev_est": 34893761030,
-   "eps_act": null,
-   "rev_act": null
-  },
-  {
    "sym": "COST",
    "date": "2026-12-10",
    "hour": "amc",
@@ -47,8 +27,8 @@
    "date": "2027-01-19",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 0.67549,
-   "rev_est": 13446273790,
+   "eps_est": 0.67593,
+   "rev_est": 13446347470,
    "eps_act": null,
    "rev_act": null
   },
@@ -161,6 +141,26 @@
    "rev_est": 130266440960,
    "eps_act": null,
    "rev_act": null
+  },
+  {
+   "sym": "AVGO",
+   "date": "2027-03-03",
+   "hour": "amc",
+   "estimated": true,
+   "eps_est": 4.25419,
+   "rev_est": 38799264880,
+   "eps_act": null,
+   "rev_act": null
+  },
+  {
+   "sym": "ADBE",
+   "date": "2027-03-11",
+   "hour": "amc",
+   "estimated": true,
+   "eps_est": 7.32435,
+   "rev_est": 7324643720,
+   "eps_act": null,
+   "rev_act": null
   }
  ],
  "last": [
@@ -201,10 +201,10 @@
   },
   {
    "sym": "AVGO",
-   "quarter_end": "2026-07-31",
-   "eps_act": 3.32,
-   "eps_est": 3.238,
-   "surprise": 2.5
+   "quarter_end": "2026-10-31",
+   "eps_act": 3.91,
+   "eps_est": 3.82818,
+   "surprise": 2.1
   },
   {
    "sym": "GOOGL",
@@ -327,5 +327,5 @@
   "sig": "ed55dede9aefdd",
   "generated_at": "2026-12-10T11:49:47Z"
  },
- "updated_at": "2026-12-10T06:10:26Z"
+ "updated_at": "2026-12-10T12:13:31Z"
 }
