@@ -409,7 +409,9 @@
    "previous": "0.3%",
    "actual": "",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-10T13:43:20Z"
   },
   {
    "id": "3fb61558f9ac35",
@@ -423,7 +425,9 @@
    "previous": "2.6%",
    "actual": "",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-10T13:43:20Z"
   },
   {
    "id": "2cad14c943df98",
@@ -435,9 +439,12 @@
    "category": "Inflación",
    "forecast": "-0.1%",
    "previous": "0.4%",
-   "actual": "",
+   "actual": "-0.1%",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-10T13:43:20Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "b7257c5b28846f",
@@ -449,9 +456,12 @@
    "category": "Inflación",
    "forecast": "3.7%",
    "previous": "3.7%",
-   "actual": "",
+   "actual": "3.7%",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-10T13:43:20Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "640f6c9dd9928f",
