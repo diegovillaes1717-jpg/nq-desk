@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T12:18:15Z",
+ "updated_at": "2026-12-10T12:22:58Z",
  "items": [
   {
    "id": "8a552f7026b8bc",
@@ -134,8 +134,8 @@
   {
    "id": "396df7bddcf4da",
    "title": "The Fed hiked — now all eyes are on CPI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzQ5dWs3cUdDekh1YThCZHhFRUd1ZUY5bGRXaFdJRWFMZXdtd21nTTU4UTdLMXlIRUJOZVV4ZklBOVFsV1BmdE4wUUplUF94V3dyMEs3SDkwdGVBTXhLYnZ0VVpGZWdGT0pGN3RjdXRSTXFrUTY2MmF1anJiVjkzUNIBhgFBVV95cUxNdHh1anZycXdzTHEtempGanFaOFIxSThRYWN1NWVsZllIOTEwS3JybkpRTERqOEhaTmNBYVlpQi1tbGhPNDdsQTFObVktMnZLUmVoandvSFhTZ0U0bkVRZDA4T3RaOXVSeXhsWDl2TDZNbkJMWFRPUUFFTFJiTFFtUnRla0d0UQ?oc=5",
+   "summary": "Thursday's November CPI print could reinforce or challenge the Federal Reserve's hawkish stance.",
+   "link": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
    "source": "CNBC",
    "date": "2026-12-10T11:43:44Z",
    "score": 8,
@@ -412,6 +412,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b78ff55dd272ba",
+   "title": "US Federal Reserve raises key interest rate in response to inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQektJZWRsYUdZSG90dnBOaGdncmx0SXBGWVRnR0FJaFNDUnhqLVJHY0Uwc2JvcFFrZkRZeUt5bnljY1JPZC1WaC0tVjdxa3drT2FMd1ZfX0RaWGs0NmlOd081TWNNbENKUkJxWWRaQ1ZtLXRpUlBGMkZkd2ZBLTVfaVBObG1pYnRsNktyVlc5cFc5bTdDMWFfNEZ0a3lrSFFWX0VoeUV3bzRKUQ?oc=5",
+   "source": "The Brussels Times",
+   "date": "2026-12-10T10:30:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "b53c013cda72b0",
    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall Ahead of CPI Report — AVGO, ADBE, MTN Resorts in Focus",
    "summary": "",
@@ -580,6 +590,16 @@
    "date": "2026-12-10T09:48:00Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "41b9eb1b5c77a4",
+   "title": "Nvidia flags \"material\" fines; Warsh comments; CPI ahead - what’s moving markets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmtpSHhvdlpJUDV5cy0zbTduZ3ZKUFlVMm1TelhqaUEwS3dDblY5a0lTNEdLeHNOdkstX3BOZ3d0elpsRDVMclk1TjVjVk5mZ3RyMjJaOHRpZVNoM0dCYWt6VlJQY1FkZWdlZVZnc2dCTWZrU3NWTEZLM3U3NGJDRjlSZTFudw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T09:34:58Z",
+   "score": 7,
+   "category": "Macro"
   },
   {
    "id": "6b90754c2c2d8f",
@@ -1178,26 +1198,6 @@
    "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
    "source": "CNBC",
    "date": "2026-12-10T06:20:30Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "3b7515af75dbce",
-   "title": "Fed raises interest rates a quarter of a percentage point",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16UHdDZUNPaXhBcmtkRkw0ZV9fYmNaek5FYkZaMWVaN0JHdXlXOHVoWnl0R2RIQnhjUW81NTZmaUJCYjBGTDJzWGgwQU1rZnRyZ3RRVTF3aFp3anhfaC15SllTdDE1VTJuVHhEMXdR?oc=5",
-   "source": "Morning Brew",
-   "date": "2026-12-10T06:14:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "d0545d71a215de",
-   "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlVoNy1hbVdZU2NELTRhTG4zeGFVSGdWeUdhWEtOVi1OdHRtZXlfSWV0S3VKN3puSVJjQ293MVBjRldoYzYwQVZVRkNzcUNlazkxdnh6RWtwcy1yQmJRbkcxTG56TV9LbEdwX3Z6OHEzZXVfREhnRTc5U0dST0h1b3hiX1JJX2NnV2NQMl9RZmZTN0NNb1BBblJRdWlabGhRdHhELTh3b0MyOVY1Y2VjVmxIZk84b2lNSXZzX3l3?oc=5",
-   "source": "The Washington Post",
-   "date": "2026-12-10T06:13:13Z",
    "score": 3,
    "category": "Tecnológicas"
   }
