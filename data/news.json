@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:29:28Z",
+ "updated_at": "2026-12-10T16:34:13Z",
  "items": [
   {
    "id": "518b38b83d8f97",
@@ -42,6 +42,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "6e6a8d5e0d831d",
+   "title": "Dow drops nearly 1,000 points following the latest reminder that inflation remains too high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-10T16:09:57Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
    "id": "bf3808e94feac4",
    "title": "Trump says US to extend trade truce with China",
    "summary": "",
@@ -50,16 +60,6 @@
    "date": "2026-12-10T16:08:00Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "6e6a8d5e0d831d",
-   "title": "Dow drops nearly 1,000 points following the latest reminder that inflation remains too high",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
-   "source": "Boston Herald",
-   "date": "2026-12-10T16:07:30Z",
-   "score": 4,
-   "category": "Macro"
   },
   {
    "id": "28b1344cb92248",
@@ -425,7 +425,7 @@
    "id": "43bc295744c686",
    "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnBsRzNTY1RaSnpwNjBkcDRISG5PX2paMkNlVUlEYk4zQTdCeUtLSFdYeFBuSi1mSmJBR3h3VjFndFAzY25heVUxQTJtc0FhN2ItUzhQTXREZkpCQTVmM0I5MEZ3RlpPNThwbTBWLVN0alB5T1EwZnpRaldXLWVPUkQ4WmJNdjMtdzV6ckduQXdHUjN6dTVPWlliT3hYaDdwYk1CVFJ4V0xRTHNMcnpmeDVxY05qcXctZldzYl9xZ1NiQm13YnpHalVHejc4d2ZJUUpVVEJ2WHY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaWgtQ2dqczFhSy0tai1HUFdvOHN5MmxvVjA0T20tWWhXZUN3c211RGJXVWZpb0ktTXN6VmdXR1JoR3Zxa2JTMnlnNVlQcGFJMk1vTlRUU1JxSVdoNnMyY1MzdGlCczRHREp4QmNEcGFmQ25ETTJ3TnlqSUkyVEN0MlpOWkVwTFMzMlowaTlfVkVFTnF4UkpZTVZucXBCT1dmYTVMSi1TSlA3Zw?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-12-10T14:52:00Z",
    "score": 6,
@@ -802,16 +802,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "154af95e93ec79",
-   "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXpyanFmRjAyb3ZvZThRNlFnamdiQnRJbS1pNzVBUFN6Y1JKNlMtajVKOFFRT0NTWnlqbWliWjNnN0FQbUVSRkstbDR4T2hGWXc0YjFVdWFvMXVmM1RLQTdXMHR0SVd3UC04ejQ5UGJDZlIyY3VuV1BxcXhYNXBOcmR6OXB3bHM2eVNxblRVblJCd1BXdXR2TVk5ZlhXb05sa3F4czJaTmVwbGlMdGVMbkpsNDZncWQwZUU3Zw?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-10T13:55:00Z",
-   "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "aee6a40f968d50",
    "title": "U.S. November CPI Sends Nasdaq 100 Futures 1.1% Lower",
    "summary": "",
@@ -875,8 +865,8 @@
    "id": "76c1af53730be8",
    "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNklIbkMzVGloRXh1UkRERjdzcFVmcC1OUGx4YnlUeTZxS1JVMFdjcGJ1ckR2bkJEMFhfNjB2N0dNdk1ZMTlZdzlVdl9xYmt6aE1Kd2dhOFJEbDl3dFA1ZFF0V0RQYVl3aVdiZG9xcXJpQXo5ZWh3QVdyZUpIWDk0TWxySUlOVjBYajlsenoyVGlBV2pjMnpCVjRXempLRG51eGdnYmFSN0ZEcnctTGg1bU05WTdzRTdOU3FjQWFOVdIB0wFBVV95cUxQX0Z0WUZseDVCVmR1azN4dTNnVWdwRGJhMy10d3NuSkJaZGY2eWJuVXBUdHdSZXhlMTJieFZ5NVJTRkZibHRNU3JzYWF2bmYyaWV4V0ItNEgyZHVwNFNuM2I5RWlYUi1obXhJUTVMVXFIY0t2b0hGUkQ2WExweFdMSWZzcjgxVVIydE0zdVNSUU9rN2RPOVl3NXRMNGU4S3RwSWl5S1RXSktHR3k2cUplZXBlMjhoWUNJUUc5YzAyNWliNjB5SGVHWHhRMWpBc1JVTkpV?oc=5",
-   "source": "Live 5 News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObHlTZVJhVWtRVFNmdFV2QURiaVBCVHRSaUZtcUVad2Utd0Q3TmQtZTRTdmNHcFprTElsbXh2bXFnYThyWUdvalRNX3hYakh5a0N3Nlk3Tms4UFBXRWsxUXJ1eXVNbkViWmU0c29pMlB0TTFweDBuNlI1NGt5ZzlEdWNMRGtCMVA4c0s1NWtEUXFUVi02SWlwZENoUTdTNXk0dWpINFFIN1htSjNrdVduMXdNN095R2Vp0gHMAUFVX3lxTFAzYVZtUkhrV3NpLXhEOTRGSUpfV1ZfdzBTU1Q2bno2M212cUY4VFIxQlNsNllobEJLUzdyZmFmOWZhYXpHQlYxSEZ6eWNveXl6b0J1NEVEYUE5b0ZHRWpJb29lYUw1ZTVxZTdjNm9UYUlOOWxHYTh4UGY0SGxCeEMzbGhjSS1kUDEwSHBPMjV0MVdKUjhQXzZyRnl6NTU0eTNFWlhDeE1JcXZiZHozUG5hcm9ZSUl5bGd1N2VKUDRDbUptNTJveE1CQ05HdA?oc=5",
+   "source": "WBTV",
    "date": "2026-12-10T13:50:00Z",
    "score": 8,
    "category": "Fed y tipos"
@@ -1109,6 +1099,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-10T13:19:30Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "23ba45dbc72200",
+   "title": "NVIDIA CEO Jensen Huang Takes $1 Base Salary After Forfeiting $189M In Stock",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFRCa1pTUVhhalpycEgwblAzN0tqb213M081dWpFUGhUUl9wVVhwUXpWYmRrcGRBT2xxY0xVa0Rnd3hoMzFwV0JxYlQzNnpXd3JEWDVBV1FmekU0R3Mtb1pvZE1PQ3FjamZ3ZnhudG54eHRoZk5XcS1jUE5sRE45LVUzaU5ncjc3dHg4dVZOZUlZQnh6SHo3VA?oc=5",
+   "source": "HotHardware",
+   "date": "2026-12-10T13:19:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
