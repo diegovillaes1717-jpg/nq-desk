@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-11T14:14:17Z",
+ "updated_at": "2026-12-11T14:19:01Z",
  "items": [
+  {
+   "id": "0e30f4e594e011",
+   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "source": "CNBC",
+   "date": "2026-12-11T14:14:56Z",
+   "score": 3.0,
+   "category": "Fed y tipos"
+  },
   {
    "id": "68769581964d41",
    "title": "US Stocks Plunge as Buyers Retreat; Historical Backtest Shows 95% Odds Nasdaq-100 Rises Within Three Months",
@@ -112,6 +122,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "c958f989318230",
+   "title": "Dell Shares Fall 5% as Nvidia Plans Changes to AI Infrastructure Supply Model",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV3FKaFUtN01pZGEtdUo5VFJhZ2tDVS1zbDczWkUzQnBscUJKWnZsSUZ4R0lWeGM2TGZ0bW9tbjZEeGJhVjhvaUtid1dwT0RRclZxcV9MeFR2cEd3Z0VlVi16cGM1LW1RcUdXYllvQnNHTDFERFFfVDNlVWtoSFBrZXhpSmMwdV80WDJiT1pzY09jUGc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-11T13:44:15Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "2b317b67e3d4a0",
    "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
    "summary": "",
@@ -209,6 +229,16 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-11T13:22:00Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "79c6181671711c",
+   "title": "Nvidia Stock $126: Lowest in 3 Weeks as Huang Testifies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYW5valNGUldxbUNuaEVzVWZCYjEzajFNeUp1aDdwS3hCME1fWUNVb3VTZVZtTlhlZWkxYUFxSXBEUmxGemxuRmYxOU81SFpvUTBIal80WHN3eXIyMXRwZlVJSW9QTktrWnpUaWtsbmxVNVg3d3AtTG0zLUgtN3VCS194dENlUXFEWE1lc1pBZHFVLW1VODgtTzNxNDhialRRd3hwRWgtVGsxcmpOWE1leGNTRW1hY2NB?oc=5",
+   "source": "FinanceFeeds",
+   "date": "2026-12-11T13:19:43Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -468,6 +498,16 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamJFazI0TE10NmE5dHBWOG5GNXR5MkY0ZVNlUldOR09vNW5EUWpPV3ZCN0V5SzRqZlB0aE5UUTBqTWhGam5ZTkNZd0k4VzlnMjd4aURJVGhqVHo1TmFDUlk5ZXZEc3dLOFIxVzMxZkkxWmtrcVJBa3RPcXVRTG05dDdZTmdELU95Z2VlQTNOMF9kTFNIRExpS05FcU5FVktaRTZVWVlCNzdFb1U4bGQ2M05WSFN1cEQ2UFVUa2tSaXRtaU1mQmdSQzVpT3c4dFE?oc=5",
    "source": "investingLive",
    "date": "2026-12-11T12:27:44Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1ffefbd591bd2e",
+   "title": "A prop trader lost $37.23 buying the Nasdaq. Would you buy again 17 minutes later?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY0Y2X2lZb2N2TEVjbFJmZ1dUc2ppTUlRLTFxTG15TG9ZUW8tMVd0ZUZWZ2U4ZWJoUTQzZ2RVRW5KVS1Cdmd3MjZmZmJNR0JIb3BUQVJDdU5kbjZ5TWt6R0N2WUhMSTlRak0zdlptSWQ0Vl9DZ3duLTJPNDExYjNyczY0S2JZSzNXMVlLa3V3S29ydVZyOXM4bllla3VQd3E3ZFdVRTQ2Y1VhaHNicXNWN2xxYWJiV28?oc=5",
+   "source": "investingLive",
+   "date": "2026-12-11T12:27:40Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -1102,16 +1142,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "58286f54ace24a",
-   "title": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE9GN0ZLbjlkZHB3SEpYWEQ5X1R5cENIVHpwR29CeE9BS0RteFZmckJENDlyMXV6UWo5SlNwRjdjcW11N0ZpOHN5WXR1RVVpZExsMWxWNWJrbDhyNVVrLXRvcWZCQV9QY3o0MVFCdm1jSW5PWmtaWE1nc1JhdDZhd1ZQQUR1VTV1M0NhQ1lyZXpyelZrUG8xbHBJdE82cFF2S3Ftci0tMjJHanQyNVJLVE1yYm8?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-11T10:18:51Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "7332a1dcbf3cb1",
    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflati",
    "summary": "",
@@ -1120,6 +1150,16 @@
    "date": "2026-12-11T10:15:04Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "58286f54ace24a",
+   "title": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkpWdXBNUU0tZ3NHUUI0OS1PcFFhT0ZOdzNlSWItUVZwOTYxNnBFWnBsSEpST1RhSFB0Y05TVEN3aEE3N0w5blJLU3AxTlUxTGRWeU5EVG4wamRRV2J6VHNvUzRpbEhIXzdINGZkeWxka2xqOUZIZ3hxY3dVcmVqTXB3WmEzTlNkV0ZuZi1JVld6WEdpNGRvTXVmel9XTkR0QTFENk5FVk1QTzVGQVQ3bFg2N2s?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-11T10:12:51Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "c08dbf078fd5d2",
@@ -1159,46 +1199,6 @@
    "source": "Techzine Global",
    "date": "2026-12-11T10:00:40Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "4303dbeb4e0bd8",
-   "title": "FTQI: Collect 12% While The Nasdaq Stays Choppy (Rating Upgrade)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZll2eHZOZm95VGxsQVNPb1VyODVXb09COWhUVDgzbkhiT25kWm8taERkN0lUZ1hmNHhJVXo2RmFkQWk3SlJGQWl6T2NIeEVYMHhwWmhCb3ItcWM1SVE4T1pXaU4tMEp5SDFXaG5ET1A5dmYtUWxSeFVNN1FGVU1KNkFyYUE1LVJLN2lPNllWck9KMEM0d0k4QTdpN2NRdTI3eDd2cV9LcGRxbnRtSVE?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-11T10:00:35Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5ae9b8b687bdcb",
-   "title": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
-   "source": "CNN",
-   "date": "2026-12-11T10:00:20Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1c81859a6e74d7",
-   "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0RjXzM4Y3FNMVNrbWJFNGRPaFR4UjNYblpJRGQxTVE2V1lJMUxtWjF6NW5MZnNZSmJsWEc0SDQ1SmFzWUJqSkRWZm8teEw3aURRRFQ0cklrVlhxQmdJeEJZWGs0MnB5cnJLMXI4WlhUa1BBUGJDa1R0SmV1bnFDVk5KNHNDdVhL?oc=5",
-   "source": "Hot Springs Sentinel Record",
-   "date": "2026-12-11T10:00:00Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2645df8232209f",
-   "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘To",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-11T09:59:38Z",
-   "score": 11,
    "category": "Tecnológicas"
   }
  ]
