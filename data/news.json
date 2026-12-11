@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T12:25:08Z",
+ "updated_at": "2026-12-11T12:29:51Z",
  "items": [
   {
    "id": "40f4fc65e2db55",
@@ -7,8 +7,18 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSmV3YkJkaEEzR1dYYTZwTm4zX3VsUTBTd2oxOXhzN1hLR0V2MDZmNHkzcklUMlhqcGFIMTRKN1JmSDhESTNJQ05rMlNFamJDajlVU0ZZbG9WdkY0RDhWUXVFZGtNbXBjOGFv?oc=5",
    "source": "Axios",
-   "date": "2026-12-11T12:21:19Z",
+   "date": "2026-12-11T12:21:36Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "2b317b67e3d4a0",
+   "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-11T12:21:33Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -30,16 +40,6 @@
    "date": "2026-12-11T12:12:49Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "2b317b67e3d4a0",
-   "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
-   "source": "Bloomberg",
-   "date": "2026-12-11T12:10:44Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "66efeed1a7de3f",
@@ -322,6 +322,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "64aefd17744497",
+   "title": "Stock futures turn higher even as inflation worries linger (SPX:)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-11T11:08:56Z",
+   "score": 6,
+   "category": "Macro"
+  },
+  {
    "id": "d6c766acdc4945",
    "title": "Nvidia Shares Fall to $124.30 as AI Infrastructure Financing and Regulatory Concerns Persist",
    "summary": "",
@@ -380,6 +390,16 @@
    "date": "2026-12-11T10:55:35Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "51ea6dfcc9e53c",
+   "title": "US stock futures inch lower after AI, rate-hike bets drive selloff",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-11T10:46:28Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "a3af0e8a2a672f",
@@ -492,16 +512,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "58286f54ace24a",
-   "title": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE9GN0ZLbjlkZHB3SEpYWEQ5X1R5cENIVHpwR29CeE9BS0RteFZmckJENDlyMXV6UWo5SlNwRjdjcW11N0ZpOHN5WXR1RVVpZExsMWxWNWJrbDhyNVVrLXRvcWZCQV9QY3o0MVFCdm1jSW5PWmtaWE1nc1JhdDZhd1ZQQUR1VTV1M0NhQ1lyZXpyelZrUG8xbHBJdE82cFF2S3Ftci0tMjJHanQyNVJLVE1yYm8?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-11T10:18:51Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "7332a1dcbf3cb1",
    "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflati",
    "summary": "",
@@ -510,6 +520,16 @@
    "date": "2026-12-11T10:15:04Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "58286f54ace24a",
+   "title": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkpWdXBNUU0tZ3NHUUI0OS1PcFFhT0ZOdzNlSWItUVZwOTYxNnBFWnBsSEpST1RhSFB0Y05TVEN3aEE3N0w5blJLU3AxTlUxTGRWeU5EVG4wamRRV2J6VHNvUzRpbEhIXzdINGZkeWxka2xqOUZIZ3hxY3dVcmVqTXB3WmEzTlNkV0ZuZi1JVld6WEdpNGRvTXVmel9XTkR0QTFENk5FVk1QTzVGQVQ3bFg2N2s?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-11T10:12:51Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "c08dbf078fd5d2",
@@ -612,6 +632,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "17bfead9f557fc",
+   "title": "1.0800 cleared: Euro rebounds as US yields slide amid renewed AI sell-off",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUmQtS0ZwWEMzYTJCLVhVcjBncjB1YkZReGJ3YlBGTE9yVWpvQlBLMmxaZmFoUDN2ZUl1WW1OSG1RWldqcTJyZS16aUxfMkp0MjhQbFlkRTkzZzVmeWlRLWYzdXliTmEyMklSMEFremZTWGd5cnhNZmYwVDFnX05GRW5FZjlsYjFRYVVReWxWNlpuU2ZoazljMnV4SVdhVmxQOXlxdU1wRXZicTQ2bElCWnNnd1lMZi1hb2JvaGg0dWRPUlFSY2xDbHJrNE9fdlFpR0E?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-12-11T09:47:50Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "d7c7a76b6c4ab6",
    "title": "Asian stocks after the Fed hike: AI, India, China and Singapore",
    "summary": "",
@@ -702,21 +732,21 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "7e01a6253237db",
-   "title": "Stock futures drop as inflation worries resurface (SPX:)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-11T09:21:56Z",
-   "score": 6,
-   "category": "Macro"
-  },
-  {
    "id": "4d8d40607f8d6b",
    "title": "Stock futures drop as inflation worries resurface",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSVMtUjZnQndCc19PR0JaNnhHRzBob1dtZE9TSVlIaXAwbkxaVHpaR3M4T3dwN1k0MU5kbE9XcnR0eXpnYTdLMkRicGhWWkZkbUhqM2x5UTVKMlNZdmExc3htWkhSTV9fLVNOVmhqbjBOeC1LSkhXZW9LTERXc2Q4WmRiQk1VdkNlNlQ5WmZ3OWdEbHRETGhYTTRYV3Yzc0hEamZGMkFCSWlzc2tscGJPTE9R?oc=5",
    "source": "TradingView",
+   "date": "2026-12-11T09:21:56Z",
+   "score": 6,
+   "category": "Macro"
+  },
+  {
+   "id": "7e01a6253237db",
+   "title": "Stock futures drop as inflation worries resurface (SPX:)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcV9kNzBGVTAyZGUwMDA1d29HTUg1Q3M4WDgxcUd6UXpIYTVNamdHUHhHRDlwbDRXRzR4a3BkUjF2TWlVb1B2RGNwTUplXzBfM3ZVTkNSck9PNUlrUkhoaUNMNHQ0MkUyMHNWUzlRVWlNUGJEc0NJUmt0WmFIMVNvLU53UnFBNUtf?oc=5",
+   "source": "Seeking Alpha",
    "date": "2026-12-11T09:21:56Z",
    "score": 6,
    "category": "Macro"
@@ -1170,36 +1200,6 @@
    "date": "2026-12-11T07:13:10Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "6f92cbc5039b08",
-   "title": "US markets crash: Dow, S&P 500, Nasdaq tumble around 3% as sticky inflation, AI concerns remain; Nvidia near year-low",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcUhUZ1Jkcm9lRUMtc2ZteDRXTVNpbzZUREFac1pLTERXcnNITlJra2lKRDhjd1pZN3RSenEza29UNzVqVTluYWpnQ0JWaDZMeU1ianh1OV96TWZ2QUI1WUtoLVBMUE9yZkV1M1JGclBZNXNPYmVVYXlIOVh4ZkxOVTVpTnpOZm5sVVNTYjlnQm10Y3VMdlQyZ0Y0SmxoMVdsb2Jlb0ZNaHBJa3hqcDY1YWk5RzhabFotQ2s5VktCd2tfelB3bmZqSkdyTk9oWmE2OVVDTnppdkU4VVJqMnpQLUh4YjUteEhkRFVpTUJxT1hsMW9GY2lMdzhtNTF2emw4QXdCNkFLWE0tYU55bk9zdWJPVXJ1c1Nrb2c?oc=5",
-   "source": "Dailyhunt",
-   "date": "2026-12-11T07:07:35Z",
-   "score": 13,
-   "category": "Macro"
-  },
-  {
-   "id": "073594aee91e2c",
-   "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-11T06:56:14Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "40ff5ad25b30e5",
-   "title": "Tech Stocks Boost Haven Demand as Treasury Prices Rise for Third Session",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jc3c0UG1KbXhkQjVHZHBLZC1IbkRRak5YZzVDY0ZFNUVLUmZCV2xoTlJKMEU2UVNpNFZGNkt0c3FpMEE1R25YaHlkRk9Ga3gzYjkwQ2N5cXRpdw?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-11T06:47:36Z",
-   "score": 6,
-   "category": "Fed y tipos"
   }
  ]
 }
