@@ -1,87 +1,96 @@
 {
- "edition_key": "2026-12-11-preapertura",
- "edition": "preapertura",
- "edition_name": "Previa de la apertura de Nueva York",
- "generated_at": "2026-12-11T14:04:47Z",
+ "edition_key": "2026-12-11-cierre",
+ "edition": "cierre",
+ "edition_name": "Resumen del cierre",
+ "generated_at": "2026-12-11T21:01:19Z",
  "ai": true,
- "model": "gemini-3.5-flash-lite",
+ "model": "gemini-3.7-flash",
  "content": {
-  "titular": "El NQ rebota antes de la apertura lastrado por la resaca de la IA y el giro restrictivo de la Fed",
+  "titular": "El NQ rebota un 1,17% impulsado por semiconductores y la caída del crudo pese a la dureza de la Fed",
   "en_pocas_palabras": [
-   "Los futuros del Nasdaq (NQ) intentan rebotar un 0,13% tras sufrir una fuerte caída previa impulsada por los temores en torno a la financiación de la inteligencia artificial (IA).",
-   "La Reserva Federal (el banco central de EE. UU., también conocido como Fed) ha adoptado un tono más restrictivo ante la inflación persistente, lo que preocupa a los inversores sobre los tipos de interés.",
-   "La caída de los precios del petróleo (WTI) ofrece algo de alivio a los valores tecnológicos, mientras el rendimiento de los bonos a 10 años desciende.",
-   "Donald Trump ha criticado duramente a la Reserva Federal en redes sociales por sus recientes decisiones de política monetaria."
+   "Las empresas tecnológicas han recuperado terreno hoy tras varias jornadas de caídas pronunciadas.",
+   "El precio del petróleo se ha desplomado casi un 6%, lo que alivia el miedo a que los precios sigan subiendo sin control.",
+   "Sin embargo, varios miembros de la Reserva Federal (el banco central de EE. UU.) han advertido de que la inflación sigue alta y podrían subir más los tipos de interés.",
+   "Unos tipos de interés más altos encarecen el crédito y suelen frenar el crecimiento de las grandes compañías del Nasdaq 100.",
+   "Aunque el rebote diario da un respiro al índice, la presión de los bancos centrales mantiene la cautela en el mercado."
   ],
-  "resumen": "El NQ intenta recuperar terreno con un alza del 0,13% hasta los 26.050 puntos, en una sesión marcada por la alta volatilidad, el alivio en los precios del petróleo y la presión continua sobre los gigantes tecnológicos debido a las dudas sobre la financiación de la IA.",
+  "resumen": "El futuro del Nasdaq 100 cierra el viernes con una subida del 1,17% hasta los 26.320,5 puntos, apoyado por la distensión en los rendimientos del bono a 10 años (4,883%) y el fuerte retroceso del crudo (-5,92%). La recuperación de valores directores como AVGO (+8,75%) y META (+5,84%) contrarresta el tono restrictivo de miembros de la Fed como Waller y Goolsbee, que siguen alertando sobre presiones inflacionistas persistentes.",
   "tono": "Mixto",
-  "tono_motivo": "Los futuros intentan un rebote tras las fuertes caídas recientes, pero persisten las dudas sobre la financiación de la IA y la política de tipos de la Fed.",
+  "tono_motivo": "El rebote técnico diario del NQ y el alivio energético chocan frontalmente con la retórica de endurecimiento monetario de la Reserva Federal.",
   "claves": [
    {
-    "titulo": "Rebote técnico tras el castigo a la IA",
-    "detalle": "Los futuros del Nasdaq intentan recuperar parte del terreno perdido tras el desplome provocado por las preocupaciones sobre la financiación y la deuda en el sector de la inteligencia artificial.",
+    "titulo": "Rebote de alivio en megacapas y semiconductores",
+    "detalle": "El parqué tecnológico frenó la sangría semanal con subidas destacadas en Broadcom (+8,75%), Meta (+5,84%), AMD (+3,33%) y Nvidia (+1,59%).",
     "impacto": "Alto",
     "links": [
      {
-      "title": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5"
+      "title": "BBN Times",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaEJGMWc1clcwdnJHdW9xTnBBZDFGZkRvZGxXd2NqN3FxNTdrNklqNlRrLW9vZk1PNE5IaTNJYmItRkdxWWFEMlRiSzlYMnkzZGc0cm9Vai1XYm4tRkRzWEZHU01qTFY1elN0YWI3VzdUb1Z0Y3NsZ01GNXFwcGRLN2ctZUExdmppSWtsNjdKNVNhUVN6Q1hQTWI1NGhfUElrSHFBT3FONkU0SmhlZm8xUm1MMkdUM3FaUWlaVmdsZVpJdzlDUjNrQVpNWkp5ZUxoY1BUaDk3QVJ0bndyNzlfQkw0amw?oc=5"
      },
      {
-      "title": "SuaraGarut.ID",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40N2pKaFFqQmd2RjZXMVFuWEZwQjAzSFhxSEdwU1YtNzFKOG5aTTBsaFNqOFhFTXc5MFZ2V2Fva1daVEVDbk9adnRZdVBJbjUtUk0yRTAzdlhHYUE4NmpYSFBUb0djbG5ha1hR?oc=5"
-     },
-     {
-      "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Preocupación por la Fed y los tipos",
-    "detalle": "Los inversores digieren un endurecimiento de la política monetaria de la Reserva Federal y previsiones de subidas de tipos de cara a 2027 para combatir la inflación persistente.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "UBS",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0xObzN0WUtNRTh0Z280X19YLWY4YWVrYXd4UnBfNW9FTWNZNi1qOWkyOVBqcU1WSWR6RlQ3enJGSjZpVzNoOUpmRGdvOXU3aGdDaWZJSUJVeWpVYlFLOGlhZ251eDdUaGN6ekpEZXJvbExyNEZjNi1nUDY2V3h4cWZBTzA1endVZU9wY25qb2tibmpPWUpYWGxHZ2Y2d3lTcEtIQnpnYjJwbnJINUtWLVhVTEZiZDNuTkhHME5rMA?oc=5"
+      "title": "Toronto Star",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeEdmdk1DYkQ4N2oyenRfWFM0eGFoOGhTazFlUTR3TktKTHdLLXhXbFE4OGViMXdnMWE3VW9KYmVrVHk3N3NOeHMyYlg5U25jT05nTHRhY2M5TVVFYUY4RlNUWkZQSlhLQVpuUWVKUHVDYURpMDF3eml1SktGaEpxNHZqX3FlUG40bEVjSlMyTnJOdHkyT2RtQWxmZ2hXOElxb2I0U0xZU3BZZmE1bjZuUzFQWEprTGhNdlBrY2tVQjd4X0NnMnAtQ3dyS3JqYjFGRXZSVnJxV1BkcU9Sby1aWk1XTEs?oc=5"
      },
      {
       "title": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5"
-     },
-     {
-      "title": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5"
      }
     ]
    },
    {
-    "titulo": "Alivio temporal por el petróleo",
-    "detalle": "El desplome del crudo WTI hasta los 77,57 dólares ofrece cierto respiro a los valores tecnológicos en la preapertura.",
-    "impacto": "Medio",
+    "titulo": "Waller y Goolsbee advierten de nuevas subidas de tipos",
+    "detalle": "Goolsbee señaló el empeoramiento de la inflación en servicios e infraestructuras de IA, mientras Waller insistió en mantener tipos altos e incluso elevarlos si los precios no ceden.",
+    "impacto": "Alto",
     "links": [
-     {
-      "title": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5"
-     },
      {
       "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
      },
      {
-      "title": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFURllJakczUHBRczN2azRwRVAwU1J6MjNDMHBLRzJzSEJLX1JSSGRRVHNyUzZQX09ZMV80eWVKaXR6RDJiVlRnVWU1UEpzWXozVWFPWEVxb3EybVlqczk2NEswcWRmZVFRNXFBeDYtcGVjTVhUNThuXzc2RUFCdXZOUWZkZHYtSU9UU1NET3hXa0oza2NIQ3lBZENNbm00THc?oc=5"
+      "title": "bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Vb2NxdGVRNGIyTU93TEF5Q1hTX3ZrVTFub0RuY3Qyc3NfZE9scS1SQllXN2w1bWR6bWJDa0VGdGhRdXVLa0d1c1J6dmprOXhqcjZrZA?oc=5"
+     },
+     {
+      "title": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTkRCRmVTREtFNFQ5Wl9jcjhTLXlDeHNzOXltZEtjN1JRbzczRHdYdkdVSmpEbDJtMHRZQmRmeHJITHYzN3hYNjhvYUxBMHBtNk5RTXVhLWdRUms0M3IxM0RmaVZGTGpybFptcEdJOURqeGhnWmdEb2tPaXkxemprN0RkMGEwWUhmcFVJR0dqWENJSU1Dc2d2dDJNRDY?oc=5"
      }
     ]
    },
    {
-    "titulo": "Tensiones políticas y críticas de Trump",
-    "detalle": "Donald Trump arremetió contra la Reserva Federal calificando su política de tipos de interés de 'insana' y acusándola de hundir los mercados.",
+    "titulo": "Desplome del petróleo y respiro en los bonos",
+    "detalle": "El petróleo WTI se hundió un 5,92% hasta 77,06 dólares, facilitando un descenso de 4,6 puntos básicos en el rendimiento del US10Y hasta el 4,883%.",
     "impacto": "Medio",
     "links": [
      {
-      "title": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5"
+      "title": "www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HQjZzQW56ZG1ZSTZkM00zWDZwRXU5SHdTQ09SM21PTEZTa1dQVEJvSlBsV1BidThVOWdyTjlDTWdHbE1GRG9neXVDc2tfVzVlaFdNS3hWVUZuUQ?oc=5"
+     },
+     {
+      "title": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEo4SVlDUEpNMG9sNUFORlMyS25lekgwT0ZEMGFXOU1ObE5nS0tXcHlLQktTY003YklJaG16eEo0dWZ6LXQyVW1HY1E2NlFMYmJiOTdaNExFUjl1U3pVTjNTWUJzUDI4amxnVnlqRFZJWFlUWWlkTE9nYWJ0NXBDcXJfWWtiUjFfalNSWlBoSGtkR1dPVFJDdVd2eEVvSWcxamFpUUZXeGlhQ2xvdWxHeUtJdmhtLWFjNHdYMmxBYno?oc=5"
+     },
+     {
+      "title": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWlFacm4tb25EYU12S2xnV195SzlxbUdHVWtLb29hd0JHcUFfOUVvZnpWZHJvYVE0U1F4d0J2MVVFUndRMWZzc0h3RDlsSDBDSnRxMGUzMmxyb2x3UnVINUlyZGdneTNVVHhwTlVUaFJ1Z2IxVzYtQmtpLUNnWXhwOC1GSnltR1VYaUdpREtnT1ZMaUZZck0zb0ZXbjNPckFDSXlWSVBod0dGc3pmVGpwTDdnYkJaYmlnejRYZmswSXNDMUZabVpFQw?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Waller confirma haber borrado el correo de Trump",
+    "detalle": "El gobernador Waller reconoció haber leído y borrado un correo del presidente Trump en el que este exigía recortes urgentes en el tipo de interés.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Vb2NxdGVRNGIyTU93TEF5Q1hTX3ZrVTFub0RuY3Qyc3NfZE9scS1SQllXN2w1bWR6bWJDa0VGdGhRdXVLa0d1c1J6dmprOXhqcjZrZA?oc=5"
+     },
+     {
+      "title": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Td25Pc19yQWxlU01NWF9hcVlEVzRwSGYzZnBMdDlNVm5JSTkwaWZCc1FhZkRSc3pQWE5yRkZIOHE2RmJkUU1rQWRPSnE1Rlk2eXc4Skp2Sm4wQkhNR0U0Y2VtaXlQakFDa0pKdzQ2UQ?oc=5"
+     },
+     {
+      "title": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Td25Pc19yQWxlU01NWF9hcVlEVzRwSGYzZnBMdDlNVm5JSTkwaWZCc1FhZkRSc3pQWE5yRkZIOHE2RmJkUU1rQWRPSnE1Rlk2eXc4Skp2Sm4wQkhNR0U0Y2VtaXlQakFDa0pKdzQ2UQ?oc=5"
      }
     ]
    }
@@ -91,24 +100,28 @@
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "El mercado analiza las proyecciones y declaraciones de la Reserva Federal tras la reciente subida de tipos de interés.",
+      "texto": "Varios miembros de la Reserva Federal mostraron preocupación por la persistencia de la inflación y defendieron la necesidad de endurecer la política monetaria.",
       "links": [
        {
-        "title": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaWNsejFMcVV3X3FtNlNLcUtpWVpDRFd5MnEza3p3VFNfQmc5Sl9wd3B5bjAxczRmZ0ZaSWdmMHRNaV9jbVZlVUJhMVQtVG8zb2ZGNG1xNFFtWWp1blQzUk9YdXRyTmdXcjNyR0FPNDhKS09ldXBDYjRfbzFmRlRVV0phenRrQVBCd01WOVZrWmFCYV9lb3hrR1ExcDVmSDRqb2RzTldPYjZaYk1qVUFVZ3VpR2pTaEczTmVxaC1yUXhYNXNyajdDTXBMTFd1bnF1M3dOTWg5WnZDTlJacjBPdFVHOXN0cnlONG5NWHVxMG05SWMtVHc?oc=5"
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
        },
        {
-        "title": "whas11.com",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRzd2U0FKNWt5NVZWNndVMmk4ald2NExYZHBlMW5zOEIxR3BfNzF2LTIzV1dLNFZuNnRLaTBiWVRiTVJyQktwY2g5V0NwblBEMDNTVEVKMVlEd09OVER1aG5FMUNNdXllcmFLaDYzSE1TbFU3S2RMa3c5d0YtclJPUXN5RzFweXBnUjZiNi12QnM4TXpZRXMwWlpELWV2UUdheVFFYTVDOE14Yi1ldFlKWkpSNVVUeHNUdXRiQU1oZTJiaGxsRGxua1NBWUVyaldsdVdFN1BWT2trQmVDX0dkSkhiS3c5UlVpSEptZkdfR1RGWEc5?oc=5"
+        "title": "Forbes Middle East",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmFNYnpKZGRBRXB0cE03eGFvalRrTWRodDVkWnBra1FCQURuY3FiWlpHemtpYzA0TXM5Y29BcWUybmxyMVdEdzhFZDV1UFl3ZnhaajVaY0xJQU9SV01lajM0YThJWi1mazF0WjNwc3AwMXR0R3R3cEoyWUFhSXI2ckZWV1BVaEZOZFlCNk9yT3d1MDNnQzdreW12VkJCNm9idG5Hcko1bEJBbHNaT3BWOTFjX3NMeWtLLUlub3Rn?oc=5"
+       },
+       {
+        "title": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2Ric3lNc2Z2ZWNyUU5NWWlnOHFtcE5QM1dwMUJUcTFuTGhKQm1tMjFrbnFYdTJNTmk2VWR6UmI3dGw0Ykw5S2N0TlM1T21VeXN2YXMyTjZ3ai14aG1HQi1mYkliSVFOdUhMVWpDcWtJZXhYTmJWVkM1R25Zd1Fjd0h6YUVpM2RNN1ZoVHJLNlI5UQ?oc=5"
        }
       ]
      },
      {
-      "texto": "Analistas como los de UBS ajustan sus previsiones a dos subidas de tipos adicionales en 2027 debido a la rigidez de la inflación.",
+      "texto": "Lisa Cook defendió la resiliencia del sistema financiero en un entorno de alta volatilidad, mientras el rendimiento a 10 años retrocedió a 4,883%.",
       "links": [
        {
-        "title": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LY19QSzliaTJ0aXpCQ0V6UkNwRUkxODFpdVlBOHRUYWNJTEdfd1ZWZHBJZkVuQ3BqYXFJaktMZWhicGd4SXkwV0h2ZWhndFVhMkptYlpmSjlmRkNWWmwtS2RxSGxaNE9TWGlYVVlmVzVyWFozQUE?oc=5"
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnVEcVVaMG1WM1p5QUJobEpGcmxsTHlrZHVWNzJNVmVkTUVDZ2NBUTA0dzFiY2RzdUdUVzZVWWI1ckV6VDN6Z1ZCUzZOVzVyVF9XdmhRdkltdU56QWw4ZWd2c3AyMWJ4cUo4V0hZTlVoeEUzdmRZTEdObjdjZlRYOTNOeFY4dVZkODQ4eGxRZUJHYW1oQmNXMzdjZ2Y?oc=5"
        }
       ]
      }
@@ -118,28 +131,63 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Gigantes como Nvidia, AMD y Microsoft lideran los movimientos de la sesión tras el severo castigo bursátil provocado por las dudas sobre la deuda ligada a la IA.",
+      "texto": "La estabilización de las acciones ligadas a chips detuvo la venta masiva, aunque firmas de análisis advierten de que las valoraciones y estimaciones para 2027 siguen siendo exigentes.",
       "links": [
        {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5"
+        "title": "BBN Times",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaEJGMWc1clcwdnJHdW9xTnBBZDFGZkRvZGxXd2NqN3FxNTdrNklqNlRrLW9vZk1PNE5IaTNJYmItRkdxWWFEMlRiSzlYMnkzZGc0cm9Vai1XYm4tRkRzWEZHU01qTFY1elN0YWI3VzdUb1Z0Y3NsZ01GNXFwcGRLN2ctZUExdmppSWtsNjdKNVNhUVN6Q1hQTWI1NGhfUElrSHFBT3FONkU0SmhlZm8xUm1MMkdUM3FaUWlaVmdsZVpJdzlDUjNrQVpNWkp5ZUxoY1BUaDk3QVJ0bndyNzlfQkw0amw?oc=5"
        },
        {
-        "title": "Invezz",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dEczVWTXZNX2dCbmEyUG5melI2S3JCbWFQU1QyWUFKX2ZjN0NqZWR3M3FKM3Q1WDNPNHdnQmItZVUtT3hSdEZPMWJfVzUybXNlLTNNUHdpUEljbk1BcFlYTXdoY2FFQTBTVXdzTkhPLWZzVlk0eTA2X1BzLWU4ZEVKVFNrYlpWOUlZeDRxbG1hVkQ5Rk1Cc1ZBWVFXOExVVUVOT1EwQXNKY1FPS2EwRDh5OUFXVVQzeXc?oc=5"
+        "title": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ2tienJsNFhHa1pzaTdYT3BuWTNUTFYtSDZBOWVGNGNtMFFWSGRBNmxRT2w4bWZjS2Y5S1EzRkJZQ0lKYlo1UW5sSjNEakpLM0NHTE0ycnRacDR4aWNwbmRZMW5RanUxd2V5cl94VGhNVkxwWHRaemNQM2lCQ21XLVRDNEQ4d3VVN0VvdU9qLW1TajJ4Y1ducURvbTllMUJqMXFlcXRFcTZOb2RNOTY3Z1lZR1liTWktV2Nzbnl0ZnpYdDhLS3dCX0RFNGNVTVZ3aG1TS3pGUUlqd1k?oc=5"
        },
        {
-        "title": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+        "title": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQlJzclVuQ21NRHFXYmdpZUhOOEY0ZWRzcXV6X2FnR1ZwV3A0aEV1bHNnOUNXZnJUQUxfUU5LM3luNXdVZmFKSEI2R01odXgtajVUdXpHRUtjMGtCV3I4cWMxcy1xZ0lrTVp5cXNWVTJfNVhFOWVWWEhrV3RzT0FzTWxPd1JaQmQwTlR1RV9JTXhUdDhLUldBNXplcDVlOTVjaHdHRV9mWVl1QkJYdE5oZ0NYajEtVUhaZEhpVlZZX0cxLVR5YXAtc0pJUkVvWlhCMXpUUkJTZUhfMUdqNDVwWm1pTk1vZTY3amNjc1BTMVpGbWJiZGFkREdPWEE5YWlucmNmUE14SQ?oc=5"
        }
       ]
      },
      {
-      "texto": "Las grandes tecnológicas también vigilan de cerca la presión regulatoria de Washington sobre la inteligencia artificial de código abierto.",
+      "texto": "El debate sobre la sostenibilidad del gasto en inteligencia artificial y su impacto en las cuentas de Nvidia y AMD continúa abierto tras la reciente corrección semanal.",
       "links": [
        {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5"
+        "title": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQ2tienJsNFhHa1pzaTdYT3BuWTNUTFYtSDZBOWVGNGNtMFFWSGRBNmxRT2w4bWZjS2Y5S1EzRkJZQ0lKYlo1UW5sSjNEakpLM0NHTE0ycnRacDR4aWNwbmRZMW5RanUxd2V5cl94VGhNVkxwWHRaemNQM2lCQ21XLVRDNEQ4d3VVN0VvdU9qLW1TajJ4Y1ducURvbTllMUJqMXFlcXRFcTZOb2RNOTY3Z1lZR1liTWktV2Nzbnl0ZnpYdDhLS3dCX0RFNGNVTVZ3aG1TS3pGUUlqd1k?oc=5"
+       },
+       {
+        "title": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3ZPNDZueVM1STk4VWZLUGJ3eHZmbV92SUVvbHYtb1R4VlhfVDlqZzFHSmVBNDR4eTZOZzJTVjBySlZQNzlsTHpKWGlPZFhjNnBiQlUwMkZJQnFNRjM3dkNlTEpRMG82MWdhRFlNejNRUzFPWGFaTi01eG1fdGlNQjRfOEpsMDBkSVlRVnhpVjItdXQzMTNIcFBqSzFXdklyUlc2Xy1BYlBNYWsxdlZZWndfc2JqNHJqZ3p2VGJlZ1NqcjF6R0NsU1lTZExjT1o3WWZldTZIRXNtMWF4NFBocVdJcWI4ZkwtLXVN?oc=5"
+       },
+       {
+        "title": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xQWRiemdsNExSdUxNc3d6TDNjaDBJWHBtVlhfSnNuRjdNbXVNM2FPXzlHa1NSa1B2RGpHYk5WRjFwbTVLVzdFZFNxT1JVOWRtQXdZUk41QzZSNWtudHpka2VkT2xKRnZsV095QzNJSGY4OGVhbmFrR1VBRnRNdw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Energía y dólar",
+    "puntos": [
+     {
+      "texto": "El crudo WTI cayó un 5,92% en la sesión situándose en 77,06 dólares, acumulando una pérdida semanal del 7,32% que calma temporalmente las presiones de costes.",
+      "links": [
+       {
+        "title": "www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HQjZzQW56ZG1ZSTZkM00zWDZwRXU5SHdTQ09SM21PTEZTa1dQVEJvSlBsV1BidThVOWdyTjlDTWdHbE1GRG9neXVDc2tfVzVlaFdNS3hWVUZuUQ?oc=5"
+       },
+       {
+        "title": "Toronto Star",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeEdmdk1DYkQ4N2oyenRfWFM0eGFoOGhTazFlUTR3TktKTHdLLXhXbFE4OGViMXdnMWE3VW9KYmVrVHk3N3NOeHMyYlg5U25jT05nTHRhY2M5TVVFYUY4RlNUWkZQSlhLQVpuUWVKUHVDYURpMDF3eml1SktGaEpxNHZqX3FlUG40bEVjSlMyTnJOdHkyT2RtQWxmZ2hXOElxb2I0U0xZU3BZZmE1bjZuUzFQWEprTGhNdlBrY2tVQjd4X0NnMnAtQ3dyS3JqYjFGRXZSVnJxV1BkcU9Sby1aWk1XTEs?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "El índice dólar cedió un 0,18% hasta los 105,485 puntos, en una jornada donde Kevin Warsh calificó la fortaleza del billete verde como un freno clave contra la inflación.",
+      "links": [
+       {
+        "title": "FF News",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iQ1Jud0MtbE5zNTBhWlpzYzMzS3l2VWlPb2tFaVpBZnVFXzlaa1p2LU00Tk9haVpaN0JvbmdYZFZIZlBoWHMyay1aMmlGdU52ZDVkM21JWWZiWEJCVkpPVkRTeDA3SW1fcFJLZXcwcTltVUxBb0pJQWt5UQ?oc=5"
        }
       ]
      }
@@ -149,7 +197,107 @@
     "nombre": "Trump",
     "puntos": [
      {
-      "texto": "El expresidente culpó abiertamente a la Reserva Federal del desplome bursátil, afirmando que sus decisiones de tipos destruyen valor en los mercados.",
+      "texto": "Trump arremetió con dureza contra la Reserva Federal acusándola de 'matar el mercado' y calificó de insensata su política de tipos de interés.",
+      "links": [
+       {
+        "title": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "El mandatario anunció una conversación con Vladímir Putin en la que se habría acordado un alto el fuego navideño para finales de diciembre y principios de enero.",
+      "links": []
+     }
+    ]
+   }
+  ],
+  "agenda": [],
+  "riesgos": [
+   "Endurecimiento adicional de la Fed ante una inflación subyacente y de servicios que no cede al ritmo esperado.",
+   "Persistencia de dudas sobre la rentabilidad del despliegue masivo de capital en infraestructuras de inteligencia artificial.",
+   "Tensiones políticas abiertas entre el poder ejecutivo estadounidense y la independencia de la Reserva Federal."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-11-preapertura",
+   "edition": "preapertura",
+   "edition_name": "Previa de la apertura de Nueva York",
+   "generated_at": "2026-12-11T14:04:47Z",
+   "content": {
+    "titular": "El NQ rebota antes de la apertura lastrado por la resaca de la IA y el giro restrictivo de la Fed",
+    "en_pocas_palabras": [
+     "Los futuros del Nasdaq (NQ) intentan rebotar un 0,13% tras sufrir una fuerte caída previa impulsada por los temores en torno a la financiación de la inteligencia artificial (IA).",
+     "La Reserva Federal (el banco central de EE. UU., también conocido como Fed) ha adoptado un tono más restrictivo ante la inflación persistente, lo que preocupa a los inversores sobre los tipos de interés.",
+     "La caída de los precios del petróleo (WTI) ofrece algo de alivio a los valores tecnológicos, mientras el rendimiento de los bonos a 10 años desciende.",
+     "Donald Trump ha criticado duramente a la Reserva Federal en redes sociales por sus recientes decisiones de política monetaria."
+    ],
+    "resumen": "El NQ intenta recuperar terreno con un alza del 0,13% hasta los 26.050 puntos, en una sesión marcada por la alta volatilidad, el alivio en los precios del petróleo y la presión continua sobre los gigantes tecnológicos debido a las dudas sobre la financiación de la IA.",
+    "tono": "Mixto",
+    "tono_motivo": "Los futuros intentan un rebote tras las fuertes caídas recientes, pero persisten las dudas sobre la financiación de la IA y la política de tipos de la Fed.",
+    "claves": [
+     {
+      "titulo": "Rebote técnico tras el castigo a la IA",
+      "detalle": "Los futuros del Nasdaq intentan recuperar parte del terreno perdido tras el desplome provocado por las preocupaciones sobre la financiación y la deuda en el sector de la inteligencia artificial.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5"
+       },
+       {
+        "title": "SuaraGarut.ID",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40N2pKaFFqQmd2RjZXMVFuWEZwQjAzSFhxSEdwU1YtNzFKOG5aTTBsaFNqOFhFTXc5MFZ2V2Fva1daVEVDbk9adnRZdVBJbjUtUk0yRTAzdlhHYUE4NmpYSFBUb0djbG5ha1hR?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+       }
+      ]
+     },
+     {
+      "titulo": "Preocupación por la Fed y los tipos",
+      "detalle": "Los inversores digieren un endurecimiento de la política monetaria de la Reserva Federal y previsiones de subidas de tipos de cara a 2027 para combatir la inflación persistente.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "UBS",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0xObzN0WUtNRTh0Z280X19YLWY4YWVrYXd4UnBfNW9FTWNZNi1qOWkyOVBqcU1WSWR6RlQ3enJGSjZpVzNoOUpmRGdvOXU3aGdDaWZJSUJVeWpVYlFLOGlhZ251eDdUaGN6ekpEZXJvbExyNEZjNi1nUDY2V3h4cWZBTzA1endVZU9wY25qb2tibmpPWUpYWGxHZ2Y2d3lTcEtIQnpnYjJwbnJINUtWLVhVTEZiZDNuTkhHME5rMA?oc=5"
+       },
+       {
+        "title": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc295UUQ2bmZtZVlMUS1kM0lmaFJDQThXVFVzRXFmN2lJTExaWjhkQVJyYlNoSXk2TmUyN1pTdjZCX3k2cURXZWl3VmhLNlU5bTV6SzFFRXlDYTl3Qmw1VW50RDB3ZWx0ZG9QRjhlYjVIX3ZJb3BJWU1QazBRMHpWb3VKYVlhMWZjWWtDY1A2XzRfalB2RmpzYV8zWk5OSjBSbnRjSTVKZFJRXzJDbEE?oc=5"
+       },
+       {
+        "title": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkdySjZGMTc5eG0wdWRodEZKa3h3ek4xMFlldzlvWDFNYm5ILWUxZHdTT1ptSGJTVnFhQ2REeWR5Sl85VnJOYTZiVGFNSkloTHZYZWMtYnZ2S3BZblZrWHJiSHo5eUxLRWdsUDBfZWRRNVFodzJxZDBaYXNReGt5OXN2TTA?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Alivio temporal por el petróleo",
+      "detalle": "El desplome del crudo WTI hasta los 77,57 dólares ofrece cierto respiro a los valores tecnológicos en la preapertura.",
+      "impacto": "Medio",
+      "links": [
+       {
+        "title": "Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGlfZzZjeTN3bEhKUkVJWGFkbkpLbTA3bEd2Ukhwei16dnlmM3BwamdxVUs2OHZOTDJpNVoxT08yX0V6SVNfcXNBZ19tTnRieDJqMVFLN2huMnBjTWJwUDhzaUV5dUZkdF9FT2lFMm5EYjdBdGFiSXZPVGpvMWw2bzhlbXFWYU56Rm5VUmUzTFZGOUlDTzJHYmI0TlBQNGsza04ydV9kcWlMSXRmTkVCbkxLc0M2VFZiSnp3RmxR?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+       },
+       {
+        "title": "Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmFURllJakczUHBRczN2azRwRVAwU1J6MjNDMHBLRzJzSEJLX1JSSGRRVHNyUzZQX09ZMV80eWVKaXR6RDJiVlRnVWU1UEpzWXozVWFPWEVxb3EybVlqczk2NEswcWRmZVFRNXFBeDYtcGVjTVhUNThuXzc2RUFCdXZOUWZkZHYtSU9UU1NET3hXa0oza2NIQ3lBZENNbm00THc?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Tensiones políticas y críticas de Trump",
+      "detalle": "Donald Trump arremetió contra la Reserva Federal calificando su política de tipos de interés de 'insana' y acusándola de hundir los mercados.",
+      "impacto": "Medio",
       "links": [
        {
         "title": "Yahoo Finance",
@@ -157,23 +305,95 @@
        }
       ]
      }
+    ],
+    "secciones": [
+     {
+      "nombre": "Fed y tipos",
+      "puntos": [
+       {
+        "texto": "El mercado analiza las proyecciones y declaraciones de la Reserva Federal tras la reciente subida de tipos de interés.",
+        "links": [
+         {
+          "title": "KVUE",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaWNsejFMcVV3X3FtNlNLcUtpWVpDRFd5MnEza3p3VFNfQmc5Sl9wd3B5bjAxczRmZ0ZaSWdmMHRNaV9jbVZlVUJhMVQtVG8zb2ZGNG1xNFFtWWp1blQzUk9YdXRyTmdXcjNyR0FPNDhKS09ldXBDYjRfbzFmRlRVV0phenRrQVBCd01WOVZrWmFCYV9lb3hrR1ExcDVmSDRqb2RzTldPYjZaYk1qVUFVZ3VpR2pTaEczTmVxaC1yUXhYNXNyajdDTXBMTFd1bnF1M3dOTWg5WnZDTlJacjBPdFVHOXN0cnlONG5NWHVxMG05SWMtVHc?oc=5"
+         },
+         {
+          "title": "whas11.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRzd2U0FKNWt5NVZWNndVMmk4ald2NExYZHBlMW5zOEIxR3BfNzF2LTIzV1dLNFZuNnRLaTBiWVRiTVJyQktwY2g5V0NwblBEMDNTVEVKMVlEd09OVER1aG5FMUNNdXllcmFLaDYzSE1TbFU3S2RMa3c5d0YtclJPUXN5RzFweXBnUjZiNi12QnM4TXpZRXMwWlpELWV2UUdheVFFYTVDOE14Yi1ldFlKWkpSNVVUeHNUdXRiQU1oZTJiaGxsRGxua1NBWUVyaldsdVdFN1BWT2trQmVDX0dkSkhiS3c5UlVpSEptZkdfR1RGWEc5?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "Analistas como los de UBS ajustan sus previsiones a dos subidas de tipos adicionales en 2027 debido a la rigidez de la inflación.",
+        "links": [
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LY19QSzliaTJ0aXpCQ0V6UkNwRUkxODFpdVlBOHRUYWNJTEdfd1ZWZHBJZkVuQ3BqYXFJaktMZWhicGd4SXkwV0h2ZWhndFVhMkptYlpmSjlmRkNWWmwtS2RxSGxaNE9TWGlYVVlmVzVyWFozQUE?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Gigantes como Nvidia, AMD y Microsoft lideran los movimientos de la sesión tras el severo castigo bursátil provocado por las dudas sobre la deuda ligada a la IA.",
+        "links": [
+         {
+          "title": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5"
+         },
+         {
+          "title": "Invezz",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dEczVWTXZNX2dCbmEyUG5melI2S3JCbWFQU1QyWUFKX2ZjN0NqZWR3M3FKM3Q1WDNPNHdnQmItZVUtT3hSdEZPMWJfVzUybXNlLTNNUHdpUEljbk1BcFlYTXdoY2FFQTBTVXdzTkhPLWZzVlk0eTA2X1BzLWU4ZEVKVFNrYlpWOUlZeDRxbG1hVkQ5Rk1Cc1ZBWVFXOExVVUVOT1EwQXNKY1FPS2EwRDh5OUFXVVQzeXc?oc=5"
+         },
+         {
+          "title": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "Las grandes tecnológicas también vigilan de cerca la presión regulatoria de Washington sobre la inteligencia artificial de código abierto.",
+        "links": [
+         {
+          "title": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHVLeGZfM2Y0VzRQYVAxX2xxVDlWTVpKeF9rRnVVcFhWRVQtVWN3anUyenlZU21GTEs1LWlRNG9VQ3N4Z3BLZzhMLXRlWm5hNW9rMGJWTUhqWVZONE9vS2dCd0EzSGlsQlItUVlyc0NXRW5DWXJsU0k2UlQ3U3VDZ25ocWFqYmN1Y0RtYlZlNjhOZG0zSndDbURrQlJMUnBuNFM2UGpfWU94RmZKOHBnSjlHZXJRcDlrWHRGNFhYNUw2MXhoY1dkRnpmLTB3ekVva2NDSXhzWVFzcnp0MHItNFh4SUhfOURsRU44MDlfQ3lNdng1SGpzS0lRQUwzZXBJODhlTU5fRkhFdw?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "El expresidente culpó abiertamente a la Reserva Federal del desplome bursátil, afirmando que sus decisiones de tipos destruyen valor en los mercados.",
+        "links": [
+         {
+          "title": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "agenda": [
+     {
+      "hora": "Vie 20:00",
+      "evento": "Intervención de Waller (miembro del FOMC)",
+      "por_que_importa": "Sus palabras pueden dar más pistas sobre la futura senda de los tipos de interés de la Reserva Federal."
+     }
+    ],
+    "riesgos": [
+     "Un endurecimiento mayor al esperado por parte de la Reserva Federal que continúe asfixiando la financiación del sector tecnológico y de la IA.",
+     "La alta volatilidad en los pesos pesados del índice, especialmente en semiconductores como Nvidia y AMD.",
+     "La incertidumbre macroeconómica global y su impacto directo en los rendimientos de los bonos y el dólar."
     ]
    }
-  ],
-  "agenda": [
-   {
-    "hora": "Vie 20:00",
-    "evento": "Intervención de Waller (miembro del FOMC)",
-    "por_que_importa": "Sus palabras pueden dar más pistas sobre la futura senda de los tipos de interés de la Reserva Federal."
-   }
-  ],
-  "riesgos": [
-   "Un endurecimiento mayor al esperado por parte de la Reserva Federal que continúe asfixiando la financiación del sector tecnológico y de la IA.",
-   "La alta volatilidad en los pesos pesados del índice, especialmente en semiconductores como Nvidia y AMD.",
-   "La incertidumbre macroeconómica global y su impacto directo en los rendimientos de los bonos y el dólar."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-11-manana",
    "edition": "manana",
@@ -1761,149 +1981,6 @@
      "Un mensaje más agresivo de la Fed en su reunión de tipos que empuje la rentabilidad del bono a 10 años por encima del 5%.",
      "Que se reanude la presión vendedora en el sector de la inteligencia artificial tras el toque de campana en Nueva York.",
      "Incertidumbre política persistente en torno a las amenazas de un posible cierre del gobierno estadounidense."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-08-manana",
-   "edition": "manana",
-   "edition_name": "Edición de mañana",
-   "generated_at": "2026-12-08T06:02:52Z",
-   "content": {
-    "titular": "El Nasdaq se desploma por el batacazo de Tesla y Nvidia ante la inminente decisión de tipos de la Fed",
-    "en_pocas_palabras": [
-     "Las acciones de tecnología y los fabricantes de chips han sufrido fuertes caídas arrastradas por problemas en gigantes como Nvidia y Tesla.",
-     "Esta debilidad coincide con la cercanía de la reunión de la Reserva Federal (la Fed), que es el banco central de Estados Unidos.",
-     "La Fed decidirá sobre los tipos de interés, que es el precio del dinero que afecta a toda la economía y a los préstamos.",
-     "Además, el mercado vigila la incertidumbre sobre la inteligencia artificial y la subida de la volatilidad, lo que genera dudas en el futuro del Nasdaq."
-    ],
-    "resumen": "El NQ busca frenar sus caídas presionado por el desplome de Tesla y el sector de chips tras los problemas de Nvidia. Los inversores mantienen la cautela y la volatilidad aumenta a la espera de la decisión sobre tipos de la Fed.",
-    "tono": "Negativo",
-    "tono_motivo": "El NQ arrastra pérdidas semanales y mensuales lastrado por el desplome de valores tecnológicos clave como Tesla y Nvidia ante la incertidumbre previa a la Fed.",
-    "claves": [
-     {
-      "titulo": "Desplome tecnológico y de chips",
-      "detalle": "Tesla cayó más de un 10% y el sector de semiconductores se hundió arrastrado por Nvidia, afectada por recortes de precio objetivo y preocupaciones en China.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "富途牛牛",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzhsSGpNX0taN1pBNWw5ZkxQV0tZWF9Db2pZUkxsTEprMmdJTFdDNWVSeG0xVVJwTi1ycnJZYlVWUnRTWFhLMEdfcndDRGJtLTFNZmdmaURMeFFneGl3ZXkxeWlLeXI3OVhSMGVOVFJMVlVaQUdEalFQV0lQZlk5TkFBX052NDMxaTZuaWVtczlXMnUtRG9sQzl4elB5TThZaUhFcm9TTEE?oc=5"
-       },
-       {
-        "title": "Stocks Down Under",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pLVNPSi1uU3RFbWVoZXl0OHhtWkFVYlhvb1IydlJJc2FFXy1MTWJQTXJ1cEhuT0hWZHBtRHhHdE5OV1V1NjBZTW1vVmQ0dXR2bmpvN21BSGNFVVY4SzFMczB2ZTJXaVNob1c4TzJHOTlnQTRfbElMNHJDcHQ?oc=5"
-       },
-       {
-        "title": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uWkQ1VzJKc2hnMFNXMUw5YXZnckdnNWQtMkotWW9FcTBncGo1ZzdxZkNRSVZTY2RMM3dhdkFJX3BxTjJCZG9XMUZJbWZpcXQtcEt0Sm1neTFsZVlvRkpOcW13?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Cita clave con la Reserva Federal",
-      "detalle": "Los mercados aguardan la decisión de tipos de interés, el comunicado y las proyecciones económicas del FOMC en un contexto de inflación persistente.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
-       },
-       {
-        "title": "FOREX.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPenhkelBtVndrWTJkZmZ3YXk2ZHhfQ0dzVGFQVUV1LVVVOVNfalgwdlFpRDR1TEM4SGpzbFBseUt1VFdlVkZ4c0MxM29kWGZpbTNGNW5WRHBodDV3NXBFU0YwTE9ZUjJoU3ZPdzg4NEpxdzRmaUJtejFzbHZzUEp4Vk5nSjdPZ1E0UnZfNzhOWlc4S1BkZ091aTdmbWtvejVlNlotag?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Aumento de la volatilidad",
-      "detalle": "El índice de volatilidad VIX registra una subida destacada del 7,34% en la sesión, reflejando el nerviosismo de los inversores.",
-      "impacto": "Alto",
-      "links": []
-     },
-     {
-      "titulo": "Presión política sobre los tipos",
-      "detalle": "Donald Trump ha criticado duramente a la Reserva Federal señalando que los tipos de interés son demasiado altos y exigiendo un recorte drástico.",
-      "impacto": "Medio",
-      "links": []
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "Se espera la decisión sobre los tipos de interés de la Fed y las nuevas proyecciones del FOMC en medio de opiniones divididas sobre un posible rescate a los mercados.",
-        "links": [
-         {
-          "title": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
-         },
-         {
-          "title": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTgtRnBZZ2dpc01KdW5KOVNrNUZUeExrMl9WX3FpTnU1dG43MGpMdXlWTE5mZmhuN2RQTnE5NUY4dWMyQTBzdDMtdEhjajZHQ2d0cTlYZzZuT0tVQS1TOWNETUZrS3ozdWZTa1kxMlpoOERFQnV2MTlCMzdpSXM0all2ZWtFZlRjanBqdk1Xaw?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Tesla se desplomó un 10,36% y Nvidia cedió un 5,72% en una jornada de fuertes ventas en semiconductores y dudas sobre la inteligencia artificial.",
-        "links": [
-         {
-          "title": "富途牛牛",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzhsSGpNX0taN1pBNWw5ZkxQV0tZWF9Db2pZUkxsTEprMmdJTFdDNWVSeG0xVVJwTi1ycnJZYlVWUnRTWFhLMEdfcndDRGJtLTFNZmdmaURMeFFneGl3ZXkxeWlLeXI3OVhSMGVOVFJMVlVaQUdEalFQV0lQZlk5TkFBX052NDMxaTZuaWVtczlXMnUtRG9sQzl4elB5TThZaUhFcm9TTEE?oc=5"
-         },
-         {
-          "title": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Apple destaca positivamente consolidándose como un valor refugio y superconsumidor gracias a su ciclo de actualizaciones y recompra de acciones.",
-        "links": [
-         {
-          "title": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HTTVHLWRwVjhSc3JRZWc5Q1lhWE5IV2p5Nm5wdUZBQkhLWDJPNHZuMXNTU0l5N2xpYlUtSmtzWkxlY0oxMXUzMXRhN2lranI5dkFoRkExYlVHaFpaNWVaVEtnRUhOWC1xS3l6a2lLdDFwdGFGTHc?oc=5"
-         },
-         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "Donald Trump arremetió contra el nivel de los tipos de interés de la Reserva Federal, asegurando que lastran la economía y exigiendo una bajada agresiva.",
-        "links": []
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Mié 20:00",
-      "evento": "Decisión de tipos de la Fed y Proyecciones económicas del FOMC",
-      "por_que_importa": "Fijará el precio oficial del dinero y marcará la dirección de los mercados a corto plazo."
-     },
-     {
-      "hora": "Mié 20:30",
-      "evento": "Rueda de prensa del FOMC",
-      "por_que_importa": "Los inversores buscarán pistas sobre los futuros recortes de tipos y la salud económica de EE. UU."
-     }
-    ],
-    "riesgos": [
-     "Un tono más duro de lo esperado por parte de la Reserva Federal en su decisión de tipos.",
-     "La continuidad de las ventas masivas en los gigantes tecnológicos y de semiconductores.",
-     "Un repunte adicional de la volatilidad (VIX) que acelere las salidas de capital del NQ."
     ]
    }
   }
