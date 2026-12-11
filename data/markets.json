@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T22:22:49Z",
+ "updated_at": "2026-12-11T22:27:33Z",
  "main": [
   {
    "sym": "NQ",
    "name": "Nasdaq 100 (futuro)",
-   "price": 26348.25,
+   "price": 26348.5,
    "prev_close": 26015.0,
    "d": 1.28,
    "w": -2.19,
-   "m": -2.78,
+   "m": -2.77,
    "mode": "pct",
    "market_time": "2026-12-11T21:59:59Z",
    "spark": [
@@ -41,7 +41,7 @@
     26713.0,
     26884.25,
     26015.0,
-    26348.25
+    26348.5
    ],
    "currency": "USD",
    "stale": false
