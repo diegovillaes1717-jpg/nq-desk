@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, impulsando selectivamente al Nasdaq 100. El mercado ha reaccionado con optimismo moderado ante la demanda sostenida de IA, aunque algunas empresas sufrieron castigos por expectativas no cumplidas.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, aunque con caídas notables en beneficios para Meta y Alphabet. El mercado del Nasdaq ha reaccionado de forma selectiva, premiando los valores impulsados por la demanda de IA y la resistencia en el consumo.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Sólido beat impulsado por ventas",
-    "resumen": "Presentó un beneficio por acción real de 5.66 superando el estimado de 4.94, gracias al crecimiento en ventas y gasolinas, provocando una reacción positiva en bolsa.",
+    "titulo": "Sólido crecimiento y superación de expectativas",
+    "resumen": "Costco presentó un BPA de 5.66 superando el estimado de 4.94, impulsado por ventas robustas y crecimiento de socios, lo que llevó la acción al alza.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados en línea con las previsiones",
+    "resumen": "Adobe reportó un BPA real de 6.38 frente al estimado de 6.32, mostrando estabilidad y manteniendo la confianza de los inversores.",
+    "resultado": "En línea",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Fuerte subida por IA",
-    "resumen": "BPA real de 3.91 superando la estimación de 3.82, impulsado por el auge de los chips de inteligencia artificial y una recompra de acciones de 20 mil millones que hizo saltar las acciones.",
+    "titulo": "Fuerte impulso por la demanda de IA",
+    "resumen": "Broadcom superó expectativas con un BPA de 3.91 y anunció una recompra de 20 mil millones, disparando las acciones en operaciones extendidas.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Reportó un BPA real de 6.38 cumpliendo casi exacto con el estimado de 6.32, generando estabilidad en la cotización de la compañía.",
-    "resultado": "Supera",
-    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nuevos máximos por demanda",
-    "resumen": "Cerró trimestre con un BPA real de 2.68 frente a los 2.47 estimados, superando previsiones un 8.3% y manteniendo el apetito alcista en el sector tecnológico.",
+    "titulo": "Nuevo informe trimestral sólido",
+    "resumen": "Nvidia registró un BPA de 2.68 superando los 2.47 esperados, reafirmando su liderazgo en el sector tecnológico y de semiconductores.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de Micron Technology (MU) el 17 dic y el inicio de la temporada masiva con Netflix, Meta y Microsoft a finales de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos futuros sobre IA y las valoraciones de las grandes tecnológicas en la próxima temporada de reportes.",
-  "sig": "4004bd111f22d9",
-  "generated_at": "2026-12-11T09:00:39Z"
+  "proximos": "Los próximos resultados importantes llegarán con Micron (MU) el 17 de diciembre de 2026 y la avalancha de grandes tecnológicas a finales de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda en inteligencia artificial y las guías de ingresos para el primer trimestre de 2027 en los gigantes del Nasdaq.",
+  "sig": "557f49e2b4d17f",
+  "generated_at": "2026-12-11T12:01:20Z"
  },
  "updated_at": "2026-12-11T06:19:46Z"
 }
