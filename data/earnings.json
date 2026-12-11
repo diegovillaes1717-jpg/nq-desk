@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, aunque con caídas notables en beneficios para Meta y Alphabet. El mercado del Nasdaq ha reaccionado de forma selectiva, premiando los valores impulsados por la demanda de IA y la resistencia en el consumo.",
+  "resumen": "Las últimas publicaciones de tecnológicas y grandes valores han batido expectativas, destacando la solidez de Broadcom y Costco junto al impulso continuo de Nvidia. La reacción general ha sido positiva, respaldando la estabilidad del Nasdaq 100 gracias a la fortaleza del ciclo de semiconductores e inteligencia artificial.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Sólido crecimiento y superación de expectativas",
-    "resumen": "Costco presentó un BPA de 5.66 superando el estimado de 4.94, impulsado por ventas robustas y crecimiento de socios, lo que llevó la acción al alza.",
+    "titulo": "Sólido batacazo al alza en beneficios",
+    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (sorpresa del 14.5%) impulsado por ventas en EE.UU. y combustible. Las acciones y el sentimiento respondieron al alza pese al debate sobre el ritmo de membresías.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
+    "empresa": "Broadcom",
+    "titulo": "Impulso en chips de IA y recompra masiva",
+    "resumen": "Presentó un BPA de 3.91 frente al 3.83 esperado y autorizó una recompra de 20.000 millones de dólares. La acción reaccionó con fuertes subidas en el mercado fuera de horas gracias a la demanda de IA.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Resultados en línea con las previsiones",
-    "resumen": "Adobe reportó un BPA real de 6.38 frente al estimado de 6.32, mostrando estabilidad y manteniendo la confianza de los inversores.",
+    "titulo": "Resultados ligeramente por encima de lo previsto",
+    "resumen": "Alcanzó un BPA de 6.38 frente a los 6.33 estimados, registrando una ligera sorpresa positiva del 0.8%. El mercado mostró una reacción moderada al cumplir las expectativas sin grandes desvíos.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Fuerte impulso por la demanda de IA",
-    "resumen": "Broadcom superó expectativas con un BPA de 3.91 y anunció una recompra de 20 mil millones, disparando las acciones en operaciones extendidas.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nuevo informe trimestral sólido",
-    "resumen": "Nvidia registró un BPA de 2.68 superando los 2.47 esperados, reafirmando su liderazgo en el sector tecnológico y de semiconductores.",
+    "titulo": "Bate previsiones en plena demanda de centros de datos",
+    "resumen": "Entregó un BPA de 2.68 frente al estimado de 2.48, superando por un 8.3%. El reporte reafirmó el liderazgo del sector, manteniendo un peso determinante en el movimiento del índice.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Micron (MU) el 17 de diciembre de 2026 y la avalancha de grandes tecnológicas a finales de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda en inteligencia artificial y las guías de ingresos para el primer trimestre de 2027 en los gigantes del Nasdaq.",
-  "sig": "557f49e2b4d17f",
-  "generated_at": "2026-12-11T12:01:20Z"
+  "proximos": "El foco inmediato está en Micron (MU) el 17 dic, antes del inicio del grueso de las 'megacaps' con Netflix el 19 ene, y Microsoft, Meta, Tesla y ASML el 27 ene.",
+  "que_vigilar": "Vigilar si la guía de semiconductores de Micron sostiene el optimismo sobre el gasto en infraestructura de inteligencia artificial de cara a los resultados de las grandes tecnológicas en enero.",
+  "sig": "9febbf590289fa",
+  "generated_at": "2026-12-11T15:02:27Z"
  },
  "updated_at": "2026-12-11T12:20:22Z"
 }
