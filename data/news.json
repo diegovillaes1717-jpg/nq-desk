@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-11T00:18:49Z",
+ "updated_at": "2026-12-11T00:23:41Z",
  "items": [
+  {
+   "id": "0e30f4e594e011",
+   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+   "source": "CNBC",
+   "date": "2026-12-11T00:22:24Z",
+   "score": 3.0,
+   "category": "Fed y tipos"
+  },
   {
    "id": "f43fef74cc9253",
    "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
@@ -130,16 +140,6 @@
    "date": "2026-12-10T23:19:28Z",
    "score": 14,
    "category": "Macro"
-  },
-  {
-   "id": "0e30f4e594e011",
-   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "summary": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
-   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "source": "CNBC",
-   "date": "2026-12-10T23:14:15Z",
-   "score": 3.0,
-   "category": "Fed y tipos"
   },
   {
    "id": "ca570e350ccd58",
@@ -532,16 +532,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5598fbf38402ca",
-   "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-12-10T21:52:00Z",
-   "score": 9,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "37dca56b4c32fd",
    "title": "Stocks tank after Fed hikes rates again",
    "summary": "",
@@ -549,6 +539,16 @@
    "source": "The Hill",
    "date": "2026-12-10T21:52:00Z",
    "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "5598fbf38402ca",
+   "title": "Dow Jones Futures: Market Dives In Ugly Day Two Fed Reaction; Nvidia Nears Lows As Recent Buys Buckle",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlZiT0g4NUtJRE50RU5lcUpROWVnNGQ1c2xwMVV3b0ptU2JKNlVtZ1gyZ193ZkE1X25vbmhBeThOTFNTSjByeVhUTF9fVlNkdFNGS1dxN2xXLVVmQm9jWHVXVGppT1ZpQjFnU3ZkUTY2cXpaZ3pFcnNMT0VRSUZjcFVJZzZsalFFbTZzUDA4WnQyR3NLTU9LNlRoN0gwV292UENhRHFlclVZUGFwaUdnT0dkMVY?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-10T21:52:00Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -1122,6 +1122,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "fe9ed46c19085f",
+   "title": "Stocks slump, dollar jumps as inflation boosts US rate hike bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZzhzb2JzX0RSdlhWVFEzLXFOTHNleWdreWFrT3htTHhCajlzS3I2TVZLcnZxQV82UFdCb0NkUXJ1djVaNG9FRVZCOERVcHZoLWFLTXFLdlE3cmNuYl9vWnpfMV9HQ0NJYV96ZjB6ei1sOU5leFV5QktmaThkWmVFeGQtMHRubUJNbnJqQjZNOFNZcjJVU20xTw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-10T20:36:03Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "9797b1bf6525fc",
    "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
    "summary": "",
@@ -1188,16 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56cC1aVjhzRnZJd3hFczVzLTJkVmt4dEN5TDEtQ3Fuam4zNHVJc1dGSTQzY2xvYW9EM01TdllPdEY3b1BKSm40UVRseE4wR3QwX0pXdzIzak9Lc1Rjb3A5NVVObzA2ejA5UGE1XzNyX0UxOWJYMnc?oc=5",
    "source": "Axios",
    "date": "2026-12-10T20:18:08Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "fd6c2ee3e9211f",
-   "title": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRHNCZzJicXZRRlpvSW5OZEF5WE1laXZMVTZFWHJIQlo3VWtHWDdqSUIzdFlyX3RpZW0tc2ltaEY4R19ISVRCdnVuazdvYVBUWVJ6c19rQ2g0TllIWThWc2VYQzYtWF9URnNWTmtlajZBamUxR28zeXJucTJoYXRTRllEcHVfajdPQ3YwTTFYWnZKb2lWdVdvUmZ1N25aWDdidFZZemJZRFhLU1Jydi1CcjJldHBzZlNtTnlCRU9jYlJBLWJ4UDc5TnRndlBJWG9FOFVDTEIzdTQ5MW8?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-10T20:17:01Z",
    "score": 3,
    "category": "Tecnológicas"
   }
