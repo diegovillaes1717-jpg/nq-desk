@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-11T21:39:48Z",
+ "updated_at": "2026-12-11T21:44:32Z",
  "items": [
+  {
+   "id": "1e00e702c518ff",
+   "title": "Equities fall again on inflation, interest rate fears",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWnlXaTV1N3dLSFNtaTA2NmYtYnNhaVpUUnRLTjlldUNXSVJQZ3NDQVY0M0ZVRW1LUmN2VUpONGZuLXhWV09tM0JHTENUTzlaLXRtU1I4ZUU5RWJ6eDJQaWp3elI5VTdqMEw1RFBQaHlfUjBLX2VqSERmVmM1dmlEWVBydHZ3emRNRXZvaA?oc=5",
+   "source": "Courthouse News Service",
+   "date": "2026-12-11T21:41:08Z",
+   "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "4fb0f1acd8d898",
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-11T21:41:00Z",
+   "score": 5.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "6afdde66e3e2f7",
+   "title": "Morgan Stanley Warns US-China AI Race Could Spark New Trade War by Mid-2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmhXbGhYNzliNkFkSXdQWVZSNEp1UHNVa29IaWhaTXBTeUJmWDRoMjZGdU50c29mczhWM2xQLUxSdWV3bDh6aG9DZXRmSElJTURPTkZLQU1SUHI3TV9oYkZIM2pIY3Q1bjllRTNQTV9uWldMdnZuUXBULXlWZnVSYg?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-11T21:37:00Z",
+   "score": 8,
+   "category": "Tecnológicas"
+  },
   {
    "id": "ece80727883f9f",
    "title": "Nvidia is giving newer hires extra stock after its shares plunged",
@@ -313,10 +343,10 @@
   },
   {
    "id": "1254bdbdcdd803",
-   "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\" - Tri-City Herald",
+   "title": "Fed's Waller says he read email on rate demands from Trump, and \"deleted it\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaDNjU1M3UkZFV2U2UGlXS0RXdnNzeXdwczhxcjdzSEROeUo1bmtLaGRuMm9BMk9iMWQ5TmRoeFhiQmtSN0pPRTNpSFVMMEJOZkh0dHNtM2puWTdUYS1aQXVGNHFUUDZya3lyZmpPNlIxd1VnTFJSOHMwbU85Tm1lWUNpb0NPQQ?oc=5",
-   "source": "Google News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPXzBJQ2h5NzVDMnVUZmNMUEtwVjR2S3RqMmlSbk1lQ2JaeWpmdmxjejQ1bllMWi11TFl4QnZ6MEh3THY4OXFCN09tQ2M5TXlqRmdZSG1WQ2ZDN0ROd3BLM1lXdG9fWVFjZlNja3AxTXFwcC1ZdlJPaXNDTFlxQW16NDFaYw?oc=5",
+   "source": "Rock Hill Herald",
    "date": "2026-12-11T20:19:03Z",
    "score": 5,
    "category": "Fed y tipos"
@@ -452,16 +482,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "71f07088b04f80",
-   "title": "SA Asks: Is Nvidia's stock a buy right now? (NVDA:NASDAQ)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXgzY3FaSk9ra3pteV84MFlpNExZVnAwOVgzR0lnc3VpN1JNcUh5VkVVUV9oZVFzbGZuazdPdGN0TXpIRE0yNV8zZENITlZRR2dIT3ZSS2dtVGJFblBVdS1hcnFXTjJmcmtiY1poSzY5STZ5Y0lqU0FuanZvWTNkZnJyQ3Y?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-11T19:59:52Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "32a2d6163f1ebd",
    "title": "SA Asks: Is Nvidia's stock a buy right now?",
    "summary": "",
@@ -469,6 +489,16 @@
    "source": "TradingView",
    "date": "2026-12-11T19:59:52Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "71f07088b04f80",
+   "title": "SA Asks: Is Nvidia's stock a buy right now? (NVDA:NASDAQ)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNXgzY3FaSk9ra3pteV84MFlpNExZVnAwOVgzR0lnc3VpN1JNcUh5VkVVUV9oZVFzbGZuazdPdGN0TXpIRE0yNV8zZENITlZRR2dIT3ZSS2dtVGJFblBVdS1hcnFXTjJmcmtiY1poSzY5STZ5Y0lqU0FuanZvWTNkZnJyQ3Y?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-11T19:59:52Z",
+   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -529,16 +559,6 @@
    "source": "The Motley Fool",
    "date": "2026-12-11T19:42:01Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2b317b67e3d4a0",
-   "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-11T19:41:47Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -710,6 +730,16 @@
    "date": "2026-12-11T18:59:20Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "337c0721765c8b",
+   "title": "S&P, Nasdaq Rallies Stall as Markets Ready for the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVU9KQ0VlbURKZHFwdlFPbXBGaXNHV0Y0MnVZZlFhOXVPTlBBMVE2RVNoTXFVeVJmTm16NnJTRWRyZC1nTGxsVnVxSUEybTdWbVU5M3RhRExQTGhiUUVDOTZaWThLREVzbFhPNWdZWWt4dU5oanBPdmNsdHRGNm5EZGx3dUNzQUw1ZWJ5dlJCNlFoYjY3UUcxM25QYjc3bWVqaFRRazFR?oc=5",
+   "source": "www.stonex.com",
+   "date": "2026-12-11T18:56:14Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "e1684e0aa83af6",
@@ -952,6 +982,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2b317b67e3d4a0",
+   "title": "Tech Rout Calms as Nvidia Lifts Chip Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-11T18:11:46Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "8bf98e6f1672cc",
    "title": "Nvidia: Your Money Isn't Safe Here (NASDAQ:NVDA)",
    "summary": "",
@@ -1122,21 +1162,21 @@
    "category": "Macro"
   },
   {
-   "id": "ca68e6b6995774",
-   "title": "What Could the Yearly Nasdaq-100 Overhaul and Anthropic's December 21 Entry Mean for Invesco QQQ Trust (NASDAQ:QQQ) Holders?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcV9UdkRFRkk2U3I5SFc1RDlocndDWHBQbjllWWRGMmVOdnkwanFJcnBCcTZUWHR6MEs5RWZhcDF0UXN0ZmViU0pVODB4ck9sU2FPZFlSMFloX29wTkFjQVAzZ2dxT1ZGM09uVGtYc3d0cGh6cmlJemJxNWZ2UllmSHpvM0VoZzZ6S29yT3JwbXRCWDduVlVYT0lMd3U2NUFEUHM5a1VFekdxXzJGY3RtTDhLdVhsdUduaDVWYXZSaWV0REM2M2FpRDNDRVA2UnFRV1BIQ3plRDFSem01RlNULXZRQTloM0xnYTk2azN0UHdUYVV1SVVtRg?oc=5",
-   "source": "kalkine.ca",
-   "date": "2026-12-11T17:36:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "306cbffeeef103",
    "title": "How Will the Annual Nasdaq-100 Refresh Plus Anthropic's December 21 Addition Shape Invesco QQQ Trust (NASDAQ:QQQ) Investors' Exposure?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZVpZa05kU2U4VE5MbjRKRThYWVhHMGJhY1BLUEh2cy1TdEVMekxLdW1BWEhJSGRiXzRtRjdvRkFScmpuOWZOQWRoYlhzZHBuSVlVS1VDdzNJT0J0Z3U3UnRMc0FVQThIWmhqNGR5aU9XM2xidGg3MXE5c2hteUtFQ3QxSkRybWI2azI3QjdoeFZDTG5GdHZoS3dSRTlxU0twNzFGZWNELTV4VV94bEdnYXJtVzVCWEpxc2RxVDF6cW9Mc1NOdkFvRG1Pa0VKTnpMcFdUV3dXWGEydW1VLThRMjFYTDhIdHkySjZXZUg0Z0t1VUgzdFZCRVJ1cjM3eDMySTc3Nw?oc=5",
    "source": "Kalkine",
+   "date": "2026-12-11T17:36:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ca68e6b6995774",
+   "title": "What Could the Yearly Nasdaq-100 Overhaul and Anthropic's December 21 Entry Mean for Invesco QQQ Trust (NASDAQ:QQQ) Holders?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcV9UdkRFRkk2U3I5SFc1RDlocndDWHBQbjllWWRGMmVOdnkwanFJcnBCcTZUWHR6MEs5RWZhcDF0UXN0ZmViU0pVODB4ck9sU2FPZFlSMFloX29wTkFjQVAzZ2dxT1ZGM09uVGtYc3d0cGh6cmlJemJxNWZ2UllmSHpvM0VoZzZ6S29yT3JwbXRCWDduVlVYT0lMd3U2NUFEUHM5a1VFekdxXzJGY3RtTDhLdVhsdUduaDVWYXZSaWV0REM2M2FpRDNDRVA2UnFRV1BIQ3plRDFSem01RlNULXZRQTloM0xnYTk2azN0UHdUYVV1SVVtRg?oc=5",
+   "source": "kalkine.ca",
    "date": "2026-12-11T17:36:00Z",
    "score": 4,
    "category": "Tecnológicas"
@@ -1152,36 +1192,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5f3ba4d7d1d24d",
-   "title": "How Did ProShares UltraPro QQQ (NASDAQ:TQQQ) Lose 9.7% and SOXL Drop 15% in a Single Trading Day?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmRMVzQ4NU44SXlwOXozVENPM29oa2FoNUtCMWZnODZ4WkxCRkNUZHlvcTd5ZTVEV0FaLWptMUhzYWtoUU8ybkFXSHRkckNkYWQ0MjlHdHdVRUQxU3hMMUZySHJRcEF6S2c5ZncyVVVqUlhaSmxLZC1zc2pfelNMOFFPN29xdkNlT0ZsamNvTHdqVTJJOFoyalpKZExqNHdRNy1HWUZpYjNPSEloOGQ5Mko5TVM5YW9pTUVPWVZCS1ctcmJycGt0RWFkWVdSUDBqbnc?oc=5",
-   "source": "kalkine.ca",
-   "date": "2026-12-11T17:36:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "854417b557dbf8",
-   "title": "Could Anthropic (NASDAQ:ANT) Slide 1.9% to 116 Ahead of a 303 Million Share Unlock and a Nasdaq-100 Addition?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRnBVUXp3N2ViZUU5TDRsZWZxcEt0THhmR3dhWmhEOXhwMXZZUnM5VTNNQ0dyUVlTNXoxUFNNSW9VQkZ6NEpnVzktX2pDZlU5cDFxQ0lZa0VRdUtfbWxYS1ZGeWxubEY2X3FLVXpQSmhMcE5XY0RBNjktNkhDTXpjRGtWRDVkcVdBcEYwaEQ5NkZ2Y09SaDNBRnBrQm9sMllWWGgxX0JzenNFUGNNLVI1VFhFTUhKMnRjQ0Z5SFRsUDUwNVROS19qWHRodWU4WTFFbHl2U3FPRHBxOFdSZDFUdEtuTVVHQQ?oc=5",
-   "source": "kalkine.ca",
-   "date": "2026-12-11T17:36:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e2805effd34021",
-   "title": "Coinbase (NASDAQ:COIN) Shares Near 100 With Its 52-Week Floor in View: What Is Behind the Bitcoin-Driven Fall?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNFpuLTVST2RvVWtHaWtpZXJaWlFZN2dxRzlXbTRFVHFwcVNpQUg5Z2htcFJyMi1RRWVqZlk4QkViR3YyYzgzcWdmVllnblp5a0lQNkNBNnN2SnFXZGRxUDg3bzBIZW02OUI5eVVRckNpdU9FcjZ0TWttRThmTGxhdFpfVGd0Q2praUo5QThPV3ZNbVNaZW0yeWhwT1V0R0IyeGVXVkQ0VzEwaEhmQm1vNDRIMVVoTXRMRkZIaFhydXNEaEZ6U01ETHBubzR0NG5JNHo3c0kxaTZ1SGM?oc=5",
-   "source": "Kalkine",
-   "date": "2026-12-11T17:36:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "5d95b9ba7e4576",
    "title": "Why Has Coinbase (NASDAQ:COIN) Dropped Back Toward 100 Near Its Yearly Floor as Bitcoin Retreats?",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-11T17:36:00Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "efb4d9d1ce5c95",
-   "title": "Fed's Cook fears White House hearing into fraud allegations 'an ambush': lawyer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZFFCRU5zUXdwU0MyRi03cjRKM0dYNlpmcnZ0TXhBOEJCVkNGZDhzSm52WnhvOVpXNkp2bS04dVh4Qnl5YVhVbmJENXVEZWxIU0tQdDEzVV8zYk5qZV8weVBfa21tN1JHekdmUV9WZFFHYWRacEpPODEyR0Z0V2Nwd3JHTWZWVG5YUzZCeDBUMEd4cEtSVHZhZ2pqeFpKVDBjWUpOeFM1LVFTcG5YM25KUWs1TVRSN0hlTXB4MjV3OVk?oc=5",
-   "source": "France 24",
-   "date": "2026-12-11T17:33:27Z",
-   "score": 5,
-   "category": "Fed y tipos"
   }
  ]
 }
