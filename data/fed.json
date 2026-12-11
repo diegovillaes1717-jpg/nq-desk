@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-11T19:14:35Z",
+ "updated_at": "2026-12-11T19:19:20Z",
  "items": [
+  {
+   "id": "d2d5ba515bb791",
+   "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+   "summary": "Speech At the New York Association for Business Economics, New York, New York",
+   "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+   "source": "Fed · Discursos",
+   "date": "2026-12-11T19:15:00Z"
+  },
   {
    "id": "4552db5d4cca34",
    "title": "Federal Reserve issues FOMC statement",
@@ -186,14 +194,6 @@
    "date": "2026-10-07T18:00:00Z"
   },
   {
-   "id": "efdb0efeb72cc7",
-   "title": "Bowman, Modernizing the Regulatory and Supervisory Landscape",
-   "summary": "Speech At the 2026 Community Banking Research Conference, sponsored by the Federal Reserve System, the Conference of State Bank Supervisors, and the Federal Deposit Insurance Corporation, St. Louis, Missouri",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261006a.htm",
-   "source": "Fed · Discursos",
-   "date": "2026-10-06T14:45:00Z"
-  },
-  {
    "id": "8ec4b2fe77072d",
    "title": "Federal Reserve issues FOMC statement",
    "summary": "Federal Reserve issues FOMC statement",
@@ -323,48 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed sorprendió endureciendo la política monetaria y subió los tipos de interés en 25 puntos básicos hasta el rango del 4,00%-4,25%. El banco central justificó la subida señalando que la actividad económica y el gasto se mantienen muy sólidos, mientras que la inflación continúa en niveles elevados. Reiteraron su compromiso estricto de devolver los precios al objetivo del 2%.",
+  "resumen": "La Fed decidió subir los tipos de interés 25 puntos básicos hasta el rango del 4,00%-4,25% para combatir una inflación que continúa elevada. Destacan que la actividad económica y el gasto doméstico siguen mostrando gran solidez y resistencia. Reiteran su compromiso firme de devolver la inflación al objetivo del 2%.",
   "tono": "Halcón",
-  "tono_explicacion": "Una Fed que sube tipos o los mantiene altos presiona al alza el coste del capital, lo que suele castigar las valoraciones de las empresas tecnológicas de crecimiento del Nasdaq 100.",
+  "tono_explicacion": "Una postura halcón con subidas de tipos encarece el crédito y suele presionar negativamente las valoraciones del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés de 25 pb",
-    "resumen": "El comité votó 12-0 a favor de elevar las tasas al 4,00%-4,25% debido a la solidez económica y a que la inflación sigue elevada.",
+    "titulo": "Subida de tipos de 25 puntos básicos",
+    "resumen": "El comité votó unánimemente (12-0) elevar los tipos al 4,00%-4,25% ante una economía sólida y una inflación que sigue alta.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Publicación de proyecciones económicas",
-    "resumen": "Se presentaron las tablas y gráficos con las estimaciones macroeconómicas actualizadas de los miembros de la Fed para la reunión de diciembre.",
+    "resumen": "Se presentaron las tablas y gráficos actualizados con las previsiones macroeconómicas de los miembros para guiar la política futura.",
     "impacto": "Medio"
    },
    {
     "fecha": "24 nov",
     "quien": "Fed",
-    "titulo": "Actas sobre el tipo de descuento",
-    "resumen": "Publicación de las minutas de las reuniones de finales de octubre sobre la tasa de descuento de la Junta.",
+    "titulo": "Actas de las reuniones de tipos de descuento",
+    "resumen": "Publicación de las deliberaciones de finales de octubre sobre las solicitudes de tipos de los bancos regionales de la Fed.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "20 nov",
+    "quien": "Cook",
+    "titulo": "La economía de EE. UU. en contexto global",
+    "resumen": "Intervención centrada en el panorama macroeconómico y la situación de la economía estadounidense a nivel internacional.",
     "impacto": "Bajo"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
-    "titulo": "Política monetaria ante shocks frecuentes",
-    "resumen": "Discurso sobre la gestión de la política monetaria y los retos en metas de inflación en un entorno de choques complejos.",
-    "impacto": "Bajo"
+    "titulo": "Política monetaria ante shocks frecuentes y complejos",
+    "resumen": "Discurso sobre la gestión de metas de inflación y los retos que afrontan los bancos centrales en entornos inciertos.",
+    "impacto": "Medio"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
     "titulo": "Actas de la reunión del FOMC de octubre",
-    "resumen": "Difusión de las deliberaciones mantenidas por el comité durante su reunión del 27 y 28 de octubre.",
+    "resumen": "Detalles del debate de política monetaria que sirvió de antesala a la decisión de tipos tomada en diciembre.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos oficiales de la Fed programados en el calendario facilitado.",
-  "sig": "9812045c259646",
-  "generated_at": "2026-12-11T19:09:52Z"
+  "que_vigilar": "No hay programados próximos eventos o discursos de la Fed en el calendario oficial proporcionado.",
+  "sig": "00c7c9532cd7a2",
+  "generated_at": "2026-12-11T19:20:46Z"
  }
 }
