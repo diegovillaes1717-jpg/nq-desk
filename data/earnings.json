@@ -279,6 +279,11 @@
  ],
  "reported": [
   {
+   "sym": "COST",
+   "date": "2026-12-10",
+   "hour": "amc"
+  },
+  {
    "sym": "ADBE",
    "date": "2026-12-09",
    "hour": "amc"
@@ -327,5 +332,5 @@
   "sig": "b28d901ef4d8fd",
   "generated_at": "2026-12-11T05:55:54Z"
  },
- "updated_at": "2026-12-11T00:18:57Z"
+ "updated_at": "2026-12-11T06:19:46Z"
 }
