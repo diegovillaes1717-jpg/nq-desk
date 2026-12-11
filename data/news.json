@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:28:13Z",
+ "updated_at": "2026-12-11T16:32:57Z",
  "items": [
   {
    "id": "e78f8740d12fa8",
@@ -48,6 +48,26 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0FlcGhlMVZ6TXZpS1hxZUhxQkVnbUhhMlFQNWV5U2hwV2lCODJVc3FqdWVxUy16ZTM4MzJYRTlEaDlNMGh3T3NoMExfc1RYRWdpTERnelp2ZEVMSjlDSkRHbkpSdjV5TG5CUTlQRDc4M0xnSzg2aGZWUXVPYV8wTUNfT3BJQnlWbzhuSVBOT2RqLWx1Tlp3b2txd05EN3pPWDJfU25VaVIzSEs2b0hGVmJWSnpNQnp1N0Y0MmRMQlhibVpHbjdB0gHbAUFVX3lxTE5kUnlCQ093Qi1IN1VSMzg5TDktUUZWWmVOUlBncUNRRzFueEhVVS05bkVwem83TThYbFZQQVVzRnNhZWdHemJWSGVkT2M0MTdZb3hPR0NSOUJ4UzE0UWlveTBTNERQSnJtWVV6TVlBSTZfTVhqalZaNGhSQVFQWXIzcWdFbnh5Qi1ZSUcxOTljaFVVYUMyLWR4UGU3NHFQR2o3SmtLSDdHMmRrYnRpVXVObzM1V3BmT3pORmRCNGRya1ktWEJncDVzUXlWX0Jad1pWOHZaSVNDUU1DRQ?oc=5",
    "source": "Cleveland.com",
    "date": "2026-12-11T16:21:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "45ad39324aa53e",
+   "title": "Bill Ackman warns Fed rate hike could trigger US recession",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGViM2tRNWlpVTY1NG9XODNIckp0UXVMQVRJaVJVNklzU2JuZ00wWDlCVHpwaDQ3cUY1RUVHRkFEUXlkWFp3MGpFemZBRERVMkZPX1pvSWFNQlFUeGhjcXNOWUdVSHpCOUgzWFBiV3Eta3Voek5KWHdMU0x4Sjl0NHBsbE5lYVVvR1NpZXJlcw?oc=5",
+   "source": "Crypto Briefing",
+   "date": "2026-12-11T16:20:52Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "6ac2c11791f9f4",
+   "title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWFSX19odkIzMGNrQ2dBUHU0TzltSmNnMzRXRFJOdi1jeUFwUmZZLTU1U1pXQ1haTG1scWFrb05uU2UwaUF5eEVFME1LV1ZnRnJqUGFjTFdkQU5Hb1VUU1FIQ0pzWjRySjQ3RFFDcDhfdjJhdEhkZ3MwU3dib2gyWll4Snh6TXpjU3d0UkNmNE8yRHE1QlRCSGxBWUtNRDBjbHRvM3FsWFhZSTFReWlRaHV4OW8?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-11T16:20:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -310,6 +330,16 @@
    "date": "2026-12-11T15:05:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "ac87e91be83a64",
+   "title": "Fed's Goolsbee: At best, inflation has stalled; it may be moving in the wrong direction",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNWVITVBuZ0o4NmJtM29DMW90RENLeFVfZWZtWXFmd0p4YV9NcVkxVlhQQXRJYmxJcWFDSno5R0NpTFFpMWZTbHhIZ2ZFUlZDSXg4YVdHc21wSm1GOXpvWVJlVFNxdzdOSVY3cFpBQzV2ZzFlZjB1b1VFS2ZPekdMQks3MTQ1MzNyOFcyZTVMLXp0UndMaFg0OXlEc1ljZ2ZLMFVBT3pST3hfTm5adE5FTjdjbkltWkhPQ2VMd0ZrRDZmNlVFZEhxa2tHVFc?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-12-11T15:04:33Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "87b886b6f22e9d",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-11T12:42:18Z",
    "score": 3,
    "category": "Energía y dólar"
-  },
-  {
-   "id": "1ce0dde9ad9da1",
-   "title": "US Stock Futures Fall as AI Financing Fears Hit Wall Street",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JMFJRcnJCTHgxbkI4MWhHZ2dfbmVvekJaNUtuaVIycEdHUFNPYTlsbWU2cHdPNS1qdkZ2cEpSbFJqY0dYZXBaS0FkS1JkT21ETTFtSXJtLXg2ZndzUXZzYnhjY3o2cHgxZGhjMUlvSQ?oc=5",
-   "source": "Limapagi",
-   "date": "2026-12-11T12:42:08Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f0c9ac5314031f",
-   "title": "US Stock Futures Drop as Treasury Yields and Oil Prices Slide",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WZ2xNSEZYRVB4b0VRWlRYcVN1dUVXWk5YUjRCMEZqdEgwUHRxeXo2SGNsNEEzcXZIOVdGbDI4dVV4bVU2Sk9MNGZ1Z1Q5M2VhUXpYNmRnQ05PVjVpanVTeFA1QjA1d3JL?oc=5",
-   "source": "Peradaban.id",
-   "date": "2026-12-11T12:41:38Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "bc3f1efef87d62",
-   "title": "Treasury yields sink to two-week low as AI stock selloff drags into Friday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0FxcnZ3QnJidHRZcnh1RHI2Q1hObVI2dUVxRV9mNHBqbDkxOUM2Skw5dWItQ0lOSHI1dTI3X01kMlg3eHJ3d2RIQldFUFJjLU8tLUpXWXBXQVNlQnh5dHFaanVZWTc0c2tYWG1zVl9kV3pqV3MyZkk4VGZGUjBOWGlFZVRjZWR4LVhRMVI4NDBMUlMzNHNNblRoeUlSaThOZ3Q0?oc=5",
-   "source": "CEO Economy",
-   "date": "2026-12-11T12:39:32Z",
-   "score": 8,
-   "category": "Fed y tipos"
   }
  ]
 }
