@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T19:03:40Z",
+ "updated_at": "2026-12-11T19:08:23Z",
  "items": [
   {
    "id": "4552db5d4cca34",
@@ -323,27 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4% al 4,25%, señalando que la economía sigue fuerte pero la inflación continúa elevada. El Comité sigue enfocado en devolver la inflación al objetivo del 2% mediante esta medida restrictiva.",
+  "resumen": "La Fed sorprendió endureciendo la política monetaria y subió los tipos de interés en 25 puntos básicos hasta el rango del 4,00%-4,25%. El banco central justificó la subida señalando que la actividad económica y el gasto se mantienen muy sólidos, mientras que la inflación continúa en niveles elevados. Reiteraron su compromiso estricto de devolver los precios al objetivo del 2%.",
   "tono": "Halcón",
-  "tono_explicacion": "Una postura halcón significa tipos de interés más altos durante más tiempo para combatir la inflación, lo cual suele presionar a la baja las valoraciones del Nasdaq 100.",
+  "tono_explicacion": "Una Fed que sube tipos o los mantiene altos presiona al alza el coste del capital, lo que suele castigar las valoraciones de las empresas tecnológicas de crecimiento del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés",
-    "resumen": "La Fed aprobó por unanimidad subir el tipo de interés de referencia en 1/4 de punto hasta el rango de 4 a 4-1/4 por ciento para apoyar el retorno de la inflación al objetivo del 2%.",
+    "titulo": "Subida de tipos de interés de 25 pb",
+    "resumen": "El comité votó 12-0 a favor de elevar las tasas al 4,00%-4,25% debido a la solidez económica y a que la inflación sigue elevada.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Publicación de proyecciones económicas",
-    "resumen": "Se publicaron las tablas y gráficos que resumen las perspectivas económicas actualizadas de los participantes del Comité.",
+    "resumen": "Se presentaron las tablas y gráficos con las estimaciones macroeconómicas actualizadas de los miembros de la Fed para la reunión de diciembre.",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Fed",
+    "titulo": "Actas sobre el tipo de descuento",
+    "resumen": "Publicación de las minutas de las reuniones de finales de octubre sobre la tasa de descuento de la Junta.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "19 nov",
+    "quien": "Jefferson",
+    "titulo": "Política monetaria ante shocks frecuentes",
+    "resumen": "Discurso sobre la gestión de la política monetaria y los retos en metas de inflación en un entorno de choques complejos.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "18 nov",
+    "quien": "FOMC",
+    "titulo": "Actas de la reunión del FOMC de octubre",
+    "resumen": "Difusión de las deliberaciones mantenidas por el comité durante su reunión del 27 y 28 de octubre.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Próxima cita a vigilar: el discurso de Waller este viernes 11 a las 20:00.",
+  "que_vigilar": "No hay próximos eventos oficiales de la Fed programados en el calendario facilitado.",
   "sig": "9812045c259646",
-  "generated_at": "2026-12-10T19:05:22Z"
+  "generated_at": "2026-12-11T19:09:52Z"
  }
 }
