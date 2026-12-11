@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-11T15:40:29Z",
+ "updated_at": "2026-12-11T15:45:12Z",
  "items": [
+  {
+   "id": "14c938e4d771da",
+   "title": "Nvidia (NVDA) Receives a Rating Update from a Top Analyst",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSlN4djVyZkt0VlJhbEVrNmRwVlVfUmtBMFpHX1phWnlmTFFzdnZZeVZnS1dkeDkzeDFicnFUYWptcjQ1emRyS1ZvRk5ENmNnYTBoRzZ2UVBGTjkteEhpajlZODM4elQxX3c2aVR3SncxOF9XdDFiRmwxRW1JTlA5UDdZMFJFMTM3dHlTb2pUNkFYQVlSRHhDS0hubVM1WTRxb25RMFI4cFgyU1E0b2ZIeWlmbnlWbUpmZmFIZWhueWV4eEpFeHc4a0JTaHJrdnJKWWFubnRFZw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-11T15:36:29Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "16d0a42c7273de",
+   "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGc3WXVaaXhEeUhtaW91aVlNdGZyeXR2ZkpseTFMcW5ybmRiaXZZUG16blZtNmhYRHZ2T0Q5dVZNaWVUR19hbFptQmYwT3pTLUgtRjRCUnJTQlJMekhucnRLRFpvYXVXX2tsNUJxNlhtejY5RmdNRWR6LUxYdzB0Q1NlMlpKUE1Ma1c1QUJDVURBZWUtRHROWE1R?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-11T15:35:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
   {
    "id": "4d5abae7153085",
    "title": "Stocks Skid Amid Hawkish Fed, AI Woes; Tesla Dives: Weekly Review",
@@ -12,6 +32,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "86efe55f9a758f",
+   "title": "The Fed will hike rates once more in January, says JPMorgan's Phil Camporeale",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTNTVlRRVHloMmhveHdkdk5kdVJyV3VKODNIeEt0UUo3ejBtOGZqdVZ1RnVnQXZ4UG9oUnU5cjY1Snl6M2dEZl91LXA3U0ZEWkZRTlRSVHM5UDIyTWtwaTBkUkxTdWtuamZ2Wmg4aFZ1OV9kWG5pSWtuY1ZCVU1qOEh1UjFhb0FucFZ3Z0tEdGFFbHFzV1BDdEplWnFVb3JmZHdvLXl4ZkZxTzVGb2VibjExOHJQeUVuSmc?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-11T15:30:56Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "6d91260a3672b0",
    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
    "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
@@ -19,16 +49,6 @@
    "source": "CNBC",
    "date": "2026-12-11T15:29:07Z",
    "score": 4.0,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "14c938e4d771da",
-   "title": "Nvidia (NVDA) Receives a Rating Update from a Top Analyst",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaUgyRzRLOFBVMzI3R2ZCRlBsd1JfSVJTMFk1YzhPTzAySTBpeUg2LUNYZF9ZWkY2c216ZlEtLVg1bVB2M3czVmlVek9LZVdKLWJsel9sZGYzVmEtZ3cyUURSTks4RGVobHZmLXJrSmRVWU54eUpWaXo3M3hyX1g2d19zSkJsaVkxTUhSTnlRSWVTVHFwTzUxeXN2NGlvZDlfQm1oQVVtQXdtVVJQVW51TnNmbjMzbDhQSEtIc1U4eV9UajJkNUJaSVlsdFJ1Z2NZNDRObTk2Q0x1dw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-11T15:25:05Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1032,16 +1052,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "8c410c83344a52",
-   "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-11T12:13:32Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "037d6dfc497f85",
    "title": "US futures bounce but AI selloff knocks Asia and Europe",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-11T11:51:30Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "5b60e9c3f81b85",
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWFBQZjhMeVZxaGU2UFR3WEFicWtlMUc3eGdvaWJyTnYzRFdycE8wWE9Sc2lQd2ZzVHQ5Q2k3dzVzZmFGZlE2cU9uYWZYcGJwVFZNWFBMQThpRHJ4MUJCV3BBc19BUzMzamdvQzdWUndaaVJaRVpUNWJJd0FaeklwVjNReUNGdndZTUlXb1hnckY0Nk1NT1JjQ0hWUDhKdG9zRUx0VVBhSS1PQkdIcl8tZWtvcmV1WTN4RURNQXJ2MV81cl9iemV0ME13?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-11T11:51:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
   }
  ]
 }
