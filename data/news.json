@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:52:48Z",
+ "updated_at": "2026-12-11T06:57:31Z",
  "items": [
   {
    "id": "5e336dfa303c48",
@@ -70,6 +70,16 @@
    "date": "2026-12-11T06:00:01Z",
    "score": 3,
    "category": "Macro"
+  },
+  {
+   "id": "742e498876249b",
+   "title": "What the Fed’s Rate Hike Means for You",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjlJaTlDeEF2blVBSC1iMHdSMTV2ajRGTXl0MVo2NXVGcmR5R29VNnRFNGd2anB5Um96MThoX2JUbUE1WFJiVXVRdERvZXg0YTRIQ3dYcndRbnVyckgwZnBlcmRNQWxVUHVva2hMMXRfcW9EZG9VSzJZOEd0c2phcGxQRFU2NnZnM2FPRGVIS3RwaWRHeEE?oc=5",
+   "source": "Katie Couric Media",
+   "date": "2026-12-11T06:00:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "57ab6882e45222",
@@ -562,6 +572,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "1c81859a6e74d7",
+   "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnRkakJNZHdTV2JoNms1MEdVOGNUMXV6ekQyZi1DOF9wbkVnazdWWWVVbEc5M0JmMy1XcU9CRDhYaktHdUR3ZWtFeWx4bUsyYkZlT05ZaUZuRHFHS0NfdEQtR1Jfay1fNVhYeTN5Rk5qcTFaSlpOaUxRY1R3ZnFkZGFrTndXck1LNldmYmJsUU1UaXpPZ1NXQm5HSUljaVdacnd5U1VQZw?oc=5",
+   "source": "Dallas News",
+   "date": "2026-12-11T01:14:49Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "2ddced96465d97",
    "title": "S&P 500 and Nasdaq: Broadcom Rally Helps Stocks Recover After CPI",
    "summary": "",
@@ -647,7 +667,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTHczVl90RGtPMGlUd0wwdzNPQUxBRFlVMmN6WmRCT3VNaXRIMURjd0p4Y191NnNFdWc1MU5NUEd1SUdLeGZuWXAyRF9LOGtjX3NXbU1qdjRfaU5zZVJwOVRFajVjNm5vVUJGQXMwRElqOGxOcWI2WGZRLXpmUk5zTmpibmNmNU5WV0FsSnVrWUZzeWUzRENpY2wyMVQwUGRsVEtnb3MydWtuZVJJcEVhQVZxUHIySGhWZ0JtalFhSVd2NUUxVXc?oc=5",
    "source": "BBN Times",
-   "date": "2026-12-11T00:47:59Z",
+   "date": "2026-12-11T00:47:07Z",
    "score": 7,
    "category": "Tecnológicas"
   },
@@ -962,6 +982,26 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "82581c18b3f7ba",
+   "title": "S&P 500 Futures Flat After Thursday Sell-Off Hits Major Indexes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVItdTBUVExKQnVLODUyRWl5cWxoMEU2NjVtald4N0VFNkN5WnRJWU5CNXJaa0F2QThiQ2JCTk5pZG5GX1VPa3p3b0U3aWFqdmdRa2R5VDBZSGJRS3ZwY0RYNkRwdmJMOWFXRTNRYzhiMUtaOVM3US1vSXRpUGthZmRJWWVMM2l0N2tvSW9wRmQ4VkxlWFFEajBVRXFUQjhxd3hHMnZuWENpelhXa2hMUlM1dGc4eGlmcUpLeFNRZmw0ckNu?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-10T23:19:26Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
+   "id": "f65210280100fc",
+   "title": "Fed Raises Interest Rates, Signals Further Hikes in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFFmOTV5VTViWFBPdXpVUEZNM3QtUDMzSWIzRDFyUWFPWHFYRmVGQlJwREpYV20zSFNwM0tva2lqdVgxc1N5YU4ycWhoeXN6SDZCa1NtbDhNa3hOc242dGdNRFBhSjdWMFdHOG5aYXVyMjRNR1ZYaXJmVzNaSFc1Yi1rMGowSWN2ZVMwd1Bmdw?oc=5",
+   "source": "Hardware Retailing",
+   "date": "2026-12-10T23:13:55Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "ca570e350ccd58",
    "title": "Nasdaq futures fall 0.5%, S&P 500 futures slip 0.3%",
    "summary": "",
@@ -1010,16 +1050,6 @@
    "date": "2026-12-10T23:04:00Z",
    "score": 11,
    "category": "Macro"
-  },
-  {
-   "id": "f65210280100fc",
-   "title": "Fed Raises Interest Rates, Signals Further Hikes in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOFFmOTV5VTViWFBPdXpVUEZNM3QtUDMzSWIzRDFyUWFPWHFYRmVGQlJwREpYV20zSFNwM0tva2lqdVgxc1N5YU4ycWhoeXN6SDZCa1NtbDhNa3hOc242dGdNRFBhSjdWMFdHOG5aYXVyMjRNR1ZYaXJmVzNaSFc1Yi1rMGowSWN2ZVMwd1Bmdw?oc=5",
-   "source": "Hardware Retailing",
-   "date": "2026-12-10T23:03:45Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "71b842b920f2be",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-10T22:32:37Z",
    "score": 3,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "b0c88937f69e5e",
-   "title": "Bitcoin Slips Below $49K, Nasdaq Futures Fall Before Key CPI Release",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zMnFwZk5sMTJNLVA5UnJ1aDZCVUVqRGxtOXl0YS14WU0yWVNMc1lmYXdzcU1KSVNIbERqTmVVbFNLRXJoRTNGTnl3SU1MdXliUktvSENlcTJOTnRTV0oxSVhoemxISWZCSV80NFhMUXBlUQ?oc=5",
-   "source": "Crypto Economy",
-   "date": "2026-12-10T22:29:48Z",
-   "score": 10,
-   "category": "Macro"
-  },
-  {
-   "id": "f191e4ddf08b27",
-   "title": "Investors Worried the Fed’s Inflation Fight May Spoil Wall Street’s Party",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5ZFRIVnpjRUNZRGJHWWIzWWJaU2dMTUg4T3lhN3BRaG9yQm5KLW9HbFVGelZPX21uamRUMC1EYjYwMzBqbWM5LWpOVU5IcEZXLWpnOG91ZEZwbFFJLWdvdnNJSHRMdVQ1Y2h4X1FjMkpKUQ?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-10T22:29:00Z",
-   "score": 10,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "8ffa9f60e6957a",
-   "title": "Winnipeg charity and shoppers battling rising costs of holiday wrapping paper from tariffs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVY5bkozc2RWallJWDk4bkpZeVdfcGs3bTJMR0FseFZkWWN0clp6b2xKaXZ1U1hFcDJFejdqcHZKUFR2RFNUbXota1RUOEVEcGJRcVo1V0ZGemRCa3plR1VWQXZZVHlmR3U3WTN5eVJPTWRSRlFYV0kycTB4Xy1JREhFLVBjS3g3VDBja0FUb2JKR2RYMnNycVRTMFJkUVdNMFM0TDFVaFhveV94RWxRX2p0eEpOWDA?oc=5",
-   "source": "CityNews Winnipeg",
-   "date": "2026-12-10T22:28:32Z",
-   "score": 3,
-   "category": "Macro"
   }
  ]
 }
