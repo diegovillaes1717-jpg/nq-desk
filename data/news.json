@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T13:57:34Z",
+ "updated_at": "2026-12-12T14:02:18Z",
  "items": [
   {
    "id": "ab2c3054951cdc",
@@ -95,9 +95,9 @@
    "id": "b345b89810eea7",
    "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW13UENWS0pLRHduSnNYNmFpOU1MS01GbXI3M0JYaHcybmhtY1RIbE5mRzhqRkNURGx0OV8tcXE3VTRMa0o5SDRWVVp4ck1BSzNqeTVjeUJTemlIQTMwMjcxbW5xcmhMRlJFRXhFV2VMc01YcTYyNHlidEhOdzdtR2Vpa0lFcldsY09zNG9vSThKeldveVlFeXB4ZHBnR2JaMEhRb3I3MnQtSHBBNHRNNnNDVUdSSXM2V3dkQTk5RQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-12T12:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0ZzWkQtRFBRei1XbUtRMVBfNmw4LXB4S1RPaGdZZW9yTlZZc1dBTDFrX21LNFBaZldLUHFFY3RYUTFmMS1TZElib2w1QVNndm9LY2htNkFyVUJJN0xZWm44OVhLcEtndjJrYmRHd1BJX2l1T0lPTnFndGliTmlUdjZ6VE1RT0FWcVJoZVhmU3hYQ0MyRGk4M1hB?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12T12:27:02Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -305,9 +305,9 @@
    "id": "4c2810815891cd",
    "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmNnYUdtSk5DbVNsMXNEd2dEWlBmMkI4S0NwVkhMc0dVdnh0ejNvZWc2RVZrTXc0Y180aWlnZkpYRl9lNzloSUoyU1F5NWZqV1QyclVZWmZENFBkaWhLZDVqX0VoRjI4YldJSDBnMVFOSHlfcVQ3NWZnZ3lITTZyWko4Yw?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-12T10:54:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFA1X0lUdkgzc2hSb0NoejdjeGk4YVpFbkhCVTEzVG1ubW1hNEt4RU9iMzFsQzJaSEhMSWRQQ0czWlVPV2U1d0JyLUVOSkVFWjMwejFLaGVLQnBMSHhpT0NhZjVRTjRQZEppQzdLcDB5MXJWMUM1NWVvR05FVEE1MjdFbTRIS2xPWFJxVWxLXzY2WWM?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12T10:54:01Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -710,6 +710,16 @@
    "date": "2026-12-12T05:23:00Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "11294eb5b93d8e",
+   "title": "Anthropic to Join Nasdaq 100 From 21 December in Annual Reshuffle as CoreWeave and Four Other Companies Exit the Index",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaEFnUGU4ZUt5ZmMtLWNUd2JLei11YkVKbGJCbDNfMGxuS3BSNHE1Mzl0X3hrNWttWENmT3ViR25vR2Fsc05MTXpPR0I0eWFVcnEtVl92Z0hadTZib0lsU1RGcFNUNEVrSHptOUpTXzY3bHFoYWxTNzRFYll6RU5ER254TU5hVFowZ09HZm0tNEZzQXh5b3dCNWZxelJXdW4tZDdCbkVNUXlhZXRybk9qUEtpaDZIZDhiSmRZRkxna28xdWZWd09CZnVYNVdqNXRvWVpnRGljci0yM1hWOWZPLUl0Sk5FeWZjUVl1ZDlfMzZnb1A5U1E?oc=5",
+   "source": "Kotak Neo",
+   "date": "2026-12-12T05:18:47Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "b53b5cfc96292a",
@@ -1187,16 +1197,6 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkpXb1J1NldZTmREOExUSmgwZUMzUlZxc3N3UEVGSVdXUHhmQzdnRGR0bl9aeGxCcEhtdFUxVXoyQjk2d1c0VGNzcDhmdUluZjc2bkJlcy1rT0NGWjhwRTBCazdVOElONHk0akYxWVM0amRibEFKMjBfejRIU3k4NjV5ZV9JTzhjZnNtY1FyZlNlWXdGNHFHU3ZCSUFSYmlNNkxjNEk2NklrT2g0WDVYV1BGUDZscjNJ?oc=5",
    "source": "Yahoo Finance",
-   "date": "2026-12-12T01:00:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "cdccc7350a1918",
-   "title": "Nasdaq, Inc. (NDAQ) Announces Five Additions and Five Removals From Nasdaq-100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGk5aFVGRTNPTUtZVEtuM19ZenJaWnZxbzBaUnVfWUcxRkxxd1U0MXUtT2RVNHJpQlcxVlJxUlQwcnZMcEN4blNKSXB4aUxhQ2JmZk5XcThSVXNPMXE5aXlfTDJCUm4tV3l5OWkwa2t3Nkgxd21tSDk1ZDJBajVEWTFzTDRDTW9zUlY1MjRUWnRuR05XQjdfLWhRZ3BBMmpZM3FKZjVKU1pTU1h4TWszWUkzVDBnaXc5WU5SbGhhZkV6UQ?oc=5",
-   "source": "TradingView",
    "date": "2026-12-12T01:00:00Z",
    "score": 4,
    "category": "Tecnológicas"
