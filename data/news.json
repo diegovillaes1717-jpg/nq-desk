@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:18:11Z",
+ "updated_at": "2026-12-12T06:22:57Z",
  "items": [
   {
    "id": "a959eba25f6dcd",
@@ -8,6 +8,16 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd2xIUldfU3llRzloMGZ4emROMXBtS2l0OTJHS0pZVEFvODh2a3dQa3BvLTFXNXhJTVRvR3hrYjV3emVrV0RjR1lTa3pvY01UaS1QalJpZ2FIY0dhMVlvMmIwamZBTlpxdG10bGkwSHpRVGNQUjVCcFRlYjVOeHdIMk1ReW1ab2VNX1NZNXpxdmxCWnZSbUlwc3AxY212WXluMTF6alBoVEc3ODltNW85X3VReXgxSTZTUmlmNXBlSlF2QW45eDNpbXdDcHl2dDQ1NzFvNmRLQlJnc3FyQkdVcGJtaDQtWWVTZFUtdFFB?oc=5",
    "source": "The Motley Fool",
    "date": "2026-12-12T06:00:02Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ae9d5d5a5da314",
+   "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+   "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+   "source": "CNBC",
+   "date": "2026-12-12T06:00:01Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -182,6 +192,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "cb942e8cc07dfb",
+   "title": "Anthropic rejoindra les géants de la technologie du Nasdaq 100 le 21 décembre",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5veXJaSFhqMUV2MGpzdlpDOEpfangyM01qcHh5XzVpOUtwMWVnal9PMVQwNXFmUXhIWFp1SFFnYUtBSU5XWnYtTFMtLU4yemJaa2ZLVndjNDBNYnBqaWtiOUk5X3FOT2xGYWVUMWc0NHZtLUdiU0p2Rg?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-12T04:02:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "8c759fb9aba34f",
    "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow",
    "summary": "",
@@ -249,6 +269,16 @@
    "source": "NAI500",
    "date": "2026-12-12T03:06:12Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "adec111cac494d",
+   "title": "India bonds ride Treasury rally before new 10-year sale",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMjJzQklJb1lCQ05PMUNYMVR1WFJNQzVrMVJDeGpDRDZXY0lEOGxaTDBvZmlXYlY1d2lGSnYxQngtVzNSTmt6VUpod0JmcVUtRTJpSTBBekpVdmR1dml2anRTTlZJbWJ5V2ZwUzZnQ0p0QzBHV1VuSTZFUkhzc3I5R3IzeWl5MmFFZnFBTDFtT01OQzZPbmJGYzkzU094MG9RSmFsNXVLTzl0S1IwemxMdk93cUV1WHNnQmliZ25GY3U0TTJSaVdENnppakpyNmRBdDF4YnVOQmFDQ09ONjllM2ZkdjR0QTd4NjdzZjFrNmk5VzdERXRVTtIBtgFBVV95cUxNQjEteUpjdFBoVkpsWV9Vc2gzMG41QVY2TlE5NHEzVTRyeklISDM2dFZxSERrLWJlNXpnLW5jdFNwVms5SGRlcFRWY3dERmZZaS1fTkc4UHQxY3Ewc3NNRmp0d2d0TnFIOVdoUnZrNTFobElTSlU2Wnc3Um9IZHo1U2JtaFdkcFNFQy1CUWdQdE1DVFRCYW9aRTFpdW5FQTVqVlAxNi01ZTZmVTV4OVVMd0NGRzRXQQ?oc=5",
+   "source": "cfo.economictimes.indiatimes.com",
+   "date": "2026-12-12T03:00:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -1170,36 +1200,6 @@
    "date": "2026-12-11T20:51:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "9e2c3a2e492e37",
-   "title": "Fed policymakers express concerns about inflation path",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-11T20:50:59Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "32fe6b68a87988",
-   "title": "Morgan Stanley says brace for AI to reignite the US-China trade war",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-11T20:50:00Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1165e77f99459b",
-   "title": "Brace for AI to Reignite the US-China Trade War, Morgan Stanley Says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-11T20:50:00Z",
-   "score": 8,
-   "category": "Tecnológicas"
   }
  ]
 }
