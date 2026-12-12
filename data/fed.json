@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:19:01Z",
+ "updated_at": "2026-12-12T19:23:44Z",
  "items": [
   {
    "id": "d2d5ba515bb791",
@@ -323,55 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed decidió subir los tipos de interés 25 puntos básicos hasta el rango del 4,00%-4,25% para combatir una inflación que continúa elevada. Destacan que la actividad económica y el gasto doméstico siguen mostrando gran solidez y resistencia. Reiteran su compromiso firme de devolver la inflación al objetivo del 2%.",
+  "resumen": "La Fed ha endurecido su postura al subir los tipos de interés un cuarto de punto hasta el rango del 4% - 4,25%. El banco central destaca que la economía crece con fuerza y el empleo resiste, pero la inflación sigue elevada, obligándoles a actuar para devolverla al 2%.",
   "tono": "Halcón",
-  "tono_explicacion": "Una postura halcón con subidas de tipos encarece el crédito y suele presionar negativamente las valoraciones del Nasdaq 100.",
+  "tono_explicacion": "Un tono halcón y tipos más altos encarecen el crédito y recortan múltiplos de valoración, lo que suele presionar a la baja al Nasdaq 100.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de 25 puntos básicos",
-    "resumen": "El comité votó unánimemente (12-0) elevar los tipos al 4,00%-4,25% ante una economía sólida y una inflación que sigue alta.",
+    "titulo": "Subida de tipos de interés a 4 - 4,25%",
+    "resumen": "El FOMC aprobó por 12-0 elevar los tipos un cuarto de punto ante una inflación aún elevada y un gasto doméstico resistente.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Publicación de proyecciones económicas",
-    "resumen": "Se presentaron las tablas y gráficos actualizados con las previsiones macroeconómicas de los miembros para guiar la política futura.",
+    "titulo": "Nuevas proyecciones económicas",
+    "resumen": "Se publicaron las previsiones macroeconómicas y de tipos de interés actualizadas por los miembros del comité para la reunión de diciembre.",
     "impacto": "Medio"
    },
    {
     "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas de las reuniones de tipos de descuento",
-    "resumen": "Publicación de las deliberaciones de finales de octubre sobre las solicitudes de tipos de los bancos regionales de la Fed.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "20 nov",
-    "quien": "Cook",
-    "titulo": "La economía de EE. UU. en contexto global",
-    "resumen": "Intervención centrada en el panorama macroeconómico y la situación de la economía estadounidense a nivel internacional.",
+    "quien": "Junta de la Fed",
+    "titulo": "Actas de tipos de descuento",
+    "resumen": "Publicación de los registros de las reuniones de finales de octubre sobre las evaluaciones de liquidez y tipos de descuento.",
     "impacto": "Bajo"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
-    "titulo": "Política monetaria ante shocks frecuentes y complejos",
-    "resumen": "Discurso sobre la gestión de metas de inflación y los retos que afrontan los bancos centrales en entornos inciertos.",
+    "titulo": "Política monetaria y shocks complejos",
+    "resumen": "Discurso centrado en los retos y la gestión de la política monetaria ante perturbaciones económicas frecuentes y complejas.",
     "impacto": "Medio"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
     "titulo": "Actas de la reunión del FOMC de octubre",
-    "resumen": "Detalles del debate de política monetaria que sirvió de antesala a la decisión de tipos tomada en diciembre.",
+    "resumen": "Detalle de las deliberaciones internas de finales de octubre sobre las condiciones económicas y la senda de los tipos de interés.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay programados próximos eventos o discursos de la Fed en el calendario oficial proporcionado.",
+  "que_vigilar": "No hay próximos eventos o comparecencias de la Fed programados actualmente en el calendario oficial.",
   "sig": "00c7c9532cd7a2",
-  "generated_at": "2026-12-11T19:20:46Z"
+  "generated_at": "2026-12-12T19:24:42Z"
  }
 }
