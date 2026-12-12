@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes compañías han superado las expectativas de beneficios, impulsados principalmente por la fuerte demanda de semiconductores e inteligencia artificial. Sin embargo, la reacción del Nasdaq 100 ha sido mixta debido a tomas de beneficios y castigos puntuales ante desaceleraciones operativas.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron un tono mixto: Broadcom y Costco superaron previsiones de beneficios, aunque Costco cayó tras presentar. Por su parte, Nvidia batió estimaciones con BPA de 2.68 frente a 2.475, pero ha sufrido ventas recientes y volatilidad ante nuevos riesgos regulatorios.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate previsiones pero cae por membresías",
-    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (+14.5%), pero la acción cayó ante la ralentización en el crecimiento de suscriptores.",
+    "titulo": "Bate previsiones pero la acción retrocede",
+    "resumen": "Presentó un BPA de 5.66 frente a los 4.94 esperados (sorpresa del 14.5%), pero las acciones cayeron ante la desaceleración del crecimiento de membresías.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Broadcom",
+    "titulo": "Sólido beat por IA y recompra de acciones",
+    "resumen": "Reportó un BPA de 3.91 superando el estimado de 3.83 impulsado por chips de IA, y autorizó una recompra de 20.000 millones de dólares con reacción positiva del mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Sólido empuje por IA y recompra de acciones",
-    "resumen": "Batió estimaciones con un BPA de 3.91 frente a 3.83 (+2.1%) y la acción subió gracias a las ventas de chips de IA y una recompra de 20.000 millones.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Cumple previsiones de beneficio",
-    "resumen": "Presentó un BPA de 6.38 frente a los 6.33 estimados (+0.8%), cerrando su trimestre en línea con lo proyectado.",
-    "resultado": "En línea",
+    "titulo": "Resultados ligeramente por encima de lo esperado",
+    "resumen": "Presentó un BPA real de 6.38 frente a los 6.33 estimados, registrando una sorpresa positiva del 0.8%.",
+    "resultado": "Supera",
     "impacto": "Bajo"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas en un entorno volátil",
-    "resumen": "Presentó un BPA de 2.68 frente a 2.48 estimados (+8.3%), aunque la acción ha experimentado ventas recientes tras sus presentaciones regulatorias.",
+    "titulo": "Supera estimaciones pero sufre ventas posteriores",
+    "resumen": "Logró un BPA de 2.68 frente a los 2.475 estimados (+8.3%), aunque la acción ha experimentado caídas recientes y volatilidad tras retrasos en informes y advertencias de riesgos.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El foco inmediato está en Micron el 17 dic, seguido de Netflix el 19 ene y el bloque de ASML, Meta, Microsoft y Tesla el 27 ene.",
-  "que_vigilar": "Vigilar la sostenibilidad de la demanda de chips de IA y el margen de beneficios corporativo a partir de las cuentas de Micron.",
-  "sig": "c9837372e8882a",
-  "generated_at": "2026-12-12T06:23:38Z"
+  "proximos": "El próximo resultado clave será Micron (MU) el 17 dic, seguido de Netflix el 19 ene y el bloque principal de megacaps (Meta, Microsoft, Tesla y Apple) entre el 27 y el 28 ene.",
+  "que_vigilar": "Vigilar si el fuerte gasto e impulso en chips de inteligencia artificial logra sostener el precio de las acciones frente a valoraciones exigentes y riesgos regulatorios.",
+  "sig": "2cd22bcc5b4ef1",
+  "generated_at": "2026-12-12T09:27:13Z"
  },
  "updated_at": "2026-12-12T06:23:08Z"
 }
