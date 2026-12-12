@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:44:26Z",
+ "updated_at": "2026-12-12T19:49:09Z",
  "items": [
   {
    "id": "2a233842273147",
@@ -19,6 +19,16 @@
    "source": "WSJ",
    "date": "2026-12-12T19:30:16Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "58b00316d13cd1",
+   "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSGktY0cteW9SMUVMeVQ5QnhDR0phS0JCblo1VGFGcEE2c3Q4TlFGelN1aDBnSEt6cHpEMGFWc2h4dllPTGlxOU9oc0MyMzBJUURreVBTZGpCZS1rdkxYeHZFZUU3R2VoRmQ0QjRKVGNqb3RSQzVOSktPOU1kMmNZSGJjWjIwSXlLRFN1cXNSUktIeVVkVlFqMGRwczJ1MTcwVjg0Xw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12T19:25:02Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -59,16 +69,6 @@
    "source": "FourWeekMBA",
    "date": "2026-12-12T19:05:07Z",
    "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "58b00316d13cd1",
-   "title": "Nvidia's Cautionary Tale, or Why You Should Sometimes Sell Great Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaTdHMGVTYUhWcnNrX0tWcy1sODNCbHp2YlhDdmtRRWdOSlQ4dThka2lwOXNFdHJkZkVBTVdjZGllaE8yaXcyNEhoTDh3YlRZbXVOYkpwRkRLc2ZIRFl3RkxpRXU3emMtYms4R3pZUHlMbnRNbE9XTTlldy12NnJVOTFyMWFHVE9ld1J0QnljaC1MUUFxcnhyTS1xVHRuUjVYZ0ZHLUp2ZldvZ2liLUR5SlBXcw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-12T19:05:02Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -262,6 +262,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "30b29bb6340e5e",
+   "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT1ZJNUFLZWpQSk5jbUgwTWhucXhqdFpFZEowWlE3YUZDWjJlTmNhb0N6N2dMZmtQSkN2NUx2RE9QSTRFcldEcmlmLUhiRENYVEM0bXFNZWxwUnp5TE8yaVpmOVdsOG04TnJtWXlBSUhxZnk4WExGRzE3WVF1SGt0MUJHTQ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-12T17:13:18Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "e257d09efccecf",
    "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
    "summary": "",
@@ -340,16 +350,6 @@
    "date": "2026-12-12T16:51:00Z",
    "score": 10,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "30b29bb6340e5e",
-   "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWJYOTNNa01tanFWbk5wVTdpQ1l1dXp3MGVXR1BsLUFxOUhTeGdabVBCejk4X1M2WFZWMV9vN1d2MmwxY0JjX3JqUl9uUVAta1hWc1ZuSVVLU0JVNVp3cE1aU2lpcHR4cFYtUVRoQXBSTUpJZ0Y3N0RYNUt0M3Z0UjJHTDFMVVBwSUZydXZodmp3em9zNk1mVDRieG4wbEtYSFkydUtiRXY5OHFlTC0wTnRTLUFVZlg3YUE?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-12T16:48:10Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "46f456e6249d70",
@@ -925,9 +925,9 @@
    "id": "b345b89810eea7",
    "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW13UENWS0pLRHduSnNYNmFpOU1MS01GbXI3M0JYaHcybmhtY1RIbE5mRzhqRkNURGx0OV8tcXE3VTRMa0o5SDRWVVp4ck1BSzNqeTVjeUJTemlIQTMwMjcxbW5xcmhMRlJFRXhFV2VMc01YcTYyNHlidEhOdzdtR2Vpa0lFcldsY09zNG9vSThKeldveVlFeXB4ZHBnR2JaMEhRb3I3MnQtSHBBNHRNNnNDVUdSSXM2V3dkQTk5RQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-12T12:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0ZzWkQtRFBRei1XbUtRMVBfNmw4LXB4S1RPaGdZZW9yTlZZc1dBTDFrX21LNFBaZldLUHFFY3RYUTFmMS1TZElib2w1QVNndm9LY2htNkFyVUJJN0xZWm44OVhLcEtndjJrYmRHd1BJX2l1T0lPTnFndGliTmlUdjZ6VE1RT0FWcVJoZVhmU3hYQ0MyRGk4M1hB?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12T12:27:02Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -1175,9 +1175,9 @@
    "id": "4c2810815891cd",
    "title": "Down 47% From Its High, Is Nvidia a Must-Buy Heading Into 2027?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQmNnYUdtSk5DbVNsMXNEd2dEWlBmMkI4S0NwVkhMc0dVdnh0ejNvZWc2RVZrTXc0Y180aWlnZkpYRl9lNzloSUoyU1F5NWZqV1QyclVZWmZENFBkaWhLZDVqX0VoRjI4YldJSDBnMVFOSHlfcVQ3NWZnZ3lITTZyWko4Yw?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-12T10:54:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNFA1X0lUdkgzc2hSb0NoejdjeGk4YVpFbkhCVTEzVG1ubW1hNEt4RU9iMzFsQzJaSEhMSWRQQ0czWlVPV2U1d0JyLUVOSkVFWjMwejFLaGVLQnBMSHhpT0NhZjVRTjRQZEppQzdLcDB5MXJWMUM1NWVvR05FVEE1MjdFbTRIS2xPWFJxVWxLXzY2WWM?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-12T10:54:01Z",
    "score": 3,
    "category": "Tecnológicas"
   },
