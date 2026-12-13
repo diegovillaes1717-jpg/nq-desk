@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes firmas tecnológicas han superado estimaciones de beneficio gracias al impulso de la IA, pero la respuesta del mercado ha sido dispar y cautelosa. Pese a las cifras positivas en chips y consumo, el Nasdaq ha mostrado episodios de toma de beneficios y ventas recientes en valores clave.",
+  "resumen": "Las últimas grandes compañías del Nasdaq han superado las expectativas de beneficios por acción, destacando los aportes positivos de la inteligencia artificial. Sin embargo, la respuesta del mercado ha sido desigual, con avances en valores como Broadcom pero tomas de beneficios y castigos en nombres clave como Costco o Nvidia tras sus cuentas. El índice NQ ha mostrado volatilidad selectiva y cautela ante valoraciones exigentes.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate previsiones pero la acción cae",
-    "resumen": "Reportó un BPA de 5.66 frente al 4.94 estimado (+14.5%) impulsado por ventas digitales y combustible. Pese a superar previsiones, la acción retrocedió tras los resultados por dudas sobre valoración y crecimiento de socios.",
+    "titulo": "Bate previsiones pero el valor corrige",
+    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados (+14.5%), pero las acciones retrocedieron ante el debate sobre su alta valoración y desaceleración de membresías.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Supera estimaciones y sube en extendido",
-    "resumen": "Batió expectativas con un BPA de 3.91 frente a 3.83 (+2.1%) y anunció una recompra de 20.000 millones. La acción repuntó con fuerza tras el cierre apoyada en la demanda de chips de IA, aunque analistas recortaron después algún precio objetivo.",
+    "titulo": "Impulso por IA y recompras masivas",
+    "resumen": "Presentó un BPA de 3.91 superando el 3.83 estimado (+2.1%) y anunció un programa de recompra de acciones por 20.000 millones, impulsando su cotización al alza.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Cifras en línea con lo esperado",
-    "resumen": "Presentó un BPA de 6.38 frente a los 6.33 estimados, cerrando el trimestre con una leve sorpresa positiva del 0.8%.",
+    "titulo": "Resultados en línea sin sorpresas",
+    "resumen": "Registró un BPA de 6.38 frente a 6.33 previstos (+0.8%), cumpliendo con las expectativas del mercado sin provocar grandes oscilaciones.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Fuerte beneficio pero ventas posteriores",
-    "resumen": "Superó holgadamente con un BPA de 2.68 frente al 2.48 estimado (+8.3%) manteniendo crecimiento de beneficios. Sin embargo, la acción acumuló ventas posteriores entre advertencias de nuevos riesgos y ajustes de valoración.",
+    "titulo": "Bate cuentas pero sufre fuerte liquidación",
+    "resumen": "Superó estimaciones con un BPA de 2.68 frente a 2.48 (+8.3%), aunque el valor acumuló ventas posteriores que lo alejaron notablemente de máximos.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El próximo reporte relevante es Micron (MU) el 17 dic, antes del grueso de gigantes que arranca con Netflix el 19 ene y Meta, Microsoft, Tesla y ASML el 27 ene.",
-  "que_vigilar": "Vigilar el pulso del ciclo de chips de memoria con Micron y la reacción de las valoraciones de IA en el Nasdaq 100 de cara a finales de enero.",
-  "sig": "35cd71fb587cc5",
-  "generated_at": "2026-12-13T12:46:33Z"
+  "proximos": "El foco inmediato está en Micron el 17 dic, antes del inicio del grueso de tecnológicas a finales de enero con Netflix (19 ene), Meta, Microsoft y Tesla (27 ene), y Apple (28 ene).",
+  "que_vigilar": "Vigilar si el informe de Micron el 17 dic sostiene el dinamismo de la demanda en chips de memoria y si el mercado frena las ventas en semiconductores de cara a enero.",
+  "sig": "3f489e74861b5e",
+  "generated_at": "2026-12-13T15:49:16Z"
  },
  "updated_at": "2026-12-13T12:36:35Z"
 }
