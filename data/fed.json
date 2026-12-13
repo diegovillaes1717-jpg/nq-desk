@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T19:22:15Z",
+ "updated_at": "2026-12-13T19:27:01Z",
  "items": [
   {
    "id": "d2d5ba515bb791",
@@ -323,48 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed ha endurecido su postura al subir los tipos de interés un cuarto de punto hasta el rango del 4% - 4,25%. El banco central destaca que la economía crece con fuerza y el empleo resiste, pero la inflación sigue elevada, obligándoles a actuar para devolverla al 2%.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango de 4-4,25% debido a que la economía y el gasto interno siguen fuertes, aunque la inflación continúa elevada. El tono general de sus últimas actuaciones transmite una postura firme para controlar la estabilidad de precios.",
   "tono": "Halcón",
-  "tono_explicacion": "Un tono halcón y tipos más altos encarecen el crédito y recortan múltiplos de valoración, lo que suele presionar a la baja al Nasdaq 100.",
+  "tono_explicacion": "Tipos altos más tiempo o subidas adicionales, lo que suele pesar negativamente en las tecnológicas del NQ.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés a 4 - 4,25%",
-    "resumen": "El FOMC aprobó por 12-0 elevar los tipos un cuarto de punto ante una inflación aún elevada y un gasto doméstico resistente.",
+    "titulo": "Subida de tipos de interés",
+    "resumen": "La Fed subió el tipo de interés de referencia en 0,25 puntos porcentuales hasta el rango de 4 a 4-1/4 por ciento, señalando que la economía se expande a un ritmo fuerte y la inflación sigue elevada.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Nuevas proyecciones económicas",
-    "resumen": "Se publicaron las previsiones macroeconómicas y de tipos de interés actualizadas por los miembros del comité para la reunión de diciembre.",
+    "titulo": "Proyecciones económicas",
+    "resumen": "Se publicaron las proyecciones económicas del Comité tras la reunión del 8-9 de diciembre, reflejando el estado actual de la actividad y la política restrictiva.",
     "impacto": "Medio"
    },
    {
-    "fecha": "24 nov",
-    "quien": "Junta de la Fed",
-    "titulo": "Actas de tipos de descuento",
-    "resumen": "Publicación de los registros de las reuniones de finales de octubre sobre las evaluaciones de liquidez y tipos de descuento.",
+    "fecha": "30 nov",
+    "quien": "Bowman",
+    "titulo": "Testimonio sobre supervisión y regulación",
+    "resumen": "La vicepresidenta de supervisión presentó ante la Cámara de Representantes los avances en la modernización de las pruebas de estrés y la regulación de la banca.",
     "impacto": "Bajo"
    },
    {
-    "fecha": "19 nov",
-    "quien": "Jefferson",
-    "titulo": "Política monetaria y shocks complejos",
-    "resumen": "Discurso centrado en los retos y la gestión de la política monetaria ante perturbaciones económicas frecuentes y complejas.",
-    "impacto": "Medio"
+    "fecha": "24 nov",
+    "quien": "Fed",
+    "titulo": "Actas de reuniones de la tasa de descuento",
+    "resumen": "Se publicaron las actas de las reuniones sobre la tasa de descuento celebradas a finales de octubre de 2026.",
+    "impacto": "Bajo"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
-    "titulo": "Actas de la reunión del FOMC de octubre",
-    "resumen": "Detalle de las deliberaciones internas de finales de octubre sobre las condiciones económicas y la senda de los tipos de interés.",
+    "titulo": "Actas del FOMC",
+    "resumen": "Se publicaron las actas de la reunión del Comité Federal de Mercado Abierto celebrada los días 27 y 28 de octubre de 2026.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos o comparecencias de la Fed programados actualmente en el calendario oficial.",
+  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
   "sig": "00c7c9532cd7a2",
-  "generated_at": "2026-12-12T19:24:42Z"
+  "generated_at": "2026-12-13T19:27:04Z"
  }
 }
