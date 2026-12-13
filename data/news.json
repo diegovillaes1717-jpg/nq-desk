@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T00:07:18Z",
+ "updated_at": "2026-12-13T00:12:03Z",
  "items": [
   {
    "id": "7b3eb66bc5605f",
@@ -10,6 +10,16 @@
    "date": "2026-12-12T23:03:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "6ef427e56f5007",
+   "title": "Dow Jones Forecast: Pressure Builds Below 50,000 After Fed Hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEtYTjBFU0ExMVVnODZkWTYzYWNKQUk2eHhaT1ptaC13VTJ4RENiSkpBRjhRQkxCWW9uTEFDRkxKeEhRRFRIYk9oNXE3OHB1eVFONk5iZWVXYzNtcUpkZVhCUW1UblVPRmY3V0NSOUdWeGZneVF3eUtxbV9sYS1NdVpTNEtFUGwxY1FXOXpCeDhxVHo5dlZ1VjJIeFRKenQ0UUJsanpvb0NKYXQyRC1ZaTdB?oc=5",
+   "source": "FXEmpire",
+   "date": "2026-12-12T23:02:57Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "57bac68494a911",
@@ -50,6 +60,16 @@
    "date": "2026-12-12T22:42:41Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "4287af1a02d0ed",
+   "title": "Anthropic to Enter Nasdaq 100 After 32 Days, Driving $12.7B Estimate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMEhqWW1tVl82eTJNZUxmOEtEQWxEaGNfWEZ4eXd6dENiV2dYWTd0Y0ZRcjFDZGZacEEwZnNmMmY5NDEwZTE2UlpWV0ZXTHN4Tng4VnBobFVWdw?oc=5",
+   "source": "www.tokenpost.com",
+   "date": "2026-12-12T22:34:17Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "e1a028d1c5d0f4",
@@ -252,16 +272,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "6ef427e56f5007",
-   "title": "Dow Jones Forecast: Pressure Builds Below 50,000 After Fed Hike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEtYTjBFU0ExMVVnODZkWTYzYWNKQUk2eHhaT1ptaC13VTJ4RENiSkpBRjhRQkxCWW9uTEFDRkxKeEhRRFRIYk9oNXE3OHB1eVFONk5iZWVXYzNtcUpkZVhCUW1UblVPRmY3V0NSOUdWeGZneVF3eUtxbV9sYS1NdVpTNEtFUGwxY1FXOXpCeDhxVHo5dlZ1VjJIeFRKenQ0UUJsanpvb0NKYXQyRC1ZaTdB?oc=5",
-   "source": "FXEmpire",
-   "date": "2026-12-12T20:26:02Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "6bebd44ac12f18",
    "title": "Gemini Predicts XRP, Cardano and Stellar Prices if Fed Liquidity Improves",
    "summary": "",
@@ -319,6 +329,16 @@
    "source": "FourWeekMBA",
    "date": "2026-12-12T19:43:13Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "689d6e20762155",
+   "title": "Anthropic to join Nasdaq 100 on December 21 alongside GM, Hilton, Kimberly-Clark and Medline",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVHBmUlUxZThWcGZjdjVnTTVPakxIMm5SWU5lejdNcDR4SERIUWpLcDQ3ZFVZTWpzTUpDbGJvVkRXTGdab3dJRzhkVXpaeUY5YlJQRUVnRm91RUZURi0wSXBkaTM1ejNxTDg5ejdNRl9TeG1QVDkxTUJZcXhNdWRWaHk3ckZqSDVhMjU4N0FxVFlWbUxicjdSdGJNa0dscnVuMGxfZld1azdiaV9DcnpZdlBkSW5uZkFOeXhIODZjak10d2Y3bVZLWHd5QlE?oc=5",
+   "source": "India's News.Net",
+   "date": "2026-12-12T19:41:00Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -755,9 +775,9 @@
    "id": "75012956ae45da",
    "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlI0TjBBSGkzdG80Zl9NaVRDUmswaEswNzVsNWhCNFNic0RRN2xuQzgtUDRSc0gtSmdrMU9nSHp3SjdvSWZ3YUZqcHA0QUtqYzU1ZHZ3eDJBb0VNMVRiYlNWaEtycUNDZldzWVJTdW5keHF1bVhTYll0SWZ3Q1NZUGdtaG1URU1YNjdKdWtFODBjdWloOW1nVURKNHczaEJU?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-12T16:52:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXRvSjN3OGlDazJpek8ycHpqeVJWS3RWUGtiUF9XaXhENTdkcnBpMXZRSGRnZFpiYjh4RjJ4aHVMUzNwSGJTNmdrTlV6ZEU2R1hRLTlKQm5LMUtXVG9meUhPUmpJY1k2VmhVOWZhckdKU01CanBIeU94N095TUtGOUIzSTU2SUlSSXdr?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-12T16:52:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1180,26 +1200,6 @@
    "date": "2026-12-12T14:21:15Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "645e72a635cd85",
-   "title": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZVF5d19aZnJ6bjJtZVBRWnJiY1NRTlczY2xkdEFYZEFIZlphZ2Z0MnJZMURsT0RIcGFBdktkR3RmTW9GWFR5YVY4TnpvSGNNZVhtQzJ2cG0tRzR2ZUhaUHFFRm81eUhaZlg3UFp3dWtUMzBuaVBjV01KQkREWkxVU082Q24tQXg4N0IyQ0tMSWlocFRJUUsxVWxHV21JSGxJNU9IU0tVVmNJVFhYeUk0S1lydWF3QjhDclY0bWNwV3pQUktfMFlKbDJWaGhKXzQ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-12T14:15:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "67efd200256f60",
-   "title": "Barkin Flags Inflation While Goolsbee Backs Rate Hike | 12 Dec 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0c3lscGtURWZ5VU13R1NZRjhOTEFlQm9NV2tHVXFTYTZvdHlreW5Yc2xQZ0MxUmhWM01ubW5EY3dVNnppU0NYTFVxMmRUWjdXSmVkS0s4LURzWENDM0dXaXBlLU8yX1FIelJFZVIxaE0wMXoyYWNBWkNSaGU?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-12-12T14:06:58Z",
-   "score": 8,
-   "category": "Fed y tipos"
   }
  ]
 }
