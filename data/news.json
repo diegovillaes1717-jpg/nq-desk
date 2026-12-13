@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-13T22:47:40Z",
+ "updated_at": "2026-12-13T22:52:25Z",
  "items": [
+  {
+   "id": "823a2898765d91",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-13T22:47:31Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
   {
    "id": "4b85f7094526a4",
    "title": "Minneapolis Fed’s Kashkari Says Inflation Still Too High, Vows to Keep Curbing Prices",
@@ -59,6 +69,16 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-13T22:23:00Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f45559c20f8bcb",
+   "title": "Futures Loom; Two AI Giants Due",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-13T22:22:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -135,9 +155,9 @@
    "id": "5fc025a54e43e2",
    "title": "Opinion: The “Steroids of This AI Build-Out” Will Wear Off, per Jim Chanos. Can Nvidia’s Profits Hold?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMG9tRUlLeUM3R0lLUjdfV2dvenZSN1kzSUNmbzZEZlVsdzR3VE5SVk1jdENEblNGSFc0MmFMRDg2M013Z0gtRW5rbDE1Y3U0aXZ1ODlNZkpBVVA0ck5JVDBzODYyTTl0UE5NZ3lKWFdQdXJ2OV9SWVJqQjU4VExpelprS2ZLcGVfeU1JbDQxLVduSUNkZnJuTkR5OTN3NE5Pajg4R0gtTjZiWS00OVQ4U2p1cnA1ZlljZDMwWlNfdw?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-13T21:44:15Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmVaT2JiVXNPcDF6RHNyaDlUNDJOM1ByQklNU2xYSGhFYmg1RXl1WmFtNmZUcEQ3eGdkYzRUMUowT3pIelF5OHJaREE5TEFmczhDNV9tVTl1YjREYmpXUHNoeW4tUWwzY1NLOHoxTUx0Q1VLeC16Z1VUVU44N1puZzdGMU0xMG1xX05ndkJsT0FjalVhcTdyUlVQZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-13T21:36:27Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -362,6 +382,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "66e3fff720759c",
+   "title": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0oxaDZjeWJZWENVbGV2UVR0WEdnb09fdXVwVDBtNGV2NnYyUjNMb2RVNXNKaUVYMUh1a2dDOEhiaG0tdVNkNFdwQS1uanRUaTNoc1JWWG0wNFpScTBlMWI5YkJueUlqZzlmaWJ4X3ZpdldQdFFWcTRJWFQxcmk1WkJTdnhqdXdjZGZNblBlZFlROG1nakFBQ2prb3Q1Q3lZSlkwb2F3OHVMdXp3T0xOS0NJWXh2d3ZKXzZEa0t3eTdBMk5hSmdXQ053?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-13T19:46:20Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "6d0814108f69cd",
    "title": "ARK Invest Sells $6.9 Million in Nvidia Shares Over Two Days",
    "summary": "",
@@ -378,16 +408,6 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNejhSaUxsaHRLbzZLN3JnVFF0VF9zZGF3MndnbG5VS1ZHZlE4UjhvWEpUMjRKNU52WVNpdUtCVVZKWEdHT3AzcWJiejREaThLSGR4U1licVpTcnZTc0xkbTdvVkVQNEVlNVBRdXN0MVlIblY5emVqMGpRYnpBRnZTZThLd2lxMjBoNkdNZkhrenlYZEIyUjBvcjVZaVJOOXZkdWMzUk41UjctZ3Vwb0NPYkI3ZVZWMTFRQ0laMDRxWmhVYnZpa1VKckVIcjZRZEU?oc=5",
    "source": "TIKR.com",
    "date": "2026-12-13T19:43:10Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "66e3fff720759c",
-   "title": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0oxaDZjeWJZWENVbGV2UVR0WEdnb09fdXVwVDBtNGV2NnYyUjNMb2RVNXNKaUVYMUh1a2dDOEhiaG0tdVNkNFdwQS1uanRUaTNoc1JWWG0wNFpScTBlMWI5YkJueUlqZzlmaWJ4X3ZpdldQdFFWcTRJWFQxcmk1WkJTdnhqdXdjZGZNblBlZFlROG1nakFBQ2prb3Q1Q3lZSlkwb2F3OHVMdXp3T0xOS0NJWXh2d3ZKXzZEa0t3eTdBMk5hSmdXQ053?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-13T19:41:15Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -1179,26 +1199,6 @@
    "source": "ForkLog",
    "date": "2026-12-13T14:23:40Z",
    "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "414ed1435c365c",
-   "title": "Fidelity's $2.3 Trillion Portfolio Keeps Nvidia (NASDAQ: NVDA) At The Top Despite A 31% Stock Slide",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSkZoMUd4WnFaSDgxMXEyQWtVUzlNVERyOW51bHd4SDhrSTB4dEpTWXZmWmhqbHhpQ1BNWGpMbmtHcjY5S1MwYXYtWGxlU01jNXgyel9xXzlOYlhqYlJxd0tENWNKYnZFUWVmVE41bmRFOUhqbmtMWGJJR3VZelVld1V6RllYMGNST2ZZS2hxblo1anpzQ004SWYyZ3d3c29aSHpQUUUyZ2FzWWgzV2Q3aTQxX3MzMm9WX2JGMWNxejBBMDA5TVJPTlg5eEROMW02Z051ZU9zMEFzdw?oc=5",
-   "source": "Foreign Policy Journal",
-   "date": "2026-12-13T14:23:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1e2d976e4ceab8",
-   "title": "Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM01MWHpPR1VTVTVncmtnbThPUURaNDJmUjQtaDdxN1JaaGV0cW45eFUwMEJ1WDk2VHExM1VtWGpnLXk0ZkJxZEpsc1hPQUpLVVRQdUxWVVJCYUpNRUUwcnpHRXF1R0tLSmtxc1c0M05xTGk0dmdObnhxMkpjTWF3NzNURFhQWmZxeTd6WkRXSTVkdUluZEtsMkVIN05iSFR1WnlN?oc=5",
-   "source": "CEO Economy",
-   "date": "2026-12-13T14:22:27Z",
-   "score": 5,
    "category": "Fed y tipos"
   }
  ]
