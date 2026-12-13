@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Las últimas grandes compañías del Nasdaq han superado las expectativas de beneficios por acción, destacando los aportes positivos de la inteligencia artificial. Sin embargo, la respuesta del mercado ha sido desigual, con avances en valores como Broadcom pero tomas de beneficios y castigos en nombres clave como Costco o Nvidia tras sus cuentas. El índice NQ ha mostrado volatilidad selectiva y cautela ante valoraciones exigentes.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, aunque algunas empresas sufrieron descensos. El mercado reaccionó con cautela y selectividad, impactando la volatilidad del Nasdaq 100 en las últimas sesiones.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate previsiones pero el valor corrige",
-    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados (+14.5%), pero las acciones retrocedieron ante el debate sobre su alta valoración y desaceleración de membresías.",
+    "titulo": "Sólido beat en beneficios",
+    "resumen": "Costco presentó un beneficio por acción de 5.66 superando el estimado de 4.94, impulsado por ventas en EE.UU. y demanda resiliente. La acción reaccionó con digestión mixta del mercado pese a batir expectativas.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados en línea",
+    "resumen": "Adobe registró un beneficio real de 6.38 cumpliendo ampliamente con las previsiones del mercado fijadas en 6.32. La reacción de la acción fue estable sin grandes movimientos direccionales en el NQ.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Impulso por IA y recompras masivas",
-    "resumen": "Presentó un BPA de 3.91 superando el 3.83 estimado (+2.1%) y anunció un programa de recompra de acciones por 20.000 millones, impulsando su cotización al alza.",
+    "titulo": "Impulso por IA",
+    "resumen": "Broadcom reportó un beneficio por acción de 3.91 superando el consenso de 3.82, respaldada por mayores perspectivas de ventas en inteligencia artificial. El mercado mantuvo el interés a pesar de recortes puntuales en precio objetivo.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea sin sorpresas",
-    "resumen": "Registró un BPA de 6.38 frente a 6.33 previstos (+0.8%), cumpliendo con las expectativas del mercado sin provocar grandes oscilaciones.",
-    "resultado": "En línea",
-    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Bate cuentas pero sufre fuerte liquidación",
-    "resumen": "Superó estimaciones con un BPA de 2.68 frente a 2.48 (+8.3%), aunque el valor acumuló ventas posteriores que lo alejaron notablemente de máximos.",
+    "titulo": "Nuevo zarpazo de beneficios",
+    "resumen": "Nvidia superó previsiones con un BPA real de 2.68 frente a los 2.47 estimados, reafirmando el músculo del sector tecnológico. Su impacto en el Nasdaq fue muy elevado al liderar el optimismo en chips.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El foco inmediato está en Micron el 17 dic, antes del inicio del grueso de tecnológicas a finales de enero con Netflix (19 ene), Meta, Microsoft y Tesla (27 ene), y Apple (28 ene).",
-  "que_vigilar": "Vigilar si el informe de Micron el 17 dic sostiene el dinamismo de la demanda en chips de memoria y si el mercado frena las ventas en semiconductores de cara a enero.",
-  "sig": "3f489e74861b5e",
-  "generated_at": "2026-12-13T15:49:16Z"
+  "proximos": "Los próximos resultados importantes serán los de Micron Technology (MU) el 17 de diciembre de 2026 y la avalancha de grandes tecnológicas a finales de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos y las perspectivas sobre el ciclo de la inteligencia artificial en los próximos reportes para anticipar movimientos en los futuros del NQ.",
+  "sig": "183b8d02121937",
+  "generated_at": "2026-12-13T18:53:33Z"
  },
  "updated_at": "2026-12-13T18:39:10Z"
 }
