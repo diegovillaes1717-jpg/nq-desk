@@ -257,7 +257,43 @@
     }
    ],
    "tries": 0
+  },
+  "2026-12-14": {
+   "sig": "f38d3764465dd0",
+   "generated_at": "2026-12-13T05:45:29Z",
+   "resumen": "Esta semana la atención del Nasdaq 100 estará centrada en los datos de inflación mayorista del martes, que marcarán el tono para las empresas tecnológicas. El viernes cerrará con la confianza del consumidor y sus expectativas de precios, ofreciendo pistas sobre la salud del consumo. Unos datos de inflación más bajos de lo previsto serían el mejor impulso para que el índice continúe al alza.",
+   "items": [
+    {
+     "id": "28ebe86b554d6c",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Se espera un aumento mensual del 0.2% en los costes de las empresas sin contar energía ni alimentos. Si sale por debajo de lo previsto impulsaría al NQ al mostrar menor presión de precios, pero si sale más alto generaría caídas por temor a tipos de interés altos.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "3bf7f5058e08a9",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Se prevé una caída del 0.2% en los precios totales que pagan los productores. Si la caída es mayor favorecería al NQ porque confirma que la inflación cede, mientras que una cifra positiva o mayor de lo previsto presionaría al índice a la baja.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "1bd7e05ca0b806",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Se anticipa una lectura de 55.8 puntos que mide el optimismo económico de los ciudadanos. Si supera la previsión apoyaría al NQ al reflejar consumidores dispuestos a gastar, mientras que un dato inferior podría avivar el miedo a un frenazo económico.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "e4b3b3c60929fd",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Mide el nivel de inflación que los consumidores calculan para el futuro (dato anterior en 3.5%). Si la cifra se reduce respecto al mes previo beneficiará al NQ, mientras que un repunte reavivaría el temor a una inflación persistente.",
+     "efecto_nq": "Depende"
+    }
+   ],
+   "tries": 0
   }
  },
- "updated_at": "2026-12-13T05:40:45Z"
+ "updated_at": "2026-12-13T05:45:29Z"
 }
