@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T09:11:17Z",
+ "updated_at": "2026-12-13T09:16:02Z",
  "items": [
   {
    "id": "69a208dc29bd1b",
@@ -39,6 +39,16 @@
    "source": "www.tmgm.com",
    "date": "2026-12-13T08:28:07Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "f05996ad5d557c",
+   "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
+   "source": "scanx.trade",
+   "date": "2026-12-13T08:23:47Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -202,16 +212,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "1ad152805dd0f9",
-   "title": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEtqNEx3LXplVDZYa0Y3cGU3TWJ4S1ZwSEllbS0zM1Z6OFgtTnFOcWk1alU1SWI0ZW5MMW45MnBwSldFN0doSWE5VXBoMXRpYWxibDNXLUZlWDJZQlVnckN5eWF2aXkyMWRLQnJ5QXJDTzhjeVRIcEJ4MVpOZGdfNGVlbVpRUjg?oc=5",
-   "source": "FourWeekMBA",
-   "date": "2026-12-13T06:22:30Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c8bbacd4ea2ad3",
    "title": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x",
    "summary": "",
@@ -232,6 +232,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "1221005180c537",
+   "title": "Fidelity Ranks Nvidia 1st of 3,835 Stocks; AMD Stake 2.1x",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk1xWVZ6NVFoTlZtd2FrX3VxTm9tWGctZkhBZTNWQTRyZS1zcHZIUFpfY1hYRmJrU29rQ1V1OHk1Y3ptamQtU3JPYUhtLXdhVnIyVExxZ1FsaVRuSVc0VUc4MEZ1ZFl0TkJnWFMxU1Z5RmFSOUxUdVhCcnhhaEVac0hOQTRxZEwy?oc=5",
+   "source": "FourWeekMBA",
+   "date": "2026-12-13T06:22:30Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "8df364230d12f2",
    "title": "US-Mexico Trade Deal at G20 Unlikely as Washington Steps up Tariff Pressure",
    "summary": "",
@@ -242,13 +252,13 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "1221005180c537",
-   "title": "Fidelity Ranks Nvidia 1st of 3,835 Stocks; AMD Stake 2.1x",
+   "id": "1ad152805dd0f9",
+   "title": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk1xWVZ6NVFoTlZtd2FrX3VxTm9tWGctZkhBZTNWQTRyZS1zcHZIUFpfY1hYRmJrU29rQ1V1OHk1Y3ptamQtU3JPYUhtLXdhVnIyVExxZ1FsaVRuSVc0VUc4MEZ1ZFl0TkJnWFMxU1Z5RmFSOUxUdVhCcnhhaEVac0hOQTRxZEwy?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEtqNEx3LXplVDZYa0Y3cGU3TWJ4S1ZwSEllbS0zM1Z6OFgtTnFOcWk1alU1SWI0ZW5MMW45MnBwSldFN0doSWE5VXBoMXRpYWxibDNXLUZlWDJZQlVnckN5eWF2aXkyMWRLQnJ5QXJDTzhjeVRIcEJ4MVpOZGdfNGVlbVpRUjg?oc=5",
    "source": "FourWeekMBA",
    "date": "2026-12-13T06:22:30Z",
-   "score": 7,
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-12T21:15:04Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "eda4aa0badf471",
-   "title": "How Invesco Nasdaq 100 Etf (QQQM) Affects Rotational Strategy Timing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdG1xODJBWi11SkJMNFh4bW5jdGU0ZEpQQTk5MlE0T2JfUWpsVXRubXVuWkdfRkpjVDZYU0RDcXZJc2RVLURBZ2VNcWhTQ09QcXNJVldYc09UU3lvWjVwLWVKT05KMGdUSVdCd1p3bk5ubUEzVUhQUV9sVjNGVUxKX3hlWGJreUM5ZHY0MktEcXBYdS00M21Iem5rY0EyMDIzdDVXc1daM2lfZ2pKMnNOaFhHNjFoMGc5RVk1M29UbERmZzhLQlo1Qm0xbkd3OHNQc1VYc2ZFQktzaExmZ0dJ?oc=5",
-   "source": "Stock Traders Daily",
-   "date": "2026-12-12T21:10:02Z",
-   "score": 4,
-   "category": "Tecnológicas"
   }
  ]
 }
