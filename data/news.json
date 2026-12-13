@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-13T15:10:00Z",
+ "updated_at": "2026-12-13T15:14:47Z",
  "items": [
+  {
+   "id": "e0661d18b051c2",
+   "title": "BNY Ranks Nvidia 1st of 3,692 Stocks, a $34.3B Stake",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcHhQaExEWDZURTF3T2F5Y0FOZTU5THFqTDh4MGh6N0xEMEp1eExLSnRvdnFJemE3TF9uS0V5MkY4elQ0OFlrYlNGRm10blhCaEJsMUswdDBUSFhzU0NCb0xGRUEtSG9wVmZmYklvWTZ6b1VnMWRpQzZmRjlIZFpfQlNodw?oc=5",
+   "source": "FourWeekMBA",
+   "date": "2026-12-13T15:12:41Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "b79eac383ff76b",
+   "title": "The Fed’s Inflation Fight",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORlJFZVZINlNKMGtGOEdzTmtUNmJkM1hxdTI1SWpZMTFGX2MtcGxubXNCYjk3eHRRUDBZVjZCa1VKRU5ITlhUVzBLZER0SkFVd1Q1bVRzTWREYi1JbFExeU8za2ZsNzZOVXRkOExKVFlaWk9XQVhwZWFnY1lhT2Zrb1Vqd0ZTX0NZX3BDclZmU2pGY3dnQnRLT1pzZ3dPcDRPREVFSXYyNWNKTnhEMWpHWkJHbmMwa0pZbFNkSU5rOENuZ3NDUVlYZFZPTQ?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-13T15:08:59Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "57fe6709f9331d",
    "title": "Canada and India reach trade deal to eliminate almost all tariffs",
@@ -18,6 +38,16 @@
    "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "date": "2026-12-13T15:00:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "66b4258429ca17",
+   "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+   "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+   "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "source": "CNBC",
+   "date": "2026-12-13T14:50:37Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -1169,36 +1199,6 @@
    "source": "FourWeekMBA",
    "date": "2026-12-13T06:33:45Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "32549e13f9d866",
-   "title": "Wellington Ranks Nvidia 1st of 1,716 Stocks; Meta Up 68%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRUlhOXJkQi1KOExoNVJrOTBKVG5rNW1tLThsaVI3TjJybVFqOUpGS0VXLTItTWYtSkxZRHhVRTFUNVdHRXE4Mk9sRjY1N0ZobTFRSWl3RkZIbGJnSmZxMjliV3dkczM2dDlYcXBKTVBSMHc4ZDJydUdBRkM0ci1XMnI5S0NBR0FJ?oc=5",
-   "source": "FourWeekMBA",
-   "date": "2026-12-13T06:30:07Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1ad152805dd0f9",
-   "title": "T. Rowe Ranks Nvidia 1st of 3,129 Stocks; Micron Cut 17%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEtqNEx3LXplVDZYa0Y3cGU3TWJ4S1ZwSEllbS0zM1Z6OFgtTnFOcWk1alU1SWI0ZW5MMW45MnBwSldFN0doSWE5VXBoMXRpYWxibDNXLUZlWDJZQlVnckN5eWF2aXkyMWRLQnJ5QXJDTzhjeVRIcEJ4MVpOZGdfNGVlbVpRUjg?oc=5",
-   "source": "FourWeekMBA",
-   "date": "2026-12-13T06:30:07Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c8bbacd4ea2ad3",
-   "title": "Jane Street Ranks Nvidia 1st of 3,188 Stocks; Broadcom 7x",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUFud1lUdXhySUVSU21MOXFqc1EzVERQNzJsaEZGd1k4aUdTbEVjeWlTajNzSWdaaEhuVkptTmlRN0FlSjYwVnhtTUpQWWJBZEhGenZLMjVrOHVCODJFS0pLdzBTZm9rX2FWZ2x1YV92eVptcVZ2Z0I1TkFjd3drb2FjTmpITHRPRjNn?oc=5",
-   "source": "FourWeekMBA",
-   "date": "2026-12-13T06:30:07Z",
-   "score": 7,
    "category": "Tecnológicas"
   }
  ]
