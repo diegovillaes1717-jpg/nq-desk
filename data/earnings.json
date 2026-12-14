@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un comportamiento mixto, destacando sorpresas positivas en gigantes como Nvidia y Costco pero decepciones notables en otras firmas. Estas cifras han provocado movimientos selectivos en el Nasdaq 100 según la fortaleza de cada informe.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas como Costco, Broadcom y Nvidia han mostrado sólidos beneficios que superaron las estimaciones, impulsando selectivamente al Nasdaq. El mercado reacciona con optimismo ante la fortaleza de la demanda en IA y consumo, aunque con cautela en valoraciones.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Sólidos resultados en ventas",
-    "resumen": "Costco presentó un beneficio por acción superior al estimado gracias al impulso de las ventas en EE.UU. y la demanda de los clientes.",
+    "titulo": "Sólidos resultados y ventas al alza",
+    "resumen": "Presentó un beneficio por acción de 5.66 superando el estimado de 4.94, impulsado por ventas robustas y crecimiento en membresías. La acción reaccionó con caídas recientes mientras los inversores digieren la valoración.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Beneficio en línea",
-    "resumen": "Adobe presentó un beneficio por acción ligeramente por encima de lo estimado por el mercado.",
+    "titulo": "Beneficios en línea con lo previsto",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, cumpliendo con las expectativas del mercado sin grandes sobresaltos en la cotización.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Informe optimista de chips",
-    "resumen": "Broadcom superó las expectativas de beneficios y su informe upbeat impulsó al sector de semiconductores.",
+    "titulo": "Ingresos récord de IA",
+    "resumen": "Registró un BPA de 3.91 superando el 3.83 estimado, respaldado por un panorama positivo en ventas de semiconductores de IA. La acción subió un 4% tras el informe.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólida sorpresa en beneficios",
-    "resumen": "Nvidia superó las previsiones de beneficios trimestrales con un sólido crecimiento, manteniendo el optimismo en el sector de IA.",
+    "titulo": "Nuevo informe sólido de beneficios",
+    "resumen": "Superó las previsiones con un BPA de 2.68 frente a 2.48 esperados, manteniendo la confianza en el sector de chips pese a la volatilidad reciente.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes serán los de Micron Technology (MU) el 17 dic y el grueso de tecnológicas como Microsoft, Tesla y Meta a finales de enero.",
-  "que_vigilar": "Vigilar las previsiones sobre la demanda de inteligencia artificial y la evolución de los márgenes en los próximos gigantes en reportar.",
-  "sig": "69f459e0f0bfd3",
-  "generated_at": "2026-12-14T17:18:41Z"
+  "proximos": "Los siguientes resultados clave vendrán de Micron (MU) el 17 dic y Netflix el 19 ene.",
+  "que_vigilar": "Vigilar la guía de ingresos y las proyecciones de gasto en IA de los gigantes tecnológicos para anticipar movimientos bruscos en el NQ.",
+  "sig": "a7eecdb2f11924",
+  "generated_at": "2026-12-14T20:21:15Z"
  },
  "updated_at": "2026-12-14T18:45:49Z"
 }
