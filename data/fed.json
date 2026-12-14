@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:23:50Z",
+ "updated_at": "2026-12-14T19:28:35Z",
  "items": [
   {
    "id": "d2d5ba515bb791",
@@ -323,48 +323,34 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango de 4-4,25% debido a que la economía y el gasto interno siguen fuertes, aunque la inflación continúa elevada. El tono general de sus últimas actuaciones transmite una postura firme para controlar la estabilidad de precios.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto debido a que la inflación sigue elevada y la economía mantiene un crecimiento fuerte. El tono adoptado es restrictivo para asegurar el retorno de la inflación al objetivo del 2%.",
   "tono": "Halcón",
-  "tono_explicacion": "Tipos altos más tiempo o subidas adicionales, lo que suele pesar negativamente en las tecnológicas del NQ.",
+  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Subida de tipos de interés",
-    "resumen": "La Fed subió el tipo de interés de referencia en 0,25 puntos porcentuales hasta el rango de 4 a 4-1/4 por ciento, señalando que la economía se expande a un ritmo fuerte y la inflación sigue elevada.",
+    "resumen": "La Fed aprobó elevar el tipo de interés de referencia en 1/4 de punto hasta el rango de 4 a 4-1/4 por ciento para combatir la inflación elevada.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Proyecciones económicas",
-    "resumen": "Se publicaron las proyecciones económicas del Comité tras la reunión del 8-9 de diciembre, reflejando el estado actual de la actividad y la política restrictiva.",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "30 nov",
-    "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión y regulación",
-    "resumen": "La vicepresidenta de supervisión presentó ante la Cámara de Representantes los avances en la modernización de las pruebas de estrés y la regulación de la banca.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas de reuniones de la tasa de descuento",
-    "resumen": "Se publicaron las actas de las reuniones sobre la tasa de descuento celebradas a finales de octubre de 2026.",
-    "impacto": "Bajo"
+    "resumen": "Se publicaron las proyecciones económicas actualizadas de los participantes del FOMC tras la reunión de diciembre.",
+    "impacto": "Alto"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
     "titulo": "Actas del FOMC",
-    "resumen": "Se publicaron las actas de la reunión del Comité Federal de Mercado Abierto celebrada los días 27 y 28 de octubre de 2026.",
+    "resumen": "Se publicaron las actas de la reunión del Comité Federal de Mercado Abierto celebrada los días 27 y 28 de octubre.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
+  "que_vigilar": "Próximos datos de inflación y empleo para evaluar futuras decisiones sobre los tipos de interés.",
   "sig": "00c7c9532cd7a2",
-  "generated_at": "2026-12-13T19:27:04Z"
+  "generated_at": "2026-12-14T19:28:37Z"
  }
 }
