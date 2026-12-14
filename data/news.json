@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T11:03:52Z",
+ "updated_at": "2026-12-14T11:08:36Z",
  "items": [
   {
    "id": "ad0b7deea473c1",
@@ -7,19 +7,39 @@
    "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
    "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
    "source": "CNBC",
-   "date": "2026-12-14T10:53:06Z",
+   "date": "2026-12-14T11:07:32Z",
    "score": 6.0,
    "category": "Fed y tipos"
   },
   {
-   "id": "eb6dd3463981a2",
-   "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue?",
+   "id": "e87cfad999ccf2",
+   "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC — RTX 3080 and Radeon RX 6800 XT train an AI model 20% faster by skipping system RAM using VRAMShare",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0FQMU9ZZDhTVzFiZXhtNGJXY0xaZjR3cjVSY3haMzdYZkZCeXRXci05bTd5N2xyNGc2blJVdU9XUnhnR3I2Nm5TMUZtUlEwTEJiVHJ1RlNrMjl1a2sxMDBFVG9FdTJaUzh5OWJLRldQRHlPdThSR082bndyR3pRMEhiaDFLQVlxMHp6ZEc3SG0wcFhKY08zbW50aUxrSW15OUUwaUpDWUhESnI5ZGpz?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-14T10:52:35Z",
-   "score": 4,
-   "category": "Tecnológicas"
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPWmNwVEphUHhJU1NyRzVkZVBTOEtMWjJHTWNTTFl3WC1fLTVvRTFjSmNBaFZpQXBPVHhkUHN2aDdWbFN1RC04SjY3bjNWWUFtR0VPSVFRTFk1d19maUk1MUI4MUdrV3phNFJjYl9DaHZLT013N3I2eU1rTXk0bjJ3NGtMX0xaQUdpTWNKZTMxOEpqdHRlRUJWRzF4UndZZjJueTUteFBmN2ZGWjI2UmlkWXVzcnNLOTFOOGlVMUh4cXAxNEVkLWZHeW1KV09QV0JhZ3ZzM3FGb3lHb0RPb1gxQXNWR2hVSldrbi05Vi1ucVkxcXR0QWJUdmkxbmM5RDY2d1lBR0xtOVZxTzdHbXNWdEE2YUJQRjZYNkZIbEswSWI1YUgwTmhxTUtqVGNBLXhRS29yVExRTFItbGFOWG56U2ZDSTY4WnRNZ2F2bE8zeXZEemc?oc=5",
+   "source": "Tom's Hardware",
+   "date": "2026-12-14T11:05:00Z",
+   "score": 5,
+   "category": "Macro"
+  },
+  {
+   "id": "35e7ce52a4734b",
+   "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+   "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations.",
+   "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-14T11:04:00Z",
+   "score": 4.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "9cb0ce0c2cd345",
+   "title": "Editorial: Credit Fed Chair Kevin Warsh for defying Donald Trump’s interest-rate bluster",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcTZDUnM4TmVKZHZZSEpjSHFiQ1dRd1BHZl85YTdSTm1BTzg3MFlTMmFETDdCeHdkRy0wcG0yOUpxWEwyY205WGpnWjhwcG5HTHl1eVVZWjBqVGlLZ2RrcGhKNFZHMjRLajNDY3VzeHNfVk5icVNQdEJ3YzF5VVBia0NsYmZERzFTQWwzaFdKX3AzdlUyLUdQVlVVNHp1UGwyS0lpY2JlWnk?oc=5",
+   "source": "Chicago Tribune",
+   "date": "2026-12-14T11:00:15Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "0cfdaa4b01aa2e",
@@ -82,6 +102,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "eb6dd3463981a2",
+   "title": "Nvidia stock: what Jensen Huang's new chip rental model means for revenue?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS1BxTzAxVGJRNWFrcVhIc1Q0Y1lkUHZrV0xaTy1jVW4tN3c3cUQxUzJjYW5Ma0tqWlVpbzhQTndaOUltS2VCWHNsaFFWNFZBMDVkcGtzODRQYXZEZTV6VzRqai1TSUhfZmlyYUYzcVgxTnA1bHktanhmOHJDQVZtN2NBSXYwX1RPZlp3R2d2YmtObjVGc0gxeTlPdE41R1VuVmxCdS1SbHBSQ2c?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-14T10:29:27Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "f8ab2d6a2c776f",
    "title": "Canada, India finalize landmark trade deal with tariff cuts and market access",
    "summary": "",
@@ -110,6 +140,16 @@
    "date": "2026-12-14T10:24:52Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "7c48ae4644e247",
+   "title": "India-Canada Trade Deal Lifts Shares Across Key Sectors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYVhMOGF1TW42WnZtMzRmbjBKMS15aDhQTDVQbE1Vakd1VkRlX3FWak56RVdRWGktSlFyR2JMZGRUV1FqUk1PUUl0a2ozbFJEejZKSDI4NFZKa1BFZHl6UTVoWVpwRjJUdHF4b2stSHZCY0I0a2RMZWpnTkVaaDNTV0JlZmZzUlppOXg5cnhaMmY5TmJPSmkw?oc=5",
+   "source": "Voice of Healthcare",
+   "date": "2026-12-14T10:24:46Z",
+   "score": 5,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "bf1ca42464f22d",
@@ -172,6 +212,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "4ef9762e7dc5e7",
+   "title": "Gold Price Forecast: Credit Stress Adds Risk as Fed Hike Fears Persist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUI1Qml3VmdfcnZuN2U2TTc4X0c0ckNNQzdxemFVZ19qMm5jc1FJb3IzTUl5d3VWdFlCUFFBR3RqdUJ2SlBwUDlVbnNMeWpFRmNUY3hRNVUzZGgzVDF2M0hZN3RBaTc1REJLbThkczBTTmc0TEkyQU9lTjg0Y1dWY2VSVXBKLUNpUjdPWjBHaGMwd3RRSFdKbkZFai1mbVUtaHgyWWJoaUVKZUh3UkpwcExBWHc3MzNlZjFMQg?oc=5",
+   "source": "FXEmpire",
+   "date": "2026-12-14T10:07:01Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "33fe51ff36ee1c",
    "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
    "summary": "The Nasdaq 100’s done this before – and it meant a sell-off 100% of the time",
@@ -206,7 +256,7 @@
    "title": "Bitcoin Faces New Uncertainty Over Fed Independence",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkVqS0xYeUcyMW5Pa0IyYTVnY2ZyeF9KdVM2MlJwd2VYaUYyeDNiNXV1dHYzMWhWTkRfRklBMl9fbFdqRFhZR2RLSEVLNUZ0SVk4UzB0SkIwYk5RVDNwOHNyMWxWUTV3X1lVMkdpZ0MyWC12UGdRZjQ2SF9RVkRwN2xqenh5RnBI?oc=5",
-   "source": "Mena FN",
+   "source": "MENAFN.com",
    "date": "2026-12-14T10:00:26Z",
    "score": 4,
    "category": "Fed y tipos"
@@ -570,6 +620,16 @@
    "date": "2026-12-14T08:26:15Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "30cf95967a509c",
+   "title": "Fed’s Kashkari says inflation is still way too high after quarter-point hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFNlTlpOMUdCS0pObXpJZFJhenlzMjRBMUVvT2JodlBIWV9jSVcyRmVrbHZQYXZXX1NHNUJLX2Z0c05mbmJka3I4UmlTODVMa05WbTFyRjczQmhhUWdkd2tTaW83bGxSZ1hnLXNybm90eHZRVkg1Rk1GSFo1WlJfV2tXRjk2OWVqU3gxSTB5YW1ZbEU2RTU3LWZvMWhneEhGMXBjTU1fWmd4VmVrRE9nMHF3?oc=5",
+   "source": "Forextraders.com",
+   "date": "2026-12-14T08:10:35Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "2f91b2fc2a2076",
@@ -952,6 +1012,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "15b01277ebb474",
+   "title": "Swiss Franc weakens on Fed-SNB policy divergence",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2RPNXdZQTF2QzJJVzltNU9qVHczRmljNmJIYWIxd1I2TURjVHFMMkpCby04bXF1Ty1LZWVSb0lnT3hJaTc2QXM0bG5BemdjVktQZDd4WDlNWG5CY0hjR09NMEo1N1RmdWRkTWlDa1hhVkdCUHhVX0ZvN1RnQjZkT3FPU25Cb19jN0pGZF9tMjVEandXOUYtZS1uU3pGZXV0ZVA3WjZWdFVUbGplNERiVmNMN2FISTlL?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-12-14T06:08:21Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "2a8003c54f3aee",
    "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
    "summary": "",
@@ -988,16 +1058,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNUo2ejJsT0Y1Vk5OTjhrQ3JZcUJ4R29JSXlGbHN1c1IxNGIxdWlUYVRVUTVpTHVuNi1wenUtdTBQd2s5WE1vTmVXcTBiYVJCd2g3ZndDYnlSWmFseVRvYUZOTEh1SVowQ0ozMGxnUU80UDFVRjFfZVZvaEhzSDA5REFRZmM2QTlCMFUyVGRDeGRUc2xvZW9VaHNQc3NEU2lJN1A1M1BhVWJ2MUZhVnZ2NFJlWGZTdHhhMWpuOWxSSmt5cF9wOWZFVVlBbkd2eDhmN1ZmanJ5dWpyOTVG?oc=5",
    "source": "Benzinga",
    "date": "2026-12-14T06:01:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "15b01277ebb474",
-   "title": "Swiss Franc weakens on Fed-SNB policy divergence",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXAtczRLcHBwOWZaNHExckZ0c2h0bjB6bGg1dklFRHIyenU0LWVGZmxldVdtN0lOT3Npblo1eUx2YjRHa1JPNzFLdzBsSU1ZR25OVEdsazFFSnZPLTJJT2J4eUdmbmFFUkdKXzQ2eUQ2Z0I1eTJFck9pQ1R5cWZMNnNMajVRdWxsMWdsazZYNVplN3AwZlE?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-14T05:55:57Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -1139,66 +1199,6 @@
    "source": "www.tmgm.com",
    "date": "2026-12-14T05:24:17Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2510e7d67dc626",
-   "title": "Nvidia investors may be walking into a dangerous trap",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-14T05:21:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "edebe554fcdb2f",
-   "title": "UBS sees two Fed rate hikes in 2027, revises outlook",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0ZVcXhOWjd3ekxibWl0MlpvVEU5dkt6YjVNTjZQSlB5bER4US1OQ0UtRjZranZSMXhTY1ppZmdMdG04T3kwQ2J2UXlvT1FFNkFPZ0V4X3VXa1JIMWNoMXpROE4wOXp3cjQyTXRmSXZxelYxaHlYanNQTlRnM09yOFFVVi1URzBmbHp0Qi0tR2RCUGkteEgtT2tUN3plQlY0UE9mSTV6WFhIbFlsbjdLTVVvT2ZhT0NON200Mk5rZ0VVUEFJNUxSLUJlTUdPSTRhSWtIWHJTa2TSAd4BQVVfeXFMTkdYcUdKU2NQekFBZkVONm1FekR4OWNjQlFkOU9GOHFscWlSTjBZT2N0TzFSQUdGX0RaTGlaSFJ2Tm1rbjRpLUM1M0JTS2FTZEVhbEF5R3NtZDA5Ry1BSVhGY0NrY1NFUDdOT1hDWGVLYlljOXZHYUJURWJrd2hXR0NwM3N3TlIyWmZ0RGplMWtCWExFT2hnT2J6cmxFeXR6S293UGZlcDhhZ253SVJlX211eEtPX2dpMzVESDRPbTlxNHMzdzZmZEYwNHhnQU8zOTJ2SW56Q0I2RC0yV2NB?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-12-14T05:20:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "e6ec33bc40909a",
-   "title": "IndiGo cancels flights citing global Microsoft outage, shares down",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnpyR0Y2VG15b2JxQUVCWXNUSFE0MV84cUhFUWhsQWZjcHFEdk1udUxTRDJzaExtSGJScUlyTkFGcW9vOHJlZnFiRkZlX2ZXUnd1ZXFsdDAyQzhJNDZVYWRFbW9pQVlTZ0Y5bHlVNU9nNHBOSUQ4el9TMlhES2pueUR2QlhhVTZ5eERXTExxTW1ldWZfd0lFUThCdGM4UU1xVTB3?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-14T05:20:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "097cf39d000453",
-   "title": "AI Stocks, Did Nvidia's Huang Derail the Tesla-SpaceX Deal?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2FON0pwR3pjRHF1LUp2b0RsWm1TUm1icXRpWjRXdnFNUjZZR3BrMlQxV1JWS25JcWh0Tk56YlQ5c0hvbkwyV0FiakxQZWxKZVdoTWd2TTFUSjl6dXhhZzk1QURxWUpGQkJvclpUTUptWWh3dFVoc0x1c3V3WUxlcTkxM00?oc=5",
-   "source": "Gotrade",
-   "date": "2026-12-14T05:19:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b254b30196896c",
-   "title": "Indonesian Rupiah weakens as hawkish Fed rate bets bolster US Dollar",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWtaU1huRXVCbWhOMkJiVWxZRDVtYmtuTEVSUlFJdmZBTHMxcjhlZnktZWpYNU55ZXV5T1hCZUlNSUVZR3A3V2JpYzJSRjItTll4dndkUkJ6cnoybEk3aURzVWRyNjI4UUR3TlBHRkZBZWZJc083WTJ6SjJWaTMzYTZCc04tMWFybm9FU3NXUlBLZTZOU2pYMG5rSnpQZFdtYmRCNVVWVUtsQU1LUjBRdA?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-14T05:17:57Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "29d139ca905803",
-   "title": "$3,700: Gold retreats as Fed rate-hike bets and USD strength continue to limit upside",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVEw2ZjF1Vk5oYnB2aEI5YkVmcTVoTkNRQTItRFNrR0JVZDZsa2ZLczAwMVBtOWFHMnBSQUdVZWpxWUVDODZGSXMzSlVuQXRwWDFseFhDeFFyaF9YanlobTFHbVhfeHRzWGZOVXZsNzFBYWdsMGFsSXc0YW8wanJibmRkbnVFY2pIS19LQVBlTlF1MVg0V2o3S2ZUR2tDakJxNFJXU2RkSFNqZUxKYlhHdHBhWllhZlo3RFdWY1Jzd0h2bE16T0ZuTjZiWWNhYVVReVRvTk1KRHhPbHlaRHFZcWpR?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-12-14T05:12:22Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
