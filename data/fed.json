@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-14T20:59:15Z",
+ "updated_at": "2026-12-14T21:04:00Z",
  "items": [
+  {
+   "id": "cc16ebba37eeab",
+   "title": "Bowman, Supervision and Regulation",
+   "summary": "Testimony Before the Committee on Banking, Housing, and Urban Affairs, U.S. Senate, Washington, D.C.",
+   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
+   "source": "Fed · Testimonios",
+   "date": "2026-12-14T21:00:00Z"
+  },
   {
    "id": "d2d5ba515bb791",
    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
@@ -312,45 +320,44 @@
    "link": "https://www.federalreserve.gov/newsevents/testimony/powell20250211a.htm",
    "source": "Fed · Testimonios",
    "date": "2025-02-11T15:00:00Z"
-  },
-  {
-   "id": "2bc3fcc31e85d0",
-   "title": "Barr, Supervision and Regulation",
-   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
-   "link": "https://www.federalreserve.gov/newsevents/testimony/barr20240515a.htm",
-   "source": "Fed · Testimonios",
-   "date": "2024-05-15T14:00:00Z"
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto debido a que la inflación sigue elevada y la economía mantiene un crecimiento fuerte. El tono adoptado es restrictivo para asegurar el retorno de la inflación al objetivo del 2%.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a que la economía y el gasto siguen fuertes mientras la inflación continúa elevada. El tono general de las últimas comunicaciones oficiales de política monetaria refleja una postura restrictiva para asegurar el retorno de la inflación al objetivo del 2%.",
   "tono": "Halcón",
-  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
+  "tono_explicacion": "Una postura halcón significa tipos altos más tiempo, lo cual suele pesar en las valoraciones de las empresas tecnológicas del NQ.",
   "puntos": [
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Subida de tipos de interés",
-    "resumen": "La Fed aprobó elevar el tipo de interés de referencia en 1/4 de punto hasta el rango de 4 a 4-1/4 por ciento para combatir la inflación elevada.",
+    "resumen": "La Fed decidió subir el tipo de interés de referencia en un cuarto de punto, situándolo entre el 4% y el 4-1/4% para combatir la inflación elevada.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Proyecciones económicas",
-    "resumen": "Se publicaron las proyecciones económicas actualizadas de los participantes del FOMC tras la reunión de diciembre.",
-    "impacto": "Alto"
+    "titulo": "Publicación de proyecciones económicas",
+    "resumen": "Se publicaron las nuevas proyecciones de los participantes del FOMC tras la reunión de diciembre.",
+    "impacto": "Medio"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
-    "titulo": "Actas del FOMC",
-    "resumen": "Se publicaron las actas de la reunión del Comité Federal de Mercado Abierto celebrada los días 27 y 28 de octubre.",
-    "impacto": "Medio"
+    "titulo": "Actas de la reunión del FOMC",
+    "resumen": "Se publicaron las actas correspondientes a la reunión de política monetaria celebrada a finales de octubre.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Fed",
+    "titulo": "Actas de reuniones de tipo de descuento",
+    "resumen": "Se dieron a conocer las minutas de las reuniones de la Junta sobre las tasas de descuento de octubre.",
+    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Próximos datos de inflación y empleo para evaluar futuras decisiones sobre los tipos de interés.",
-  "sig": "00c7c9532cd7a2",
-  "generated_at": "2026-12-14T19:28:37Z"
+  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
+  "sig": "dff6151a34e375",
+  "generated_at": "2026-12-14T21:04:04Z"
  }
 }
