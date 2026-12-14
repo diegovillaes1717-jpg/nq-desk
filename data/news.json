@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T19:52:23Z",
+ "updated_at": "2026-12-14T19:57:08Z",
  "items": [
   {
    "id": "9b1ff20ab8b443",
@@ -19,6 +19,16 @@
    "source": "CNBC",
    "date": "2026-12-14T19:46:20Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d83e561526a9c4",
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "source": "CNBC",
+   "date": "2026-12-14T19:46:06Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -275,9 +285,9 @@
    "id": "01151a0b5dd929",
    "title": "Christmas inflation 2026: Gifts up 4.3%, holiday travel up 21%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0JERndDUjBYeXpLNW80aTFURWpPUFRlYmE3OVRoTkRzMVZHSWtrWXVQNWxjTTRXT2FueEhVQURZQk5Eemo1LTBDeXFzczN6Z0JWblRPMU0xaFowcGZKempVWXlIRmdtWk1tQ1VWYXdKVm1TTlh3WlBhanlycXRFZVVRVl9iZEhzbnVDZjktZHBVaVFFb2lQWlBVcXB4SWxFb19INVVqWQ?oc=5",
-   "source": "Kirksville Daily Express",
-   "date": "2026-12-14T18:28:43Z",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakNiVXZDR0xJQmw4OVAxbFNpRkFtWUpDcVhSTjdUWUk3NzVpZ2k3TkdQbEVPdTI2blNvRElza2trS3p1X3gyNm9IZ1d2aGJ4emwyQ1l2N2R4R2hobDYzSGdQOExvTlY5Q3p5MXJNdEVmcGc4cFlWelVDNVNfWTBjTDhsNWNrWE14cHdDNjFhV1NyUDNrOHp1TW93?oc=5",
+   "source": "lobservateur.com",
+   "date": "2026-12-14T18:32:10Z",
    "score": 4,
    "category": "Macro"
   },
@@ -415,9 +425,9 @@
    "id": "8c174187da3e3e",
    "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMENqU2oxdkR3aTJjcHFDQ2VZYkF6TFpmYnUtdloxRmR3dFFSblBaeTd4bkpKQ05uSXZsQzNiM2wtYW9aZFUzZEQwZWVfM1M0Snl0UXdWcEJrN1FjV3ZacUJxZjZ3OWtrSk5QNUVrRHpySkdsS2dIaFVpYk1DX0xtcGZXUVNOM3JYNURVd3JLVXdFWHZZQkZXb2N5ZE8?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-14T17:43:01Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-14T17:43:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -490,6 +500,26 @@
    "date": "2026-12-14T17:32:00Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "9e788ddedd9ed7",
+   "title": "Nvidia faces custom chip competition as BofA cuts forecasts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzdKZTR1MXNPRkk3VG9xZ1BSNzVQemxXdjJudjBBMFFIa2RBUVhCaC15SEd1THVyT2FjWlB5QVRyRklTNVdRbzhNaDZEcXdzb3dsU2llSVlaOXhWZXVZUXU5OFNkVVdzbUdDcDRyX3pxam9NRW41QlJwVk53d1JpcTZwS2FjeGRqamg0cWVR?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-14T17:31:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "7e3d0579de0275",
+   "title": "Fed Raises Interest Rates Again: Can BAC's NII Gain Momentum?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU1VPZFo5amloTHpuVktzU3I2R3NOdlZjRFBxbG5BUUtUMEJPV1dXRnR0d0QtdDVJaUpSZXo0QlZGQVk5M0hmMm51R2hGYzdRSWVsWW4zRy1Sc21nTmtzVWZSX1QzbVo4bzVKR1RNaGdNWGZ4bGVSbDhiOEpEUTJyNmNnU08wbzA3djNOZndfdHBfR1A3bVc5OERIdng2bUNycHdCUmgwX2Rvai1ZU2lTd25UMkNZbmJ2TVlocWhEcl9HOWN2SENBeTBxRkF2b2F3aWVYZjVtSEc2dw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-14T17:30:15Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "ae2dc02885c0da",
@@ -682,6 +712,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "4ef0f0b852a0b6",
+   "title": "Markets are underemphasizing how much Fed will focus on inflation, says Lazard's Eric Van Nostrand",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZG5pN2I2MEd1bWw4WVlfNmlTd1J3TFpYbWVySGxMUVhwVHhxY0ZqUXhxQ1BXYXZwY00wTExOZTBoSm5JM3BNVW5Fem1kSHk5TjhGUkhIMjhjdTlWTFJIbTd2Z2dJZnpzcUNyanNnUzdpOElaOENsLTlqM3hSOGRndnctSFBEU2tUSGF2UFNMSkdrWU9OZlhTb0NLRVNuUktzaXozYlJkVXc0SlRJZmFwNm8zNmNXc01JZFh3VkZBRDZnN2JpcDZwTzVzUkJTcmRGcFVfT3BQVXBCUjg?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-14T16:53:16Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "6b702dba717088",
    "title": "CoreWeave Secures $4.3B Investment-Grade Loan To Expand AI Infrastructure — Aims To Further Lower Debt Costs",
    "summary": "",
@@ -820,16 +860,6 @@
    "date": "2026-12-14T16:26:21Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "4ef0f0b852a0b6",
-   "title": "Markets are underemphasizing how much Fed will focus on inflation, says Lazard's Eric Van Nostrand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZG5pN2I2MEd1bWw4WVlfNmlTd1J3TFpYbWVySGxMUVhwVHhxY0ZqUXhxQ1BXYXZwY00wTExOZTBoSm5JM3BNVW5Fem1kSHk5TjhGUkhIMjhjdTlWTFJIbTd2Z2dJZnpzcUNyanNnUzdpOElaOENsLTlqM3hSOGRndnctSFBEU2tUSGF2UFNMSkdrWU9OZlhTb0NLRVNuUktzaXozYlJkVXc0SlRJZmFwNm8zNmNXc01JZFh3VkZBRDZnN2JpcDZwTzVzUkJTcmRGcFVfT3BQVXBCUjg?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-14T16:23:57Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "df25f4127f2779",
@@ -1169,36 +1199,6 @@
    "source": "CNBC",
    "date": "2026-12-14T15:33:07Z",
    "score": 3.0,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "bc871d242a39d6",
-   "title": "Microsoft Analysis - Is MSFT About to Drop? - Microsoft (NASDAQ:MSFT)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2cxLXhXQzV2WWFVVElabGNvVzZYQl9TU2tOYm1VTnVROGNtLURMWS1kQzBmNWpWTkVOX1loSXRqend6aktfWFYzM2c3MXRiaTRPUS1sekVJcnBLb3VNdUxYYUFJQjE2NnBkRGhPdGRXNGVmdjNWQlMxcU1SUzlyR19QYTViTF9iRE9DTkdjWnNKRWp6MUpRX0RoTG0xZzNxYUdwSkFja3hWMXNR?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-14T15:31:28Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "90909b56ecd29c",
-   "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-   "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
-   "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "source": "CNBC",
-   "date": "2026-12-14T15:27:46Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "3d88879ae0f40d",
-   "title": "Fed’s Musalem says ‘a few’ more rate hikes needed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sQ2M1QmZBNzBDSGJoRkQ0QUZfT1lvVEZJMnhpRF9mNDJGR1V0WDUtelBnd0tVUmZaTUh6aWtiY01PUHZ5bE5OYVIwanZ4ZktQ?oc=5",
-   "source": "The Edge Malaysia",
-   "date": "2026-12-14T15:26:59Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
