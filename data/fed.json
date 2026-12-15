@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-15T11:59:24Z",
+ "updated_at": "2026-12-15T12:04:07Z",
  "items": [
+  {
+   "id": "741d2ba4c11f45",
+   "title": "Bowman, Introductory Remarks",
+   "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "source": "Fed · Discursos",
+   "date": "2026-12-15T12:00:00Z"
+  },
   {
    "id": "cc16ebba37eeab",
    "title": "Bowman, Supervision and Regulation",
@@ -186,14 +194,6 @@
    "date": "2026-10-13T18:00:00Z"
   },
   {
-   "id": "de21f71bdc34a2",
-   "title": "Waller, The Signaling Value of the Summary of Economic Projections",
-   "summary": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of Türkiye, Istanbul, Türkiye",
-   "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm",
-   "source": "Fed · Discursos",
-   "date": "2026-10-08T08:30:00Z"
-  },
-  {
    "id": "94dc47fdd6aee2",
    "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
    "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
@@ -323,41 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a que la economía y el gasto siguen fuertes mientras la inflación continúa elevada. El tono general de las últimas comunicaciones oficiales de política monetaria refleja una postura restrictiva para asegurar el retorno de la inflación al objetivo del 2%.",
+  "resumen": "La Fed ha subido los tipos de interés 25 puntos básicos situándolos en el rango del 4% al 4,25% debido a que la inflación continúa elevada. Aunque el crecimiento económico y el consumo se mantienen fuertes, el organismo prioriza devolver la inflación al objetivo del 2%. La postura del comité sigue centrada en el endurecimiento monetario.",
   "tono": "Halcón",
-  "tono_explicacion": "Una postura halcón significa tipos altos más tiempo, lo cual suele pesar en las valoraciones de las empresas tecnológicas del NQ.",
+  "tono_explicacion": "Halcón = tipos de interés más altos durante más tiempo, lo que suele presionar a la baja las valoraciones del Nasdaq 100.",
   "puntos": [
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés",
-    "resumen": "La Fed decidió subir el tipo de interés de referencia en un cuarto de punto, situándolo entre el 4% y el 4-1/4% para combatir la inflación elevada.",
+    "titulo": "Subida de tipos de interés a 4%-4,25%",
+    "resumen": "El FOMC aprobó por unanimidad elevar los tipos 25 puntos básicos para combatir la inflación elevada, destacando la solidez de la actividad económica.",
     "impacto": "Alto"
    },
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "quien": "FOMC",
-    "titulo": "Publicación de proyecciones económicas",
-    "resumen": "Se publicaron las nuevas proyecciones de los participantes del FOMC tras la reunión de diciembre.",
+    "titulo": "Proyecciones económicas de diciembre",
+    "resumen": "Se publicaron las estimaciones macroeconómicas actualizadas del Comité de Mercado Abierto correspondientes a la reunión del 8 y 9 de diciembre.",
     "impacto": "Medio"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Fed Board",
+    "titulo": "Minutas del tipo de descuento",
+    "resumen": "Publicación de las actas de las reuniones de la Junta sobre el tipo de descuento celebradas el 19 y 28 de octubre.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "19 nov",
+    "quien": "Jefferson",
+    "titulo": "Gestión monetaria ante shocks frecuentes",
+    "resumen": "Jefferson intervino sobre la conducción de la política monetaria en un contexto de perturbaciones económicas complejas.",
+    "impacto": "Bajo"
    },
    {
     "fecha": "18 nov",
     "quien": "FOMC",
-    "titulo": "Actas de la reunión del FOMC",
-    "resumen": "Se publicaron las actas correspondientes a la reunión de política monetaria celebrada a finales de octubre.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas de reuniones de tipo de descuento",
-    "resumen": "Se dieron a conocer las minutas de las reuniones de la Junta sobre las tasas de descuento de octubre.",
-    "impacto": "Bajo"
+    "titulo": "Minutas de la reunión de octubre",
+    "resumen": "Se publicaron las actas de la reunión de política monetaria del FOMC celebrada el 27 y 28 de octubre.",
+    "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
-  "sig": "dff6151a34e375",
-  "generated_at": "2026-12-14T21:04:04Z"
+  "que_vigilar": "Nuevos datos de inflación o declaraciones de la Fed que aclaren si habrá más subidas de tipos tras la decisión de diciembre.",
+  "sig": "0c9653c94c2433",
+  "generated_at": "2026-12-15T12:04:53Z"
  }
 }
