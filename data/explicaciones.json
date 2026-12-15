@@ -259,41 +259,41 @@
    "tries": 0
   },
   "2026-12-14": {
-   "sig": "f38d3764465dd0",
-   "generated_at": "2026-12-13T05:45:29Z",
-   "resumen": "Esta semana la atención del Nasdaq 100 estará centrada en los datos de inflación mayorista del martes, que marcarán el tono para las empresas tecnológicas. El viernes cerrará con la confianza del consumidor y sus expectativas de precios, ofreciendo pistas sobre la salud del consumo. Unos datos de inflación más bajos de lo previsto serían el mejor impulso para que el índice continúe al alza.",
+   "sig": "26a44685df3de3",
+   "generated_at": "2026-12-15T13:45:28Z",
+   "resumen": "Esta semana la atención se centra en la evolución de los precios de producción y el ánimo de los consumidores. Con un dato de costes de producción que ha cumplido las previsiones sin sorpresas, la clave estará en ver si la confianza del consumidor hacia el final de la semana respalda al mercado o genera dudas.",
    "items": [
     {
      "id": "28ebe86b554d6c",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Se espera un aumento mensual del 0.2% en los costes de las empresas sin contar energía ni alimentos. Si sale por debajo de lo previsto impulsaría al NQ al mostrar menor presión de precios, pero si sale más alto generaría caídas por temor a tipos de interés altos.",
+     "explicacion": "Mide el coste de producción de las empresas excluyendo elementos variables como energía y alimentos. Si sale por debajo del 0,2% previsto favorecerá al Nasdaq 100 al señalar menor inflación, mientras que un dato superior presionará a la baja por miedo a tipos de interés más altos.",
      "efecto_nq": "Depende"
     },
     {
      "id": "3bf7f5058e08a9",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Se prevé una caída del 0.2% en los precios totales que pagan los productores. Si la caída es mayor favorecería al NQ porque confirma que la inflación cede, mientras que una cifra positiva o mayor de lo previsto presionaría al índice a la baja.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "En línea",
+     "explicacion": "Mide cuánto les cuesta fabricar sus productos a las empresas y se redujo un 0,1%, coincidiendo exactamente con la previsión. Al no traer sorpresas sobre la inflación, aporta estabilidad al mercado sin generar movimientos bruscos en el Nasdaq 100.",
+     "efecto_nq": "Neutral"
     },
     {
      "id": "1bd7e05ca0b806",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Se anticipa una lectura de 55.8 puntos que mide el optimismo económico de los ciudadanos. Si supera la previsión apoyaría al NQ al reflejar consumidores dispuestos a gastar, mientras que un dato inferior podría avivar el miedo a un frenazo económico.",
+     "explicacion": "Evalúa la disposición de las familias a gastar su dinero en la economía. Si supera la previsión de 55,8 animará al Nasdaq 100 por buenas expectativas de ventas, mientras que un resultado inferior podría sembrar dudas sobre los ingresos de las grandes tecnológicas.",
      "efecto_nq": "Depende"
     },
     {
      "id": "e4b3b3c60929fd",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Mide el nivel de inflación que los consumidores calculan para el futuro (dato anterior en 3.5%). Si la cifra se reduce respecto al mes previo beneficiará al NQ, mientras que un repunte reavivaría el temor a una inflación persistente.",
+     "explicacion": "Refleja el porcentaje de encarecimiento de precios (inflación) que los ciudadanos esperan en los próximos años. Si resulta menor al 3,5% anterior dará tranquilidad al Nasdaq 100, mientras que un repunte asustará a los inversores ante posibles decisiones duras del banco central.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-15T13:39:43Z"
+ "updated_at": "2026-12-15T13:45:28Z"
 }
