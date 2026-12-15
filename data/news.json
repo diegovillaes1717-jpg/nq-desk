@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-15T23:11:32Z",
+ "updated_at": "2026-12-15T23:16:19Z",
  "items": [
+  {
+   "id": "a1b73faeba3653",
+   "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+   "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "link": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "source": "CNBC",
+   "date": "2026-12-15T23:15:34Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "d6680e351dbff6",
    "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
@@ -132,12 +142,32 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "78155742672873",
+   "title": "US Stocks Extend Losses as 10-Year Treasury Yield Holds Near 4.84%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjV4OUZ1cS1IUHFWTjlVLWV4MlNyUUhlVjdmR3k1V3IxUTVocTNfS3I3U1F0NDdfdGhoTTM1RWdWUjBraDM0MTlpR2kybG5GR1ptaVZYd2FQTUZnTW5VZ013ckpKUjRtWXd4VkZKMEQxZzJPOE1zWlNfUFNrSlgtRnE4RUxBUVB5OUJUSnRWMm1IVDhuSWc?oc=5",
+   "source": "Sahi",
+   "date": "2026-12-15T22:04:45Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "47cb99027007d8",
    "title": "Nvidia Drops as Much as 3% Amid Fresh Revelations About Alleged $2.5B Chip Smuggling Scheme",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmlaWUh5NU1yTFA5Z0tlMVNTb2dXcXhGdUN5VmZBWUNfYng2ZWt5dVFUcXRHbUlKYy00bDZjaHJZMURfMVZPY3lwSjVESGNMV2hoME1zOHVTbGlIdDYxdzhQQzZLMlV1MEp6Rm8teTRyTG9hRkZ0NGhNZzZocUp6NjdxbzNrQ3RfeW9jMzhPbGdtWlE?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-15T22:00:07Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "bc23908f95331a",
+   "title": "Nvidia stock hits lowest level since May 2025",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGpweGtWS3Q3NlRKdUJLT3B1ZnRkOFAwVFBYN3A4UncyZHZuSDEwbXlKcGVDelBhS2VTWjI2UVRQcmhrcHNJRlQ3N3BTVXJQN0RTQ2FpX1JsbzNvOWNMRG5yb0VsUE95OFlGWU5qaklWc3R4d0hTNjF2SFBLTGFOc0Ric2pFZVp4OFNlMEpWbkJFTHFibDdKa1hKTQ?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-15T21:58:40Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -309,16 +339,6 @@
    "source": "CFO Dive",
    "date": "2026-12-15T21:16:05Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8f2f82ceb7b961",
-   "title": "Nvidia Stock Erased Its Huang Rally. He Has a Plan to Revive It.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lLWNfUW45aVNRcnJ0akFlU2czakwyd0U4aWRobFl5N0lfTFNZZ0tkT3FENVo2QV83S3hPNDJEQTBsRUdWUGF5clgxdy1nRWNaY090U2lB?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-15T21:12:12Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1180,26 +1200,6 @@
    "date": "2026-12-15T18:29:02Z",
    "score": 9,
    "category": "Macro"
-  },
-  {
-   "id": "d249b6b3659a84",
-   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-   "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "source": "CNBC",
-   "date": "2026-12-15T18:28:58Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e4931494271ae4",
-   "title": "Microsoft Stock: JPMorgan Sees 46% Upside - Microsoft (NASDAQ:MSFT)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSTV6VEhoY1dDV1BwWEhnRzNGWDZQUUpDTmNwbDUtZkNnSkYxMEktazladjNaSGF5RGpaNmd1TEpKc2p4QjlsTXBybWFnQlZlRl9HZjF1ZFN2TlRZQUVzOERsV0V0Y016NHNHd1QycDZIYTJFZlAzdTM5UVc5NjNOeHRIYVpSajR4LWxGWVg5blJ1XzdfNGNCS1hzUEZFOHdVN1Mzd1Uybl9Mdw?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-15T18:27:43Z",
-   "score": 6,
-   "category": "Tecnológicas"
   }
  ]
 }
