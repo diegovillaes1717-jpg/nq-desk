@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-15T11:54:40Z",
+ "updated_at": "2026-12-15T11:59:24Z",
  "items": [
+  {
+   "id": "dfaeebc959693d",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "source": "CNBC",
+   "date": "2026-12-15T11:56:54Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1e47a069560a06",
+   "title": "Despite the stock-market selloff, fund managers are still bullish. And that’s why Bank of America is still bearish.",
+   "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-15T11:53:00Z",
+   "score": 4.0,
+   "category": "Fed y tipos"
+  },
   {
    "id": "c0a7eec126d400",
    "title": "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
@@ -16,8 +36,8 @@
    "title": "Nvidia stock erases all gains since Jensen Huang's return as CEO",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40OUgyZzBUbHFVT1VrU2UtMG9RdVhOZVk5dmtxMkNwTmJTQjVibEJ0RUpCbDdfTDE5dUdzWEQ5UW1BamZOV0E4RXFwMk1zVWE0WUxzZ25vdnlXY2pIM0NndUZmMEx2V3VDdnFfRHdqNWItT3ZieUE?oc=5",
-   "source": "qz.com",
-   "date": "2026-12-15T11:47:22Z",
+   "source": "Quartz",
+   "date": "2026-12-15T11:48:45Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -40,16 +60,6 @@
    "date": "2026-12-15T11:35:28Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "dfaeebc959693d",
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "source": "CNBC",
-   "date": "2026-12-15T11:35:01Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "6940cdfec8e7f6",
@@ -422,6 +432,16 @@
    "category": "Macro"
   },
   {
+   "id": "4ae3a3b96910fa",
+   "title": "Nvidia stock is down 19% in December: could its latest China move make things worse?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORFU1Slg4MmVOQmlyVE9HVjV4bnM3Smkya18tcDlOOTJWOWtjUWN5bEhUU1QxUGpkcVdEUF9DYmx4UHRIWF9od0R5YWRKVFRDX3RvNEFNSkQtWlZsTlJWSFE3bGZSMnRrUnQwSUpIMmpuR0x0TUxfVkF5TU1hYmE4QVhXdW9NT0k2M3N0aGlaV0NNRWhlOFZRM0xnanMxcm01TS1pU1l1TllyLTZYamgwdk1WYTlVYlNDcW9XbldSVjVOVllmVEE?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-15T09:41:06Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7996e6a05e72da",
    "title": "S&P 500 and Nasdaq 100 futures gain 0.7% as Oracle results ease AI profit concerns, Gary Black notes",
    "summary": "",
@@ -562,16 +582,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "4ae3a3b96910fa",
-   "title": "Nvidia stock is down 19% in December: could its latest China move make things worse?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUlF2c0czOFhZUkxkRTViOWlkLUo5dGh1NUc4SGUtbVJOVURWX1hFYmFhQWpMbzdGSWhkRHhvd1JVbG9WSEk4N3dHaXYwbEhZVGFVTGpiZTNNcEs3RUlwalRxYVI4czFuZ21Fdk1seUxXc1dWLTVpZVFMUnRsOVRfTkNzQTJaUEFnNE16Tw?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-15T09:12:25Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c524e00ed238d3",
    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
    "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
@@ -702,6 +712,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "cd821e5484b256",
+   "title": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY01meWhPcmRKUS1iYjdBbDJTR1pqWGtRRHlyZE9icGRMYlJuaHFTaURwU0NzcnBpZlRVd0dqTFFUdG1xOU9wdFFreUhVMC1PQ0pNd1VjOV9lUWY0dUhKbEhkVGR2bHFUQmNuLUt1RGg4azYwMjNyLU9XQ21jdVczUDZZeHM0SUtqdFRWUG9IcnkwVElfSGRFYldZM1RGODc0a25QVUhycEE2M1Bs?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-15T08:22:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "32aba86ec2ddde",
    "title": "India-US trade deal offers tariff relief to auto, aircraft part makers",
    "summary": "",
@@ -750,16 +770,6 @@
    "date": "2026-12-15T08:05:40Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "cd821e5484b256",
-   "title": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWR5QUVQSkQ5SmZETGhvUHE0X2pCQ2xtZ1RSbUJWSzQzbWRMSGdVLS1WZnZkSkF4OEZhUnZCS3JOOTNiMVhZcFotMnB4QXFrYWdySlJwei10bUF0ZDhJeVRUV1ZoQ1NyMUxvWEdjUU1oOFU1UUtOeDg4aWlyeHJTcUJ2SnBNNVJydC0zQTlXQzZFR2Y1cmVwaW5aUUktWFZBRlhtZXMyM2FXRF9yMUE4VjRWUjFTS21JZWdtZlZkUDR1RXNpWVh2Ug?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-15T08:02:02Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "d1d3836d107bf5",
@@ -1150,16 +1160,6 @@
    "date": "2026-12-15T06:12:00Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "8ca802f086ddf8",
-   "title": "Indian benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUjA0cE9mMTNkZ3JLWTlzdlZoQUxjWm9OWmp2VDlWdzY0Y0RNeHQ2OGhQQW8xRFFUVEl3ODNieGd5Q3FXb0psTGx3enVTNGRkTFQzWTdTX1N0NVl1aE1xcHFzdklWd0JPa2FyNHQ1dzVBM3BSM0VXd05DZVZjY0VYS1B1cF9XR0R5QkU0MUx0WVhtcWlkbzJoWDNZQlhwV0J4dUtNNHBxMUQ2VWlYN2Ixb0Utc1BnaHEyb09ZSA?oc=5",
-   "source": "Investify",
-   "date": "2026-12-15T06:11:21Z",
-   "score": 3,
-   "category": "Fed y tipos"
   },
   {
    "id": "946c43d8d11b50",
