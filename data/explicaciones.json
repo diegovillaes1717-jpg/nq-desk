@@ -259,41 +259,41 @@
    "tries": 0
   },
   "2026-12-14": {
-   "sig": "26a44685df3de3",
-   "generated_at": "2026-12-15T13:45:28Z",
-   "resumen": "Esta semana la atención se centra en la evolución de los precios de producción y el ánimo de los consumidores. Con un dato de costes de producción que ha cumplido las previsiones sin sorpresas, la clave estará en ver si la confianza del consumidor hacia el final de la semana respalda al mercado o genera dudas.",
+   "sig": "8daa1e95b49cfe",
+   "generated_at": "2026-12-15T14:14:58Z",
+   "resumen": "Esta semana la atención se centra en los precios que pagan los fabricantes y el estado de ánimo de los consumidores. La inflación de producción subyacente ha salido algo alta y ejerce presión sobre el Nasdaq 100, a la espera de los datos del consumidor el viernes.",
    "items": [
     {
      "id": "28ebe86b554d6c",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Mide el coste de producción de las empresas excluyendo elementos variables como energía y alimentos. Si sale por debajo del 0,2% previsto favorecerá al Nasdaq 100 al señalar menor inflación, mientras que un dato superior presionará a la baja por miedo a tipos de interés más altos.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Peor de lo esperado",
+     "explicacion": "Los costes que pagan los fabricantes sin contar energía ni alimentos subieron un 0,4%, por encima del 0,2% previsto. Esto indica que la inflación (subida de precios) sigue viva, lo que suele castigar a las empresas tecnológicas.",
+     "efecto_nq": "Negativo"
     },
     {
      "id": "3bf7f5058e08a9",
      "estado": "Publicado",
      "resultado": "En línea",
-     "explicacion": "Mide cuánto les cuesta fabricar sus productos a las empresas y se redujo un 0,1%, coincidiendo exactamente con la previsión. Al no traer sorpresas sobre la inflación, aporta estabilidad al mercado sin generar movimientos bruscos en el Nasdaq 100.",
+     "explicacion": "El precio general de los insumos para las empresas bajó un 0,1%, tal y como se esperaba. Al no haber sorpresas, el mercado recibe este dato sin grandes alteraciones.",
      "efecto_nq": "Neutral"
     },
     {
      "id": "1bd7e05ca0b806",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Evalúa la disposición de las familias a gastar su dinero en la economía. Si supera la previsión de 55,8 animará al Nasdaq 100 por buenas expectativas de ventas, mientras que un resultado inferior podría sembrar dudas sobre los ingresos de las grandes tecnológicas.",
+     "explicacion": "Mide el optimismo de la gente para gastar dinero; si sale por encima de 55,8 será positivo para el Nasdaq 100, pero si se queda por debajo provocará caídas.",
      "efecto_nq": "Depende"
     },
     {
      "id": "e4b3b3c60929fd",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Refleja el porcentaje de encarecimiento de precios (inflación) que los ciudadanos esperan en los próximos años. Si resulta menor al 3,5% anterior dará tranquilidad al Nasdaq 100, mientras que un repunte asustará a los inversores ante posibles decisiones duras del banco central.",
+     "explicacion": "Muestra cuánta subida de precios prevé la gente en el futuro; si el dato sube del 3,5% anterior será malo para el Nasdaq 100, mientras que si baja dará tranquilidad al mercado.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-15T13:59:58Z"
+ "updated_at": "2026-12-15T14:14:58Z"
 }

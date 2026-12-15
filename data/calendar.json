@@ -488,11 +488,12 @@
    "category": "Inflación",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": "",
+   "actual": "0.4%",
    "source": "Forex Factory",
    "type": "Inflación",
-   "_tries": 1,
-   "_tried_at": "2026-12-15T13:44:15Z"
+   "_tries": 2,
+   "_tried_at": "2026-12-15T14:04:30Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "3bf7f5058e08a9",
@@ -507,9 +508,9 @@
    "actual": "-0.1%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-15T13:44:15Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-15T13:44:15Z"
   },
   {
    "id": "1bd7e05ca0b806",
@@ -540,7 +541,7 @@
    "type": "Encuestas de consumidores"
   }
  ],
- "fetched_at": "2026-12-15T13:34:47Z",
+ "fetched_at": "2026-12-15T14:04:30Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,

@@ -1,137 +1,169 @@
 {
- "edition_key": "2026-12-15-manana",
- "edition": "manana",
- "edition_name": "Edición de mañana",
- "generated_at": "2026-12-15T06:03:03Z",
+ "edition_key": "2026-12-15-preapertura",
+ "edition": "preapertura",
+ "edition_name": "Previa de la apertura de Nueva York",
+ "generated_at": "2026-12-15T14:14:58Z",
  "ai": true,
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "La Fed exige más subidas de tipos y frena al Nasdaq 100 tras las fuertes caídas en Nvidia",
+  "titular": "Los futuros del Nasdaq 100 suben impulsados por Oracle ante el examen de la inflación mayorista y la Fed",
   "en_pocas_palabras": [
-   "Las grandes empresas tecnológicas como Nvidia han sufrido importantes caídas por dudas sobre la rentabilidad de la inteligencia artificial.",
-   "Al mismo tiempo, la Reserva Federal (la Fed, el banco central de EE. UU.) ha avisado de que necesitará subir más los tipos de interés porque la inflación sigue alta.",
-   "Cuando la Fed sube los tipos de interés, pedir dinero prestado es más caro, lo que perjudica especialmente al crecimiento de las empresas del Nasdaq 100.",
-   "Sin embargo, los buenos resultados de Oracle publicados anoche han permitido un rebote moderado en los futuros nocturnos.",
-   "Hoy a las 14:30 se publica el IPP (el Índice de Precios de Producción, que mide la inflación de los costes empresariales), un dato muy relevante para prever los próximos pasos del mercado."
+   "Los futuros del Nasdaq suben hoy gracias a los buenos resultados de Oracle, que calman las dudas sobre el gasto en inteligencia artificial.",
+   "Se han publicado los datos del IPP, que es el índice de precios de producción o inflación mayorista, mostrando costes más altos de lo previsto en algunos componentes.",
+   "A pesar de una caída general de precios por el petróleo más barato, la presión inflacionaria sigue latente en la economía.",
+   "Esto mantiene la tensión sobre la Reserva Federal (el banco central de Estados Unidos) y sus próximos movimientos con los tipos de interés."
   ],
-  "resumen": "El futuro del NQ busca estabilizarse tras el impulso nocturno de los resultados de Oracle, aunque la presión vendedora en Nvidia y los mensajes agresivos de la Fed limitan las alegrías. Toda la atención de la sesión estará en los datos del IPP estadounidense a las 14:30.",
+  "resumen": "Los futuros del Nasdaq avanzan un 1.91% gracias al impulso de Oracle que calma los miedos sobre la IA, mientras el mercado digiere unos datos de inflación mayorista (IPP) mixtos con presiones subyacentes persistentes.",
   "tono": "Mixto",
-  "tono_motivo": "El rebote de los futuros impulsado por los resultados de Oracle frena los descensos previos, pero choca con la postura agresiva de la Fed sobre los tipos de interés.",
+  "tono_motivo": "El optimismo por los resultados de Oracle contrasta con la persistencia de la inflación mayorista y las dudas sobre la Fed.",
   "claves": [
    {
-    "titulo": "Nvidia retrocede a mínimos de 2025 y arrastra al sector de IA",
-    "detalle": "Nvidia cayó un 3,07% cerrando en 123,62 dólares, borrando las ganancias desde el regreso de Jensen Huang como CEO y acumulando un descenso del 35% en 2026. Los recortes afectaron también a Meta (-4,1%) y AMD (-2,8%).",
+    "titulo": "Resultados de Oracle y alivio en la IA",
+    "detalle": "Los sólidos resultados empresariales de Oracle han calmado los temores sobre el gasto en inteligencia artificial, dando un respiro al sector tecnológico y a los futuros.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5"
+      "title": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5"
      },
      {
-      "title": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGp2aE93RUt2SHJZVkc1OURyblU5N3VUZHJOdUZYdHJIdTZ1b1I1OXg2S2hxZV9lRFJKT0lIRFFFTVJOTlBGdmg4N3pyVl9UM2xxbzFROF9LdlFEbWltUGxacjh0X2FXbldOcWUxTFp3a3J2ZVRYUkZIUVlfZ2ZtbU15YWtCeUhjbjdBbFotdk1BeFBmU1dmTFdIM1d0QlZ5Wm1HYThFVzlRcDJYVHVscTVxNnNnemFpSW9uNEtDNlg?oc=5"
+      "title": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlE1Z25ZTkd3N1YtbVViSjBSSng1NHI5ZURhSGdaUXdiSVRtSDdHVlJISlRqQW5ySExueERZbFhqQzBYUFppbzBBWW9LcW1TLWhabHoxdjRuZHdZR0l3TkM0VEZoZDk0VG5JSWZjMExvakRIbWFtYm9qMlIyLUN6YllkMHBUcXZxSmoySU9n?oc=5"
      },
      {
-      "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+      "title": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11Tlh6eUtpaGpya08tUHNnaTZvSDZpdHBPX0p4MWlJSUZKaFp0QmpyRE5XVWNKc2J4UUF4UEowRHVEbzBGZnVjWGJwSU9ITU5UVXNSZzY3anozd05fLXVUUHRlN0d2X05CVVdOYkFYSzFlM1JybGpFQkc3NEg?oc=5"
      }
     ]
    },
    {
-    "titulo": "La Fed de San Luis pide nuevas subidas de tipos antes de primavera",
-    "detalle": "Alberto Musalem advirtió que serán necesarias 'varias' subidas adicionales de tipos para llevar la inflación al objetivo del 2%, calificando de inasumible la tasa subyacente actual del 3,5%.",
+    "titulo": "Datos de inflación mayorista (IPP)",
+    "detalle": "El IPP general mensual registró un -0.1%, pero el IPP subyacente repuntó al 0.4% por encima de lo previsto, reflejando presiones inflacionarias persistentes en la economía.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0g5RnlaS2Rhd2V6cjlBMFVkX2xrbkk2SFlmV1cyc09nanZRSkxDdnkzektmZWN5Q0k1S1NZUTJyeWY0QXB0WEZWT2xJc2Y1UFk5Y0dQYUdIUGQ5RzNBWEMtRUZsd1JhVGQtYlFqc3BBOVQwYW44ODJUeUZZb3JiSXRBMW5DbUFzcEg0NFRVS2dzM1JTQ1hSZnNxY2V3a0gxS3g2SzN2ZHhaTm93WjVVc1pkNjFnZDlH?oc=5"
+      "title": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5"
      },
      {
-      "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMkNWZ3lfWVJQT0Zwc1Z3QUVac1lxUkdDVjhpY2JBREw1Q2tWZ25ndXR1VXplWlljU09UX2pfOTd2Vm5walFuQTFFTVJ6akF1ZkxrOTBGVlRSemlLeXlHMldsR0lWMzBIc1pVVGtUWWNqck41VEE?oc=5"
+      "title": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories"
      }
     ]
    },
    {
-    "titulo": "Oracle amortigua el sentimiento nocturno en los futuros",
-    "detalle": "Los resultados financieros de Oracle superaron expectativas en el mercado fuera de horas, dando apoyo al sentimiento comprador en los futuros del Nasdaq y del S&P 500.",
+    "titulo": "Impacto del petróleo en los precios",
+    "detalle": "Los costes mayoristas bajaron en noviembre gracias a la caída del petróleo WTI, aunque la Fed advierte que esto no elimina las presiones de fondo.",
     "impacto": "Medio",
     "links": [
      {
-      "title": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5"
+      "title": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories"
      },
      {
-      "title": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5"
-     },
-     {
-      "title": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Publicación clave del IPP de noviembre a las 14:30",
-    "detalle": "Wall Street espera un IPP general del -0,1% m/m y un IPP subyacente del 0,2% m/m. Un dato por encima de lo previsto consolidaría la tesis de una Fed más restrictiva.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "Goodreturns",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTEEyT0Fyajd6S2hqZ3gtdVdZR0lQczRYVThScHhZbXV5NWlnZGZPbVlIZ2xQZmhQWk14VWxIQ0c1NHZsdHNhY0lmQ0NvUXZqQVJPUjhlbkpOajNPLUo5RVZjcmcwZ2k3eXRuczBOeC04azFLbkdiZllJZ0Y1X01wN3JiRlJHM0JJRTN4SG9TbTJYWlllM3d4TXVDaXM2UlFUOXpvN3cyRFpyZzA4YlJ3S2J3ZjJIa1lPRzVlcHRDa3VsbV9saHZiZ0pneGNxaFItUU85T1VoeU5WY3FaVXc?oc=5"
-     },
-     {
-      "title": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOLW04N2NRaVBJc0dNdDdhSERQdGY2QkZqeWR3NzVlMzd2Q0RTMVBiUEtfeTA4N21rMGgtNmF3OFBFalktLTlJWm0wRUI5NnlCUzZlOHZBajFkWUFrQUEtWmwzWnRHeVlfcnVVSUljY1VuYU1nNTJ5QmsyeHNfc0xTQS1mejhxRWlZVzFZMkpQb3NkNVRTcmFkNk1WWndNQlh3cENIZXZtVzk2QTFoSlRFZ2c2TmVBdUVtNWxTNXQ5cGRoLTV0cUxRMHh3VlBsQzctbldaRUJHSDlRRnpCR3JKLXp2LVhTdmlHUFpJT3NpUHdjcm1kaEgxS19ZaUJZTGFvZFJ4RGRtLUk0dEJ6X1RKWkhHVFEwcURVWW5jQmhrcVplTUk?oc=5"
-     },
-     {
-      "title": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5"
+      "title": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories"
      }
     ]
    }
   ],
   "secciones": [
    {
-    "nombre": "Fed y tipos",
+    "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Las presiones inflacionistas persistentes fuerzan discursos hawkish en la Fed, impulsando al dólar (DXY en 105,979) a máximos de 21 meses.",
+      "texto": "Los pesos pesados registran movimientos mixtos en preapertura con descensos destacados en META, NFLX, NVDA y MSFT, a pesar del impulso general por Oracle.",
       "links": [
        {
-        "title": "WBFF",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzNKUFhkOEVRUlZIeTlKMm5KMjBOUnRxRmpISWtBeEd1dWlsM1ZUOXJiX25hU3ZhSjJHaHdlcG04bWQ2S1p1dW91NmRjaVh6cnZWRHlBX2Z0QnVRdWpLelRTQl9lQTQ2aEtocS16UERPTXMxZGdfVjJjcnhDbExsb2gtNWsxNnVJeWl2aU10aTRPNkEyb2ZjOGFLbWdsNkpjS2lQSUxnaFVSejJIdVJ6eEFDdmd5d1o1SGZiYW9ZQkt0NWJ2SnhJ?oc=5"
+        "title": "Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcC1mLXNWMU9tWEhkY0dMbU9hUmcyODNWTWpCU3AwR0UwN0xNTGpVTkdqZ2VZZS1zRUh5NnhZd2oybXRsdnRVc2k0dUE2NlFwZVBIOGNUcENhVmMxaXhjNWg2V3E3ZVM2X0E1QjZRMTFud3NIcDJzWG9kZjN4bnVsYXhCX3FXRTJheWxwTmlxS3dfUExRdVNYMnJkZU1EdDgzM3FUZkRSYzlOV3hPT3B3YjJBeV9lUWVTUi1yMURFOEdLS2IwUFE?oc=5"
        },
        {
-        "title": "KOKI FOX 23",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5"
-       },
-       {
-        "title": "www.tmgm.com",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzNuX3FReUlPU2JhTHFQQTBySUpZbWNROU9NNS1Xc0VRSmtnLVpvZGl2aW1vcm9kUVRhMG5IWk9KdDdFZ1YtZ1JxQkx4V2FKSXdtc29NRE12Sm9tc21mQmZBeXdBeGtSb2RyZW82NDIzMjQ1bUNpb3ZvVFV5anpRSXdyVzhjTnRzS05fX3FqcTdhdWdQMTlXUHhpbm1HQ2gwc1lZU29uZ3diNWVTU3I0a2xMMWMyX0xpZ21KX1d3VlZyZmhjZjlLVGJQa3otQzFxZnRqRWV3?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "El rendimiento del bono estadounidense a 10 años se sitúa en el 4,859%, con caídas leves tras el posicionamiento de varios bancos de Wall Street esperando un aplanamiento de la curva.",
-      "links": [
-       {
-        "title": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5"
-       },
-       {
-        "title": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUNSV3NDeUtrWW1aaWY4S2FBUHFMSmdfNGFmTlRQQkNsWEIwWFpENnJYc2o0dm44X1dnRnZmS0ZYSVBtYnhUNnVhS0xsU0tyaUF1T0NGS3BJR09zZ1BkSHpFQUJsUmxPREZZWmVRMVh3REhVZGJJVWNDdEFGV200QmRvckpoUFJ4enRjZTdVMUk1eS1xeUFkR2dyblZXNnozME9udzlIaHgwbTVy?oc=5"
+        "title": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlE1Z25ZTkd3N1YtbVViSjBSSng1NHI5ZURhSGdaUXdiSVRtSDdHVlJISlRqQW5ySExueERZbFhqQzBYUFppbzBBWW9LcW1TLWhabHoxdjRuZHdZR0l3TkM0VEZoZDk0VG5JSWZjMExvakRIbWFtYm9qMlIyLUN6YllkMHBUcXZxSmoySU9n?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Tecnológicas",
+    "nombre": "Macro",
     "puntos": [
      {
-      "texto": "Las caídas en Nvidia, Meta (-4,1%) y Microsoft (-2,66%) contrastan con las alzas nocturnas en Tesla (+3,84%) y el repunte de Oracle tras sus cuentas.",
+      "texto": "El bono estadounidense a 10 años se sitúa en el 4.869% mientras los inversores evalúan las perspectivas de los tipos de interés de la Reserva Federal.",
+      "links": [
+       {
+        "title": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZVVaVFFzR1Y2Tm5FdGJ6ekxBN2dRQWFCcFJqUm1nU3diSFQ3d3Z1ZjIwOGlycHh4elFlV1NRM19SMkM1eFVuS0NNNEVaM3lJOGxIVFpTdjFad0JYLUVSVVE1b1RqQXgzaDdxcktEM2JiT0FJQ0F5Qmp3YmRwV2lDdzF5RUNPcmR1ZV8tRzJSSW94UTJqdmxsUWtMbVpRR0RsUWhTeDJHNTN3d1VQRER4ek9Zb1ZTTmpxYVd0Z3N4TlpDU1BLNzNMWkxwSnZUMkx1TWdlYy1BWEZVSENtbEdQV1p2QjJ4SUc1T3hkNHpCUmdhaldNNGRtSE9wWmFjd9IBgwJBVV95cUxQQm1ud0hWcEdPUWRrOGc0QlFEeVlNNEtsQVUxWkFqR1V4SmhTazkzbGgzWV9NQUw2d3AtQlpsd3ZiMjdjcVJSZTZ0Z1FMNUY1d0RyR0Q3emo2dFpJdkZaVTRndmdoNFlNa2R4ZFhTZ3lpLVpPTEhBSEtPcnFoTVBqNE9TVHZHb1NnZ0Qzc2lITlppbU13dUx3RTFVMU1kZ1N0cElPT2V3eUhVNGhUMWctUTFzNGxyUmZkc0pjZTVWLUFPVFlFbzYtVExtTTFZSVRmQkNfRGlleGg3TUFsdXZtSzhNR09zbDVsWDlOdkhONWF5dU1Cal84U19Id2hOTjlmakxz?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "agenda": [],
+  "riesgos": [
+   "La persistencia de la inflación subyacente en los datos del IPP puede complicar la hoja de ruta de la Reserva Federal.",
+   "La volatilidad en los valores de semiconductores y grandes tecnológicas sigue latente tras las recientes correcciones de mercado."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-15-manana",
+   "edition": "manana",
+   "edition_name": "Edición de mañana",
+   "generated_at": "2026-12-15T06:03:03Z",
+   "content": {
+    "titular": "La Fed exige más subidas de tipos y frena al Nasdaq 100 tras las fuertes caídas en Nvidia",
+    "en_pocas_palabras": [
+     "Las grandes empresas tecnológicas como Nvidia han sufrido importantes caídas por dudas sobre la rentabilidad de la inteligencia artificial.",
+     "Al mismo tiempo, la Reserva Federal (la Fed, el banco central de EE. UU.) ha avisado de que necesitará subir más los tipos de interés porque la inflación sigue alta.",
+     "Cuando la Fed sube los tipos de interés, pedir dinero prestado es más caro, lo que perjudica especialmente al crecimiento de las empresas del Nasdaq 100.",
+     "Sin embargo, los buenos resultados de Oracle publicados anoche han permitido un rebote moderado en los futuros nocturnos.",
+     "Hoy a las 14:30 se publica el IPP (el Índice de Precios de Producción, que mide la inflación de los costes empresariales), un dato muy relevante para prever los próximos pasos del mercado."
+    ],
+    "resumen": "El futuro del NQ busca estabilizarse tras el impulso nocturno de los resultados de Oracle, aunque la presión vendedora en Nvidia y los mensajes agresivos de la Fed limitan las alegrías. Toda la atención de la sesión estará en los datos del IPP estadounidense a las 14:30.",
+    "tono": "Mixto",
+    "tono_motivo": "El rebote de los futuros impulsado por los resultados de Oracle frena los descensos previos, pero choca con la postura agresiva de la Fed sobre los tipos de interés.",
+    "claves": [
+     {
+      "titulo": "Nvidia retrocede a mínimos de 2025 y arrastra al sector de IA",
+      "detalle": "Nvidia cayó un 3,07% cerrando en 123,62 dólares, borrando las ganancias desde el regreso de Jensen Huang como CEO y acumulando un descenso del 35% en 2026. Los recortes afectaron también a Meta (-4,1%) y AMD (-2,8%).",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5"
+       },
+       {
+        "title": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGp2aE93RUt2SHJZVkc1OURyblU5N3VUZHJOdUZYdHJIdTZ1b1I1OXg2S2hxZV9lRFJKT0lIRFFFTVJOTlBGdmg4N3pyVl9UM2xxbzFROF9LdlFEbWltUGxacjh0X2FXbldOcWUxTFp3a3J2ZVRYUkZIUVlfZ2ZtbU15YWtCeUhjbjdBbFotdk1BeFBmU1dmTFdIM1d0QlZ5Wm1HYThFVzlRcDJYVHVscTVxNnNnemFpSW9uNEtDNlg?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
+       }
+      ]
+     },
+     {
+      "titulo": "La Fed de San Luis pide nuevas subidas de tipos antes de primavera",
+      "detalle": "Alberto Musalem advirtió que serán necesarias 'varias' subidas adicionales de tipos para llevar la inflación al objetivo del 2%, calificando de inasumible la tasa subyacente actual del 3,5%.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "深潮TechFlow",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0g5RnlaS2Rhd2V6cjlBMFVkX2xrbkk2SFlmV1cyc09nanZRSkxDdnkzektmZWN5Q0k1S1NZUTJyeWY0QXB0WEZWT2xJc2Y1UFk5Y0dQYUdIUGQ5RzNBWEMtRUZsd1JhVGQtYlFqc3BBOVQwYW44ODJUeUZZb3JiSXRBMW5DbUFzcEg0NFRVS2dzM1JTQ1hSZnNxY2V3a0gxS3g2SzN2ZHhaTm93WjVVc1pkNjFnZDlH?oc=5"
+       },
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LMkNWZ3lfWVJQT0Zwc1Z3QUVac1lxUkdDVjhpY2JBREw1Q2tWZ25ndXR1VXplWlljU09UX2pfOTd2Vm5walFuQTFFTVJ6akF1ZkxrOTBGVlRSemlLeXlHMldsR0lWMzBIc1pVVGtUWWNqck41VEE?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Oracle amortigua el sentimiento nocturno en los futuros",
+      "detalle": "Los resultados financieros de Oracle superaron expectativas en el mercado fuera de horas, dando apoyo al sentimiento comprador en los futuros del Nasdaq y del S&P 500.",
+      "impacto": "Medio",
       "links": [
        {
         "title": "Investor's Business Daily",
@@ -140,67 +172,143 @@
        {
         "title": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5"
+       },
+       {
+        "title": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5"
        }
       ]
      },
      {
-      "texto": "El índice Nasdaq 100 muestra debilidad técnica y se aproxima a la formación de un 'cruce de la muerte' tras el castigo reciente a las empresas de semiconductores.",
+      "titulo": "Publicación clave del IPP de noviembre a las 14:30",
+      "detalle": "Wall Street espera un IPP general del -0,1% m/m y un IPP subyacente del 0,2% m/m. Un dato por encima de lo previsto consolidaría la tesis de una Fed más restrictiva.",
+      "impacto": "Alto",
       "links": [
        {
-        "title": "RealMoney Pro",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWZ5QjBaZTYtVE4yTjhydVBsLXozV1VqdjlUWmdWTUxDNWJEZHA5REZwOW9McTBmN0xpOEM0bnZEYnVlZ255eGlRUjZPb01WOVA4WDkyT0lFaWZVQUt5YzcyeTJtNkZXTDRiMHFXaTdmWC1TSmhhQ1l1M0NkWWZUX2dJdFJwck01Q1JOM3JwY3otUlhlemVVTXkzR2ZXX25Zc1hhb0FOY1JROTlMa0VCQk5SQlBxckRjUV9kb2R6WXFQTU9QcUNNM2hnT3h3QUUybWNlUDNEalk4SldkbU5R?oc=5"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "nombre": "Trump",
-    "puntos": [
-     {
-      "texto": "La Casa Blanca ha llevado a cabo audiencias sobre la gobernadora de la Reserva Federal Lisa Cook, en un contexto en el que Donald Trump busca su destitución.",
-      "links": [
-       {
-        "title": "Rural Radio Network",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczFTYzhDdllic3NydGp0N2Fid3hmWms2TDBRUW85N29Pa3dGdWxzX2JENFBOZlZHVERCWTJMWUJGTkU1VHozT3k1LTFic05jdnc4dnc5RkRzV3Axd1diNTY1Z2lOOXZPOVoyTXcyVVlQNjZudHRzVmowWS1zSElEUlVHU1p6MFI4NU94T0pxaUI3Qk1jcklHWG0wZDd6SElnVWJSMVRLRWgtNnNVR2JaRFQzY2h5WDU3aV9vUzJZNlc1djZjOFBRRThB?oc=5"
+        "title": "Goodreturns",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTEEyT0Fyajd6S2hqZ3gtdVdZR0lQczRYVThScHhZbXV5NWlnZGZPbVlIZ2xQZmhQWk14VWxIQ0c1NHZsdHNhY0lmQ0NvUXZqQVJPUjhlbkpOajNPLUo5RVZjcmcwZ2k3eXRuczBOeC04azFLbkdiZllJZ0Y1X01wN3JiRlJHM0JJRTN4SG9TbTJYWlllM3d4TXVDaXM2UlFUOXpvN3cyRFpyZzA4YlJ3S2J3ZjJIa1lPRzVlcHRDa3VsbV9saHZiZ0pneGNxaFItUU85T1VoeU5WY3FaVXc?oc=5"
        },
        {
-        "title": "Rural Radio Network",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2RrR2g4cnJUSDVpbmNTaS1XWkY3bUpGRE9Ua3VkTlhQTGVzYXlicmJMMUpabV9ZV0V1NTBKcXZnZ0htVkhfVmI0azg0b3M3cjVvVDFsUlF5M2pBQVJITnlkQ1B3TlFGTW9ZZVhXYmlhd0FmcTYzazZFWkZCZVNFeHNQSjdNd1pYbENNSmNRTFB0ZUlXSEEwcTFMOFFxS3R5X0R6ZUhVbmlmUjVHYXhmeFRoaEtTVFROb3RvUVd6RmFKMWdsYjhHRW5n?oc=5"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "nombre": "Geopolítica y aranceles",
-    "puntos": [
-     {
-      "texto": "Xi Jinping y Donald Trump mantienen posturas enfrentadas sobre los aranceles comerciales en la antesala de las reuniones del G20 programadas para hoy.",
-      "links": [
+        "title": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOLW04N2NRaVBJc0dNdDdhSERQdGY2QkZqeWR3NzVlMzd2Q0RTMVBiUEtfeTA4N21rMGgtNmF3OFBFalktLTlJWm0wRUI5NnlCUzZlOHZBajFkWUFrQUEtWmwzWnRHeVlfcnVVSUljY1VuYU1nNTJ5QmsyeHNfc0xTQS1mejhxRWlZVzFZMkpQb3NkNVRTcmFkNk1WWndNQlh3cENIZXZtVzk2QTFoSlRFZ2c2TmVBdUVtNWxTNXQ5cGRoLTV0cUxRMHh3VlBsQzctbldaRUJHSDlRRnpCR3JKLXp2LVhTdmlHUFpJT3NpUHdjcm1kaEgxS19ZaUJZTGFvZFJ4RGRtLUk0dEJ6X1RKWkhHVFEwcURVWW5jQmhrcVplTUk?oc=5"
+       },
        {
-        "title": "Nation Thailand",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kZXA4RmZsVTFxQjY3WkRHRUJiNkVaZzZ6TmxSaHdCTFlYMjRBMDdLWFFveGxHUVQ4dWhidVRXcjd6aUVvSUxORUN0UDh4T0hlczhFUTdENzNmSmdaRTdr?oc=5"
+        "title": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5"
        }
       ]
      }
+    ],
+    "secciones": [
+     {
+      "nombre": "Fed y tipos",
+      "puntos": [
+       {
+        "texto": "Las presiones inflacionistas persistentes fuerzan discursos hawkish en la Fed, impulsando al dólar (DXY en 105,979) a máximos de 21 meses.",
+        "links": [
+         {
+          "title": "WBFF",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzNKUFhkOEVRUlZIeTlKMm5KMjBOUnRxRmpISWtBeEd1dWlsM1ZUOXJiX25hU3ZhSjJHaHdlcG04bWQ2S1p1dW91NmRjaVh6cnZWRHlBX2Z0QnVRdWpLelRTQl9lQTQ2aEtocS16UERPTXMxZGdfVjJjcnhDbExsb2gtNWsxNnVJeWl2aU10aTRPNkEyb2ZjOGFLbWdsNkpjS2lQSUxnaFVSejJIdVJ6eEFDdmd5d1o1SGZiYW9ZQkt0NWJ2SnhJ?oc=5"
+         },
+         {
+          "title": "KOKI FOX 23",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjZNSVVSTW9mNlRkdEgtSFRyMGF5N2Q0c194OHAwdlhCZ2ZicHBpcWlsdUlZc1JwekVHVmVyTzdITmtZakVvUFoyd3ZhTHAydjNraFpYMWZMb0NaRTlDX1NNOHJvbTBUQWEyZnVSSklINnZGbEkteWRoYTlMc2VYMHRQRDB5cXJHdHgyM2VTZ3BGaXZZdTlGcGFiVUNhM2E0TG5xYWtrTlNaVHdDdndPdg?oc=5"
+         },
+         {
+          "title": "www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzNuX3FReUlPU2JhTHFQQTBySUpZbWNROU9NNS1Xc0VRSmtnLVpvZGl2aW1vcm9kUVRhMG5IWk9KdDdFZ1YtZ1JxQkx4V2FKSXdtc29NRE12Sm9tc21mQmZBeXdBeGtSb2RyZW82NDIzMjQ1bUNpb3ZvVFV5anpRSXdyVzhjTnRzS05fX3FqcTdhdWdQMTlXUHhpbm1HQ2gwc1lZU29uZ3diNWVTU3I0a2xMMWMyX0xpZ21KX1d3VlZyZmhjZjlLVGJQa3otQzFxZnRqRWV3?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "El rendimiento del bono estadounidense a 10 años se sitúa en el 4,859%, con caídas leves tras el posicionamiento de varios bancos de Wall Street esperando un aplanamiento de la curva.",
+        "links": [
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zbDFLX3BYMkV4Qk5FS3NpRWRpQzJJVnFsT0drekUxNEtRVTUzcUxyUGo3Q1NRVTBMLUZNRW9nYWMtRk9XSGJ0T1VCc3hORUtBMDZOVmRZc1BqaDJ5cWlKejA1S09xMVE3U053Mk42Q2hsU2Nkbmc?oc=5"
+         },
+         {
+          "title": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUNSV3NDeUtrWW1aaWY4S2FBUHFMSmdfNGFmTlRQQkNsWEIwWFpENnJYc2o0dm44X1dnRnZmS0ZYSVBtYnhUNnVhS0xsU0tyaUF1T0NGS3BJR09zZ1BkSHpFQUJsUmxPREZZWmVRMVh3REhVZGJJVWNDdEFGV200QmRvckpoUFJ4enRjZTdVMUk1eS1xeUFkR2dyblZXNnozME9udzlIaHgwbTVy?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Las caídas en Nvidia, Meta (-4,1%) y Microsoft (-2,66%) contrastan con las alzas nocturnas en Tesla (+3,84%) y el repunte de Oracle tras sus cuentas.",
+        "links": [
+         {
+          "title": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHJlamRpcDRaRjczWllmRjJwY0dmYk9MWnFPTG9jZnZROVBqWWNhWUpHSUh5a2RkdTB3YkNXVjR0ZERFZlUyTmpnQlZsZFlkRlREVHE3c1lSX0gwMTNzanlXeWQ0TUFTbXRJcU5sWW4xNzRFbk1vQXhRTHBnSXVSdFRral9ieS1DVWZkcTNzZ25nc3M?oc=5"
+         },
+         {
+          "title": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "El índice Nasdaq 100 muestra debilidad técnica y se aproxima a la formación de un 'cruce de la muerte' tras el castigo reciente a las empresas de semiconductores.",
+        "links": [
+         {
+          "title": "RealMoney Pro",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWZ5QjBaZTYtVE4yTjhydVBsLXozV1VqdjlUWmdWTUxDNWJEZHA5REZwOW9McTBmN0xpOEM0bnZEYnVlZ255eGlRUjZPb01WOVA4WDkyT0lFaWZVQUt5YzcyeTJtNkZXTDRiMHFXaTdmWC1TSmhhQ1l1M0NkWWZUX2dJdFJwck01Q1JOM3JwY3otUlhlemVVTXkzR2ZXX25Zc1hhb0FOY1JROTlMa0VCQk5SQlBxckRjUV9kb2R6WXFQTU9QcUNNM2hnT3h3QUUybWNlUDNEalk4SldkbU5R?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "La Casa Blanca ha llevado a cabo audiencias sobre la gobernadora de la Reserva Federal Lisa Cook, en un contexto en el que Donald Trump busca su destitución.",
+        "links": [
+         {
+          "title": "Rural Radio Network",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczFTYzhDdllic3NydGp0N2Fid3hmWms2TDBRUW85N29Pa3dGdWxzX2JENFBOZlZHVERCWTJMWUJGTkU1VHozT3k1LTFic05jdnc4dnc5RkRzV3Axd1diNTY1Z2lOOXZPOVoyTXcyVVlQNjZudHRzVmowWS1zSElEUlVHU1p6MFI4NU94T0pxaUI3Qk1jcklHWG0wZDd6SElnVWJSMVRLRWgtNnNVR2JaRFQzY2h5WDU3aV9vUzJZNlc1djZjOFBRRThB?oc=5"
+         },
+         {
+          "title": "Rural Radio Network",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2RrR2g4cnJUSDVpbmNTaS1XWkY3bUpGRE9Ua3VkTlhQTGVzYXlicmJMMUpabV9ZV0V1NTBKcXZnZ0htVkhfVmI0azg0b3M3cjVvVDFsUlF5M2pBQVJITnlkQ1B3TlFGTW9ZZVhXYmlhd0FmcTYzazZFWkZCZVNFeHNQSjdNd1pYbENNSmNRTFB0ZUlXSEEwcTFMOFFxS3R5X0R6ZUhVbmlmUjVHYXhmeFRoaEtTVFROb3RvUVd6RmFKMWdsYjhHRW5n?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Geopolítica y aranceles",
+      "puntos": [
+       {
+        "texto": "Xi Jinping y Donald Trump mantienen posturas enfrentadas sobre los aranceles comerciales en la antesala de las reuniones del G20 programadas para hoy.",
+        "links": [
+         {
+          "title": "Nation Thailand",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kZXA4RmZsVTFxQjY3WkRHRUJiNkVaZzZ6TmxSaHdCTFlYMjRBMDdLWFFveGxHUVQ4dWhidVRXcjd6aUVvSUxORUN0UDh4T0hlczhFUTdENzNmSmdaRTdr?oc=5"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "agenda": [
+     {
+      "hora": "Mar 15 14:30",
+      "evento": "IPP subyacente m/m e IPP m/m de EE. UU.",
+      "por_que_importa": "Medirá si los costes de producción se están desacelerando o si justifican más subidas de tipos por parte de la Fed."
+     }
+    ],
+    "riesgos": [
+     "Lecturas del IPP por encima de lo esperado a las 14:30 que disparen los rendimientos de los bonos y castiguen la valoración del NQ.",
+     "Riesgo de aceleración de las ventas en el sector de chips si Nvidia retrocede por debajo de sus soportes recientes.",
+     "Incertidumbre política sobre la independencia de la Fed ante las presiones de la administración Trump sobre la gobernadora Lisa Cook."
     ]
    }
-  ],
-  "agenda": [
-   {
-    "hora": "Mar 15 14:30",
-    "evento": "IPP subyacente m/m e IPP m/m de EE. UU.",
-    "por_que_importa": "Medirá si los costes de producción se están desacelerando o si justifican más subidas de tipos por parte de la Fed."
-   }
-  ],
-  "riesgos": [
-   "Lecturas del IPP por encima de lo esperado a las 14:30 que disparen los rendimientos de los bonos y castiguen la valoración del NQ.",
-   "Riesgo de aceleración de las ventas en el sector de chips si Nvidia retrocede por debajo de sus soportes recientes.",
-   "Incertidumbre política sobre la independencia de la Fed ante las presiones de la administración Trump sobre la gobernadora Lisa Cook."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-14-cierre",
    "edition": "cierre",
@@ -1846,144 +1954,6 @@
      "Que los futuros datos macroeconómicos fuercen a la Reserva Federal a adoptar un tono todavía más agresivo.",
      "Un deterioro adicional en la confianza de los inversores hacia el sector de la inteligencia artificial.",
      "El impacto inflacionario prolongado derivado de conflictos geopolíticos como el de Irán."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-10-preapertura",
-   "edition": "preapertura",
-   "edition_name": "Previa de la apertura de Nueva York",
-   "generated_at": "2026-12-10T14:03:09Z",
-   "content": {
-    "titular": "El Nasdaq 100 cae tras la subida de tipos de la Fed y la subida de la inflación subyacente al 2,9%",
-    "en_pocas_palabras": [
-     "La Reserva Federal (el banco central de Estados Unidos) ha decidido subir los tipos de interés (el precio del dinero) para intentar frenar la inflación (la subida generalizada de los precios).",
-     "Además, hoy se ha publicado el dato de inflación subyacente (que excluye alimentos y energía por ser más volátiles), el cual ha subido al 2,9%, mostrando que los precios siguen altos.",
-     "Por otro lado, existen dudas en el sector tecnológico debido a ciertas preocupaciones sobre la financiación de la inteligencia artificial y problemas en centros de datos.",
-     "Todo esto genera un clima de incertidumbre que está provocando caídas en los futuros del Nasdaq 100 antes de la apertura de Wall Street."
-    ],
-    "resumen": "Los futuros del Nasdaq 100 caen con fuerza arrastrados por una Reserva Federal más agresiva de lo esperado tras subir los tipos de interés, una inflación subyacente situada en el 2,9% y crecientes temores sobre la financiación y el sector de la inteligencia artificial.",
-    "tono": "Negativo",
-    "tono_motivo": "Los futuros caen de forma generalizada debido a una Reserva Federal restrictiva, una inflación persistente y dudas sobre la financiación de la inteligencia artificial.",
-    "claves": [
-     {
-      "titulo": "Subida de tipos de la Reserva Federal",
-      "detalle": "La Fed ha subido los tipos de interés y ha dejado entrever la posibilidad de realizar más aumentos ante una inflación que sigue elevada.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "CoinCodex",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUTNkTnZxV3NvZXJON0ZjbTF1U2hHOURYNlhTVm9Fb2c1eWl1ODZlMXpLM1llcW9HR3Vxc0Rwa3BmUWRzUkVVRnhpcGRqX0NXZldyNldhbjY3RnhFLWFXY192WU0tYXkteHAwMzZ5cmFDYktLR1RFQzN5SEU5dmNWRE1vQi1zenhtZTdha3pzVGxubG93MnpkYk9fYTA3UFZvZ0NIYURNTkI5cnBDaEhveElObXhCNFlLNzVqc3JyMzJlZHotM0hOWWpxaWRib2Q0cWVXZ1VlblREdw?oc=5"
-       },
-       {
-        "title": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Dato de inflación en Estados Unidos",
-      "detalle": "El IPC subyacente anual se ha situado en el 2,9%, un nivel que mantiene la presión sobre el banco central y pone a prueba al mercado.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObU9tTmh5Ym82dmJtMllpbzI3M19ta0V5aXZSTE5UdnJhZEoyUDVxcXAwRlAtRjA5Y1l5U3pIMERvbGpDRXV2bXY4WTRYeDFSaWZFZ3Z2V1NFT0JhVGtsbVQ1TXBzeFpONEx3U1R3T3lkeUZpRGppMVlmMmgwZjUxUmdOczNUZw?oc=5"
-       },
-       {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
-       }
-      ]
-     },
-     {
-      "titulo": "Dudas sobre la financiación de la Inteligencia Artificial",
-      "detalle": "Los problemas de liquidez y las pausas en proyectos de centros de datos de empresas como Nscale han reavivado el temor sobre el sector tecnológico.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVZoeFFvYms1UlJMaldkUUZqUWt0VmVsRjRFQXg5UEEtNW5GNHNZdWI2YmlFTVFtWGpNX3ZINTJhTzMxWS1pWjBNRzNuSDRzVVcwa0h4X2hjMTBHY2NkamhOVGhrcWZfVDZEYUExaUtWYWxPVXRMUWNxcE9MRUpOaFEyZzN1eVlnQmRzM3Q2a29nLVBHWmZJc0NlSF9pRC01YXRLaUZSTkdidUlvOTh0aDlGUV9zeVQ1M1JLY2Q5VFk4YzNxazN3WkZDRWg?oc=5"
-       },
-       {
-        "title": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPT2ptWllHb3pjeVg0MXBZSkpIeTlCOFFzeWxzR0x1TDJYby1zdm12OFNoUmYyd3k0OWgxNV9Pb0JzU0pjdGFvaEtGdU1FRjJHbmdxWGdDVGVFX09EQWtaajFRS2xTMm9WR0JlNFk5Sm9sUzFJdnMtcmRrSndBeTBJemJtMDF0QW9YQVpCUGthT09mMnAzV25EREFpLXM5aE1TT1N5bkpSY0pNRl9CUC1ONUliSWNGZ3F3bG8wNzFac0E4QVFZQkhZSWt2ZlNtY2pXUkVKMGw5TXRhRm9HeDZhVW5ObGJTWUlLaWtjR21NOFptTnlOWVFWQ2lfeTRvNEI3dllxejJEQUlBS1hmYnFpQXJyc2VtT0hreHlFMjhGVldvYjNzQ29RWXFDQW9FdmpSRm9sd1VKbFpURXUyUGg1WnFQWjA5d9IBywJBVV95cUxOanMwVG9MSjhRTlVOWmI1UmdPWW10VW1INmFoMFM5dDBJRlhqZm96aHd5OWEybTJBcl9ZS2FLWC1PQzJwaG41c09oMV9UaDJqUnVvTXBZUmJDR3R1c1VxejdjaGtiYjd5VjJ6S0JoY291WXRvcG9YUjQteEZ0UkFQSHdIaHFwaGZEWEw1S0puVGpFVjdmWFhmcHN1eFM3cldBRWw1MkZCMVdtM25xMUdoNGdyNUF4N180WFQ2TUR5eTJnYXZyaUdWZEFBaHlFUF9TRU9uNXd2azlmTFFoV09pZF9ZZWMwcXhyeWI1c18yU0YzY0plRFgwVTA0UjVQcWZfV0FrWjcwc2FHb0xQRkgzdkR5TWRNSmJ0eEVxcDB4Y3JJNDAxbHNoT3J1NC1pMjRlRERRX3Y0cTZha2prTjZZMlIyQ25NU1hjbm9R?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "La Reserva Federal ha subido los tipos de interés y ha publicado unas proyecciones económicas y un tono que los inversores consideran agresivos.",
-        "links": [
-         {
-          "title": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Macro",
-      "puntos": [
-       {
-        "texto": "El IPC m/m se situó en -0,1% y el IPC a/a en el 3,7%, mientras que la inflación subyacente a/a subió hasta el 2,9%.",
-        "links": [
-         {
-          "title": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObU9tTmh5Ym82dmJtMllpbzI3M19ta0V5aXZSTE5UdnJhZEoyUDVxcXAwRlAtRjA5Y1l5U3pIMERvbGpDRXV2bXY4WTRYeDFSaWZFZ3Z2V1NFT0JhVGtsbVQ1TXBzeFpONEx3U1R3T3lkeUZpRGppMVlmMmgwZjUxUmdOczNUZw?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "El optimismo en torno a la inteligencia artificial sufre un freno debido a las preocupaciones sobre la financiación y los problemas en infraestructuras de centros de datos.",
-        "links": [
-         {
-          "title": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVZoeFFvYms1UlJMaldkUUZqUWt0VmVsRjRFQXg5UEEtNW5GNHNZdWI2YmlFTVFtWGpNX3ZINTJhTzMxWS1pWjBNRzNuSDRzVVcwa0h4X2hjMTBHY2NkamhOVGhrcWZfVDZEYUExaUtWYWxPVXRMUWNxcE9MRUpOaFEyZzN1eVlnQmRzM3Q2a29nLVBHWmZJc0NlSF9pRC01YXRLaUZSTkdidUlvOTh0aDlGUV9zeVQ1M1JLY2Q5VFk4YzNxazN3WkZDRWg?oc=5"
-         },
-         {
-          "title": "FOREX.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "Donald Trump criticó duramente a la Reserva Federal por subir los tipos de interés en lugar de bajarlos para reducir los costes de la deuda.",
-        "links": [
-         {
-          "title": "TODAY.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb05oZDNxVm1FWTlUM3R2NGxCYXU1dTQ2VENoTkZpejV2Q0t4Q1Njd1o3V3FwRDRMS21BWk5QcGRRaTZnWmZxT3VlNEhxRmk0dHFlOFZsamVYbmhBM0JrdWxOXzNSdGZrcEpWMnZZWXJEUmU3NjZnZGhDTjREcHVIM2NCNkExY3Qyc18zLW9IRFFMU01pOFhkbG9lejJ0dXZZRWZDazF1OGtRR2M?oc=5"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Vie 20:00",
-      "evento": "Discurso de Waller (miembro del FOMC)",
-      "por_que_importa": "Sus palabras pueden dar pistas adicionales sobre el rumbo de los tipos de interés de la Reserva Federal."
-     }
-    ],
-    "riesgos": [
-     "Que la persistencia de la inflación obligue a la Reserva Federal a adoptar un tono todavía más restrictivo.",
-     "Que los problemas de financiación en la inteligencia artificial sigan pesando sobre los valores tecnológicos del Nasdaq."
     ]
    }
   }
