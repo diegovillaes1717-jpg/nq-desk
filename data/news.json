@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:15:52Z",
+ "updated_at": "2026-12-15T11:20:35Z",
  "items": [
   {
    "id": "9adfe3f8d615cc",
@@ -29,6 +29,16 @@
    "source": "CNBC",
    "date": "2026-12-15T11:00:01Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "18d2674b388619",
+   "title": "Nvidia Extends AI Chip Payment Terms for Amazon and Meta, Financial Times Reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTlloN2lVYVZpekVwTWtuRVM4b0lTT3hRZ0xhVWxmWVYxYy1oREhmNzk0elFtdDA1WDB2V0Zpak9sYWRrdkFiUWZ0QXY2UlBJYk5hVEJnZXY1aGl5ZjVfWEY3N1JqX1NLakloRzd6bDFiTlpLNERSeVVYUE1aQkp4RWR3ODJvbk5qeHVGb0J1ZXRpN21RTC1YR1J3?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-15T10:52:37Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-15T04:46:48Z",
    "score": 3,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "c95c252a4657d6",
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "source": "CNBC",
-   "date": "2026-12-15T04:43:03Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
