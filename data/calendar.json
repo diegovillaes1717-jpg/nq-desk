@@ -491,9 +491,9 @@
    "actual": "0.4%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 2,
-   "_tried_at": "2026-12-15T14:04:30Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-15T14:04:30Z"
   },
   {
    "id": "3bf7f5058e08a9",
@@ -541,7 +541,7 @@
    "type": "Encuestas de consumidores"
   }
  ],
- "fetched_at": "2026-12-15T14:04:30Z",
+ "fetched_at": "2026-12-15T14:30:16Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
