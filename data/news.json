@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-15T19:02:08Z",
+ "updated_at": "2026-12-15T19:06:53Z",
  "items": [
+  {
+   "id": "07c42eb2a769e1",
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "source": "CNBC",
+   "date": "2026-12-15T19:05:34Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "bde53e4f9f0b67",
+   "title": "Fed’s Williams: No rate guidance now, policy to follow economic data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzRRRkE0V2d2MXU3QkFNaU1STExXYmllZXczSWNNdWEzTzRPVWxzT1NSVmlaYnRNT1NDNXZpWEctOE9aTndtbjktRTNWX2NDRFhxTGI1b2Q2ejM4aVFYcUNwNWFiYzhoLWVNXzZ4cXZUX3ktWFBpRFhueldhbUtvalp6T19rMUZhN2VxaTNHbmpLc080c1N1dA?oc=5",
+   "source": "Crypto Briefing",
+   "date": "2026-12-15T19:01:52Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
   {
    "id": "db072a2578d825",
    "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
@@ -10,6 +30,16 @@
    "date": "2026-12-15T19:00:46Z",
    "score": 7.0,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "1e248979cce297",
+   "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjdiS2RzVnhGRlFRdFp5WVozRUtTUmNhTnhUblZHTDg5cXB4aGlRQjhGV2w0MG5XSVNoQW5YN0xCMGN3WGxZZXRibGoySml3X0dlNFBJcDBxbjhZd3dRTDZna3ZkWGdYdFhhMnZOTldrMkJ1ZUFTd2VvNFN5eDhXZHp5R1dZTF9KazA1ZkoxQ3ZOUVhwdVJ1WEtrS0ZhUWs?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-15T19:00:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "f756aad76e9680",
@@ -172,8 +202,8 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "eb7b257ef90c07",
-   "title": "Dow drops more than 600 points as Nvidia hits a new low for the year",
+   "id": "39b3dc2bd86cea",
+   "title": "Dow falls 640 points as Nvidia stock hits a new low for the year",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QZEo3a2J1UWZKT0hvejBTaGhBbWoxZFV6dmZDTjA3eFI3b1ZIaDhkNzdMaDIxV0JFWXY4VGFmLS10VnBtbnVzWW9EdEFESkxRYkQ0cjZPQkhXeHVCcEc2TEljbV81Ukpw?oc=5",
    "source": "Quartz",
@@ -182,8 +212,8 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "39b3dc2bd86cea",
-   "title": "Dow falls 640 points as Nvidia stock hits a new low for the year",
+   "id": "eb7b257ef90c07",
+   "title": "Dow drops more than 600 points as Nvidia hits a new low for the year",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QZEo3a2J1UWZKT0hvejBTaGhBbWoxZFV6dmZDTjA3eFI3b1ZIaDhkNzdMaDIxV0JFWXY4VGFmLS10VnBtbnVzWW9EdEFESkxRYkQ0cjZPQkhXeHVCcEc2TEljbV81Ukpw?oc=5",
    "source": "Quartz",
@@ -1042,16 +1072,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "07c42eb2a769e1",
-   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-   "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "source": "CNBC",
-   "date": "2026-12-15T14:43:24Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "aeb71eff15e51a",
    "title": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell",
    "summary": "",
@@ -1109,16 +1129,6 @@
    "source": "The Motley Fool",
    "date": "2026-12-15T14:30:02Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "60e95776f9a4ec",
-   "title": "Tuesday’s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPaDVxYW51Qm1USlBWWHQwRV9WZXZiZnhHZWdDNnU5M2pRRXZta1FEZnZCUkVMbE54T29CeG5BaTVTbU5RbWp1SENWWEVJODZHMnBRS0MwMFFicEJjR2s4V2N3OHQwLVItQ25yNjNHTkowcmt2VkN2T0gzbElnZmVES1ZXUjF0QnJMVjJ5YmI4dnBldHI3eFA1bklQWmxuZkhRNVEtOHhyeHM2aUxGWUN5SE9Zd3p2Rl85N1BzekhGMG5lLXhLcHFUd2dfMEx3aGNGc3BlOW5JQlpLb1diVjVGbUNDVkI0VUdKS0RXQ2hlSU9uMXZhTFpLeDRVcmZXblgtZjVSVzJGLWczQ2V4U1MwN2ZwamVkd3ZXY3U4UmR6NzJQLWxnSzBKdUVVZTA0YnY4X3BzVEdYbw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-15T14:29:53Z",
-   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-15T14:19:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "471ab92f5cb196",
-   "title": "Industrial park stocks to gain fresh momentum on Vietnam-US trade deal: brokerage",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWY2YlNmejRVeTlBQlF5QS0tQnZqRloxQl82RjdtQzVNSF9taFJkTHJ0RW9MbU9MNHlZUko1MlJRQ3Nral9hUl81VWRodWw1WW1DVkZtbms2MmZnWXhBYkROY25yWkZNWml4MGREeV9DRVFTUlRHTlR2eVhUdjRvRmw3UGNyS3lhcllYQ1RpZXo2dS1MdXkycTdTRE9xVXJ5dnloeFNxSUlKdnVQYm9jekFlc24zQQ?oc=5",
-   "source": "Theinvestor",
-   "date": "2026-12-15T14:05:13Z",
-   "score": 5,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
