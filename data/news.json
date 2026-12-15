@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-15T13:16:02Z",
+ "updated_at": "2026-12-15T13:20:46Z",
  "items": [
+  {
+   "id": "dfaeebc959693d",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "source": "CNBC",
+   "date": "2026-12-15T13:20:29Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
   {
    "id": "00ee7139baf6a7",
    "title": "US 10-Year Treasury Yield Retreats From 4.899%",
@@ -302,6 +312,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0e7886c5ed18e9",
+   "title": "Why Fed Liquidity Purchases Do Not Undo the Impact of Higher Rates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmFSRDlxYm9JbWhINnpzbk1CdTh3WEpCTi1FT0ZTamhQNndSU2dONlZXa1VZX2ZmTVNuYm56eDJ0ZzRXcEVMQXliNzN0YzRzWnFnOEtlaDFWV1NOTzB5Q0FZQ0pUSWhVRmhMUDVSRnh5X08xdzZrQjV6a3luRk1JaWE2NmpKRHJPOXpXclJpclhaamc2Y0l3M1dKVEdoZzNiUTVsXw?oc=5",
+   "source": "www.stonex.com",
+   "date": "2026-12-15T12:06:31Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "d89351f9cb7be8",
    "title": "This Is the Price at Which Nvidia Becomes a No-Brainer Buy",
    "summary": "",
@@ -322,16 +342,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "dfaeebc959693d",
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "source": "CNBC",
-   "date": "2026-12-15T11:56:54Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "33207df0cc3f40",
    "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
    "summary": "",
@@ -340,6 +350,16 @@
    "date": "2026-12-15T11:56:25Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b3842e87586a94",
+   "title": "Despite the stock-market selloff, fund managers are bullish. And that’s why Bank of America is still bearish.",
+   "summary": "Some 85% of fund managers think the Fed’s done tightening by the end of the first half. If the Fed isn’t, this could spell trouble.",
+   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-15T11:53:00Z",
+   "score": 4.0,
+   "category": "Fed y tipos"
   },
   {
    "id": "1e47a069560a06",
@@ -952,16 +972,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "f565a103ee374e",
-   "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1ZlV2o2RzZxeXhFM01VaWJGYXRqTl9GbGU2Z09OcVN2dFljT0g0bURrOXgxRzJtT3dxaFg5VDRoTkxZQWFmTHMtTFh6NmlIWW1kMy1sLWNHdmpOeENOSk5kbkNvRHF5LTRET01yR2hwNy1qQWd0QTA3VWJWelcyWE1qTUh3akhvV3lPXzJ1ZEVRUFBx?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-15T09:22:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "95aa5a62f8c3a7",
    "title": "Fed Chair Warsh signals continued interest rate hikes to curb inflation",
    "summary": "",
@@ -970,16 +980,6 @@
    "date": "2026-12-15T09:21:14Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "ace8bb4bf0db99",
-   "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUFzQnBmUzBSamFpeWdMd0VmRE9sWmJkdmNvcDFpOS1mcVk3cVhnNzE3RE9RN1gyR19BSmtQcmJZa1ZyeTdJaEdFV2w4VTc0SldvcXdiek5mcUhMRWNNUjBWVUU1N2ZTVVF3ODhmOTdkYUUxVi0tcEhfX3JfZUVCTktrWW1pbkVzRERSRWY0dzYtRUtq?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-15T09:20:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "9392f088559d33",
@@ -1062,14 +1062,14 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "0e7886c5ed18e9",
-   "title": "Why Fed Liquidity Purchases Do Not Undo the Impact of Higher Rates",
+   "id": "f565a103ee374e",
+   "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa1NDa25hbUswalU1SWJGbG1xWERxbThOOWpuSkRMQjA5bE9VSE04SGZCaTBadkZqTFMxSEVzM1BnaG5DV1NrTldlY1NiZm11SFlELUNFNldhQkhweURTRjdUcUxrb3RrQXlvY0ZZYXB2a2hTYnZxUDV5OG9YdVliTllUZl9rcjZxQmMwSWFkcnRDcjRwRE1UU0ZKOU54X1hDaXBheG5CbUc?oc=5",
-   "source": "www.stonex.com",
-   "date": "2026-12-15T09:06:03Z",
-   "score": 4,
-   "category": "Fed y tipos"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFdSZkluUmt5U3hKM04xZXNmSk5NVVVyd19ScnJqY0NIemNFMzJYNmxDTEQyaUdrZDJ2NnBEWEZTNS1sUjFmX1VRMGZtVlpYdWZ4aV94ZUliOWJrSWtXaWJOMk1WN0tkemJkd1BRclViWWxERklUeUI2NHJVaWxBdlpzSWtjUFRmWEZJNHZSdGZvWjUxdXdTOUl3dzFuVTBacTYxZFc5dw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-15T09:02:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "ab9e94b049f42c",
@@ -1079,6 +1079,16 @@
    "source": "Benzinga",
    "date": "2026-12-15T09:01:36Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "ace8bb4bf0db99",
+   "title": "Anthropic vs. Nvidia: Which Is the Better AI Stock to Own for the Next 5 Years?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFBaV1JsQ3RPbTR4SkpBMWpzbUZpdGI3NUVRbEZ1UUlvcWM1N3NnenpzaFdvYWFOVi1Ea1lCOXJ2WVUtX1psaHpQYTJqSEJTLUkyejc5VTF5OVhZUnBrTVc2RktLZFhfYTEwVkFLbmEwVng2NE5fNjVsdzZMc2VIUWJzdHBOUVBOeTNzRml3X0hYaTRRNVk4TWJYemhiUFpOeHFLNm9MVm0wQmhBRVJoZGlfekFIVEg1YnBZ?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-15T09:00:02Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-15T08:12:10Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "3aad56d3c015bd",
-   "title": "Fed’s Kashkari says officials will work to bring down inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHptbk1ZenVIUnNGSHRaQmdpbExWQkJ3dUYtdmxHa0VWUGhBSlhGMjlOc3dhQlhadTRETHU0b2hHc2tRWjdhbTBGYjZ6N0Zubi01TURkZ3VXRUx2aTBHdUxNMU9BWmJJUk40c1AzZUx0eG5MQmlEOXlMeEFyWU5Rc0JNRV9tQzZxX3ppRlVlNEpEV0lXSDFtYkpuQWoyV3hEa3pwcTlFaUYxaXhwWldibA?oc=5",
-   "source": "The Peninsula Qatar",
-   "date": "2026-12-15T08:05:40Z",
-   "score": 8,
-   "category": "Fed y tipos"
   }
  ]
 }
