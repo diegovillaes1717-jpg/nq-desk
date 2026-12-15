@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas superaron en general las estimaciones de beneficio gracias al tirón de la IA. No obstante, la reacción del mercado ha sido de cautela y toma de beneficios por exigencia en valoraciones.",
+  "resumen": "Los últimos resultados del sector tecnológico han batido en su mayoría las expectativas de beneficios, pero las reacciones del mercado han estado marcadas por la cautela y recogidas de beneficios. Esto ha contenido los avances del Nasdaq 100 a pesar de los buenos datos operativos.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate expectativas pero el valor retrocede",
-    "resumen": "Presentó un BPA de 5.66 frente a 4.94 estimados. A pesar de batir previsiones impulsado por ventas navideñas y gasolina, la acción cayó por dudas en la ralentización del crecimiento de socios.",
+    "titulo": "Supera beneficios pero la acción digiere avances",
+    "resumen": "Presentó un BPA de 5.66 frente a 4.94 estimados (+14.5%), impulsado por fuertes ventas, aunque la acción sufrió volatilidad por dudas sobre el ritmo de crecimiento de socios.",
     "resultado": "Supera",
     "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Sólidos ingresos reforzados por IA",
-    "resumen": "Superó estimaciones con un BPA de 3.91 frente a 3.83. Las perspectivas de mayor venta en chips de inteligencia artificial impulsaron la confianza en el sector.",
-    "resultado": "Supera",
-    "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Resultados ligeramente por encima de lo esperado",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 proyectados por el consenso, mostrando estabilidad sin grandes sorpresas.",
+    "titulo": "Cumple previsiones sin gran impacto",
+    "resumen": "Reportó un BPA de 6.38 frente a los 6.33 esperados (+0.8%), manteniendo la estabilidad del negocio sin generar catalizadores fuertes.",
+    "resultado": "En línea",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Broadcom",
+    "titulo": "Supera cifras apoyada en la demanda de IA",
+    "resumen": "Batió estimaciones con un BPA de 3.91 frente a 3.83 (+2.1%) y elevó sus perspectivas de ventas vinculadas a inteligencia artificial.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Gran beneficio pero aumenta la presión vendedora",
-    "resumen": "Batió previsiones con un BPA de 2.68 frente a 2.48. Sin embargo, los temores sobre valoraciones altas aumentaron el interés corto y ventas posteriores.",
+    "titulo": "Bate expectativas pero afronta toma de beneficios",
+    "resumen": "Superó previsiones con un BPA de 2.68 frente a 2.48 (+8.3%), aunque la acción cedió terreno posteriormente ante el aumento de posiciones cortas y exigencia de valoraciones.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados relevantes comienzan con Micron el 17 dic, seguidos de Netflix el 21 ene, y el bloque fuerte de ASML, Meta, Microsoft y Tesla el 27 ene.",
-  "que_vigilar": "Conviene vigilar si las guías de negocio vinculadas a la inteligencia artificial mantienen el impulso o si el mercado exige ajustes de valoración en el Nasdaq.",
-  "sig": "968f242d9112d8",
-  "generated_at": "2026-12-15T08:30:15Z"
+  "proximos": "El próximo resultado clave para el mercado será Micron Technology (MU) el 17 de diciembre tras el cierre.",
+  "que_vigilar": "Vigilar la evolución de las guías de negocio en semiconductores de IA y si el mercado tolera las altas exigencias de valoración actual.",
+  "sig": "407d158c701a84",
+  "generated_at": "2026-12-15T11:31:03Z"
  },
  "updated_at": "2026-12-15T06:50:23Z"
 }
