@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:54:37Z",
+ "updated_at": "2026-12-15T15:59:22Z",
  "items": [
   {
    "id": "dc63f819eb1e64",
@@ -90,6 +90,26 @@
    "date": "2026-12-15T15:22:00Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b2513de1d3b41b",
+   "title": "US stock market today: Dow Jones slips 300 points; NASDAQ 100 defends gains; Nvidia dips 1%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNHZxRFZiNDUyV29mRldNclZNRV9BX1ZUUlRTTTQwNm80b0lEOVVFNmE1b3JTRG5HR3FIOVFUb3JHOVhjVzNiMzhvMTlOUks0MHVmenUwYkcyTXlNVWtCQ3RPZzJ0cDZwQmNLRVI4MUtQM2hmdFgtd0hzcjhkUFFma2QxN1hnS3Z1YzdCVTZzUF9XLWczeTY3V1pJTXdZTDZfQzBLSnhCVjY5aFlnSUZlMFAxdU52b0s1cHpfRUo5NWFrMGFkNXJVWnc4SW1VbDhUcVRLU3I4cUtFbGg1NTNKa054dWlmUQ?oc=5",
+   "source": "Upstox",
+   "date": "2026-12-15T15:19:29Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0a5ea5d0c33d8e",
+   "title": "Fed set to turn down the heat",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNl91Z1AyWngtOGE2SWZTQWRkNXhwWlVpSmwwSm5CaXpNN25MZmw1UzJTWk02djB5LUF6dDF1dXI0RVQ5aXBobWgyMS1VSTEwTXFaUF9faHU5cVFkTzU0ZE9lRC1ib1dMM2RCdWFmWEVkUWNOZi05V3FzUFZ6VGxPS003RTF6QjRReTBoUjZuZ3JSTWtrZ2JrWHRXR2gxTHppVU00UWRJMTljejdZSGprVWRBMW5WemMyVXZDaw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-15T15:17:38Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "97292019be7a2e",
@@ -245,7 +265,7 @@
    "id": "28fec9e02ffc82",
    "title": "Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9nV2FoTmgxWHpNZ01GVU51QTdRcjZVYklaekVoUDRkdXhsN1ZYUkQyb19zY2J3QkJsLURvTDZldHE0MjJsRnJCcjdSYkw0Y0V2dDdKQTVjSXZ3YzJYaFJQVmtKdmNVY3ZXVHl6dU9RTXYwaFp4c0MxOU5U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUEQwWlc2N1ZySzdnYl9udzd5VVlkUUd6WlllUVFqamZ4VVFWa1JlZ29Gc2lGcjJHa1JrdVNLNzBFNjdIbmJrNXNQZWhrdWE1NUJqMW5ueGotSTZJTV95WWNVTW5CbmRGakFNNldkYVdUNFQwUko4QWhTN0NqY0pmSEJJa1NXbXN0THFNMnhKblBXN21KQmJNaVRPMnBLQ3lhWDNxcVZHSWF0YzRmLTloVW96ZHVySnZEdDNpMTJ1NWdRaXNCM1NoOXR2d2d5QVhSaGJmUXJyWDBUdDBzV0pYbnFyb01SN2s0Nm1UQU5Mem5fWXdnWHpqYWZtcFFlNW1HOUN1cmduU0s3clpXTk1zbjkwVVctUGM?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-12-15T14:49:00Z",
    "score": 8,
@@ -290,16 +310,6 @@
    "date": "2026-12-15T14:43:24Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "aeb71eff15e51a",
-   "title": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSUI4amdQd25Uc20tM2lxUmtpajhvTVZPcVV2bHpRekktRU01d01kdjBEMDV5RmJmSTRuT0hnWC1TRV9TaUJKaEhZNGhTOUROc242UU9RMlRzc1hfa1N4UlNXTzFCWUJWc0NVaU92dnBQR3dsLUtKT3JVRjk0UFRCUl9QdGtaMmEwOUhaYUhSNEJDcmQ4UWIzdngxSmFLeTAzcWZXS0FTVkx0dkZyb2tCQTFwdTJGYWlrNG5ReHJCY0lKYmMwOTZES1NFU1BLWGZLdF9VMTM4SGtIVlU3SUc1QW5UdWtWenBQNjNBZ1Ffc2c5NHpfWFdhLQ?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-15T14:41:01Z",
-   "score": 6,
-   "category": "Macro"
   },
   {
    "id": "0f21b9410ea8d0",
@@ -400,6 +410,16 @@
    "date": "2026-12-15T14:19:00Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "aeb71eff15e51a",
+   "title": "Stock Market Today: Oracle Dampens Stocks’ Inflation Fears Before the Opening Bell",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTAtMV9rdUtGSk9HU3EtbUpHOFJwTmU1Z3FXeEZ6MHRMNFhrQ0hES2I3SE9tb2lCS0hjaTk1dDJLeTVFcnRNdmU4MVpEOW1wY180SjdKUHBHeU1VMWF1bDM4MEhvc3lEcFBOc1RUdU1CVFlITDVScTVTd0RqOG5fNzJhVVhQNmxUMDdqWUUxeE5OSGdwUUNQaVdrOUxkc3UwWWk0cGJwQ1daZzQ2S2wtYTE1X0V2QnU4cVJGbXJmb3NjUQ?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-15T14:15:00Z",
+   "score": 6,
+   "category": "Macro"
   },
   {
    "id": "d249b6b3659a84",
@@ -835,7 +855,7 @@
    "id": "2fdbc95aa18256",
    "title": "TradFi News | Nasdaq 100 on Track for Its Weakest Annual Gain Since 2011, Up Just 2.8% in 2026",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52T283SXVGbjVwUWNoRUFSZC05YzRMUmxfMTB1OGpDcjVjWFR0NjdXeGFRcFlrYlVLaUk4V1pSSGN6TlhKWG5kQmY3Mk8tLWEta0FuX1pnSTF4ZGUxOU9QZnZjS2U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQnFibVJuMkhadGZIUWtZSmlCSVJXSDcwTHExYWRQcUNuZXFDaHZ4bk8tanpyWXNKbEpUbVQtX0JLUHFmaXVMUExrbjBOYUVLdm5Dc3N5bUNIYXhCT2pnOXFIV1RyZDlp?oc=5",
    "source": "Binance",
    "date": "2026-12-15T12:50:38Z",
    "score": 4,
@@ -1180,26 +1200,6 @@
    "date": "2026-12-15T12:00:02Z",
    "score": 9,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "cc25bcd6727c79",
-   "title": "Treasury 10-year yield holds at 4.86% ahead of November PPI report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkdUY080Z1NIUldIOHREVENrSERNcVBzTjl4YUpVR3hCbTQ5bWxNek1WdXk2NWtjdnVrY0JJUElMNkJLalN5UFc2UThkanpJZWcxUEVWSGNsczVhVDMyQXFHU0ZDbUQ0QnpwVHlhM09ENXNOTVhLckZNTFVDOHU2cE5WVnNvSnNsTzFLU0d6aU8?oc=5",
-   "source": "Rich Picks Daily",
-   "date": "2026-12-15T12:00:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "930311056754e3",
-   "title": "Nvidia stock has lost all its gains from Jensen Huang's return",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40OUgyZzBUbHFVT1VrU2UtMG9RdVhOZVk5dmtxMkNwTmJTQjVibEJ0RUpCbDdfTDE5dUdzWEQ5UW1BamZOV0E4RXFwMk1zVWE0WUxzZ25vdnlXY2pIM0NndUZmMEx2V3VDdnFfRHdqNWItT3ZieUE?oc=5",
-   "source": "Quartz",
-   "date": "2026-12-15T11:53:55Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
