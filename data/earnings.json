@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados del sector tecnológico han batido en su mayoría las expectativas de beneficios, pero las reacciones del mercado han estado marcadas por la cautela y recogidas de beneficios. Esto ha contenido los avances del Nasdaq 100 a pesar de los buenos datos operativos.",
+  "resumen": "Las últimas presentaciones mostraron beneficios por encima de lo previsto en gigantes como Nvidia, Broadcom y Costco, aunque el mercado ha reaccionado con bastante cautela. Pese a batir estimaciones, firmas clave como Nvidia y Costco sufrieron tomas de beneficios o aumento de cortos debido a valoraciones exigentes, mientras que Broadcom logró un repunte del 4% apoyada en la IA.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Supera beneficios pero la acción digiere avances",
-    "resumen": "Presentó un BPA de 5.66 frente a 4.94 estimados (+14.5%), impulsado por fuertes ventas, aunque la acción sufrió volatilidad por dudas sobre el ritmo de crecimiento de socios.",
+    "titulo": "Bate previsiones con fuerza pero la acción cae",
+    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (+14.5% de sorpresa), pero la acción retrocedió ante la digestión de sus múltiplos y dudas sobre el crecimiento de membresías.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Cumple previsiones sin gran impacto",
-    "resumen": "Reportó un BPA de 6.38 frente a los 6.33 esperados (+0.8%), manteniendo la estabilidad del negocio sin generar catalizadores fuertes.",
-    "resultado": "En línea",
-    "impacto": "Bajo"
+    "empresa": "Broadcom",
+    "titulo": "Sólido reporte impulsado por IA y subida del 4%",
+    "resumen": "Presentó un BPA de 3.91 superando los 3.83 previstos y elevó sus perspectivas de ventas en inteligencia artificial, logrando un avance del 4% en bolsa.",
+    "resultado": "Supera",
+    "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Supera cifras apoyada en la demanda de IA",
-    "resumen": "Batió estimaciones con un BPA de 3.91 frente a 3.83 (+2.1%) y elevó sus perspectivas de ventas vinculadas a inteligencia artificial.",
-    "resultado": "Supera",
-    "impacto": "Alto"
+    "empresa": "Adobe",
+    "titulo": "Cifras prácticamente en línea con lo estimado",
+    "resumen": "Registró un BPA de 6.38 frente a los 6.33 esperados, logrando una leve sorpresa positiva del 0.8%.",
+    "resultado": "En línea",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Bate expectativas pero afronta toma de beneficios",
-    "resumen": "Superó previsiones con un BPA de 2.68 frente a 2.48 (+8.3%), aunque la acción cedió terreno posteriormente ante el aumento de posiciones cortas y exigencia de valoraciones.",
+    "titulo": "Supera previsiones pero arrecia la presión vendedora",
+    "resumen": "Batió estimaciones con un BPA de 2.68 frente a 2.48 (+8.3%), pero la acción acumuló ventas posteriores y un alza del interés en corto ante temores sobre el sector de chips.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El próximo resultado clave para el mercado será Micron Technology (MU) el 17 de diciembre tras el cierre.",
-  "que_vigilar": "Vigilar la evolución de las guías de negocio en semiconductores de IA y si el mercado tolera las altas exigencias de valoración actual.",
-  "sig": "407d158c701a84",
-  "generated_at": "2026-12-15T11:31:03Z"
+  "proximos": "El próximo reporte inmediato es Micron (MU) el 17 dic, seguido en enero por Netflix (21 ene) y la oleada de megacaps con ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
+  "que_vigilar": "Vigilar si el sector de semiconductores mantiene o recorta sus previsiones de beneficios y si las grandes tecnológicas logran sostener sus altas valoraciones en bolsa.",
+  "sig": "449accdcbf0f65",
+  "generated_at": "2026-12-15T14:38:40Z"
  },
  "updated_at": "2026-12-15T12:52:21Z"
 }
