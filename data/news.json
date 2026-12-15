@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T12:04:07Z",
+ "updated_at": "2026-12-15T12:09:36Z",
  "items": [
   {
    "id": "cc25bcd6727c79",
@@ -39,6 +39,16 @@
    "source": "WSJ",
    "date": "2026-12-15T11:51:04Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "157a3438c7b855",
+   "title": "The Fed says the economy is strong – Watch credit instead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaWM2V3llaXVVUm5xV2RDV0FfYjlRcUtid0lZc0h0QXJfejZYS0YyaWFPd3QzamZGZVhETkI5dUw0UWFYcnNuZWtjdURfWWZPOUxucG00UFRTWFUweDRKQ0NjRzB0bXNYNXBJLUVEMVFIbno5R1BYWV80ZWxxMkMtcVJDa0FfbmNzeVd6WHN4X29hMkNIaFBTc2p3YlpWeG80dHRreA?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-15T11:49:10Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -432,6 +442,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "4ae3a3b96910fa",
+   "title": "Nvidia stock is down 19% in December: could its latest China move make things worse?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeEdvZVNkTmpXX0oxQXJjZTBNeFJCaVdvU3loTTh6UTdrdnZUNmY4WXBjYkU1MmstZGtaUGF1UnJxMWZkRnp4QTRLRWFlV0t4WTNHU19PMkZhdUkxSnM5UDdiamZZRWJVMkFjRkRkZWJORVFvTEVXSHA1cE1ZMUd1WjgtV0NQVTE3Y21LZ21fYTQxdEZuTDJ5ZkQtS2xQb1pCX2NUTE5oU2lOb3l1eGhHVGNlNzU0US1iTVd4NWFEN1ozTWNEUEE?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-15T09:53:07Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "5269dfe881def4",
    "title": "Nvidia is also halting shipments of approved AI chips to China",
    "summary": "",
@@ -599,16 +619,6 @@
    "source": "www.tokenpost.com",
    "date": "2026-12-15T09:12:31Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "4ae3a3b96910fa",
-   "title": "Nvidia stock is down 19% in December: could its latest China move make things worse?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUlF2c0czOFhZUkxkRTViOWlkLUo5dGh1NUc4SGUtbVJOVURWX1hFYmFhQWpMbzdGSWhkRHhvd1JVbG9WSEk4N3dHaXYwbEhZVGFVTGpiZTNNcEs3RUlwalRxYVI4czFuZ21Fdk1seUxXc1dWLTVpZVFMUnRsOVRfTkNzQTJaUEFnNE16Tw?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-15T09:12:25Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1095,7 +1105,7 @@
    "id": "63a32d0e77b0d0",
    "title": "India-US trade deal: Gokaldas, Goldiam, Avanti Feeds, Welspun Living & others rally up to 16%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb2pXcWJwX0tIUFNMY2JIaFBaVGgyNllZMm1hTExXak9sY19UZ3c0ZzE0SVFSYVBJcFNyUmdwOG1mY3hydkV6UXQyc2JIbW9XRkEzaC1vOU4tdUVULTBPbi1nc1V5U1EzcmJFOGhJa0VxekJXNDFfU044RGRzSmRUdzFGRHp4RGNUTHZHV1hyaXY5b3ZWQi03RmtIYUItZVRBRjJwbVdKTHdGUkhWbE00Z2V4QXNBZGZGNWQ4N3pHRlNXNXJSSkp6OE5LdmVZTWZRZ1JXZlIwa3VwTWcydWN2VHgzSGduUDIxakdQOTlaRGc2SXlrYnR1QVhvNkpUdi1NeTNCUUhXcml4SEkwRVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb2pXcWJwX0tIUFNMY2JIaFBaVGgyNllZMm1hTExXak9sY19UZ3c0ZzE0SVFSYVBJcFNyUmdwOG1mY3hydkV6UXQyc2JIbW9XRkEzaC1vOU4tdUVULTBPbi1nc1V5U1EzcmJFOGhJa0VxekJXNDFfU044RGRzSmRUdzFGRHp4RGNUTHZHV1hyaXY5b3ZWQi03RmtIYUItZVRBRjJwbVdKTHdGUkhWbE00Z2V4QXNBZGZGNWQ4N3pHRlNXNXJSSkp6OE5LdmVZTWZRZ1JXZlIwa3VwTWcydWN2VHgzSGduUDIxakdQOTlaRGc2SXlrYnR1QVhvNkpUdi1NeTNCUUhXcml4SEkwRVHSAZMCQVVfeXFMTnFVa0NRTk5KY2MxU2d6X3FQazNUVWxIN1FMTENGbWxSVXFDclZrV3luN2NPSXdwcUR2NVdYcS1oNEdxcG80bUtMU25lbVBBREV0YkpCM3BULXV3Y1pSMk9pYUt4NjVCZ3NHMHhRSHR5VUp0TUNseUlKMW5kSmt1R0RzLXBaUEdQRFoxWFN1anFEU3VseXBSTVVPTUhxTHNoT21oV3N1UnFPbzFjdWxBN0JwZEMzSG5ZUjIzSDUtVnYxTHhqSXlrTk5uenhlYWx2VDZES2R2Q01ZelRuNFl2SHRWTjFvNGhEaXlPelpYbE43Y3ZkeXhDTzJHazEwaXVuVkdYZ1J6Yy1fbVgyRnhqYjluUWc?oc=5",
    "source": "Business Today",
    "date": "2026-12-15T06:27:22Z",
    "score": 5,
@@ -1188,16 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjhVODFiRlNrTVhrVHJmS3RrX29RREJ1dW1WclB5QzZzRzNnV3ktZ3Q0YURFQTZrTm43aWR2MkFnWm5kRzJfT25Eam1tWlVONk51V094MUZ6RG9ZSHd5WUZmSWdUeHo1dl9BSkNLSlRFNklwLXJyUjlBNWJON2RWRG0yenN0cE15LTN2dUxvb2I2ZXdUUl9PMHA5TTE?oc=5",
    "source": "Nasdaq",
    "date": "2026-12-15T06:12:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "946c43d8d11b50",
-   "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaDJ3Zi1wa0p5YmhOdlJuUWQyX1pTTmRJVHVMT20yNExlMWtEd3FjV2c1alFjZzhwVE1IdFdydDBPVTRKTUQzRElON00yRmtwWE43akJqTXJHNVlfUmtmV1lhbzlNbC1SbmJOUzFJLVQzNkJDNFNhclFHQlU3VER2VzRmWHFuM09BVDZVNVVpbU9UVWJIVlNr?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-15T06:08:00Z",
    "score": 3,
    "category": "Tecnológicas"
   }
