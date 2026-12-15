@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Las últimas presentaciones mostraron beneficios por encima de lo previsto en gigantes como Nvidia, Broadcom y Costco, aunque el mercado ha reaccionado con bastante cautela. Pese a batir estimaciones, firmas clave como Nvidia y Costco sufrieron tomas de beneficios o aumento de cortos debido a valoraciones exigentes, mientras que Broadcom logró un repunte del 4% apoyada en la IA.",
+  "resumen": "Las grandes tecnológicas han superado en su mayoría las estimaciones de beneficios en sus cuentas recientes, aunque con disparidad notable en las reacciones del mercado. Pese a los sólidos resultados, valores clave como Nvidia han sufrido correcciones y presión vendedora en el Nasdaq 100 por cautela en valoraciones y previsiones.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate previsiones con fuerza pero la acción cae",
-    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (+14.5% de sorpresa), pero la acción retrocedió ante la digestión de sus múltiplos y dudas sobre el crecimiento de membresías.",
+    "titulo": "Bate previsiones pero cae por valoración",
+    "resumen": "Reportó un BPA de 5.66 frente al 4.94 previsto gracias al repunte en ventas digitales y combustible, pero la acción cayó tras el informe al digerir los inversores sus exigentes múltiplos.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Sólido reporte impulsado por IA y subida del 4%",
-    "resumen": "Presentó un BPA de 3.91 superando los 3.83 previstos y elevó sus perspectivas de ventas en inteligencia artificial, logrando un avance del 4% en bolsa.",
+    "titulo": "Supera estimaciones y sube con fuerza",
+    "resumen": "Presentó un BPA de 3.91 batiendo el 3.83 esperado y la acción repuntó un 4% gracias a la solidez en el negocio de chips.",
     "resultado": "Supera",
-    "impacto": "Alto"
+    "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "empresa": "Adobe",
-    "titulo": "Cifras prácticamente en línea con lo estimado",
-    "resumen": "Registró un BPA de 6.38 frente a los 6.33 esperados, logrando una leve sorpresa positiva del 0.8%.",
+    "titulo": "Resultados ligeramente por encima de lo previsto",
+    "resumen": "Entregó un BPA de 6.38 frente a los 6.33 estimados, mostrando estabilidad en sus métricas operativas.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera previsiones pero arrecia la presión vendedora",
-    "resumen": "Batió estimaciones con un BPA de 2.68 frente a 2.48 (+8.3%), pero la acción acumuló ventas posteriores y un alza del interés en corto ante temores sobre el sector de chips.",
+    "titulo": "Bate cifras pero sufre fuerte castigo",
+    "resumen": "Superó previsiones con un BPA de 2.68 frente al 2.48 proyectado, pero la acción experimentó ventas posteriores y un alza de posiciones cortas ante temores sobre guías futuras.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El próximo reporte inmediato es Micron (MU) el 17 dic, seguido en enero por Netflix (21 ene) y la oleada de megacaps con ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
-  "que_vigilar": "Vigilar si el sector de semiconductores mantiene o recorta sus previsiones de beneficios y si las grandes tecnológicas logran sostener sus altas valoraciones en bolsa.",
-  "sig": "449accdcbf0f65",
-  "generated_at": "2026-12-15T14:38:40Z"
+  "proximos": "Micron Technology presenta el 17 dic, antes del inicio del grueso de las grandes tecnológicas con Netflix el 21 ene, y Meta, Microsoft y Tesla el 27 ene.",
+  "que_vigilar": "Vigilar la respuesta del mercado a las guías de semiconductores en Micron el 17 dic y el soporte del Nasdaq 100 frente a la compresión de múltiplos de valoración.",
+  "sig": "e729b64cb61351",
+  "generated_at": "2026-12-15T17:50:48Z"
  },
  "updated_at": "2026-12-15T12:52:21Z"
 }
