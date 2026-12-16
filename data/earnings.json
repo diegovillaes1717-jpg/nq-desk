@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "La mayoría de las grandes empresas han superado las estimaciones de beneficio por acción, destacando los sólidos números de Nvidia, Broadcom y Costco. Sin embargo, la reacción del mercado ha sido dispar y exigente, provocando retrocesos en firmas como Nvidia o Costco a pesar de batir expectativas, mientras Broadcom avanzó impulsada por la IA.",
+  "resumen": "Los últimos resultados de las grandes empresas han superado las estimaciones de beneficios en términos generales. Sin embargo, el mercado ha reaccionado con cautela y ventas en valores clave como Nvidia y Costco debido a dudas sobre valoraciones elevadas, lo que ha generado volatilidad en los futuros del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Supera estimaciones pero cae en bolsa",
-    "resumen": "Costco presentó un BPA de 5,66 frente a los 4,94 estimados (sorpresa del 14,5%). Pese a batir previsiones por las ventas navideñas y de gasolina, la acción cedió ante la desaceleración del crecimiento en membresías y su elevada valoración.",
+    "titulo": "Bate expectativas pero la acción cae",
+    "resumen": "Presentó un BPA de 5,66 frente a 4,94 estimados (sorpresa del 14,5%), aunque la acción cayó tras conocerse una desaceleración en el crecimiento de suscriptores.",
     "resultado": "Supera",
     "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Sube un 4,11% tras elevar guías de IA",
-    "resumen": "Broadcom reportó un BPA de 3,91 frente a 3,83 estimados (sorpresa del 2,1%). Sus títulos subieron un 4,11% tras elevar su objetivo de ingresos por IA para 2027 a 125.000 millones de dólares.",
-    "resultado": "Supera",
-    "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "BPA ligeramente por encima del consenso",
-    "resumen": "Adobe publicó un BPA de 6,38 frente a los 6,33 estimados, superando las previsiones en un 0,8%.",
+    "titulo": "Resultados ligeramente por encima",
+    "resumen": "Reportó un BPA de 6,38 frente a 6,328 estimados (sorpresa del 0,8%), manteniendo cifras sólidas sin grandes sobresaltos.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Broadcom",
+    "titulo": "Impulso positivo por el negocio de IA",
+    "resumen": "Superó estimaciones con un BPA de 3,91 frente a 3,83 y elevó su perspectiva de ventas en IA, haciendo subir la acción un 4%.",
+    "resultado": "Supera",
+    "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Bate resultados pero sufre incremento de posiciones cortas",
-    "resumen": "Nvidia reportó un BPA de 2,68 frente a los 2,48 estimados (sorpresa del 8,3%). A pesar del beneficio, el interés corto aumentó tras el informe y la cotización se sitúa considerablemente por debajo de sus máximos.",
+    "titulo": "Supera cifras pero sufre presión vendedora",
+    "resumen": "Publicó un BPA de 2,68 frente a 2,475 estimados (+8,3%), pero la cotización ha sufrido caídas posteriores y un aumento de posiciones cortas.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Micron (MU) presenta este 17 dic tras el cierre, seguido de Netflix el 21 ene de 2027 y el bloque principal de megacaps (Microsoft, Tesla, Meta y Apple) entre el 27 y 28 de enero de 2027.",
-  "que_vigilar": "Habrá que vigilar si Nvidia decide ajustar sus guías tras las revisiones a la baja en el sector de chips y el comportamiento del mercado ante los exigentes múltiplos de valoración del Nasdaq.",
-  "sig": "527356391ec53f",
-  "generated_at": "2026-12-16T02:57:59Z"
+  "proximos": "El próximo informe clave lo presenta Micron (MU) el 17 dic, seguido en enero por Netflix (21 ene), Meta, Microsoft, Tesla (27 ene) y Apple (28 ene).",
+  "que_vigilar": "Conviene vigilar si las empresas de chips recortan sus guías de beneficio y si las elevadas valoraciones actuales provocan correcciones adicionales en el NQ.",
+  "sig": "d76572f566eef1",
+  "generated_at": "2026-12-16T06:00:05Z"
  },
  "updated_at": "2026-12-16T00:57:04Z"
 }
