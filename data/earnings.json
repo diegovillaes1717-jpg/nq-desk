@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas batieron las estimaciones de beneficios, liderados por Nvidia, Broadcom y Costco. Sin embargo, la reacción del mercado ha sido cautelosa, con toma de beneficios e incertidumbre sobre la valoración y guías de IA afectando el impulso del Nasdaq 100.",
+  "resumen": "Las grandes empresas tecnológicas han superado las estimaciones de beneficios en sus últimas presentaciones de resultados. Sin embargo, el Nasdaq ha mostrado cautela y volatilidad, ya que el mercado teme valoraciones exigentes y posible desaceleración en las guías de los fabricantes de semiconductores.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate previsiones pero el mercado frena su avance",
-    "resumen": "Superó estimaciones con un BPA de 5.66 frente a los 4.94 esperados (+14.5%), impulsado por ventas navideñas, aunque sufrió caídas en bolsa tras ralentizarse el crecimiento de suscriptores.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados sólidos y alineados con lo esperado",
-    "resumen": "Presentó un BPA real de 6.38 frente a los 6.33 estimados (+0.8%), manteniendo la estabilidad operativa sin generar un gran impacto alcista adicional.",
+    "titulo": "Bate estimaciones pero la cotización digiere las ganancias",
+    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (+14.5%). A pesar de superar expectativas impulsado por ventas navideñas, la cotización cedió terreno por dudas sobre su elevada valoración.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Sólido empuje en IA pese a recortes de precio objetivo",
-    "resumen": "Batió expectativas con un BPA de 3.91 frente a 3.83 (+2.1%) y elevó las perspectivas de ventas en IA, aunque la acción sufrió volatilidad por ajustes en valoraciones de analistas.",
+    "titulo": "Supera previsiones aunque genera dudas en el sector",
+    "resumen": "Presentó un BPA de 3.91 frente a 3.83 estimados (+2.1%). Tras los resultados, sufrió recortes en sus objetivos de precio, contagiando cierta debilidad al sector de chips.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados ligeramente superiores a lo previsto",
+    "resumen": "Registró un BPA de 6.38 frente a los 6.33 esperados (+0.8%). Cumplió las previsiones del mercado sin generar grandes sobresaltos.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera estimaciones entre mayor volatilidad",
-    "resumen": "Reportó un BPA de 2.68 frente a 2.475 estimados (+8.3%), pero el aumento en la posición corta y las dudas sobre sus valoraciones pesaron en el sentimiento a corto plazo.",
+    "titulo": "Supera ganancias pero aumenta la presión vendedora",
+    "resumen": "Obtuvo un BPA de 2.68 frente a 2.48 estimados (+8.3%). Pese al sólido reporte, la acción ha sufrido volatilidad posterior y un aumento de posiciones cortas por incertidumbre sobre costes.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Micron (MU) presenta este 17 dic, abriendo el camino hacia el bloque principal que arranca con Netflix el 21 ene y prosigue con Microsoft, Meta, Tesla y Apple a finales de enero.",
-  "que_vigilar": "Habrá que vigilar si la guía de ingresos en semiconductores y el ritmo de monetización de la IA justifican los elevados múltiplos de valoración del Nasdaq 100.",
-  "sig": "2be93adc025eff",
-  "generated_at": "2026-12-16T12:04:26Z"
+  "proximos": "Micron (MU) presenta este 17 dic, mientras que las grandes megacaps como Netflix (21 ene), Microsoft, Meta y Tesla (27 ene) iniciarán el plato fuerte en enero.",
+  "que_vigilar": "Habrá que vigilar de cerca la revisión a la baja de las guías de negocio en semiconductores y si el mercado tolera las altas valoraciones de las grandes tecnológicas.",
+  "sig": "2d250c0d47fd3a",
+  "generated_at": "2026-12-16T15:11:23Z"
  },
  "updated_at": "2026-12-16T13:02:51Z"
 }
