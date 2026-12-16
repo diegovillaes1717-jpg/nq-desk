@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-16T14:00:00Z",
+ "updated_at": "2026-12-16T14:08:17Z",
  "items": [
+  {
+   "id": "a733fd29c73a7c",
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "summary": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "source": "Fed · Discursos",
+   "date": "2026-12-16T14:00:00Z"
+  },
   {
    "id": "741d2ba4c11f45",
    "title": "Bowman, Introductory Remarks",
@@ -178,14 +186,6 @@
    "date": "2026-10-28T18:00:00Z"
   },
   {
-   "id": "8f2e0922cfc20d",
-   "title": "Bowman, Supervisory Modernization After Silicon Valley Bank",
-   "summary": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand",
-   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm",
-   "source": "Fed · Discursos",
-   "date": "2026-10-15T02:55:00Z"
-  },
-  {
    "id": "f3d65e6a93e26c",
    "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
    "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
@@ -323,48 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed mantiene una línea dura tras haber decidido subir los tipos de interés 25 puntos básicos hasta el rango del 4,00%-4,25%. El banco central señala que la economía y el gasto siguen creciendo con fuerza, pero la inflación continúa elevada y exige tipos más altos para regresar a la meta del 2%.",
+  "resumen": "La Fed mantiene una postura restrictiva tras haber subido los tipos de interés 25 puntos básicos hasta el 4%-4,25% en su última reunión de diciembre. La inflación sigue mostrándose persistente y extendida, por lo que contener los precios sigue siendo su máxima prioridad. Al mismo tiempo, vigilan de cerca si el fuerte ritmo de inversión en superinteligencia (SI) y la volatilidad energética impactan en la economía.",
   "tono": "Halcón",
-  "tono_explicacion": "El tono halcón y la subida de tipos encarecen el coste del capital, lo que suele presionar a la baja las valoraciones de las grandes tecnológicas en el NQ.",
+  "tono_explicacion": "Un tono halcón con tipos al alza o restrictivos encarece la financiación y suele penalizar las valoraciones de las compañías tecnológicas del Nasdaq 100.",
   "puntos": [
    {
-    "fecha": "09 dic",
-    "quien": "FOMC",
-    "titulo": "Subida de tipos de interés a 4,00%-4,25%",
-    "resumen": "El comité votó por unanimidad subir los tipos 25 puntos básicos debido a que la inflación sigue alta y el crecimiento económico es sólido.",
+    "fecha": "16 dic",
+    "quien": "Bowman",
+    "titulo": "Perspectivas de política monetaria e inflación",
+    "resumen": "Confirmó y respaldó la subida de tipos de un cuarto de punto hasta el rango 4%-4,25% ante una inflación persistente, vigilando el gasto de inversión en superinteligencia y la energía.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Publicación de proyecciones económicas",
-    "resumen": "Se publicaron las previsiones actualizadas de crecimiento, inflación y tipos de interés de los miembros del FOMC.",
-    "impacto": "Medio"
+    "titulo": "Declaración oficial de política monetaria",
+    "resumen": "El comité emitió su comunicado oficial donde acordó elevar el rango objetivo de los tipos de interés.",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "quien": "FOMC",
+    "titulo": "Proyecciones económicas del FOMC",
+    "resumen": "Se publicaron las previsiones macroeconómicas actualizadas de los miembros de la Reserva Federal sobre la economía.",
+    "impacto": "Alto"
    },
    {
     "fecha": "24 nov",
     "quien": "Fed",
-    "titulo": "Actas de tipos de descuento",
-    "resumen": "Se publicaron las minutas de las reuniones de tipos de descuento mantenidas a finales de octubre.",
+    "titulo": "Actas sobre el tipo de descuento",
+    "resumen": "Publicación de las actas de las reuniones de la Junta sobre las solicitudes del tipo de descuento de finales de octubre.",
     "impacto": "Bajo"
+   },
+   {
+    "fecha": "20 nov",
+    "quien": "Cook",
+    "titulo": "La economía estadounidense en el contexto global",
+    "resumen": "Discurso centrado en la posición de la economía estadounidense y sus dinámicas macroeconómicas internacionales.",
+    "impacto": "Medio"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
-    "titulo": "Política monetaria y shocks económicos",
-    "resumen": "Discurso sobre los retos de gestionar la política monetaria ante perturbaciones económicas complejas y frecuentes.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "18 nov",
-    "quien": "FOMC",
-    "titulo": "Actas de la reunión del FOMC",
-    "resumen": "Publicación de los detalles y deliberaciones de política monetaria correspondientes a la reunión de finales de octubre.",
+    "titulo": "Política monetaria ante shocks complejos",
+    "resumen": "Abordó la gestión de la política monetaria y los retos para anclar la inflación en entornos de continuas perturbaciones económicas.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay eventos programados en el calendario oficial de la Fed, por lo que la atención se centra en la asimilación de la última subida de tipos y los próximos datos de inflación.",
-  "sig": "0c9653c94c2433",
-  "generated_at": "2026-12-16T12:10:29Z"
+  "que_vigilar": "No hay próximos eventos programados en el calendario de la Fed, por lo que la atención se centra en la evolución de las presiones de precios y la inversión tecnológica.",
+  "sig": "1ec98f210c5063",
+  "generated_at": "2026-12-16T14:11:12Z"
  }
 }
