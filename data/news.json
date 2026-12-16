@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-16T22:47:16Z",
+ "updated_at": "2026-12-16T22:52:02Z",
  "items": [
+  {
+   "id": "1ba0ec72eecfd1",
+   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "summary": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-16T22:48:00Z",
+   "score": 3.5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "12d1c34d24fecf",
+   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+   "summary": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-16T22:46:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "e0ff1b49153a85",
    "title": "WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb",
@@ -372,6 +392,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "af579d78493ec6",
+   "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an ‘Extended Bear Market’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQd2VzU3pKMEJhWmVLaUtWZWZWamN5T0dlTzRjVFRtTFJuTUQwSllWNTJQakl0Y1E1S1JCblp0VmVKOXA0aTBJUmJscDdlX04xbUM2aEZQal9OcGtha3M4d0t2QWNub05mSU1mWGw4YmJsbEhWR0JDWEMxMEpfcjVaTl9MSmYzRjBtZmgtdzRMV1g3WndUS1VVTFc2QkZhZkhsWG9Vek16UmppOHh4ZXl6QzY2UG5sU19Ob1k0UXpfQmhMcHd1VlZ1TGM2TGZ1QkVWRUNVSGdwTFNMOWhGak1RSHBYY0J4Rl90M3ZueWNzQWtVV0tnMEtPMS1ZSFk2bFFldV9QdzlvSk1wdGZUSDU3ZUM3TzU0ZWFGMjBJcWp2Q0hMMG1RTkc2RVhRSFpqeG5JRFY1Q1NMWUF2aXZSNGVqUw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-16T21:09:06Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "c3c5ba68427357",
    "title": "Apple Is Up 20% This Year While Nvidia Fell 34%. Is Apple Now the Expensive One?t",
    "summary": "",
@@ -430,16 +460,6 @@
    "date": "2026-12-16T20:41:58Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "af579d78493ec6",
-   "title": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbWZXeHlMYjdZMDYyS2c4cnV3NWFTcWp0cG83Z3VUSHdsbS1KRWItUkFGZl9EcFVIR21Yd1RweVpGRWNEUXdXQzRlQThuQVhKVEF4LTRodjZxbmdDRFcyclNleFo0cXBPck1vSkJzRkI0YTQwcTUzQ0JLWmtuUnZRb0R3MkIyZmZ5NnZ6dmR6NUJ5QkYtOHA3NUVEekM0SklLdGU5MGJvTjZJa2l3TVQ2ZWlscG0zSmN3NXdnSmZ5eE9qWGI1NXJ6TmFmQlkxd1dmUGtoSUt2RjJraXlURng5cEJTbzJyUFAwUVgwcnNfT0tnejNWbkhtdEhnOGlFUDB1S3E2cUhQa056OVE?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-16T20:40:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "54265e8cfd3f97",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-16T17:40:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "17f32213fe9b54",
-   "title": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmRmQ1YxUTFMRUtCMk4tdHpkR2dqdHMzYV9oSm0xUDlQM3VMUlVGMkUwMHRQaERkUlBHc19fdjMtYTNBTkdlc2ZTSFVWcUFXOHdOXzAxNEV0U24xQ2REZnEzblhINzNKYmtlZUZSMUZDLWVJelpBaTN3bklNUG0ydFdVdU9DQS1mTDFyM1JrSFc2czA4Y1JpUEVHblRvNjkzSlg4V0lmenVZTzVTWTlpR2p6NU1wU1RFc0owRVJkQmtnbm1YLUkxWko4X0dOSTlRdWRZYzhybFl4WDBDYlE?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16T17:38:49Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "a1c97648e470f0",
-   "title": "Turn Nvidia Stock Woes Into Profit With A Bear Call Spread",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RdVFyMEsyNzVtRHFWT2xwakFLbXRUc3g1cjJRZC1EWWtLVmpicnVoMmtKYkNtSW1wRDV1emlqcWo0VVloOTZVZ3FNUEN3RnZjVUVjVnhYZ3BNUUJOMHJxN1M5R01LZVE?oc=5",
-   "source": "Investor's Business Daily",
-   "date": "2026-12-16T17:37:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
