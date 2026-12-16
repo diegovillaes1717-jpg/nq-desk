@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las principales tecnológicas han superado las estimaciones de beneficio por acción en su mayoría. Sin embargo, el mercado ha reaccionado con cautela y toma de beneficios en el sector de semiconductores e IA, presionando al alza las dudas sobre las valoraciones del Nasdaq 100.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidos beats en gigantes como Nvidia y Costco, aunque el mercado ha reaccionado con cautela y selectividad en los futuros del Nasdaq. Las valoraciones elevadas y las expectativas en inteligencia artificial continúan marcando el ritmo de las cotizaciones.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Supera estimaciones pero sufre por su valoración",
-    "resumen": "Reportó un BPA de 5,66 frente a 4,94 estimados (sorpresa del 14,5%). Pese a superar expectativas impulsado por ventas de combustible y compras de emergencia, la acción cayó por la desaceleración de suscriptores y una elevada valoración.",
+    "titulo": "Sólido beat apoyado en ventas",
+    "resumen": "Presentó un beneficio por acción real de 5.66 superando el estimado de 4.94, impulsado por el crecimiento en ventas y la sólida demanda.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados en línea con estimaciones",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32 estimados, mostrando estabilidad pero con una reacción moderada en el mercado.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Bate previsiones pero genera cautela en el sector",
-    "resumen": "Presentó un BPA de 3,91 frente a 3,828 estimados (+2,1%). Pese al beneficio superior, recibió recortes de precio objetivo por parte de analistas y contagió volatilidad al sector de semiconductores.",
+    "titulo": "Reporte positivo con enfoque en IA",
+    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el consenso de 3.82, lo que generó movimientos alcistas en el sector de chips.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados ligeramente por encima de lo estimado",
-    "resumen": "Alcanzó un BPA real de 6,38 frente a los 6,328 esperados (+0,8%). Cumplió las expectativas sin generar grandes sobresaltos en la cotización.",
-    "resultado": "Supera",
-    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Batea estimaciones pero aumenta el interés corto",
-    "resumen": "Publicó un BPA de 2,68 frente a 2,475 estimados (+8,3%). A pesar del sólido resultado, las posiciones cortas y las dudas sobre las guías futuras hicieron retroceder al valor.",
+    "titulo": "Fuerte supera de beneficios",
+    "resumen": "Superó las previsiones con un BPA real de 2.68 frente a los 2.47 esperados, consolidando su liderazgo aunque con aumento de la cautela en corto.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Micron presenta este 17 dic, seguido por Netflix el 21 ene y la gran oleada de megacaps con ASML, Meta, Microsoft y Tesla el 27 ene.",
-  "que_vigilar": "Vigilar si las empresas de chips y megacaps logran mantener sus guías de crecimiento en IA o si el mercado exige mayores recortes de valoración.",
-  "sig": "577584e8220a81",
-  "generated_at": "2026-12-16T18:12:32Z"
+  "proximos": "Los próximos resultados importantes serán los de Micron el 17 dic, seguidos por Netflix el 21 ene y la temporada fuerte de grandes tecnológicas a finales de enero.",
+  "que_vigilar": "Vigilar las guías futuras de beneficios y la sostenibilidad de las altas valoraciones en los valores de inteligencia artificial que mueven al Nasdaq 100.",
+  "sig": "c4c8606aa32e12",
+  "generated_at": "2026-12-16T21:15:19Z"
  },
  "updated_at": "2026-12-16T19:05:06Z"
 }
