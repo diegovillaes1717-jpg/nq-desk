@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Las principales empresas del Nasdaq 100 han superado sus estimaciones de beneficios en las últimas presentaciones, impulsadas especialmente por el sector de semiconductores e IA. Sin embargo, la reacción del mercado ha sido mixta y prudente, provocando retrocesos en valores como Nvidia y Costco pese a batir las previsiones.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas batieron las estimaciones de beneficios, liderados por Nvidia, Broadcom y Costco. Sin embargo, la reacción del mercado ha sido cautelosa, con toma de beneficios e incertidumbre sobre la valoración y guías de IA afectando el impulso del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate estimaciones pero cae por cautela",
-    "resumen": "Superó previsiones con un BPA de 5.66 frente a 4.94 estimados gracias al crecimiento en ventas, pero la acción cayó tras el informe por la moderación en la captación de socios.",
+    "titulo": "Bate previsiones pero el mercado frena su avance",
+    "resumen": "Superó estimaciones con un BPA de 5.66 frente a los 4.94 esperados (+14.5%), impulsado por ventas navideñas, aunque sufrió caídas en bolsa tras ralentizarse el crecimiento de suscriptores.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados sólidos y alineados con lo esperado",
+    "resumen": "Presentó un BPA real de 6.38 frente a los 6.33 estimados (+0.8%), manteniendo la estabilidad operativa sin generar un gran impacto alcista adicional.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Sólidos resultados y subida por IA",
-    "resumen": "Presentó un BPA de 3.91 frente a 3.83 estimados y elevó su objetivo de ingresos por IA a 125.000 millones para 2027, impulsando el valor un 4.11%.",
+    "titulo": "Sólido empuje en IA pese a recortes de precio objetivo",
+    "resumen": "Batió expectativas con un BPA de 3.91 frente a 3.83 (+2.1%) y elevó las perspectivas de ventas en IA, aunque la acción sufrió volatilidad por ajustes en valoraciones de analistas.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Supera ligeramente el consenso",
-    "resumen": "Reportó un BPA real de 6.38 superando los 6.33 estimados, registrando una sorpresa positiva del 0.8%.",
-    "resultado": "Supera",
-    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera ingresos pero sufre en bolsa",
-    "resumen": "Registró un BPA de 2.68 frente a los 2.48 estimados, pero la cotización acusó un aumento de las posiciones cortas y presión vendedora tras la presentación.",
+    "titulo": "Supera estimaciones entre mayor volatilidad",
+    "resumen": "Reportó un BPA de 2.68 frente a 2.475 estimados (+8.3%), pero el aumento en la posición corta y las dudas sobre sus valoraciones pesaron en el sentimiento a corto plazo.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El evento más inmediato es Micron el 17 dic tras el cierre, seguido en enero por Netflix (21 ene), ASML, Meta, Microsoft y Tesla (27 ene), y Apple (28 ene).",
-  "que_vigilar": "Vigilar si la guía de ingresos en el negocio de IA y el nivel de valoraciones de los megacaps consiguen reactivar las compras en el Nasdaq 100.",
-  "sig": "913f0b2df8d591",
-  "generated_at": "2026-12-16T09:03:30Z"
+  "proximos": "Micron (MU) presenta este 17 dic, abriendo el camino hacia el bloque principal que arranca con Netflix el 21 ene y prosigue con Microsoft, Meta, Tesla y Apple a finales de enero.",
+  "que_vigilar": "Habrá que vigilar si la guía de ingresos en semiconductores y el ritmo de monetización de la IA justifican los elevados múltiplos de valoración del Nasdaq 100.",
+  "sig": "2be93adc025eff",
+  "generated_at": "2026-12-16T12:04:26Z"
  },
  "updated_at": "2026-12-16T06:58:02Z"
 }
