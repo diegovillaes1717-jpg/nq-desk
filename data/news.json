@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-16T17:52:15Z",
+ "updated_at": "2026-12-16T17:57:03Z",
  "items": [
+  {
+   "id": "db2f7685161fb8",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
+   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "source": "CNBC",
+   "date": "2026-12-16T17:52:01Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "9cb8a92822eb9a",
    "title": "Treasury Yields and Lending Risks Drive Mortgage Interest Rates",
@@ -9,6 +19,26 @@
    "source": "Legis1",
    "date": "2026-12-16T17:47:30Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "9bc74f48f26cf2",
+   "title": "US stocks inch higher with tech, longer-dated US Treasury yields up",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaDZMQ1dYUUtnb0NSN2E1UzMxeF9OZHN0YWNUSHdCRjJNZFY0REtwdE03TzNiMm9TS3E5Q3oxemdKS090ZGh1LVRlXzNRYi1EXzJONjlRbm5wOEtrRGpfNTZXYUowWlRIdUh5WE1iSjFTM2xud2NqQ0VVaVFjbVE1NnF6ZEV1QWp5LVpTZE9GMklTbTlVamU4QjJzVU0zV3VFZzFhVGlocmtZZEp2Q2YzNnZyV1dpU2RZbE5hd3NIcTBXSm5YdTdGcTdZYU5ocENnMWc?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-16T17:46:26Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "d05c2b7241d898",
+   "title": "GLOBAL MARKETS-US stocks inch higher with tech, longer-dated US Treasury yields up",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3BfVGpiMUNUN2sxcDMwQmRJaVVvWGZ0VlhDeTJpZU5rWUJmOFVlaHZxLVJ6XzZZM0tXQXlPWDlnQm54Vm43OVkwZXFReDdMeU1lNnZreTM0WTBzd1JoUWc2YVFIN1dYclp0NlU5Yl94cHpuRjVSRjM2bjM1ZXZueDBrb1ZSSDZ5emJhT1Z4QllrN2VyZ1hqNDJ3SkUteFdERkNoVUw5SWh5eUx6cUVuV0dOWmdzNWk5Y1dxeXpOQkxGOW1zWmIxOQ?oc=5",
+   "source": "London South East",
+   "date": "2026-12-16T17:46:00Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -212,13 +242,13 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "db2f7685161fb8",
-   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "summary": "Nvidia is already facing questions from Congress about the distribution and sales of its AI chips in the wake of the Jensen Huang scandal.",
-   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "source": "CNBC",
-   "date": "2026-12-16T16:57:30Z",
-   "score": 3,
+   "id": "55fc4932d11ecf",
+   "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOEJ3elNndTRPNGlyWmM3UFBhRHczZzBncENDQnB2eG1YRmg2cGRfelZBd0tPcFlXUDBzRFhrS3E1QkhlZmhMVEtxMUE2eEFMM3F5OVhMOVluQUFQaklVY25MVjBVNHpKaTY3U0dpUi1ic2ZfSWVUcEdiYUZ2UTgzRjVLS0RiUkpyWWdtTFBzS0QzQ29EQXBIUDhjQk5NVmQ4ZGdtb29UMkIwT3pNeTh2SGpXRHdFcXBJeENJMGd2a1EzeXR3bE5OY0x4NWtsN0lBT19URzZBNUZfa1NoX25zQWxMV2w4NjBuYnE2enBpcGQ?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-16T16:55:03Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -239,16 +269,6 @@
    "source": "MarketWatch",
    "date": "2026-12-16T16:54:00Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "55fc4932d11ecf",
-   "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXFFZVNjcFF2Z25GWjJvSW52ZkU3UEU0b3JzQU5kbkFUNndldF9PakVLaUFRWm5nMWJacklCMlBNQWpMTHVUaUlUb1AwQ3lJRF9HTkNyX0RBT0F3Ui1JUXIxSHVtOVlrU2c3MUdVVTMtZ01NZW11aXBRRHZqZ0ZKUjVGR2NiSTZGV2piUmFGdWE1cEtBWm44V0p6RnRGZlhCc0dxQjl2OUxpcm1ZYjNteGNuZnRQbkJadjNXQlRmSVJETUFJckNQUldpSEtCRFpVZnRaYXl2ZlBjQUdLZll2YVFwQmtGdjVDMFBNVEJ1aw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-16T16:52:35Z",
-   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -422,6 +442,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "94aa883bcf75d9",
+   "title": "Nvidia shifts some VP duties while Kimberly Powell is on leave, Bloomberg News reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3NmVzdUeXVhUWtuVDNGUHJpcGx5R2VBR25JeUFsZVQ2MVNqX21LWGhPTkd4NGtGLWoyc2hMaHpzU1pvUW1kMld6dHpFcHZMQzZLcXN2UHBVWkRLSnZKUUlCVWx1R0p4NFpzRXB3U2NpWmV3WXUtYXE5RnV0R1NpNmVrNUtIb05LMDdYQ29Ib0VSTUVEZERtT1Z0X2lVVzJmX0h4VUtveTZPQUtUazFoM25Uck1uNVhfbWhR?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-16T16:19:39Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "2bf06f4c667465",
    "title": "New York Fed president signals more rate hikes needed to fight AI inflation",
    "summary": "",
@@ -429,6 +459,16 @@
    "source": "Baltimore Sun",
    "date": "2026-12-16T16:11:48Z",
    "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "f855c5c72e9629",
+   "title": "Fed's Bowman closely watching inflation for clues on next interest rate move",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-16T16:06:43Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -1002,16 +1042,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "c2d2145445acb7",
-   "title": "Fed's Bowman says she is closely watching inflation for clues for next rate move",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-16T14:46:58Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "3a35d118e3d0a9",
    "title": "Can Bitcoin survive the Fed and AI at the same time?",
    "summary": "",
@@ -1168,36 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95di11UFdkMzF3YTNDNktWRlhkUlZ0OVhNNGkybzMtVFVHbEg0dkpqTERVTVFOanpUd2QxTncyR0k5OHRWeVVSZ081R2VKQUZVUmVJN3QxSk00d28?oc=5",
    "source": "BBC",
    "date": "2026-12-16T14:30:12Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5029d2b8672691",
-   "title": "Fed's Bowman (voter) says inflationary pressures may subside rapidly in 2027, and while the largest US banks face risks from AI, they are well-capitalised",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdVM5eHRHclNkajZBeXZDZ05adm5QejlTNHlBSFE1d1dkb0s4VjlVS1pad0Y0VUxWdlFqVmNLbDBUR0xCZWZJUG9ib2FiVV9GblJfRnlPYWJWc0hQTklGRHFQNzlhcVdVZVlKSXFYOTE0akxXZkEzZWUzWFhlQ2xmNFhEbXczajBYUnUyZGs3VGR2czVYWVhvckgxTzQyRGN1dGF6VW5mRnA0UWEteS12SnBYNnpZMUpWMU9PdThNcDdCNWhuWDVFYTBCeUlqY0dLZ0pfWXN1WEFiWWpWX1Voa2IxdV9Kd19DcmFyUE5mYkZuWFBGZWtjM2lNTVQtWHhIeldiLVpMeEt4eXcwMEFIYkFCOA?oc=5",
-   "source": "Newsquawk",
-   "date": "2026-12-16T14:28:37Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0188a46239fd21",
-   "title": "Fed's Bowman will focus on energy prices, AI buildout in informing monetary policy (TLT)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2NITFZ4cV9ILV93SjZ5TUN2aGJITlhjTHhYV2pRTXlnMTB2V2VVdkRUOVV3WWduSC1XUmtiTGpoNEQwMEhscUZ3dWVvMWxNaVk3TW9XQVpfSGhyeE1lLWd5NHVISzFfaFRSVktUNUVIeGludG0xclo4TnBpUEZOMGhKejNuWUdfRWdxN0dmUzZFTlJac2tCOGJ0Y2w0MFV2Z1ZxY1B5cXZRSFVoWHhSV0hrQUt6bVdHUnc?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-16T14:28:18Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "3e4dce67a4ba18",
-   "title": "Dan Ives Says Lutnick Hearing Could Shape Jensen Huang’s Future As Nvidia CEO Through 2028 — Megaspeed Timeline Key",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1FRY3lWU3FCNmU2bFViUjNNT2ctZmhfR3dIYjJlRHJYVEZXYnEwbzRLeHhWcFVmbzNHVFFRb0E2NFZrRlVSSGkyQWw2azN5UXFYd0xNQVAtbTdpWHNncXprWUpoaTExM29TbmgtZEtOam9idnZUalp5TVF6Y2k0eFdkWHV0Z3h0UFQ3RDBWOEtKdmhzU25uNjZR?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16T14:25:52Z",
    "score": 3,
    "category": "Tecnológicas"
   }
