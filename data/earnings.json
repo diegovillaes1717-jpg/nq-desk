@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Las grandes empresas tecnológicas han superado las estimaciones de beneficios en sus últimas presentaciones de resultados. Sin embargo, el Nasdaq ha mostrado cautela y volatilidad, ya que el mercado teme valoraciones exigentes y posible desaceleración en las guías de los fabricantes de semiconductores.",
+  "resumen": "Los últimos resultados de las principales tecnológicas han superado las estimaciones de beneficio por acción en su mayoría. Sin embargo, el mercado ha reaccionado con cautela y toma de beneficios en el sector de semiconductores e IA, presionando al alza las dudas sobre las valoraciones del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Bate estimaciones pero la cotización digiere las ganancias",
-    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados (+14.5%). A pesar de superar expectativas impulsado por ventas navideñas, la cotización cedió terreno por dudas sobre su elevada valoración.",
+    "titulo": "Supera estimaciones pero sufre por su valoración",
+    "resumen": "Reportó un BPA de 5,66 frente a 4,94 estimados (sorpresa del 14,5%). Pese a superar expectativas impulsado por ventas de combustible y compras de emergencia, la acción cayó por la desaceleración de suscriptores y una elevada valoración.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Supera previsiones aunque genera dudas en el sector",
-    "resumen": "Presentó un BPA de 3.91 frente a 3.83 estimados (+2.1%). Tras los resultados, sufrió recortes en sus objetivos de precio, contagiando cierta debilidad al sector de chips.",
+    "titulo": "Bate previsiones pero genera cautela en el sector",
+    "resumen": "Presentó un BPA de 3,91 frente a 3,828 estimados (+2,1%). Pese al beneficio superior, recibió recortes de precio objetivo por parte de analistas y contagió volatilidad al sector de semiconductores.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Resultados ligeramente superiores a lo previsto",
-    "resumen": "Registró un BPA de 6.38 frente a los 6.33 esperados (+0.8%). Cumplió las previsiones del mercado sin generar grandes sobresaltos.",
+    "titulo": "Resultados ligeramente por encima de lo estimado",
+    "resumen": "Alcanzó un BPA real de 6,38 frente a los 6,328 esperados (+0,8%). Cumplió las expectativas sin generar grandes sobresaltos en la cotización.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera ganancias pero aumenta la presión vendedora",
-    "resumen": "Obtuvo un BPA de 2.68 frente a 2.48 estimados (+8.3%). Pese al sólido reporte, la acción ha sufrido volatilidad posterior y un aumento de posiciones cortas por incertidumbre sobre costes.",
+    "titulo": "Batea estimaciones pero aumenta el interés corto",
+    "resumen": "Publicó un BPA de 2,68 frente a 2,475 estimados (+8,3%). A pesar del sólido resultado, las posiciones cortas y las dudas sobre las guías futuras hicieron retroceder al valor.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Micron (MU) presenta este 17 dic, mientras que las grandes megacaps como Netflix (21 ene), Microsoft, Meta y Tesla (27 ene) iniciarán el plato fuerte en enero.",
-  "que_vigilar": "Habrá que vigilar de cerca la revisión a la baja de las guías de negocio en semiconductores y si el mercado tolera las altas valoraciones de las grandes tecnológicas.",
-  "sig": "2d250c0d47fd3a",
-  "generated_at": "2026-12-16T15:11:23Z"
+  "proximos": "Micron presenta este 17 dic, seguido por Netflix el 21 ene y la gran oleada de megacaps con ASML, Meta, Microsoft y Tesla el 27 ene.",
+  "que_vigilar": "Vigilar si las empresas de chips y megacaps logran mantener sus guías de crecimiento en IA o si el mercado exige mayores recortes de valoración.",
+  "sig": "577584e8220a81",
+  "generated_at": "2026-12-16T18:12:32Z"
  },
  "updated_at": "2026-12-16T13:02:51Z"
 }
