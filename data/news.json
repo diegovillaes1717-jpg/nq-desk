@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-17T13:13:55Z",
+ "updated_at": "2026-12-17T13:18:52Z",
  "items": [
+  {
+   "id": "7d8a526546f8af",
+   "title": "European Central Bank follows Fed with interest rate hike",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-17T13:18:27Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
   {
    "id": "af554e28e96bd4",
    "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
@@ -10,6 +20,16 @@
    "date": "2026-12-17T13:11:00Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "51ea2392d71289",
+   "title": "Is Trump Negotiating US Stake in Nvidia? Expert Says ‘Jensen Gets Protection, Washington Gets a Piece’ as",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOMFlVVlB3NXV1X0F4dUJGTnE3bE9aLTR5cFZYbGRvZzJPVFIwRU5YS01YQkgtTVdHaVJ5WXpuWGcxQWYzNkd5bDRfcEhFQWNTRkxKRmVpYlVzRHBjWG5LbGY3OGI0ZmJiWnZ2bXlVRlBfTWo3WG9GNDJiUnpnaUd4UjQzM2I2WGxDUGRUSHpmYjdjaDByeUJlWk9MQmFFVnpkdFBDdDNuaWVQd2FVbFFGUFBZZm02Rlk2OHRzT1JMX2JpLWhYQWQ0VjF2c1FrUmpkd2FiaVlaSUc0VzF4N01OMGR5WVljTnFZRWlYZjVKbUY2NE9zeGxxNE5YdWRVUUN1MjV2WXVLTlhLQWhISDdzWTB6S0VBWVp0RmRXWUgxR3FvcGRv?oc=5",
+   "source": "Benzinga",
+   "date": "2026-12-17T13:09:50Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "67cead09861b29",
@@ -172,16 +192,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "45875fc8a49a8d",
-   "title": "Bank of England holds interest rates at 4%, against expectations",
-   "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026.",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-17T12:34:42Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "2824af386fd1ad",
    "title": "Stocks Finish Sharply Higher as AI Sentiment Improves",
    "summary": "",
@@ -280,6 +290,16 @@
    "date": "2026-12-17T12:07:20Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "45875fc8a49a8d",
+   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-17T12:02:31Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "5224f9d94fb30e",
@@ -602,16 +622,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "5a0058f3d7be2d",
-   "title": "India US Trade Deal Explained: Interim Agreement Terms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpejJlc2xLTEQ4VGtXU3lQQ05JRWNxWDM0THEtc19QbU12NnhhUXBiR2ZISVg1WHpidHpwTWZ4ZWtVX0hlaW82bVp4RmN0b1J3TUtNalkwR1VXSTFpamJNcy1PLV8wOFBpd2lqSV90eTNQeVhvbFhxQl9xcFI?oc=5",
-   "source": "Univest",
-   "date": "2026-12-17T11:00:00Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
    "id": "24bb07be1e3a33",
    "title": "Treasury yields rise as stocks rebound and Brent crude reaches $87.84",
    "summary": "",
@@ -620,6 +630,16 @@
    "date": "2026-12-17T11:00:00Z",
    "score": 6,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "5a0058f3d7be2d",
+   "title": "India US Trade Deal Explained: Interim Agreement Terms",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpejJlc2xLTEQ4VGtXU3lQQ05JRWNxWDM0THEtc19QbU12NnhhUXBiR2ZISVg1WHpidHpwTWZ4ZWtVX0hlaW82bVp4RmN0b1J3TUtNalkwR1VXSTFpamJNcy1PLV8wOFBpd2lqSV90eTNQeVhvbFhxQl9xcFI?oc=5",
+   "source": "Univest",
+   "date": "2026-12-17T11:00:00Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "a43b85175caa8d",
@@ -642,20 +662,20 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "b6d38c80a97fab",
-   "title": "Textile and Apparel Stocks and the India US Trade Deal: Who Gains From the 17% Tariff",
+   "id": "aeb5e69e74599a",
+   "title": "Export Stocks in India That Gain From Lower US Tariffs: Sector-by-Sector Guide",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfVlRRTzZrSE43eGFTVzEyUEd0Mm9mSDJaVktuaENVTENwTVJ5S0YxcnZKX0ExczU4UVBSV2NNWnZwNkIzdm1fdjFVOE5zUFZ1TFo0XzBuN1dPTVl5WDVOVkt6V3hLTDFqbjdmMkNxNlVORE1zRVZxWUJIYw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwenBSUXJlT1pmclJaMDBjN0NPX2p3UmVCaXI2T1VUUHh3TjJodmRmMHFJb1N1aUN0TFZpZTluXzdPNVhsdWRPZU9PQ2hTYTJuMDVfME43Q2RYNVVaWkJ3aE53WWpORkp1bkFoM3RVSzd0dw?oc=5",
    "source": "Univest",
    "date": "2026-12-17T10:57:00Z",
    "score": 5,
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "aeb5e69e74599a",
-   "title": "Export Stocks in India That Gain From Lower US Tariffs: Sector-by-Sector Guide",
+   "id": "b6d38c80a97fab",
+   "title": "Textile and Apparel Stocks and the India US Trade Deal: Who Gains From the 17% Tariff",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwenBSUXJlT1pmclJaMDBjN0NPX2p3UmVCaXI2T1VUUHh3TjJodmRmMHFJb1N1aUN0TFZpZTluXzdPNVhsdWRPZU9PQ2hTYTJuMDVfME43Q2RYNVVaWkJ3aE53WWpORkp1bkFoM3RVSzd0dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfVlRRTzZrSE43eGFTVzEyUEd0Mm9mSDJaVktuaENVTENwTVJ5S0YxcnZKX0ExczU4UVBSV2NNWnZwNkIzdm1fdjFVOE5zUFZ1TFo0XzBuN1dPTVl5WDVOVkt6V3hLTDFqbjdmMkNxNlVORE1zRVZxWUJIYw?oc=5",
    "source": "Univest",
    "date": "2026-12-17T10:57:00Z",
    "score": 5,
@@ -820,16 +840,6 @@
    "date": "2026-12-17T10:10:51Z",
    "score": 4,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "1f82f482d2fe33",
-   "title": "Stocks fall with energy shares, US Treasury yields dip - Euronext Markets: Real-time Stock Market Data | live",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1NGcGV0U1pna3lOTVlSMm5OczNuam5hLVZMWHFHSThxX19RVW1ra1BwVHo0eTdTZmMtdEt1MkNUS0dZUDFBNUhxTEZSdFRJdjVNTE1lT0JQakIzQWhyYW1IWVRmNWJJdEZYZnlzZXhfeHRLdUFIUlBVci1BaVpVcGg0M1FvRXpGRXZ1MDBMZ0U4OV9JeVow?oc=5",
-   "source": "Google News",
-   "date": "2026-12-17T10:09:47Z",
-   "score": 5,
-   "category": "Fed y tipos"
   },
   {
    "id": "ad3ad849a4618c",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-17T08:21:11Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "cf8edc76106d91",
-   "title": "Bill Ackman calls stocks ‘stupid cheap,’ sees opportunities in Microsoft, Netflix (QSR)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnVudU5VZktCbGV2TGN4WHNiSTVsWDJ1UVdBOFhSejY2YkxEb3ZLUG8xZWxHcHgxZFFCNC1PZHFLR3ZPNW11OU9RbmRJWTBZVFZnMU9FUmdjeWg0bmIyRzlkWDhrcWt5OU9vQVdjYzlGNHQ0VE1RZHluY0c0WEI2djFTR3J0ZDRvUzFybjBPLTBScThSRzBKWFpRZDRvX0ZfYjNzRHdNck1pYlRPcG5GRm82MC1MZXBmX1FvdTZn?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-17T08:20:11Z",
-   "score": 4,
-   "category": "Tecnológicas"
   }
  ]
 }
