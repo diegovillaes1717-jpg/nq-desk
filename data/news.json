@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:04:33Z",
+ "updated_at": "2026-12-17T06:09:25Z",
  "items": [
   {
    "id": "03ee07b82218bd",
@@ -58,16 +58,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHRTZHFZZnFZUnNPZllCZTVPRWhZWG5ncEZCVzVsa3V1QnVZV0hBT2J6enlrOHdIUVViS3hOTzh2Z2UxREpEN1ZlNmJCREt5R0RIclNiaG1DQWo1cXlJbW5aX0dpVWhOdTBMb0daRFdKMWp5LW9GcFBxX0VmVHJ5UU1DWFdTZFZ4clFVX2c1bzlFbm5SUU0zVzN5bThidHZxZUNfWGh3SFF3TkNPeVBXSTRyaVc4bUds?oc=5",
    "source": "InvestmentNews",
    "date": "2026-12-17T05:00:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "75557436e8e06a",
-   "title": "California police nab more than $200 million in stolen Nvidia chips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-17T04:41:16Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -342,6 +332,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "103e07be101250",
+   "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Columbus Ledger-Enquirer",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NeDVYUy0zTGhyUFQtcFBNOHVMLTBLSjJCYlNDVjJFWDVpelJRNldZRXZoSDY3U0Fvdm9hckFXamZlOUE5eURVT01lNF9jTmxsN0FlSmVjX3BBc0J5MnQ4elhVNDJOM2dQc2NEaXFzTTN3QVZRSkE?oc=5",
+   "source": "Google News",
+   "date": "2026-12-17T02:36:07Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "adf96d280f55c4",
    "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
    "summary": "",
@@ -412,16 +412,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "cc3e2680fd6afa",
-   "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUVkdnNBaTd2eHhfUU1NMUZYUm4yXzUtZnUyNHFoWU9oMFRqaU1XaklDQkFxaVl2N3Z6UVAzTU9zdmV3eDYwS2lNOUVqWUNOd3Q3d1U5dF9rX05pUmJzTFpuNktqS3VUTG43LVBTYXNyUW5CQ0QtVGppVzlVa2ZvVVpyb0E0ZXVtQVktUnhKS3VPb3RkRHc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17T02:11:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "90e9724a4f3131",
    "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
    "summary": "",
@@ -432,13 +422,13 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "103e07be101250",
-   "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
+   "id": "cc3e2680fd6afa",
+   "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEtHOEFPWWlGaG03NE5HOC1LVnNoQThNNlNTRl9RRXNKaUdjMWYtU3BiQ2kyS1NVVmJQV3dKdU1ZRkhYcXR3QUVoV2ZjUVdXTUtXQTRCVGliV0tYOWZLQXFxMDMtTWIzS3RhanY2OFNCdHViTkRVTHlqZ1RpWmd1eHdHc3dRVHctak1IdktJQTduS2NPd2tSSWRwZXFfR2hucjR4cDE5SQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUVkdnNBaTd2eHhfUU1NMUZYUm4yXzUtZnUyNHFoWU9oMFRqaU1XaklDQkFxaVl2N3Z6UVAzTU9zdmV3eDYwS2lNOUVqWUNOd3Q3d1U5dF9rX05pUmJzTFpuNktqS3VUTG43LVBTYXNyUW5CQ0QtVGppVzlVa2ZvVVpyb0E0ZXVtQVktUnhKS3VPb3RkRHc?oc=5",
    "source": "Yahoo Finance",
-   "date": "2026-12-17T02:10:00Z",
-   "score": 3,
+   "date": "2026-12-17T02:11:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1200,6 +1190,16 @@
    "date": "2026-12-16T21:57:52Z",
    "score": 11,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "90dc1030d2938f",
+   "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-16T21:55:06Z",
+   "score": 6,
+   "category": "Fed y tipos"
   }
  ]
 }
