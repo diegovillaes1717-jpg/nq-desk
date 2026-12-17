@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-17T15:07:33Z",
+ "updated_at": "2026-12-17T15:12:29Z",
  "items": [
+  {
+   "id": "79636a3e68f1bb",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-17T15:09:51Z",
+   "score": 7.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "85eeb78733d2a9",
+   "title": "Chicago Fed's Goolsbee warns AI cost pressures are posing 'dangerous' inflation threat",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW9fLU8zc18tVGEtci1GWFlVZDAyUmRIaUNPU181QlBmcVZmTEFsNXVYdFh2WkZFX3BXMU1pSHV0MXBhV1BjX29JcFdFdGFjYjdVU09VZ2NqR1AzWmRZVnBNTUtIOWU2Nk1MejNCc2p0cHJPWnRmUEJzSUNuWWhTd0xaUzdiMTlKU1lTblJ4Q3Q0LUUzRTB4SnBJNnUybmZoVEgyNnZiTQ?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-17T15:08:12Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
   {
    "id": "45ce4fec78184b",
    "title": "Nasdaq 100 and S&P500: Nvidia and AMD Gains Fuel Stock Market Rebound",
@@ -15,9 +35,19 @@
    "id": "963a7de5f06816",
    "title": "Nvidia and other AI stocks lead Wall Street higher again",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONGxwZzc2VmJqNE5wTjNEbDQtNlh2WUNJRjk1Yy14dlFNZmdCYjdud1paUlQ0ZHpITmZ3OEU4N1FIVXk1akh4M2QzcTR3d1VoZktpanhRbW9FMzRpTlFZemQ2bS1VNUpNSFhtMFgyX2tJU2RNS01mbTNTSmdqUkpuLTNYWTlZSDk5Wkd4eGJMTWotUWJxRkttbWltSUJoVEY5Wnc0S3VKajJLZHBVQ3hSQVJWbzVaRnFOSTBlYlJ3NGI4MkxOMWcxb1AwMnV3Y2xuOFF3enYtS1VKaVRDakFoTg?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-17T14:54:26Z",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saXVuU2MzRUJFdFhXWkgzVGdDMzUwMWZneGRweVNvUDRMQ0pkNlBQcGo4SjI5LXdFWENyTXliTFo2bzhDcmg5M0h3RlhqUmozWVJiRWZxcDlsUXJmMi11VExBNmJGUDYy?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-17T15:00:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "5544318fb82bd1",
+   "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-17T14:54:23Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -59,6 +89,16 @@
    "source": "MLQ.ai",
    "date": "2026-12-17T14:52:00Z",
    "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1b45f4838d620b",
+   "title": "Nvidia stock rises more than 8% in early trading",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TeDQ0VmUwQzhZUkl0dEVlYXVZMzJ1bjZmWGM2Qms3QmtvaG5RTWI1RWxGc0UxMDk5S0tYc0FIYWs3Vml5U0Y1VUh3Y1NJQ08xZUxzUVBTbDRlajd1eEZQNGllU09kekpzc2Ztb0Zyejkzc2I5cF9ieTRn?oc=5",
+   "source": "Crypto Briefing",
+   "date": "2026-12-17T14:48:21Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -260,26 +300,6 @@
    "date": "2026-12-17T14:10:17Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "79636a3e68f1bb",
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-17T14:09:02Z",
-   "score": 7.0,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "3c94f603b1c13b",
-   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-   "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year.",
-   "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-17T14:09:00Z",
-   "score": 4.5,
-   "category": "Tecnológicas"
   },
   {
    "id": "ce24ab09005246",
@@ -992,6 +1012,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "3c94f603b1c13b",
+   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVDRZOXF6X25sTFFjLUZjZmMwSEwwWmozX19qNFhYdVpDX1FLbHVIaTlldW40dHlNSUFIYmMxN1FDN2pNSTF5anY1Ri1MMjYxY2hMcWhZYUVoV2h1SW5ySzJHQ2xhRk4xUTQ0aFd0ZTlQeEdFcEJ5VnM2SGpMR2lBVVRrNmlVSmxkSGpPTUJMLXhjem41a3hwemQyYlJ1R2dfVFQ4Mzg5SllGTWlmZ1BweUlYZ2VpVUh4b0tGQ3ZmaE81bnlCNnNUSFNzS2xCMWozM1g0YVR3M3FFZw?oc=5",
+   "source": "MarketWatch",
+   "date": "2026-12-17T12:15:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "2444a2eb31455f",
    "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
    "summary": "",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-17T11:40:02Z",
    "score": 3.0,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "3055b0b6534d89",
-   "title": "Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjQxSml2WW9MUkp1NjNYVnpOcXRYdUtBcHdpUzdhMEF0aGxfREZfZEoweHhEcEs4c3I4TV9NaERwbS05cFE2X3ZwWnpkb1R3SXA1LXlwM01EVmcwMjRIUFpBak1pNkR3MXVxM1duZnFtc3ZVZzRmRkdERzBDME1TMHc4cnpiTWxtUVlSSm14Z1BYR1FOZjA3X2xSQk1DNGlzRnFocUJwS05HSGUyMHJHdTZoZEl4T3U5RUE?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-17T11:38:58Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "108807fa98a0ad",
-   "title": "Gold's Latest Comeback Runs Into Major Fed Problem",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjZZbU5VYnV4SDNvYi1rd0tkMTBZSlJBTzlLdl9SQUg5d1hwUEFoU2Y4SmpDRkJuR1lfMi1oMVhidi1nbC1uM0xFSE9JN0RGQWREclVHcG9LTGo2Y2Q3cEhtdmVJdHlncEk5X2lXZVlRLTNlU3M0LWdIV09LcS1pMGxiQUViUGVjNGpKeHc0NE1aOTZOMW9OcUJ4YnBaVGEtVnpNYTdzWDBPRktTcEVJ?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-17T11:35:36Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9f33a5bb8e53c6",
-   "title": "Stocks to Watch on Thursday: Nvidia, Sandisk, Micron -- WSJ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa3BvaVhXemY0c0hsZm5nMnBmOWxBZmR0RG1rTWZ4WmZGWXE2V05ZU0dtZkVPdnFIbERNMjEzLV9TUmRfZy1ZcW5fODNfbzA0cGxDSzk0b1V6TXZXNDU5aUwxVU53UDFxOEd1SWpTSWpPQ2Zlc3FXMDVCQXUxZXhNVU1IX1NGNXo4dEtqWENlRlR5bHNLVEdCUXNBcFJTUQ?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-17T11:35:36Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
