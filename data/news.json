@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:28:29Z",
+ "updated_at": "2026-12-17T06:33:14Z",
  "items": [
   {
    "id": "32471d377243d0",
@@ -20,16 +20,6 @@
    "date": "2026-12-17T05:50:00Z",
    "score": 4,
    "category": "Mercado"
-  },
-  {
-   "id": "103e07be101250",
-   "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-17T05:20:37Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "e86e78fda5cd49",
@@ -78,6 +68,16 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHRTZHFZZnFZUnNPZllCZTVPRWhZWG5ncEZCVzVsa3V1QnVZV0hBT2J6enlrOHdIUVViS3hOTzh2Z2UxREpEN1ZlNmJCREt5R0RIclNiaG1DQWo1cXlJbW5aX0dpVWhOdTBMb0daRFdKMWp5LW9GcFBxX0VmVHJ5UU1DWFdTZFZ4clFVX2c1bzlFbm5SUU0zVzN5bThidHZxZUNfWGh3SFF3TkNPeVBXSTRyaVc4bUds?oc=5",
    "source": "InvestmentNews",
    "date": "2026-12-17T05:00:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "75557436e8e06a",
+   "title": "California police nab more than $200 million in stolen Nvidia chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-17T04:41:16Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -135,8 +135,8 @@
    "id": "a0cd6c1e9c5734",
    "title": "NVDA Stock Rises Overnight: Scott Bessent Signals Potential China Chip Export Flexibility As New Generations Emerge",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdnZvQjVEQjA3cGtSM0NSVUJBZE43LVFBVGdKTUgzdlZBdFFZdW5FNU45OVF1cGJTLTZWZ1ZqbWx5ejl3Vzc4aGFzWmRiTTRFT1RSdlFVRkFMWlhKN1lLNjZWWmo5c1FvcmEtWVZZMFNyamY3RHRWX01uY09SNmVXTmx5SjR6ZDRFYlJCLWJOdVVfTVJzVkRZYTh4TFFpeGdsdlR3Z2xtbFpXSU0yVVpoZTQwWFg2RmhCaFh3LUVvSW1yRldkMDhZZXRqRFRURWt3MVZSUFh4Z0RVRzJzZmtKN2pFbEYxUlktUkRHMDVQTkRkUHVvOFlnZTZqZmpvUG52cTh0dWxR?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN0VVS1g4ek0zTllkbk05a0ZWUktZdldzazdmTFJ0Z1pFUHZJOEJfY3B1UnQ0bDZmOG5EajhEQ0lvRVRBUXJkMTdTQzIzcDZQQlRjSkhfS1V6QWtodzlCMkR3TmtLRTNGMVVxaFNFTjVkclZkN1U4S3lLU2Ixa3ozb0VOLWtvRVJ2TnluM3lST3B2U0tObzZzdUFyUnloUQ?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-17T04:08:00Z",
    "score": 5,
    "category": "Tecnológicas"
@@ -342,6 +342,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "adf96d280f55c4",
+   "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOdVpLVWJCXzVhYXBuYi1Ld3R1MDRkYkFBeVRaTEtRb0RCM2lkNUNHLVJvZ0VFODVhQkhJYTBxLUZ0bzNrcFdfRWtqUVh3ODV4SWxZQ09WMlY0TEQ2aVBTaXl4cjBWdFgyc1hkeXk1TUY5RDZRM0w3U3hybGE3dHZkY3dUbThwQWp0WWNkMWhETnNnSWQ4NXk5VDA5RnJwT24xUGhEdEFtSUQyQWNIa1ZBQkJ6WU9Xbm1xc0trNlpJYkd4bEpoR0NjOTBUOFYwZG9zQVQ3VW93NU9ERUFZdUlPQjUyV0JjZ1ZOejQxTk5SSHFZQ3NyeHJBNHZjSTJUU2ZGcHUwa3lHTTNGSF9TNm9QcFJ2WFpLd1hETDRWblZGeDhfR1BzcWk2VUwwam1vMWpXVVRDZ2YzbExPWGx2MzBCeWdzUTJRUzBpZVhvNm4xZw?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-17T02:49:17Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "425ba038fd2298",
    "title": "Rupee set to retreat on Fed-driven dollar rally, higher oil",
    "summary": "",
@@ -372,13 +382,13 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "adf96d280f55c4",
-   "title": "Tim Cook Promised to Put Apple’s Tariff Refunds Into American Manufacturing. Now, Apple Is Committing $8.5 Billion to Micron for Memory Made in Virginia",
+   "id": "103e07be101250",
+   "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Columbus Ledger-Enquirer",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0dKSEN0dDZzakpSRDgtcUtPYTVwSzlHZ1JTbGFaR3JKWlpmTVVkSHRRbFdhclBYV3NCSnZ5U21scTRJYkY2cFpBX1RQZ1JsU0hoRENzVVhYTU1uc3ZoSy0yUlVrcE1oS0R5M0dTdGlGRnI2eENTU0VKX1dLMlRwQWVXc3VzU2NkSHV3eEIxOE4wTG5fTUt3?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17T02:35:00Z",
-   "score": 5,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NeDVYUy0zTGhyUFQtcFBNOHVMLTBLSjJCYlNDVjJFWDVpelJRNldZRXZoSDY3U0Fvdm9hckFXamZlOUE5eURVT01lNF9jTmxsN0FlSmVjX3BBc0J5MnQ4elhVNDJOM2dQc2NEaXFzTTN3QVZRSkE?oc=5",
+   "source": "Google News",
+   "date": "2026-12-17T02:36:07Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -572,16 +582,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "f4bc829b48d63d",
-   "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTh4dHViUlk2STRNV1REVTQ2QTdmY1FWZHNKWU9JeGlSNUVfb2FuVTNsQzE2R3dIeWxUWXpsaVFUWWlUeUYyX19fWUpqeDc0YVdLdGYxSUJuMnFKSWxmNFV6RGRNMlg1aDlicUZiOE1hQUlHVnJ0Zzc0aUx0OWliTDlwSXc4X3hlUUlBSXNhaTZxajBDemowTnRCcnZWYVpJ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17T01:35:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "956feb14388dd6",
    "title": "Risk-Appetite Rebound and Oil Price Surge Push US Treasury Yields Higher Across the Curve, Long End Leads Losses",
    "summary": "",
@@ -590,6 +590,16 @@
    "date": "2026-12-17T01:35:00Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "f4bc829b48d63d",
+   "title": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTh4dHViUlk2STRNV1REVTQ2QTdmY1FWZHNKWU9JeGlSNUVfb2FuVTNsQzE2R3dIeWxUWXpsaVFUWWlUeUYyX19fWUpqeDc0YVdLdGYxSUJuMnFKSWxmNFV6RGRNMlg1aDlicUZiOE1hQUlHVnJ0Zzc0aUx0OWliTDlwSXc4X3hlUUlBSXNhaTZxajBDemowTnRCcnZWYVpJ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T01:35:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "6fb9d3e630ae5c",
@@ -942,6 +952,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "ef08098f1f7eab",
+   "title": "Nvidia stocks slide as CEO Huang reportedly admits more affairs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kV0JLSXRoVmtEc3laS3NWQTlfckxaU0pJSlBUNWVqQkZ2MVBKbUF0ck16SFdqMDgxaDhpczlIT1JrRWtRTlBIbnRFR2QxSmlKeDRQdDlQNXpHRXFhQjNzNVJhS2V2WlE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-16T23:03:37Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "d1f62c49ab0516",
    "title": "CFOs expect to hike prices again in 2027: Duke-Fed survey",
    "summary": "",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-16T21:59:20Z",
    "score": 5,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "d17ff389cf2aa8",
-   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-   "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-   "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-   "source": "CNBC",
-   "date": "2026-12-16T21:58:12Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9dfac5025aa109",
-   "title": "Chip Stocks Add $530 Billion as Micron Jumps on Apple Deal - Micron Technology (NASDAQ:MU)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTBEQ043OTFkSHF0ZldBNTg3SDd2TWU3Z2IteTR1bjZ3MURPZVYzZ0wxYlJlbEsyTnpkRGJTMVFSTDB1OEM0bVcyTHlUYl80YzhJSmJaT3c1T2p6Zllmd0NxUnRfbk9jUHZXY2xkTWlxaFlGX3BuRkgxT0xXZ0JodnppZEtOSUNxdjF6SEZMdnZZeHc3VkRQWVlfbVpTZ3JzeWs2V25zT2VHeVNNWE40MA?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-16T21:57:52Z",
-   "score": 11,
-   "category": "Tecnológicas"
   }
  ]
 }
