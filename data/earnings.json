@@ -300,45 +300,45 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, impulsando selectivamente al Nasdaq 100. El mercado ha reaccionado premiando a las compañías con crecimiento sólido en IA y demanda resiliente, mientras castiga aquellas con beneficios por debajo de lo estimado.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas como Nvidia, Broadcom y Costco han superado las expectativas con sólidos beneficios, impulsando con fuerza al Nasdaq 100. El mercado ha reaccionado de forma positiva a este crecimiento en sectores clave como chips y consumo.",
   "puntos": [
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Sólido beat trimestral",
-    "resumen": "Presentó un beneficio por acción real de 5.66 superando el estimado de 4.94, impulsado por ventas en EE.UU. y demanda resiliente. La acción reaccionó con digestión mixta del mercado ante la valoración.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32 estimados, manteniendo cifras estables que fueron bien recibidas sin grandes movimientos en el mercado.",
+    "titulo": "Sólido beneficio y ventas",
+    "resumen": "Presentó un BPA de 5.66 superando el estimado de 4.94, impulsado por fuertes ventas y combustible, aunque la acción reaccionó con cautela por su valoración.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Impulso por IA",
-    "resumen": "Superó ligeramente las previsiones con un BPA de 3.91 y elevó su guía de ingresos por IA, lo que hizo subir la acción con fuerza en el mercado.",
+    "titulo": "Fuerte crecimiento en IA",
+    "resumen": "Reportó un BPA de 3.91 superando las previsiones y elevó su guía de ingresos por IA para 2027, lo que hizo subir la cotización de las acciones.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados en línea",
+    "resumen": "Anunció un BPA de 6.38 superando ligeramente el estimado de 6.32, manteniendo un desempeño estable en el trimestre.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Fuerte sorpresa positiva",
-    "resumen": "Presentó un BPA de 2.68 superando el estimado de 2.47, consolidando su crecimiento en ingresos por inteligencia artificial y generando gran atención en los futuros.",
+    "titulo": "BPA superior a lo previsto",
+    "resumen": "Presentó un BPA de 2.68 frente a los 2.47 esperados, batiendo expectativas y manteniendo un fuerte impulso en el sector tecnológico y el Nasdaq.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes corresponden a Micron el 17 dic, seguidos por Netflix el 21 ene y ASML el 27 ene.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y la sostenibilidad de las valoraciones en los gigantes tecnológicos para la apertura de la nueva temporada.",
-  "sig": "90e266bb7ed59b",
-  "generated_at": "2026-12-17T12:30:20Z"
+  "proximos": "Los próximos resultados importantes serán los de Micron el 17 dic, seguidos por Netflix el 21 ene y ASML el 27 ene de 2027.",
+  "que_vigilar": "Vigilar la guía de ingresos futuros en inteligencia artificial y la sostenibilidad de las valoraciones elevadas en las grandes tecnológicas.",
+  "sig": "4e6a1d97555a8a",
+  "generated_at": "2026-12-17T15:57:51Z"
  },
  "updated_at": "2026-12-17T13:14:08Z"
 }
