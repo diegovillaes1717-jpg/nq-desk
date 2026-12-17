@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:04:03Z",
+ "updated_at": "2026-12-17T14:15:32Z",
  "items": [
   {
    "id": "a733fd29c73a7c",
@@ -323,55 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed mantiene una postura restrictiva tras haber subido los tipos de interés 25 puntos básicos hasta el 4%-4,25% en su última reunión de diciembre. La inflación sigue mostrándose persistente y extendida, por lo que contener los precios sigue siendo su máxima prioridad. Al mismo tiempo, vigilan de cerca si el fuerte ritmo de inversión en superinteligencia (SI) y la volatilidad energética impactan en la economía.",
+  "resumen": "La Fed mantiene la guardia alta ante una inflación que considera persistente y elevada, habiendo aprobado en su última reunión una subida de tipos de 25 puntos básicos hasta el rango del 4% - 4,25%. Su prioridad principal sigue siendo devolver la inflación al objetivo, controlando de cerca el gasto en inversión tecnológica y el coste energético. La fortaleza del crecimiento económico y el empleo justifican la continuidad en la contención monetaria.",
   "tono": "Halcón",
-  "tono_explicacion": "Un tono halcón con tipos al alza o restrictivos encarece la financiación y suele penalizar las valoraciones de las compañías tecnológicas del Nasdaq 100.",
+  "tono_explicacion": "Un tono halcón implica mantener tipos más altos durante más tiempo o continuar subiéndolos, lo que suele presionar a la baja las valoraciones de las empresas tecnológicas del NQ al encarecer su financiación.",
   "puntos": [
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas de política monetaria e inflación",
-    "resumen": "Confirmó y respaldó la subida de tipos de un cuarto de punto hasta el rango 4%-4,25% ante una inflación persistente, vigilando el gasto de inversión en superinteligencia y la energía.",
+    "titulo": "Perspectivas económicas y política monetaria",
+    "resumen": "Confirmó su respaldo a la subida de tipos de 0,25 puntos hasta el 4%-4,25% decidida por el FOMC, señalando que la inflación sigue persistente y reduciéndola como prioridad.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Declaración oficial de política monetaria",
-    "resumen": "El comité emitió su comunicado oficial donde acordó elevar el rango objetivo de los tipos de interés.",
+    "titulo": "Comunicado oficial de política monetaria",
+    "resumen": "Publicación del comunicado del FOMC tras su reunión de política monetaria de diciembre.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Proyecciones económicas del FOMC",
-    "resumen": "Se publicaron las previsiones macroeconómicas actualizadas de los miembros de la Reserva Federal sobre la economía.",
-    "impacto": "Alto"
+    "titulo": "Proyecciones económicas de la Fed",
+    "resumen": "Presentación de las proyecciones macroeconómicas actualizadas del Federal Reserve Board y el FOMC.",
+    "impacto": "Medio"
    },
    {
     "fecha": "24 nov",
     "quien": "Fed",
-    "titulo": "Actas sobre el tipo de descuento",
-    "resumen": "Publicación de las actas de las reuniones de la Junta sobre las solicitudes del tipo de descuento de finales de octubre.",
+    "titulo": "Actas de tipos de descuento",
+    "resumen": "Publicación de las actas de las reuniones de la Junta sobre el tipo de descuento celebradas en octubre.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
-    "titulo": "La economía estadounidense en el contexto global",
-    "resumen": "Discurso centrado en la posición de la economía estadounidense y sus dinámicas macroeconómicas internacionales.",
+    "titulo": "La economía de EE. UU. en el contexto global",
+    "resumen": "Discurso sobre la situación y perspectiva macroeconómica de EE. UU. presentado en el Banco Central de Chile.",
     "impacto": "Medio"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
     "titulo": "Política monetaria ante shocks complejos",
-    "resumen": "Abordó la gestión de la política monetaria y los retos para anclar la inflación en entornos de continuas perturbaciones económicas.",
+    "resumen": "Disertación sobre los retos de la política monetaria en un entorno de perturbaciones económicas frecuentes y complejas.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos programados en el calendario de la Fed, por lo que la atención se centra en la evolución de las presiones de precios y la inversión tecnológica.",
+  "que_vigilar": "Vigilar la evolución de las presiones inflacionarias, los precios de la energía y la sostenibilidad de la inversión en superinteligencia.",
   "sig": "1ec98f210c5063",
-  "generated_at": "2026-12-16T14:11:12Z"
+  "generated_at": "2026-12-17T14:20:23Z"
  }
 }
