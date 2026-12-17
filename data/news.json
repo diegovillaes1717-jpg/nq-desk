@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-17T16:46:26Z",
+ "updated_at": "2026-12-17T16:51:21Z",
  "items": [
+  {
+   "id": "8278a5bf5b7c44",
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "source": "CNBC",
+   "date": "2026-12-17T16:47:40Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
   {
    "id": "30c92257337e0d",
    "title": "Why is the stock market up today? Nvidia jumps 9% during Lutnick's testimony and chip stocks lead",
@@ -122,16 +132,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "8278a5bf5b7c44",
-   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "source": "CNBC",
-   "date": "2026-12-17T16:02:48Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "17085d1bd66805",
    "title": "'If the Stock Goes Up, He Stays,' Says Jim Cramer of Jensen Huang. NVIDIA Just Jumped 8% as Washington Weighs Its China Chip Ties",
    "summary": "",
@@ -199,6 +199,26 @@
    "source": "Financial Times",
    "date": "2026-12-17T15:51:34Z",
    "score": 11,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "2312d13ff9e44a",
+   "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saXVuU2MzRUJFdFhXWkgzVGdDMzUwMWZneGRweVNvUDRMQ0pkNlBQcGo4SjI5LXdFWENyTXliTFo2bzhDcmg5M0h3RlhqUmozWVJiRWZxcDlsUXJmMi11VExBNmJGUDYy?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-17T15:51:23Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "1064b7d0b5154c",
+   "title": "Nvidia vs. Broadcom: One Hits a 52-Week Low While the Other Sweeps All 5 AI Labs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnVxRkRzZ0x5NXd1X1h2akhMQXJ2WXNKYXlMbjA1Qk5ZYW51Q3NVR1JQcEo2Y0w3UHFGSUJsemtSOWphbXAxVE1NMWZzVWowRTNVZzJKUkcyNVJHcXc3dl9EZlJDcGdKY2NaTnZfejQ0WndKRDRmYzZieUx2OW1RQ2w0Q0I4WTR1Z3hlMEpxRUtvTGhtS3NERjNjZmZhQXlqTm5rLWNXMlphenBMQS1RcWJnWlN4NFhtZFE1TjFpZw?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-17T15:51:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -289,6 +309,16 @@
    "source": "Benzinga",
    "date": "2026-12-17T15:34:28Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "a2032bbe95d0f9",
+   "title": "Why Is Silver Up Today? Futures Jump 4.72% to $43.34 as Precious Metals Rebound After Sell-Off",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWJTSFZqUG1jTnNjOVJoelJMV2Y0WDAzcEZnZzRndVh2WTJRSFZLMzgwRGxleXR4c1pBbk8taE85NjZDN291aWVwSUk1eXZLZFZRSnA4Y1NzNWpXUGVzY1VtTl9vMUhLRXh0dWY0WnQ0TG1PaTZ0aGpWUzBrZE9ETkFxQjdHallKVXJTemdsVE9wbVpTREtlUzFzaGxRNVRyVEVXcXk0WThqYkgzd28yaw?oc=5",
+   "source": "Around Prague",
+   "date": "2026-12-17T15:34:21Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -500,16 +530,6 @@
    "date": "2026-12-17T15:08:12Z",
    "score": 11,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "2312d13ff9e44a",
-   "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVHRFMUdxY0NBZHZwTjhwcFR6Qm9ESHUtYzBFRFdnTWRkZFZ1c2x2MzFsTmNnZ21LUHh4dnNXR295UmlvVERQeGZiWVhCUFVnSVdJRDRUUWdPbnd3Q3N5ejdBM0ktWjVQY2FDb08yc3gzN2FCaHNOQVJWYjQ3SDJyNkZCNHZGRFRKSHNwYTQ1eGkyVmRzV3FEcmRJanYyNnhhMlNXNTdSWmdidzdFemJRb29wMWJuVGtDME5BV0cwR3BPVUZHbzE4WXNXZVVkb1Z5UnduTnQxWXQ4NGZZdXhv0gHkAUFVX3lxTE1VZDhrUXdPYml3Vi1pWEJYT0FaWVZVYm9qWUNyOUJuVDJBeFQwNDZjbS1Oa24xWFlrTTVzcV9NUXFSaDBNQU1WQ3JJcmZsT2JnRFVUMGhtTGdwUzBjYlgxWExUcTdaQ0FQNktZMlY2UzZSRGpZY0Q1SGFZTWUtOE1CQm1LS1N5bEduOEpIZkVaSHktU2Z1NGtHc1VRbWpHOWRYRlJMTXNodWdTQlE5MFdRYlZiYnY1a2xwWWpfTFF5SHgtTUFXeEtPOTF5NmhKcFpHcHVRbXJKd0xlYlExQTBwSkhaeg?oc=5",
-   "source": "DC News Now",
-   "date": "2026-12-17T15:07:15Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "9955deed3d52ed",
@@ -942,16 +962,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "dd31138d322cf6",
-   "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUXhtMjNNUFphU05TckJkeUNyQkZvYkZ1VU5mQl8wU1NnQjFNUHJpNERLYTZkQWE4S01JUVV5WkxBbC1aSHlCU3pIUmlfekxYOGo2dWxaY05fVm1pMEtuRkRncXpTVkRDOFVLLXk4MjNuMUJxUzVXdU5QM3JhSDFBaDNFZE0xRGN5SWtOU3lFRVVIak1kVnJIVHU3RTRjQ2xKTDJIRE0tOHVjSjFaWklORGdyQVBzWVp6Q3JBRWk1WUNMZDJUSVV2d00zbEpXYVI3WTNxMkVCRmxnWFRsVGJoeVJCRnpZRG1Vd1pXeWEzanJCWUMzVkVtcnpDR19MemZVZmZqZ3BUYnhPY2I2S0NvOThR?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-17T14:01:35Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "6ff84b4e972324",
    "title": "TradFi News | Nasdaq Futures Rise Nearly 2% as Nvidia Gains 4%, Moderna Surges and Micron Earnings Loom",
    "summary": "",
@@ -959,6 +969,16 @@
    "source": "Binance",
    "date": "2026-12-17T14:01:20Z",
    "score": 10,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "dd31138d322cf6",
+   "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaGFxQmJnekMzc0c3djQ4bkNCLTE0QzhDaU5McE1fV1ljdjB6RjV4Q3ZQdkk0cHYzVThfb1NlRElmdjFTOEZqQjRtMTRBZW4tRFRLNmtKVHhFdW84OV9zVi1PUkFxZGlNeGt2LTM1RGFCR2htck9Ndi1JbmVaSDFxZnpUSFdXZHNZQzNCWVBWMUNjQlFhSmJJWmFDMTI2YkU0UjRBS29JRElHdzF2Z3N2eVBsYXZLZHczb1Z1SWRRTnNiNEIyVUZpbzdCanZwcVVBQXZSUGxjbWVpQzNiR01JLTBlR1lQcWd2Q25hRTFlS3FIdjVTLVdwOVZSQ2k5TF9TdlNjSFpsbVBybVpTNmFuWQ?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-17T14:01:17Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -1179,26 +1199,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-17T13:36:46Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7d8a526546f8af",
-   "title": "European Central Bank follows Fed with interest rate hike",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-17T13:34:33Z",
-   "score": 7.0,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "512db6a91ff5b7",
-   "title": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEhtcTU5amVOMmlZUmJnTTY5aEtQaGNSempDUDRtWng1OFUxWmN3V3lSQmVlaGlUaDY0ZzZiaTFiTjd4YkVEcG1ZYWpSLUVsaElfNVg2bEpZOUJFRmdxVjBmUFBMbUdNYXhoclZSSmtsVmRFN2YzTDY0dGkwc2VaX3dtby1tbWk4aFhOVzA0ZW5tRVR0QWd0emNiTXA2TkJWSUR6c1JNcjg?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-17T13:31:01Z",
-   "score": 8,
    "category": "Tecnológicas"
   }
  ]
