@@ -1,6 +1,76 @@
 {
- "updated_at": "2026-12-17T13:48:20Z",
+ "updated_at": "2026-12-17T13:59:12Z",
  "items": [
+  {
+   "id": "79636a3e68f1bb",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-17T13:56:54Z",
+   "score": 7.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "009349e53a63b0",
+   "title": "Fed's Goolsbee says inflation picture is 'not great'",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOURIdjJmdXd2am1tYjFmYUxlR2dXdUp3eHkxeS1yeklXT2JSWkFHanZVbTk3UmNjUEtyWGRXdmxmV1hONFR6Z0FjbjEyLVV5dzdnQ1NFYlYxdUt6S2UteWVIY3VfdzNjcXRYVGhEeW42OXdlMGFkODl3ZzhOV3M3VmN4TGo3LXZOQk5meWd3X2IzcXJNbWRkUWdjTV80UQ?oc=5",
+   "source": "Breakingthenews.net",
+   "date": "2026-12-17T13:55:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "8278a5bf5b7c44",
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "source": "CNBC",
+   "date": "2026-12-17T13:53:21Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "649d3a4e152555",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "source": "CNBC",
+   "date": "2026-12-17T13:51:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "d9d6532f8579f3",
+   "title": "US Stock Market Today: Dow, S&P 500 & Nasdaq Futures Rally Up To 1.76% as Nvidia, AMD & Chip Stocks Jump; Check What Investors Should Know",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNDhmZ1Z4OVZyMFlmelhuVzdaM1E3LUdCZ3BOQXQ0NllSdGpCblBPWVQxWFJGVGR5M0lkanA2QzBBVVhlWWJobnh1OWZCem40SmhJTjVjV3loQlVQdl90NGhJZUdPUUwtSkluR3J6TVlVSlpQa2l0b1RtT0FmVFZMMjdjbnUyXzB4eHFQZUJuRGV6M1JseDJUQ0MxUUFzTThBMHZBamdWRXBsN3NhUHg0eFZPenB4b1piZXQzdUd5WTJYYXIzVUphVS0xaFBYd0dYa2NYTkk3MXJsRTZQYnI2U3dRZ0p3NHFPQkVCVjFCMWNPcnBwU3RvcEEwSmMwcTVUWWExNmxR0gGLAkFVX3lxTFBFVm0zNXhBVWV6T3lEMHlHOThmaU1BMWlhSEExTC1ZRmxjMDBxazd4M1pRd3MzSE9lU2V3Zk5ZUUQzV2d4ekdrd3FFcms4MkVaQXRGcHRaajhsanhxWlJqbEU0ZndWbWhPWDRYZmYxbUFwTVhCaF9vS2ZpMUhOb0dMTTlkX0RiVHBKSi1Qa3I5UUR4aXdYaUd6YU9SQmVZNWFBdkQwTm5ldTRHQXhTYURUdENidE9mX0ZUVVBOSFl6eDA0TnFndDQ4Tl82aHlqVVY0WEprMDRDTkY3a0FRU0V5RVFrNzdTYkRqeU1weVhaTUxJWmZjcUtXRHdkM1hLZzRPMGRuaHJsQTRRaw?oc=5",
+   "source": "The Sunday Guardian",
+   "date": "2026-12-17T13:46:26Z",
+   "score": 13,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "9c28a9075af7be",
+   "title": "U.S. futures poised to extend rally after Wall Street posts its best day in weeks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd25fUUlDdHM0dm56dUpFaWZBWGw4YVdNR2NBcnRObkt2SExoWWl2ZXpaOHUtc29tSUxOMlZMWTEtVWc5czRta003YnJ5NmNCS2NsMlo5UlBkMG5WVXptNmxUazh2NE0yX05Lc2xDUWwycDA1cmVVWnQ1V3I5aE1SamtIUGJVUkhUM2hadFhIOThfaW9IcEJGc20wUDZYY1FsdmZMcWU0dnpweWFYbllPWTE4V25PajJ4aFkzRnh2WndHYkJ2MWc?oc=5",
+   "source": "BNN Bloomberg",
+   "date": "2026-12-17T13:45:43Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
+   "id": "5f42a4f3c5f4e2",
+   "title": "OpenAI's $750 Billion Bill Could Become a $105 Billion Problem for Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDJFekxpZ1gzd0E1RlNCNTZJRmUwRkhzNERGU3k1UHhRNzBtOXA5cjM4UGctLXZ2dGktVHNnY2J1X1FmcUtpTmV5VFZKNENlNXp1SHJTZm1MNmk5eW4zT2o3SFdYSlhDbzM2V2ZpMm10d00wT1NMMHJ3ZHdZLWlJMUYwdzZ0a3NzMWd3eFAxNlMtVHJJakRHVk4xdF92azBVMFhleThJLUZLZG9TR1BnSHNoVTRVRmdaSTYyQg?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-17T13:45:02Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "c3d8569f0cd873",
    "title": "Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA)",
@@ -10,16 +80,6 @@
    "date": "2026-12-17T13:44:40Z",
    "score": 7,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "79636a3e68f1bb",
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "source": "CNBC",
-   "date": "2026-12-17T13:42:19Z",
-   "score": 7.0,
-   "category": "Fed y tipos"
   },
   {
    "id": "4d289eb950a2a2",
@@ -60,6 +120,16 @@
    "date": "2026-12-17T13:30:08Z",
    "score": 6,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "ae86d10b10617f",
+   "title": "Trump's 50% auto tariffs hit Jan. 1 with 27,000 Canadian jobs on the line as Carney refuses to rush a deal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkd3YjluYkM5Z3VWR0hYV3FxeVNqaUk1UDQzSlpvQTM4bzB6NFBOY0FpbFpZMEozclJUNDFwUmgzUGlTYXVfdEltTktRS2c0a2FWaVROeWpVV0hjcjFhZEpOdHByNjF0NWZHanNjWlRjanJMRUN3NjFhWjE2UFhZRQ?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-17T13:30:00Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "76b37379ee77ef",
@@ -122,6 +192,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "b031b4c76a153e",
+   "title": "Could A Strong Dollar Cost Apple $16 Billion?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXFBQ0NMZTVLb184cnlDRWpxSlN0SGdwUlBOTGVxVmxNbFFsc2pDZkpzd0xPUGF0eTVBd3lFZHZxakV4c2d5MFROYnU5eDNSSmZRSW9PUm5OSk4xUndEWTVQNnFFdFAxa0VLZWF4NjU2M2JxUmhEenJYa0M1WnFic0pYeEFEaXRnVmE5dXdtVzdwMkRlSmgtdlBxYWk1UU94allpWnRyZw?oc=5",
+   "source": "Trefis",
+   "date": "2026-12-17T13:14:58Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "af554e28e96bd4",
    "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
    "summary": "",
@@ -142,16 +222,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d9d6532f8579f3",
-   "title": "US Stock Market Today: Dow, S&P 500 & Nasdaq Futures Rally Up To 1.76% as Nvidia, AMD & Chip Stocks Jump; Check What Investors Should Know",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOMHdNc2tERUhIVXJUNG5zUFBBdjlrWUM2TTlTbElWNmV5bG9EQ3JYcHJodGVBWWNFUnZYWXNObFRXSEpFYmdNU0lRME05bmctbXI3bmUyU2ZSMjBqTjlPcnJibGRpTXpJZ3RpUVpEUWdXb3kxZmdVQ25tb0lxYmVXTGszbzVkV0FjNldITUo0SGhYOTNtN2ZEaUEyUFRNWktJX3lmNmRIOUgxQ25VbHkwd2trblFGTS16WkZ3WVNzM25UdnZocHVaN0lkTjQ2SmYzcWc1Q21IRWthZXhHUTFrYzQ3SmZyemk1WUY1QmxINXhWb19La09EejFWX19PLUxSbUFMdnlB0gGLAkFVX3lxTFBFVm0zNXhBVWV6T3lEMHlHOThmaU1BMWlhSEExTC1ZRmxjMDBxazd4M1pRd3MzSE9lU2V3Zk5ZUUQzV2d4ekdrd3FFcms4MkVaQXRGcHRaajhsanhxWlJqbEU0ZndWbWhPWDRYZmYxbUFwTVhCaF9vS2ZpMUhOb0dMTTlkX0RiVHBKSi1Qa3I5UUR4aXdYaUd6YU9SQmVZNWFBdkQwTm5ldTRHQXhTYURUdENidE9mX0ZUVVBOSFl6eDA0TnFndDQ4Tl82aHlqVVY0WEprMDRDTkY3a0FRU0V5RVFrNzdTYkRqeU1weVhaTUxJWmZjcUtXRHdkM1hLZzRPMGRuaHJsQTRRaw?oc=5",
-   "source": "The Sunday Guardian",
-   "date": "2026-12-17T13:09:28Z",
-   "score": 13,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "48ec0a729ba1af",
    "title": "Fed’s Hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow",
    "summary": "",
@@ -168,6 +238,16 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb25oZzFVWm9IeU9xY3ZuQ0RqMHpJZ2h1Z3hpQmhaM1ZSeVVOeGt4bDJsZVZlOGJteTQ0am5GU2ZCTk84bFNPOEJBWjRTMmV5MDRMaE16NWMzWjFOVVhkZzJicUdtZzFzejBBZXlvTWlpcDMxUTBHZEtUdUZ3Q0g1Y2JzN1huTnRs?oc=5",
    "source": "tipswatch.com",
    "date": "2026-12-17T13:00:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "47e74cfc3aae8c",
+   "title": "Fed's Hammack: Will need to raise rates few more times in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWdheTlhaWxjb3lYTm5zX295Sko2a1kwTVRlNkphSHFua3RNV2VVb0RsVHFaZzJWRDRFR2JTclFHd3BFUnlFWWI3ZEoxZnRxbk04VU84RVpPbENzcHFycklYUzA1dWd3aVVVX1Y2YUlhRy1lY0kwcEpqTDlKeTU3QzYxS241X21ENG9RN0Q1UE1NdnZXSUp0T0N1UkRXYTJYVk9nWnppMXVFQ2tJQjlmcTFQbXBrQXJjZGxIU3dqS2VxTERpdUN3OQ?oc=5",
+   "source": "www.tmgm.com",
+   "date": "2026-12-17T12:54:55Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -230,16 +310,6 @@
    "date": "2026-12-17T12:46:00Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "47e74cfc3aae8c",
-   "title": "Fed's Hammack: Will need to raise rates few more times in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dnZW5iQVNiaHNBdkpxWmNoRTYxX0todDRGTGJoNlVYT2k3NndMeF84YVZCMGd0QmNHUVpnYU80b292bjJiQTUtZi1ZblU3SERzZlFEWUtUQl8yNUNqcHJtZVRELXYtX3BwMFpFN3Iwa3dxRTF0djRvTy1sTjhJNEtON0gyaUVaNGJOTURXeERqRThDOS1jc1l1Xzh6V0EteTBYaE9n?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-17T12:43:55Z",
-   "score": 4,
-   "category": "Fed y tipos"
   },
   {
    "id": "ccee201441319a",
@@ -395,9 +465,9 @@
    "id": "0871e69c9219e7",
    "title": "Nasdaq 100 futures jump 460 points: 5 things to know before Wall Street opens",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFBUSDlVZkZmbFZURzNwZG5MOS0yU1B4ZUJzUFNXaWxfYmxJTDNzMUo0TERIODBWU2NDUjRlX0Eyei15ZUlZVjFmUV9NLVcxOVRYZTF4MUxFcGtyOEd6ZkhDbXlUWldYcFpzejFlZk5pMXRYeXpuZjZGdzEzWHY2VFI3MGY1NW1nemRxWlAyS19qZ2JMc3RfTlg2U040SnhkdV9ZVUI0Mks4NXBJal9RZ2tXOXFvdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZzZybDJPQW1GNkpzam5yWmdveGN4WHJhRGlYejExUVhmd2VrNUwyTlZxSEFycEc5MlNzMHllQjg0SzRGQkZjSzROQl9DTzN1dWdPRkwxaTQ2OXU1SjZuSWVINUthdlJiSURTR0RISl9qRVJmbFBmZ29fNG5LTXBsQ0FXX1hicFRtLXl6d201V2RBejVoUlJudXJUXzJOTTRfTDZ0cmFPczVzSTlKVk96LVNNakNtQQ?oc=5",
    "source": "Invezz",
-   "date": "2026-12-17T12:20:53Z",
+   "date": "2026-12-17T12:18:08Z",
    "score": 6,
    "category": "Tecnológicas"
   },
@@ -500,16 +570,6 @@
    "date": "2026-12-17T12:00:01Z",
    "score": 7,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "649d3a4e152555",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "source": "CNBC",
-   "date": "2026-12-17T12:00:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "23e12d0b8bdd8e",
@@ -792,16 +852,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "24bb07be1e3a33",
-   "title": "Treasury yields rise as stocks rebound and Brent crude reaches $87.84",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenlzWnBZdk1RVG4tbkRpMkNjVUlkMkVBRDR5eDRwS3c0X0poMEIxSzhESldDY2NESmpidEZ3QVQtRURvS3FsS3pYdkVGQml1VWs4aktaRTdSMmJKNkVOUG5qcjlyaHNnZjRxZVJSSFdkU1h5VjF2TE56M0loT1YzOHpsM3luSDlMZkJZZ0dHVDlDMHZX?oc=5",
-   "source": "Rich Picks Daily",
-   "date": "2026-12-17T11:00:00Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "5a0058f3d7be2d",
    "title": "India US Trade Deal Explained: Interim Agreement Terms",
    "summary": "",
@@ -810,6 +860,16 @@
    "date": "2026-12-17T11:00:00Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "24bb07be1e3a33",
+   "title": "Treasury yields rise as stocks rebound and Brent crude reaches $87.84",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenlzWnBZdk1RVG4tbkRpMkNjVUlkMkVBRDR5eDRwS3c0X0poMEIxSzhESldDY2NESmpidEZ3QVQtRURvS3FsS3pYdkVGQml1VWs4aktaRTdSMmJKNkVOUG5qcjlyaHNnZjRxZVJSSFdkU1h5VjF2TE56M0loT1YzOHpsM3luSDlMZkJZZ0dHVDlDMHZX?oc=5",
+   "source": "Rich Picks Daily",
+   "date": "2026-12-17T11:00:00Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "a43b85175caa8d",
@@ -1138,66 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHA1T0w0el9aMms0WDVPOHFTSWNzVlZmajdfLVVXUmVjZnlkS19tUUpZeU1hNDNCUmJwcC1SVHozb0VkUHNpUlM4UVJwZWh4c1ZVQVBmTnItTVJjazhhR3loSzdQbDR5U2xZcGJHTVBXR1pxbWNkZFdwTmdTQ3RhR0RWVDZkZXFCZ2kyS3VYa0gyUENVM3BjYkFGWGhUUlhuSHVLS3NhUTQyTGstV3pNTnYyYlg?oc=5",
    "source": "Investing.com",
    "date": "2026-12-17T09:56:15Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "be577165e223b2",
-   "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions -- Update",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUC1jcE1FS1VkOFJ0clRFRjhyT1J2UkoxWmVDREhHRFhiT2t3bjJjUXBYVDF6XzB5aUg3ZjhaNkFjMkJPeDk1VzVQLUJ5aTRkYThmNlVDbk1oWFFWZ251VE1YaEdKOGVNODFEYS0tZ2NvbmgxQWN0ZXd5SmlwbXlPRk91V1pOS0tPM3NaeUswY0JPdjBtajN3R2t6X1gxN3dPMWlVdXpydnhNTTM3aXNOUzlPcWhlM2ZWMUoyUV9rZG51UW1O?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-17T09:54:15Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "26f925264f80f9",
-   "title": "Central bank raises interest rates by 12.5 basis points",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSV01ocGQwRER5WWc3d1ZYWU5pQzhQNDYxeEU2Um1tbm9DRE9ZMFpIZW5QUTFLR1N2RFNjX0VpaEtOUTlsdFotN2RYU0dqd2hSZjNfV3FPbw?oc=5",
-   "source": "Focus Taiwan",
-   "date": "2026-12-17T09:53:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9e92dfad2fd9de",
-   "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-   "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-17T09:51:00Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
-   "id": "84d06b2ac022bd",
-   "title": "Stock Market Today: Dow, Nasdaq Futures Jump on Tech Optimism — Live Updates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-17T09:48:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5e2ad856c708c7",
-   "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-17T09:46:00Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2ebfcfd39cabdf",
-   "title": "PowerShares Global Funds Ireland Public Limited Company - PowerShares EQQQ Nasdaq-100 UCITS ETF (EQQB.DU)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sUjEzZHJRR01ReWplY0V6ZnE2Vm43VnV1cTU3aTRUNF9JWFZzbk1nNmZFMkh5VTI4bGo2ZW5xU3RqdGhnSHkyVkp1M25kaGxObkVoUDVodnNxa0JSNjFrdWRTWk5Idw?oc=5",
-   "source": "Yahoo Finance UK",
-   "date": "2026-12-17T09:45:09Z",
    "score": 6,
    "category": "Tecnológicas"
   }
