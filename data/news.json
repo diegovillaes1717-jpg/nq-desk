@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:09:25Z",
+ "updated_at": "2026-12-17T06:14:11Z",
  "items": [
   {
    "id": "03ee07b82218bd",
@@ -58,6 +58,16 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHRTZHFZZnFZUnNPZllCZTVPRWhZWG5ncEZCVzVsa3V1QnVZV0hBT2J6enlrOHdIUVViS3hOTzh2Z2UxREpEN1ZlNmJCREt5R0RIclNiaG1DQWo1cXlJbW5aX0dpVWhOdTBMb0daRFdKMWp5LW9GcFBxX0VmVHJ5UU1DWFdTZFZ4clFVX2c1bzlFbm5SUU0zVzN5bThidHZxZUNfWGh3SFF3TkNPeVBXSTRyaVc4bUds?oc=5",
    "source": "InvestmentNews",
    "date": "2026-12-17T05:00:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "75557436e8e06a",
+   "title": "California police nab more than $200 million in stolen Nvidia chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-17T04:41:16Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -362,16 +372,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "59e26f37ace979",
-   "title": "Nvidia is better off keeping Jensen Huang as CEO, Dan Ives says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlJ4cEdTME52LVJLWkp3RnBraGxGYVdFVG1kSWNCU015OHc4cTIxaHFRYk5EQU1WUmNLbk9JUGJ1cEI1dUNTTkVod1lYY3ZDc2ZCWjFZNnpRZFNGS1puU3RHQmItNXA0OTFNc1VjZWE4SVBJeUxhM29zdHphSjFXZk8yMkdGcmpnTmlWUUNZTW0xRW1HbzVxc1owMXY2djdZc0s5R1VMOXA?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-17T02:25:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "8423b63b24a6a4",
    "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
    "summary": "",
@@ -425,10 +425,20 @@
    "id": "cc3e2680fd6afa",
    "title": "Micron Stock Jumps 8% on Apple Deal, but Will Earnings Extend Rally or Sink It?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUVkdnNBaTd2eHhfUU1NMUZYUm4yXzUtZnUyNHFoWU9oMFRqaU1XaklDQkFxaVl2N3Z6UVAzTU9zdmV3eDYwS2lNOUVqWUNOd3Q3d1U5dF9rX05pUmJzTFpuNktqS3VUTG43LVBTYXNyUW5CQ0QtVGppVzlVa2ZvVVpyb0E0ZXVtQVktUnhKS3VPb3RkRHc?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDR1VQUkFqbkloZ0ZqemFjSkhXbWlXaWtXZHNXTjd2SzQ5R2VUdVhCSlphaXREN0JDZzU4SDQyQWcyRGxqM3NkZFZYMXppaDUwbnZvMXAzMldwVlk1eEl6M0FLUkFkWHo3TVJ3?oc=5",
+   "source": "BeInCrypto",
    "date": "2026-12-17T02:11:00Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "59e26f37ace979",
+   "title": "Nvidia is better off keeping Jensen Huang as CEO, Dan Ives says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlJ4cEdTME52LVJLWkp3RnBraGxGYVdFVG1kSWNCU015OHc4cTIxaHFRYk5EQU1WUmNLbk9JUGJ1cEI1dUNTTkVod1lYY3ZDc2ZCWjFZNnpRZFNGS1puU3RHQmItNXA0OTFNc1VjZWE4SVBJeUxhM29zdHphSjFXZk8yMkdGcmpnTmlWUUNZTW0xRW1HbzVxc1owMXY2djdZc0s5R1VMOXA?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-17T02:09:58Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-16T21:57:52Z",
    "score": 11,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "90dc1030d2938f",
-   "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-16T21:55:06Z",
-   "score": 6,
-   "category": "Fed y tipos"
   }
  ]
 }
