@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-17T23:42:28Z",
+ "updated_at": "2026-12-17T23:47:13Z",
  "items": [
+  {
+   "id": "713900cc53ab96",
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "source": "CNBC",
+   "date": "2026-12-17T23:38:20Z",
+   "score": 4,
+   "category": "Macro"
+  },
   {
    "id": "4bca6571acfb88",
    "title": "US Treasury Buys Back $25 Billion in Debt as 10-Year Treasury Yields Approach 5%",
@@ -70,6 +80,16 @@
    "date": "2026-12-17T23:08:06Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "99dcc6bb5142c6",
+   "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-17T22:54:13Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "532fc3c746406f",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-17T18:54:00Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "1c7a273472184c",
-   "title": "Costco Wholesale (NASDAQ:COST) Turns Tariff Refunds Into Lower Member Prices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3MwWW43YjVXd0xJUVpXRzlYWFZMU3dsNnBndkx2Wk1DOXRpdTY1OGFSekJ2R29tenJrcVc0MUlIOTZETGRVaDg0aHZfa0lZUjBzNnI1Q3B3YWIxT01FelBpVUQwbWRhcnBwcmhJSkQzQkFsVGYzb0FrNi1yczAyV2RxeEczeGtVVm91YWxsR0FmeUx4c0tnUFV2TlpQTThTV1BYeXJxRnZXVmplR0FlR21Fa1NrUQ?oc=5",
-   "source": "Kalkine Media",
-   "date": "2026-12-17T18:54:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f96b035e954ed5",
-   "title": "Google partners with Intel, Nivida, Apple to increase efficiency of on-device AI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUNJN1pza3NTTHlLY1lLV2VfTUg0dU1aTFB3VlhUY2xTM3FIOGEtcGl2VXc1U1lnTUlTa3hhbGVlTVdiRlh1ZlY1QXRQMVFzYmRMWWlPWm5kMkRSdm9zbnBRbEQxLTRKRG9ya1g1U3JqSkJLOXN2UVlHS2pkQmxmQW5PRHVRbEdFSFg5WmRKQUJ0RFRBQUxqaW43RS0zY2RoUm9JSDk5OHBSdzlWTUJfWEhpcFdXaHM?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-17T18:51:04Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
