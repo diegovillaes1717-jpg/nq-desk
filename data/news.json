@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-17T15:12:29Z",
+ "updated_at": "2026-12-17T15:20:38Z",
  "items": [
+  {
+   "id": "9ba547ae7483d2",
+   "title": "Talking Points for Turbulent Times: Jobs Growth, Inflation, and Market Volatility",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rTU9lOEpSOFJ0MG0waXJDZ2dIcnpvWHVoS2hfUzZha0czanJLVENhVWFhVjhWU3lsaVl6NXBfdUdsWllZcEFDTU9td3BTV0ZWQmxUeEJ5ZWdDaVpBS1RIU29uV09acWFvcDNIakFmOUhhNEJUSmEyNE1Daw?oc=5",
+   "source": "ETF Database",
+   "date": "2026-12-17T15:19:05Z",
+   "score": 6,
+   "category": "Macro"
+  },
+  {
+   "id": "8d0eb58ac1cf65",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+   "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "source": "CNBC",
+   "date": "2026-12-17T15:15:08Z",
+   "score": 7.0,
+   "category": "Macro"
+  },
+  {
+   "id": "21a1b057da714b",
+   "title": "Chicago Fed's Goolsbee warns AI spending fuels persistent inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByeVhtaDBpSGVwVFZOa1ZTYU1oWjh4QUVENkdmUmJXTnc4VDBhVTlINFdGM0ZxY2FWT2tocDF0TmVQbVYxdURLWXBHellRWnRWM09fOXZpc1dtRTg3OE5xaW5qdmtZNXpXX21Z?oc=5",
+   "source": "qz.com",
+   "date": "2026-12-17T15:14:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
   {
    "id": "79636a3e68f1bb",
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -18,6 +48,36 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW9fLU8zc18tVGEtci1GWFlVZDAyUmRIaUNPU181QlBmcVZmTEFsNXVYdFh2WkZFX3BXMU1pSHV0MXBhV1BjX29JcFdFdGFjYjdVU09VZ2NqR1AzWmRZVnBNTUtIOWU2Nk1MejNCc2p0cHJPWnRmUEJzSUNuWWhTd0xaUzdiMTlKU1lTblJ4Q3Q0LUUzRTB4SnBJNnUybmZoVEgyNnZiTQ?oc=5",
    "source": "MLQ.ai",
    "date": "2026-12-17T15:08:12Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "2312d13ff9e44a",
+   "title": "S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzRrZXVHcWpxcGoxZU0zMF9ZSGxCeW1ocF84aFVSWU9lWUx2akx2NjBhUHZ3dENfanhEZE0wMVhObHZfSnJxbW85S0hWTGtyN1ZtMVhwRjNObVd4R1Y2bWZ2dXZoY0lSeUkzb0kwNlh1Rkxhdk14VklGRkpDcEltay16T3lJWEVvRm1mLWlESGNJTzVDYWRJRjZtVFFhMG9DYkNPUl9laUtNWmFYYWRhWW10V2k0bU9kelZ2RXJtdEVyQnZVS3ZsMmlBS3RFZkVCcjhYX1FhR2xNcVpXQzJId0lqbk9MakZ2V0NsNEtyeDE?oc=5",
+   "source": "Idaho State Journal",
+   "date": "2026-12-17T15:07:15Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "86a87bf723b78b",
+   "title": "Chicago Fed President Says Rate Hike Size Hinges on Inflation Cooling, Warns of AI Investment Overheating",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BN0xMRS1VN1RMd0ZaZ1VwbG42cnhtVk4yTWk1MjdKYlBmRXBSenlwa1FESjBET1hRYkhaS0ZVWDd3ZFRDSmZBMEdHczBldWtBeC01U1Jxa0ZXSzlpdV9JUzJtNzdzb3NkTmRVNm5Ba0hxVkxzRnc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-17T15:05:00Z",
+   "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "06ec70108d019e",
+   "title": "Chicago Fed President: Size of Rate Hikes Depends on Inflation, Warns of Prolonged \"Low-Hire, Low-Fire\" Labor Market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2dYTUZ1Sk56d29NdnZNTThLOVBWbWZjQTY4VjhEZXEyV2FadWlxQ0R2Sy02R0diOHZJblAwQms3UUtUbW92Umtidkc0aUx3YTFUNGxCVHlxWk85QzlMV3F6TS04bXRsSFljSkJjUUlPZkhuVUE?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-17T15:05:00Z",
    "score": 11,
    "category": "Fed y tipos"
   },
@@ -82,6 +142,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "b236524027f8ed",
+   "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjdZdnVscWFLQ25aSUk1SUFHT1NxUWZVMHBsVldzWmRhVC1acUlJeGVpUHJXUmZXRnJqdzNmU09xWHdZWFVsNHZzbnFnV2dRQXhLTkJqN3JsdUdSVHdPRnNaYUdtX3ZVamc3WEY1N2J4RVpTaUphZWJRYVd0dm1fNEc0WlU2Z0hOV2FPbXRVOUVCWE1ZSkFIWVR5c2FUUi1Vc2VZUkxXSkpyVm1sdjc0?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-17T14:52:12Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "8f8cb8dacdf10b",
    "title": "Nasdaq jumps 1.9% at the open as Nvidia gains 8% and Moderna soars",
    "summary": "",
@@ -132,6 +202,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "286aeb4ee0e642",
+   "title": "Is the $7 Trillion AI Build-Out Hitting a Funding Wall? 3 Warning Signs Investors Should Watch.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3NtRHh3N2t6Nmxsa3JyM2xTc3hQYUN2UkVtYXU4TXpKei1DaWRzOTc0NTRVR2hpVjA4T0lJZzdnYVJlSzVSblE4RWY4eDVISlNpMGZJNHNIZmpDQkt6TTdCajZXeEZpMk12c3JQN2g5UUQ2UENuaFlrOEF3Zkg0bkhBSHp4UmhsSFNxcEFEdGxIcl84aWUtTEw4UWQ2X0JuV3JVWFJjQ2p2dzlzcmY4dmFDYzJRdw?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-17T14:40:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "e26f594f63cc82",
    "title": "Cleveland Fed's Hammack Says More Rate Hikes Likely in 2027 as Inflation Psychology Hardens",
    "summary": "",
@@ -159,6 +239,16 @@
    "source": "Bloomberg.com",
    "date": "2026-12-17T14:37:12Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "4fabeb7094dad9",
+   "title": "Cantor Says “Don’t Sleep On” Nvidia, But This Firm Sees NVDA Stock At Just $100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVVpVT2RmVTRfLWdaOTlmVkJ2eWloUUZoZ0c5ZGtTeFFMVWdxOEVCMmNFeVE2ZF9NNjhoVHpKWHpqNmhXNzBSN3Y3b09UX0lKMGlZOHlkV1N3Y3hJWm9yUV8zdlBQSDJRTEZpajZOX3RZUjl4LVhxRVhOVTVuYm1HVDZYVXJIX2g4TWVFTWNWZlc4emhCNmIwRzBOYmhHNF9vQ3JhUWhkWUpYQnJnQU1xdzRqbmxVTS0zSHc?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-17T14:37:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -222,6 +312,16 @@
    "category": "Mercado"
   },
   {
+   "id": "b04048cc36a03b",
+   "title": "Musk Denies SpaceX, Broadcom Chip News; Pledges Shares To Trump Accounts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUE5wNW82MDI4bkpBSG9CT19Ed2thMm5iTlc0Sm1fcG1ueWdhVk9DbEFIMUZyTnZDN21Gb1lPeE9sX3dENENKUHFsdEY5akVrN1RUdWFjbUNpcVdpeXFMc25xQVM1d01ULU1PeG0tQVUzcl9MLU5oeHlFYk80UklRSGVzYU5FTXl6N2dLdk13UVhaVWdaaUhrTW1R?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-17T14:24:00Z",
+   "score": 8,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "bc6b8ef8681feb",
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
    "summary": "",
@@ -242,6 +342,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "315a047fb7223b",
+   "title": "Microsoft’s Copilot Reportedly Tops 80 Million Weekly Commercial Users, Double a Year Ago. Can It Pay for the AI Build?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkV2dzRmbmpHMExISUFjeXgwbi15OTg4SUI1TUNrMWN2VXd4RHhOSzdLQ3l6ckhvbGVxd09WeTRDMnlTZ1BlTWFmeS15SkJLb2piUF8xQ2FkeU85OVlMa1Z1Qjc5WUNFXzk4al9lck04VHZ5U2hyQWRVbFczcWh3UFRaTkcyTjA5WWV4TjJXSnVoS2V5UFMtU21SeVlVTG1OWlE?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T14:20:53Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "6a061b18f98aab",
    "title": "Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&P, Nasdaq",
    "summary": "",
@@ -249,6 +359,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-17T14:20:26Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "284432b633929c",
+   "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmNlbzd5bmZyRGFKNXZQeENDOWwzY2FQNFBBbzdMR1pkaVJ6LTJEbzBzOVFNNHBwSmR0dFFlRWt5bm5PTTZTWkluZFdvQXJmaGxNTnZWTDFBWG9wYnV6UThxYlBOVVNZdTd3Z1BBdkhkaXh2Y29EbjZldl94TDNtbXpRVUhQN1RUTldFX0NZS2xEdFU?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-17T14:20:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -275,8 +395,8 @@
    "id": "a0a48da25a3f64",
    "title": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSE5odndrNUtTcUZrd3l2LVV1RVV5TUVsMFZZLTJnVnZoeG5DNEE4LUNDZ1JKNmk3N0V4Y1hCcXY1WDQ2dXZ2TGtzdDNqQmpqc1dSb0ZBNVFBem14TkdvUVRoRGRYdnU3TzUwYmk4M2tzZjBBUFNwVDFacWJPdjNGYnBqSTBSMFBMYVdMa1ZVOXpWbUhXc0tWNzRQWjZoMV94bWVpUVc4Tl9CLURIc0R1dk94QzJJaFZiaE1zc2hBdUU5TFBweXhveS1fb2tJeGhOaEl2a25RczlkNXVSU0hXUEZLdzJpb2JpY0xSLWRJMFpvNWhJWUFZa1ZadUM?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWs3YmUtSEhCYTN3dFFWQ1hpNHEyWm51cHk3NVF0QlB1akFwNXMyWGpJVG1McUg3V1RaRWpmaTE3cWJyV3RkVU0zT1ZpczJIb0dfbW11U1VhTXdFX3o0Nk9LeDUtYnJpekVvMkNUUjgyelZ6UENQRkZMMmNmUnY2WlJadTZtRnJfQ3lHdnhUdXdtMndHUEhmeU1RX3JVcGU0OGc?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-17T14:12:36Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -299,6 +419,26 @@
    "source": "www.tokenpost.com",
    "date": "2026-12-17T14:10:17Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3c94f603b1c13b",
+   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVDRZOXF6X25sTFFjLUZjZmMwSEwwWmozX19qNFhYdVpDX1FLbHVIaTlldW40dHlNSUFIYmMxN1FDN2pNSTF5anY1Ri1MMjYxY2hMcWhZYUVoV2h1SW5ySzJHQ2xhRk4xUTQ0aFd0ZTlQeEdFcEJ5VnM2SGpMR2lBVVRrNmlVSmxkSGpPTUJMLXhjem41a3hwemQyYlJ1R2dfVFQ4Mzg5SllGTWlmZ1BweUlYZ2VpVUh4b0tGQ3ZmaE81bnlCNnNUSFNzS2xCMWozM1g0YVR3M3FFZw?oc=5",
+   "source": "MarketWatch",
+   "date": "2026-12-17T14:09:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "72d3150cc41e43",
+   "title": "Fed’s Hammack Foresees ‘A Few’ More Rate Hikes in 2027 To Curb Inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGcxM19QcmQtQ3pwR05aOWw0NkVLWE5YZWR0TnYyaXJ6R3E1T2c1UUNGSXFZaHZ2bjF1bERyMXJrZ2NmUXppVHNNUWE4VVFfNGNHWkEzWlBZU05hRU12VWo0dXoyUGtMNnRfNGE2VTY2eS03aU9EcW1WTHRNZjY0c2tsMklJNTdyZEFFSWdB0gGTAUFVX3lxTE5QZWg0N1AwYVN6Xy1BT1QwTU1qQk45MFVIdDBqS0IxUk9Xd2h3OEY2aEF5c1hmSDE3b2tjRXFKdFVhcUNhdm40LVZPbWkxNFZzckdzZk9KLWJUVmtUempKOHZQRmxOZWZNdm41MVdYTFRoQTFrV2VwcklyellkRkpqb2IwdVV6QTFlbjdiQWpiTDZhTQ?oc=5",
+   "source": "Forex Factory",
+   "date": "2026-12-17T14:07:00Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -355,20 +495,10 @@
    "id": "dd31138d322cf6",
    "title": "Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaGFxQmJnekMzc0c3djQ4bkNCLTE0QzhDaU5McE1fV1ljdjB6RjV4Q3ZQdkk0cHYzVThfb1NlRElmdjFTOEZqQjRtMTRBZW4tRFRLNmtKVHhFdW84OV9zVi1PUkFxZGlNeGt2LTM1RGFCR2htck9Ndi1JbmVaSDFxZnpUSFdXZHNZQzNCWVBWMUNjQlFhSmJJWmFDMTI2YkU0UjRBS29JRElHdzF2Z3N2eVBsYXZLZHczb1Z1SWRRTnNiNEIyVUZpbzdCanZwcVVBQXZSUGxjbWVpQzNiR01JLTBlR1lQcWd2Q25hRTFlS3FIdjVTLVdwOVZSQ2k5TF9TdlNjSFpsbVBybVpTNmFuWQ?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-17T14:01:17Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMU1XNkNXTDNmbmR5cGxmM194UXhRd09ETzMtSUs0TzFrbUhVNlVEcWp1T3R3Rm5Wa0p4ZlMtU3NqWjlaRTUzck5fOUJrVVAxVERvVTU0Vmh3TlZJaWRMUWxaMWNVMGI1SEczVGJKSk1QRDBpaWliRVhjVzc1VDJKVlppeDg1X3NrSlAwbnk1Y016ZnhzZElzbFlMa1lVRHBLR21Wcw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T13:59:13Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "284432b633929c",
-   "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3RqUXc1T2swcnZmZFNWRl9YQ0I2TjFOQ1pWbE1kMDZfaWg4Snk0aUtIbndiMWJGcDRPLUpDdjVmYjlEek9Od1g2WVdpdG5NQVc5SWpEUTdmcEVLeEhUNU9tWkt3cG1WdlJPb2J6Y0lIeUVFZmxlbktrQWZWWW1ZUmpUYUlqUmIzeEZCakdZUmpTMlFmbmc?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-17T14:00:02Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -400,6 +530,16 @@
    "date": "2026-12-17T13:55:00Z",
    "score": 8,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "0d41ec5d0310c7",
+   "title": "Watch Howard Lutnick’s Senate Testimony: Nvidia, Chip Smuggling, Conflicts, and More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDJrbjQ3dE5IbHVmYUxjWmNUQkg4YzgxczRuaElBNXpsMW9UNjhGcF9jR2dqNmtwWW90Z1JTcmhaX2YwV1VGR3YzZG0yMDZUdUVjVXl1aFVmM3dwck5JUkd0SGZ1UnhmOC1Gd2hkMkx1UUZRRVFCNUhnbEVCYVlNTXhiaTBWUU1ZOWhnS3ROQms4bFdMekN3dVpn?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-17T13:54:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "8278a5bf5b7c44",
@@ -495,10 +635,20 @@
    "id": "c3d8569f0cd873",
    "title": "Nvidia: Buy Ahead Of The U.S. Government (Rating Upgrade) (NASDAQ:NVDA)",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZS1nWnpqd1VIS05hM3FKRmR2ajR1VVVkQTVHeXlURkk0YXFFTzVIVkUwQTdNMzk4aTlnMEV2cU4zcnQ1RkVONzVkX2FZMnZyalJPLUNJV1QweUh4SUx0eFZPdnBtbHdoSUttNW1ZQW5EMGZEVmZBWkhnQzYyWl9sejhLYTN0dGhCcDdNdnppWkZubDVOMG5JUFF5blhub3pPNGxzV3hxM2Y?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONWJEejlWTmFyZkJLcDFzTFhOMG93ZU5wZ1c2NmMxdGUtZXFSS09Vc09xQk54WWk2eEZObmo0cDdYLUxvSWtKWHVCQVZhNXN6cFAtc05JZDktRFNiVExnWFROOTQyZGVzckxTS3RXMmFtWlpLNjVzWEdpMldaTjkyWWlQdzJhRjFFMHBmWmZXcw?oc=5",
    "source": "Seeking Alpha",
    "date": "2026-12-17T13:44:40Z",
    "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0e3d005bc22e12",
+   "title": "Nvidia Stock Gets a Well-Timed Boost Ahead of Lutnick’s Senate Grilling",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR001S2pGdGdaNHR4UzhKc1NEY0U1eHkyQVp3RGlyc2xDc1B4QkpoYUU5bHljNE9lbW5mdWZzZUVsdUozeXd5UVJmV2pfUjJKX0hrTF9GM0RxdXNRN0xsc2NrVmlZZ1ZQcmExaXlHOFg3bDZZLWZJQlZQQlVuQW5TM013?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-17T13:40:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -532,6 +682,26 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "5ec9e4b9993f9f",
+   "title": "Bessent Says Fed Is Driving by Rearview Mirror as U.S. Economy Slows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aM0JiSGVBWlR3MXJleDBueEpfQnV6bDRJYkhKSlFQSWtSYzFwTnFhaE1wVkhnWTJmbVB3TkFwWjZCYVRmMHVpbFZRaVZxTm8?oc=5",
+   "source": "매일경제",
+   "date": "2026-12-17T13:37:14Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3d089f3882c3da",
+   "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T13:36:46Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "a2f0d0831c8e29",
    "title": "India-EU FTA: Key concessions, safeguards & opportunities for India from the ‘mother of all trade deals’",
    "summary": "",
@@ -550,6 +720,16 @@
    "date": "2026-12-17T13:34:33Z",
    "score": 7.0,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "512db6a91ff5b7",
+   "title": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEhtcTU5amVOMmlZUmJnTTY5aEtQaGNSempDUDRtWng1OFUxWmN3V3lSQmVlaGlUaDY0ZzZiaTFiTjd4YkVEcG1ZYWpSLUVsaElfNVg2bEpZOUJFRmdxVjBmUFBMbUdNYXhoclZSSmtsVmRFN2YzTDY0dGkwc2VaX3dtby1tbWk4aFhOVzA0ZW5tRVR0QWd0emNiTXA2TkJWSUR6c1JNcjg?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-17T13:31:01Z",
+   "score": 8,
+   "category": "Tecnológicas"
   },
   {
    "id": "014ea27af4a077",
@@ -645,9 +825,9 @@
    "id": "75fb12490c2f6d",
    "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOUNrR2RqMlRPNjZ5M3QxOUVOQ2xiN0w4OWNqRklTYlFpSlhNanVxZlpMYTQ1YnJLWHg0a05mOUFiTHlBMGZHUHlMbWRQTzcwSmFSLWZZMUs4dlhqaEpCMmNYa2N6emhwVTE0MHJaNzBfRUZENUpQaXh5Znprb3FWbEIteFF0emxQMlhobWlmaDVZWWg1TThRb3MxV1czS3RINWJBSFhqZE85SG9PM21XY2dBX08wNklVeHJGNURKd0hyTnJMMXR2MTNfczljT0VW?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-17T13:17:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnUyTTdKTjY4bnRjaUdvZ3g0NnFMel93ZDFGVGtJQWdfVU1XcDZaTGZQaFUxblBMQ254UV9ETmI5RjJySDVqbmtsM01fSzk5Wk43ZlR0R0RYdDJ2cHNVcnU4M19YNWlHSlNwQk83a3g3NXZvdUZudTF2eXEwbTNMMkhoOVUwMHJGYlYzS2U4bjAxN3FLekIw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17T13:17:37Z",
    "score": 4,
    "category": "Tecnológicas"
   },
@@ -772,16 +952,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "47e74cfc3aae8c",
-   "title": "Fed's Hammack: Will need to raise rates few more times in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2RTT01pRHZ0QUJiaTdDZkJkaFRmcm54aHNtanJEcmVBaUFQVl82TlV2ZzFaTTJZblc5aUZOYlJabFcwcnNwNktJSkVEb3dWcG1jd1NZXzhQb0xEQmVRYkxMZjVjbnN4RE4wcTRHWXM4dUdsN2NJYUdrZS1jVnJ1MnN6VQ?oc=5",
-   "source": "Mitrade",
-   "date": "2026-12-17T12:59:27Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "84378e29199881",
    "title": "Nasdaq futures jump for a second day as tech stocks try for a late-2026 comeback",
    "summary": "",
@@ -850,6 +1020,16 @@
    "date": "2026-12-17T12:46:00Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "47e74cfc3aae8c",
+   "title": "Fed's Hammack: Will need to raise rates few more times in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dnZW5iQVNiaHNBdkpxWmNoRTYxX0todDRGTGJoNlVYT2k3NndMeF84YVZCMGd0QmNHUVpnYU80b292bjJiQTUtZi1ZblU3SERzZlFEWUtUQl8yNUNqcHJtZVRELXYtX3BwMFpFN3Iwa3dxRTF0djRvTy1sTjhJNEtON0gyaUVaNGJOTURXeERqRThDOS1jc1l1Xzh6V0EteTBYaE9n?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-17T12:43:55Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "ccee201441319a",
@@ -1002,6 +1182,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "8051a7bb07a8b4",
+   "title": "Why is NVIDIA stock surging today?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTlhWjFGS0RsX3k0bVR3MmhLYmVTVmlHWmkyWFNiSXREZzNiVURTOWpMY3I0S0JTemdnc05oVVk0eWZ4TWZZWHBHQkVPWjBBdVlTQ3hUMmlYWWtEZDdwRHduR1dsRlRyTGd6dHE3cXRyRjhVSFRaa0xsNkUzaEd5QnJacXAtZEJFa2FqUDlURlMxekFPOHBTQ0Y3TQ?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-17T12:22:42Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1e21c2061ae928",
    "title": "NVIDIA Corporation $NVDA Stock: Calamos Wealth Management LLC Boosts Holdings",
    "summary": "",
@@ -1010,196 +1200,6 @@
    "date": "2026-12-17T12:16:48Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "3c94f603b1c13b",
-   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVDRZOXF6X25sTFFjLUZjZmMwSEwwWmozX19qNFhYdVpDX1FLbHVIaTlldW40dHlNSUFIYmMxN1FDN2pNSTF5anY1Ri1MMjYxY2hMcWhZYUVoV2h1SW5ySzJHQ2xhRk4xUTQ0aFd0ZTlQeEdFcEJ5VnM2SGpMR2lBVVRrNmlVSmxkSGpPTUJMLXhjem41a3hwemQyYlJ1R2dfVFQ4Mzg5SllGTWlmZ1BweUlYZ2VpVUh4b0tGQ3ZmaE81bnlCNnNUSFNzS2xCMWozM1g0YVR3M3FFZw?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-17T12:15:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2444a2eb31455f",
-   "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWNOQ2hrUGpmck1kLUhIb2Jic2pEeEZTMFZ4aWxpZ25XV0U3S2E3WFFpTHd5ZFhiYWdRVHV6REk4ZDBIRDA4UDFDcHZvbzNjWVdKVHJUaHp6R3V6Z19UdDlqbjJvUDNpVVRjTU51eVM0OS1FMzhoUE1fUEp5Y0JaNHdtd2NIck1IQzVWYlBhMkc5eHByTkw4UzJHeHBnSENMLXc?oc=5",
-   "source": "The Guardian",
-   "date": "2026-12-17T12:14:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7b24935de8973a",
-   "title": "Strategist buying Nvidia stock warns of a 5-year bear market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1dKbnVFbFlpRDVLYUROaVpEaTl6ZGFQX1F2MzYzR3NWLW9MUXVvdWlSLWs1MjR4VGFuZTVDbTg4ZTN0S2txMXpiQnZJTzRSSzhxWFNBVlNSckxSaTExZExscHdra2tRNFdCVTQ2VzJEb3Bialo5SEs0aDFMQUtMQ1VDdkY4SXdCTnBFUkpKWXozdkVvTDNfNnhVNFA?oc=5",
-   "source": "TheStreet",
-   "date": "2026-12-17T12:10:31Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9e2ab7e12a134d",
-   "title": "Swiss Franc gains as US Dollar eases, Fed-SNB policy divergence limits upside",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlDdUIxbnotMTBvX2dhcnoxMTFWTDNldEZvb1RMeDJMZzBTeE5QR1RSRnVyTGtvYzRMVWlHODE2VDFVSkxQLVA4YkM1NVZVSnBxVFFjS2g1YTdlZEZHU3dUNHB1OFp3UlFZZElQYXg1ODl4QkdMZnhkTFZ1dTRlREs5aHVJdk9oTW5FT0RFV09PbnhNYXdYb0NFX0wwM0JRWXYtMkNxSm5kNlZEWF82dk00WUR1a0JDS2F3?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-17T12:08:27Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "667fd847ac66fb",
-   "title": "Centrifuge CEO discusses JQQQ, a fund bringing the Nasdaq-100 onchain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hYWdFYmRtQjRLVGlpZTAyRzkyZmFZYy1LV3doN0k5ZG9KWVFxTlBuYW9HRnNxZUs1YWxnRl9xdHhRZ2VmdVZ3YjBUNnJaVER1T2xDQ0lWX1BTT2t4TmJINWc3cGxJSUZ2TERBX0RkNkR1X3lGWF9UcA?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-17T12:07:20Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6e6aae3c7d79cc",
-   "title": "S&P 500 Closed Wednesday Up 1.17% as Chips Rebounded",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWEd0ak9pdS1UYWR5R0JGVU1HSWd5UFlycHVNSnFaTzY0RXp4cXFTbjhtdGVMeWItU2piVF9WZjc5WXlKS2RDeEp5ZlNId05wZXVwbnBsTXBLWllZb1RJT05Bc0hhUmRwekNFYWpia3BMdkUwQUo3a0dGNkE4ekViZTBfSVV2cmQxOU83NHFpbVh0NlNoajVqelNtZG9NVE1OUjl1bDFCNElZNmpWWWx3UDY1TUNDN29QUnI5RFpvTWpDMG8?oc=5",
-   "source": "AD HOC NEWS",
-   "date": "2026-12-17T12:04:41Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "45875fc8a49a8d",
-   "title": "Bank of England holds interest rates at 4%, against expectations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-17T12:02:31Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "5224f9d94fb30e",
-   "title": "Howard Lutnick faces Congress over Nvidia Ai-chip smuggling allegations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EMFJoZDlVZll4a1ZWTktrbmdJbFZYR0hQOWl2WHVITTBFTFNSQTh0amFmaFdtUklWcjY5dGlabnFPUTExcWw5WlllX2RGeGF5LXp0T3MtdGM3RzEtelRvME15bDFnUEc2QVBMMU5vNW1CeEZDQjlHVklMRng?oc=5",
-   "source": "Axios",
-   "date": "2026-12-17T12:01:14Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "268bb8d9f8dc14",
-   "title": "Anthropic is joining the Nasdaq 100. What does this mean?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUFEajJGOTZXUFZOMUY5Z1hUY3I2dVVpOGdrSTRfTjlDZkhZM01qLWZVVENidFpNdE9UcWY4Z1FhQ0VhUUh3NHJmQWFnakRwYWktNk5aVlA3X0dVUFdmWE1BVV9BUGRUYVZEelZFNmhDWFBpSWc3ZkJ3SWF4NklVd05BU3l0MGo3TkFjTWdRV1BkUC05dkh5OFg2d2p5WTJPMFZtWmdXT2hwdWE3R0xad3F5dmxTYllKX3c?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-17T12:00:28Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c3aade69293fc3",
-   "title": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EMFJoZDlVZll4a1ZWTktrbmdJbFZYR0hQOWl2WHVITTBFTFNSQTh0amFmaFdtUklWcjY5dGlabnFPUTExcWw5WlllX2RGeGF5LXp0T3MtdGM3RzEtelRvME15bDFnUEc2QVBMMU5vNW1CeEZDQjlHVklMRng?oc=5",
-   "source": "Axios",
-   "date": "2026-12-17T12:00:14Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b5ab06873ea180",
-   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-   "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "source": "CNBC",
-   "date": "2026-12-17T12:00:01Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "23e12d0b8bdd8e",
-   "title": "Is Nvidia shielding executives from its recent stock price decline with one-time equity grants?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDhfZ2ZnOUo0RXZXWGUwNW02UnFzRzY4bFh2d2JlWlc4VFBYY3RsckpCd09zZ2ZXejhTbVBvVEhMSXFSSDdtcG9ZemdZRTJxODJSLU9YU1NZdjdDRlVGNGU2VmQ3dnBFTE1IQnBicEpPdUdVZTFDekZaanMtc1o5TjExZmtZSWM0UFJMVzhrZGFscVBu?oc=5",
-   "source": "Fortune",
-   "date": "2026-12-17T12:00:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "aaaf4bb2bc474b",
-   "title": "APEC Summit in Shenzhen Marred by Geopolitical Rifts and Trump’s Unabated Trade War",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMENWZ3dEUVRPZ1ZmbUJlcDVtQmFWMF9FTnBBb2gyaXZWMEJ6dDVkV0kyVW5hdURqd0czU2cxSHlxTUg5Vk1UMlRIczJoakozYlFuMk5ySGhaMDZDMVFieEFVSmxJOU5CcE1zMk9NRHBsbW51MmZhM1RoU1ZFbDRWRmFTOFlmeFJBODZpTFB6LXpUYXZ4dWxIWDljeHZpakVadFRNZ0dzRmNkU05fcklN?oc=5",
-   "source": "Vocal",
-   "date": "2026-12-17T11:53:01Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "fd41d4f44f9d53",
-   "title": "Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2VFeGM4U1dzUWZrVGpHV2pEaUlEWTZmSElQelFDY3dOaGp1bWR6ZWRVNHE0bWdfdUVBUWpDbHpMb2JMc2xWQ2RMbXhwXzRLOGttWVBacU1QSjk0TzhyQTY0N3ZybEgwN1VER3ptaDFkOTRSeGZYUXh6dlJOdjhjQkl6ZjZRMUFfUEVJU3pFN2JwTU5FbmVRTHJ5akFvQQ?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-17T11:52:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7513c23724c635",
-   "title": "US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasd",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNVG95ak9wa2lnajhuYnhfVkVHWDM2WFJ1UHVUd2Q0Tzl4LWo2b1RrUWpQay0zczJ3c1N0U3h5bEpZdXhPbkwyOGx1UTdFV3MyVFFrRVc2YWg0ZjU4WnZKQk1FSWZjWC02alp6V3dPUU5NYWFYdXI2bVZTNE9IUVdlSUVBaG1zdURBSzJiNW9DNGRrZkxGelF3N0VHcWlLTFNkeVNsMEc2X3dGendtVTZ0emFpZGpQeDYtX3ROemZYcENrWjlaV0dFb3RqNU9VTFBYSkxCbGJMbDgzdVllYmRkSkhRLUdic0dkQVZYTHltcERvS1dJYVBxQ19IXzNpNU9Fa0FNYW5xeWd6RDVhTUNPd242cDJzV0VVTV9ka3lmM0o1X2U3d01Zdk9GbTJMVVl6UHVYRTRDMGVLdmZabVk2c0ctaVd2UdIBywJBVV95cUxNSjdPM2dEUG9Xa1h6M2RKcV9rV0lkMzljQV9EXzc2cWoxaHAwR1lPanVoc1pub3QtZkJGSGhHdTYwc3B5UFo0bmVYM1I0ckhuX2lYZUFKb0lzVUNnNFg0cmNnVmVMczhxVmRZYTVMTWpEQmtyUk1iNnJ4UzZVZFg2c1dzSUVVZVcyMHJ2TGg2VFkybl9oaUN6NjJMOTlFeVJZUUFQS1NaQnFidU1ZQ01pSXVlZGJaVTBudmt5T2VNcDBoN1VmaUQyOFhPTmUyMGNYZi1XTTc2WjVtRkZUNTJCM2xoYmZTR0NNUkF4RmQwdXBFQmd2UG5Ld1kzRWNtc3djVFN3NlFoaXJIWHRyVmxZVjBDRDBHRjJUVEszRVliUlloYzBGY2xSb1pFUVA3eC0wcTBTNGFFMThHams0VDNBWjVHV1pPclRMR2RB?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-12-17T11:50:14Z",
-   "score": 11,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "0871e69c9219e7",
-   "title": "Nasdaq 100 futures jump 460 points: 5 things to know before Wall Street opens",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjktdWhLejlnZ3JvRjFndEs1OGlpS1MzTS01d0JhdkVmS0MwVEl0TFRCZ3FINnpvY2NhMmRvdXdsWXNfOXlZMVBNRTlYUWNVaGFQN0dVQUlzbWtvNnVmTFZSZ0I3emNqSk9YTWI5NUtFOHlHQUhoRm5MN182TXdmTjhQX1J5dklJTjM2NWdBazctb1hiTFRORkc3U0dWcGFlVWxMbER2cXNia0ZuWjFSbWl3?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-17T11:45:54Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "99d8e36b389a45",
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rally as Tech Stocks Roar Back",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQclZ5NkxtTnRDTkZBR3hLTVUxVDVhVnRRUGwtd1J3SmtlUTRVbGhUelZ6ZXZiNkxHSVNpTUhRbEtxM0xYUEU3aVpoSGJkTUwwejluLVVhc1d0ejJZcU5CX25UMm9PbTJfTm5EY2xwZUFONG9keGxNVzZiSm9xMkZOQ0hLUDhCOXVvWnl4LW5mVzJEQXQzREZrYWxvc21ZR18wSnZkWTdHR3pCSGxGQXktWmtoWUxFelU?oc=5",
-   "source": "CoinCodex",
-   "date": "2026-12-17T11:43:00Z",
-   "score": 12,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f4140cede011ef",
-   "title": "Cathie Wood's ARK Invest Sells $1.4 Million in Nvidia Stock, Trims Meta, Palantir and Amazon",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fa1BtOC00akFMdktVTjdOZ2pXcGdyYUN3Qnd1bjRxU0tTMV9Oc3NKZU5NcWNITkRENEkyMHFZdmFYNV9XblNfVUFUOGxlTk5LRy0yTWJYcU4xdU1pY0RaYVRBcEdxYm1sVjIxSERadjdGRThBRmc?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-17T11:40:05Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "102af1cce8f9c2",
-   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "source": "CNBC",
-   "date": "2026-12-17T11:40:02Z",
-   "score": 3.0,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
