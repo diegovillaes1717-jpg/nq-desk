@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-17T23:13:56Z",
+ "updated_at": "2026-12-17T23:18:41Z",
  "items": [
+  {
+   "id": "e46562f6a0faa1",
+   "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+   "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+   "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+   "source": "CNBC",
+   "date": "2026-12-17T23:15:50Z",
+   "score": 3.0,
+   "category": "Mercado"
+  },
   {
    "id": "9272018ac84525",
    "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
@@ -28,6 +38,16 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
    "source": "Nasdaq",
    "date": "2026-12-17T22:54:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "532fc3c746406f",
+   "title": "Stocks Rally on Strength in Chipmakers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DZ280NG4wTzlONzl6VlN3RXZyRXV5NVJENVA0LWhCSHdSMk1DU2dZWHlWZ05xbm01WVZ0eEIxbXJmcTZ0dUlKZFhxbVgwaE9OR0NYU0RqX08wN3N5cElIUFFzdm9kTVhVNEFKNy01WkZFQQ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-17T22:53:00Z",
    "score": 7,
    "category": "Tecnológicas"
   },
@@ -410,6 +430,16 @@
    "date": "2026-12-17T21:05:20Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "c1ae67362e2841",
+   "title": "Why the Fed Doesn’t Control Mortgage Rates (And How the 10-Year Yield Actually Works)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaVNmenVEQThWSVhSVEFKM0J3VU5uMTFJdHZrVjd1OTd0ZzRtZmNvNjJib3RtZXJPUExTQzJKOXVkTkhkWXAzWV93MHNRbWJNOFRjdFZxN09YSl9EMWhZS3ZUZEd3X3pVQkV6ZGRXdFZVSFFKZDUxcHgza2Jic3k3TVNoWQ?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-17T21:03:16Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "1098371a7b446f",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-17T18:29:29Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "17962aa74f6dad",
-   "title": "Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUmhjNWU4NWhVaTkyejM0eS1fUWd5UVVUUVZ6RWlxNVJ6aVNHUm1Rd0xia0ttNGlnV09tTUo5ZER1dUlRTTh2OU1mTVdsNUU1LTJzNGZEV0NNc28?oc=5",
-   "source": "Fox Business",
-   "date": "2026-12-17T18:29:10Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "57ca8a2f621ca9",
-   "title": "We used AI to plan a trip to Italy on our Social Security budget — and saved hundreds of dollars",
-   "summary": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-17T18:26:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "660cd5a2f264b9",
-   "title": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1oyQWJtXzlpcWc1SGNQemozNVZVODJHaHczX1JhNnhZbENFSGNmak1FMGZsbWxWajBOTFZoVlpJbmN4dlljSVBqZGJRTmdlbDhQYW8zNUJLYnRwZWotazV5Z1duTWYzV3pGaUlnMEppelJPcHpHOVJxZnNtQ1d3TU5icmlmMkxjNHpv?oc=5",
-   "source": "Yahoo Finance Australia",
-   "date": "2026-12-17T18:25:25Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
