@@ -1,24 +1,64 @@
 {
- "updated_at": "2026-12-18T14:12:34Z",
+ "updated_at": "2026-12-18T14:17:49Z",
  "items": [
+  {
+   "id": "2cbdf77b12ae64",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "source": "CNBC",
+   "date": "2026-12-18T14:16:33Z",
+   "score": 3.5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "e80d4d0ea6579f",
    "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTVOSTlCaTFkOTM2QUJIZGxjb01oWFBkSXdNZE1DbE11VVFLZjkzWmdtUEdtcncxeURmTTU2Uko1S0ZPNDBXLWVQbklQbURmeDhTRExCWWdDbW8xYUVKbjYwb0o5TUdvLXdwRG1JTFVmbk41WlY2MEVGLTJ2QVh2dVc5M21jVEdBaGluVDBHVjdRMmZvYUVrRzlnMzNQMGp0amwxeg?oc=5",
-   "source": "whbl.com",
+   "source": "WHBL News",
    "date": "2026-12-18T14:11:18Z",
    "score": 11,
    "category": "Tecnológicas"
   },
   {
+   "id": "2d88a532f3627c",
+   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-18T14:10:01Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f13766315fa95b",
+   "title": "Fed’s Williams Says Interest Rates Likely Have to Move Higher",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-18T14:09:56Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "01143c47eddcda",
    "title": "Kevin Hassett Says Fed May Be ‘Overplaying Their Hand’ On Rates — Sees AI Growth Challenging Traditional Inflation Models",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVFzNHZRTWk4QXQzNlgzLTR5RnpCcXp5X3B3bkc3QjloZ0h6dnFQOTh5OENjRjloWVp2RlJxRzNCM0N1VzNTWkM1TU1nOFhUSzNwQnNtUXc2cmN6dEFhUkVwNGxPdUN5UlRqclNjX0FURlV0OVpXLXVoaklWN1JLY0VKakdYaWYyVTZiRkRRdDhlaU0yelhJRERFZy1nQml4TXdoS05YUklSSDA0TGVTbXRyQXcwVy1lQU1ZSk81RmFpekNyMzA5cG9SdXc1YXJJVk53Y2tlb1FsdU96S3IzR25ZUFN2X2Vac0YxVDRGWUtqbk5iMmJLYkFvMTZ2RlZfdmVBU09NRjl0THhyb3c?oc=5",
-   "source": "Stocktwits",
-   "date": "2026-12-18T14:11:13Z",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZEtvRkc3OFRPbEZNNkdwX0xWWDJqREhDMnktWTRzZXRKOVFfUWJRdkprRHRqV2tRZE9UTGNDOXdvaGQ5MHRrX1EzRm45QnNxT3BTdm5DRnoyNl9KdWc4anRteGVfSXRsU2g1NEhHM0NqLVE1WWhXWTJXZV9JaEgxSUpYczFodDRrSGFKVFVDYnROYWdPUTJoVkdOUjJwU1Mxck1jUjlkOHJMajVRV0dsSkFsR2NMb2s3dUtlMy1DclBqeVd2Rkp4dEd3RHN2TWxmdkV5b0Z2Y29QVmpDc1RmNHJwUC15SlBfWWNjbDh0aGg4cURQSGsyQmZfVDZFZmk5Umgwb1V1NU5wdw?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-18T14:06:01Z",
    "score": 11,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "ba54b71836af9c",
+   "title": "United States Dollar Index eyes eighth straight weekly gain amid hawkish Fed outlook",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzNRVk9OVVVkVGdrdlFzdGZsd3NuNlRSZ19kVk1uRjNUQnNJTHZEZUxxSUNpeHZidXh5dXk2RWRLdC1lay1BUXlXQUp0TkRMU0pLb2NoQ0VxS1FoM3ZJX3Yzb3NISUotSGsxT1kzcEpLU3ZVZWh0Nm1rZXpWUEQ4VElMZy0yZWJtRkkzZU5hWFZaaXN2UmU5UU5qOGd2cldaS0pKODMyTmZDbWpBY0s5ZlBnMmp0cUZiYndNZWItTzFlOFkwTkE?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-18T14:05:10Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -68,16 +108,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWVnV3lxX0pUeTVRYjZFa2gtSF9UTER4a0lORzliRTE5dEFoWXVqU3NHTmZHaGszUWxnLXZpR1VFRnJ4Qk1GS3JMWTg1YXpacndLT2pEbGp2ZnE2YzdWLTdPYnQtSTQxZzhMQnRrb1psTm9KaWxJaXV0Q2x0bU16Rlc4WVNDVEl1dUktdkN1TzI0RGl3cUlOY3A5TVRGcHBLQ0E?oc=5",
    "source": "Breakingthenews.net",
    "date": "2026-12-18T13:53:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "f13766315fa95b",
-   "title": "Fed’s Williams Says Interest Rates Likely Have to Move Higher",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHNsRWtDNENQdjhOWXNHUzF1UGEwMEtaR01hQm5Pa29SU2Zvd3B3Q0lXWm1KUlM2cVk1UlI1OXhnUDNMb0tYcXA1Um4yWXRZWXBURzhYcFM4dVp2dGNHdE9hUXFGdURCclBXclQ2ZUZuX2JqRXlwY2VmT0VYZDJvOTNpWTktWEYyMm9oTjNXbzFreUlqM2lGMHdKSGt3cTVpaExXMDRRSkVEMVg0dkNnbEln?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-18T13:51:03Z",
    "score": 4,
    "category": "Fed y tipos"
   },
@@ -242,16 +272,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2d88a532f3627c",
-   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWEVjdkR6clhiaEJMZUluX2FzN2VkRDBUcF9Xc3M3eFFfa0JfQklaOTJhaXZVMFFFcWVPaWNkREhaQjhhdFp3ampoLUJXOUkycW83V2ZQYWZxMTZmYU9YcGE1d0FrNWpWTjBLd21pZ1BIeWFaeFlBaV9EbWM0UjVNenVHWHpqU0JSbXFjNlMzOFludXB5WnQ5Nw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18T13:15:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "dcfbdfe679898a",
    "title": "Nasdaq futures fall as Micron earnings disappoint investors (SPX)",
    "summary": "",
@@ -382,6 +402,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "d92b504bbc36bd",
+   "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-18T12:53:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "65005b71feda67",
    "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
    "summary": "",
@@ -432,32 +462,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d92b504bbc36bd",
-   "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-18T12:33:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "d97c08d2403014",
    "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEF5Y2ZWbnVZT1U3cl9KaVBsNEQyZnJNaDNYc0V0Y18za2tMS0ROVWExckNOOXV5V2NmMzd1TFZoNXdtUHRTUktMdXFJTGhjWEx1XzRBRGZGTkctSFl6UVlBdnNibk9PVHl3MXUzcDNlUE4yYXMxbWxlRDVqaE1NYmF5NlhzakxvUHhUelVtbVRLdHVBM1lqQWlYSzJabmNYNTljbDlmdjh0OHh0d3dwSUpn?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-12-18T12:32:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "0b36ddecf6a584",
-   "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVXBmMFpjMFc0ajVwWmFOUTJwZnBEeWdyVDY0YTZTeG1HdVZrdlBkV1ZWQ05MMlBSeGFvU0VoZ2R1d012Y0JFcU5OOTNxemxfWmlEZ0xRT0FBSW4tcTk0TnJWMEVQLWxCcEJDSGMwREJLbHZ1bW1rSzNBQldNVUtiTlF3LWFpaFd1MUl2SFBJWUNVMUFlZTZqbnRSaVBzQm9OdmdoQXUxb3pxdGllUV9tRVlVWVg4R1FxdV9vVnF3QVl4TURkVEdRYkZMeGkwZWZWSkZmaFVaSmRIRzd5UjduSlVYZ00tekNKaDZocUthb2lXcGVITEhaNXZxV0pmSFlNbTZ2bFFZVWxuQ3Yxc19mVA?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-18T12:27:37Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -532,16 +542,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2cbdf77b12ae64",
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "source": "CNBC",
-   "date": "2026-12-18T12:10:24Z",
-   "score": 3.5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "397feea3c5f620",
    "title": "Prediction: This Is What Has to Happen For Nvidia Stock to Go Parabolic in 2027",
    "summary": "",
@@ -560,6 +560,16 @@
    "date": "2026-12-18T12:09:13Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "0b36ddecf6a584",
+   "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnpyRk15YWJSTE1wckVLdVZkS1d1YTNtN2RQdjlQYUxEZGo0YTJ4VzN0eVBsaWthcUJNT3pGYjdfdzJ4VFNITXF0c3liTmxtVmZvaDhSR2hEcEhrMTdKV2dHbjFJMHdPeDdidzF2RmNvZjhOM0IwZlFEVjNJeTJIdmpJV3BOeU5KVVBiSU1YdTRsNWNfUDJRQnlJbHZKUGZTUEliYkY4a2NvTXBBTlJkU1R6UHJpRWJ3RFFsbjhRc0gzUHlQaDJfMVU2Z2JBZw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-18T12:04:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "04ef9b63fe6a07",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-18T09:52:31Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "2d491a2b9deafd",
-   "title": "Jensen Huang ‘Just Disappointed Me,’ Says Pat Fallon: Nvidia CEO Episode Labeled ‘Counterintelligence Catastrophe’ After House Intelligence Hearing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZHJhemJvdktMRjI2dlRSWVMxa2RrblNTVTdkck9sdjlwSjU3dklCOVQxV3dMLTRrUmFfdWllVm04Zk5oYzBXeU50NDhLUDBSVjJEazNnMzg?oc=5",
-   "source": "Webull",
-   "date": "2026-12-18T09:49:14Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
