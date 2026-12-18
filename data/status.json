@@ -7,33 +7,39 @@
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-18T16:26:19Z",
+   "at": "2026-12-18T16:31:13Z",
    "errors": 0
   },
   "noticias": {
    "ok": true,
-   "at": "2026-12-18T16:26:23Z",
+   "at": "2026-12-18T16:31:19Z",
    "items": 120,
    "feed_errors": 1
   },
   "fed": {
    "ok": true,
-   "at": "2026-12-18T16:26:23Z",
+   "at": "2026-12-18T16:31:19Z",
    "items": 45
   },
   "trump": {
    "ok": true,
-   "at": "2026-12-18T16:26:23Z",
+   "at": "2026-12-18T16:31:20Z",
    "new": 9
   },
   "resultados": {
    "ok": true,
    "at": "2026-12-18T13:21:34Z",
    "items": 16
+  },
+  "resultados_ia": {
+   "ok": false,
+   "at": "2026-12-18T16:31:58Z",
+   "error": "Gemini: HTTP Error 429: Too Many Requests",
+   "last_ok": null
   }
  },
  "gemini_model": "gemini-3.5-flash-lite",
- "updated_at": "2026-12-18T16:26:31Z",
+ "updated_at": "2026-12-18T16:31:58Z",
  "demo": false,
  "gemini": true,
  "finnhub": false
