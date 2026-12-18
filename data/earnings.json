@@ -305,45 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de grandes compañías como Costco, Broadcom y Nvidia han mostrado sólidos beneficios superando expectativas, apoyando la fortaleza del sector tecnológico. El mercado ha reaccionado de forma positiva a pesar de cierta cautela con las valoraciones y la evolución de Nvidia.",
+  "resumen": "Las principales compañías tecnológicas superaron las previsiones de beneficios en sus últimas presentaciones trimestrales. Sin embargo, la reacción del mercado ha sido dispar, con caídas iniciales en valores clave como Nvidia antes de experimentar rebotes y una marcada dispersión según las guías futuras.",
   "puntos": [
+   {
+    "fecha": "17 dic",
+    "empresa": "Micron",
+    "titulo": "Supera previsiones de beneficio",
+    "resumen": "Reportó un BPA de 39,93 dólares frente a los 38,44 estimados, con una sorpresa positiva del 3,9%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Sólido beat en beneficios",
-    "resumen": "Presentó un BPA de 5.66 frente a los 4.94 esperados, superando con fuerza las previsiones gracias al aumento de ventas y crecimiento de socios, aunque el mercado digirió la noticia con cautela por su alta valoración.",
+    "titulo": "Sólido beneficio pero toma de beneficios",
+    "resumen": "Batió ampliamente con un BPA de 5,66 dólares frente a 4,94, aunque la acción sufrió caídas mientras los inversores digerían las cuentas.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Reportó un BPA de 6.38 superando ligeramente lo estimado de 6.32, mostrando estabilidad en su negocio aunque sin grandes sobresaltos para el índice.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Impulso por chips de IA",
-    "resumen": "Obtuvo un BPA de 3.91 superando las expectativas, impulsado por el fuerte crecimiento en la demanda de semiconductores para inteligencia artificial y elevando su guía.",
+    "titulo": "Impulso en chips de IA y mejores guías",
+    "resumen": "Superó previsiones con un BPA de 3,91 dólares apoyado en el crecimiento de chips de IA, lo que impulsó sus perspectivas hacia 2027.",
     "resultado": "Supera",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Cumple sin grandes sorpresas",
+    "resumen": "Presentó un BPA de 6,38 dólares frente a los 6,33 esperados, logrando una leve sorpresa positiva del 0,8%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólido reporte con foco en IA",
-    "resumen": "Presentó un BPA de 2.68 batiendo los 2.47 previstos, aunque posteriormente la acción ha generado debate en el mercado entre su fuerte crecimiento y la recogida de beneficios.",
+    "titulo": "Bate estimaciones entre alta volatilidad",
+    "resumen": "Superó el BPA esperado con 2,68 dólares frente a 2,48, acumulando una caída del 18,3% tras el informe antes de registrar un reciente rebote del 12%.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Netflix el 21 de enero y ASML el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y las valoraciones excesivas en los gigantes tecnológicos ante el inicio de la nueva temporada.",
-  "sig": "1c426a59ecd6e3",
-  "generated_at": "2026-12-18T07:14:00Z"
+  "proximos": "La próxima tanda de resultados clave comenzará con Netflix (21 ene), seguida de ASML, Meta, Microsoft y Tesla (27 ene) y Apple (28 ene).",
+  "que_vigilar": "Vigilar si la monetización de la inteligencia artificial y las guías de cara a 2027 justifican las elevadas valoraciones del sector tecnológico.",
+  "sig": "43eb51da73e9fe",
+  "generated_at": "2026-12-18T10:24:00Z"
  },
  "updated_at": "2026-12-18T07:18:53Z"
 }
