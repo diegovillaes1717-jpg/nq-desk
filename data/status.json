@@ -7,23 +7,23 @@
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-18T00:44:28Z",
+   "at": "2026-12-18T00:49:13Z",
    "errors": 0
   },
   "noticias": {
    "ok": true,
-   "at": "2026-12-18T00:44:31Z",
+   "at": "2026-12-18T00:49:16Z",
    "items": 120,
    "feed_errors": 1
   },
   "fed": {
    "ok": true,
-   "at": "2026-12-18T00:44:32Z",
+   "at": "2026-12-18T00:49:16Z",
    "items": 45
   },
   "trump": {
    "ok": true,
-   "at": "2026-12-18T00:44:32Z",
+   "at": "2026-12-18T00:49:16Z",
    "new": 5
   },
   "resultados": {
@@ -33,7 +33,7 @@
   }
  },
  "gemini_model": "gemini-3.5-flash-lite",
- "updated_at": "2026-12-18T00:44:34Z",
+ "updated_at": "2026-12-18T00:49:18Z",
  "demo": false,
  "gemini": true,
  "finnhub": false
