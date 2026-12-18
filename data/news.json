@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-18T13:45:43Z",
+ "updated_at": "2026-12-18T13:50:34Z",
  "items": [
+  {
+   "id": "59b882705accde",
+   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "source": "CNBC",
+   "date": "2026-12-18T13:49:13Z",
+   "score": 4.5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "9fcaccc363de0c",
    "title": "Fed’s Williams says current outlook implies higher rates",
@@ -206,7 +216,7 @@
    "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "date": "2026-12-18T13:09:43Z",
    "score": 5,
    "category": "Tecnológicas"
@@ -292,6 +302,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "d92b504bbc36bd",
+   "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWVzaTZnYU81VWNtdnIyLVVwRUJaMml1RDFxSk93Qy12YzdZZ0FVYlVvcUlEVklHQlZqbUNqa0t5WUF3NFBxZDNYTWZsWDJjY2dyQjRfM01rbGdRN1E0TU5KWmUyQjFESjNBQ0s3MnVCcGkwdlJtN0ZQTFV6MnVPLTFuTnBITnBzZmQ3eGkxZXh5T1RCamZ6WXlTM0ZUa2hVOXBBcU5UTlotd0VvNGRZ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-18T12:53:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "65005b71feda67",
    "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
    "summary": "",
@@ -342,22 +362,22 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d92b504bbc36bd",
-   "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX291LWhHaDM5Z3RhekFhUkk4MHBscGNoWUk2MVZMdDBlN051NDlpc3VZZjMzLWlvck1OVUtDbFowd1JqVU5QUFRnOW1aMTBmVTNFVnpFNXdmS0N2enBQcXpuUXVGWHpaR3pPakZHYnhOMkJ0bFhjV0NxVEczUWVxVUR4ekF4eGVGb2FQVjlnSFA4VlFJa0xPY2QtNFJwQ3k1dlRQU25ORUVsWjJqVjlpamhrcWRyWGJZODZDLTMzU2p2Q3FFdXE3aFptSjhQZjV4YVRJNA?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-18T12:33:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "d97c08d2403014",
    "title": "What Lutnick’s Chip Location Rule Could Mean for Nvidia and AMD Stock",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEF5Y2ZWbnVZT1U3cl9KaVBsNEQyZnJNaDNYc0V0Y18za2tMS0ROVWExckNOOXV5V2NmMzd1TFZoNXdtUHRTUktMdXFJTGhjWEx1XzRBRGZGTkctSFl6UVlBdnNibk9PVHl3MXUzcDNlUE4yYXMxbWxlRDVqaE1NYmF5NlhzakxvUHhUelVtbVRLdHVBM1lqQWlYSzJabmNYNTljbDlmdjh0OHh0d3dwSUpn?oc=5",
    "source": "24/7 Wall St.",
    "date": "2026-12-18T12:32:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0b36ddecf6a584",
+   "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVXBmMFpjMFc0ajVwWmFOUTJwZnBEeWdyVDY0YTZTeG1HdVZrdlBkV1ZWQ05MMlBSeGFvU0VoZ2R1d012Y0JFcU5OOTNxemxfWmlEZ0xRT0FBSW4tcTk0TnJWMEVQLWxCcEJDSGMwREJLbHZ1bW1rSzNBQldNVUtiTlF3LWFpaFd1MUl2SFBJWUNVMUFlZTZqbnRSaVBzQm9OdmdoQXUxb3pxdGllUV9tRVlVWVg4R1FxdV9vVnF3QVl4TURkVEdRYkZMeGkwZWZWSkZmaFVaSmRIRzd5UjduSlVYZ00tekNKaDZocUthb2lXcGVITEhaNXZxV0pmSFlNbTZ2bFFZVWxuQ3Yxc19mVA?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-18T12:27:37Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -462,16 +482,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "0b36ddecf6a584",
-   "title": "This Is the AI Stock Billionaire Money Managers Want to Own in 2027 (and It's Not Nvidia or Palantir)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORnpyRk15YWJSTE1wckVLdVZkS1d1YTNtN2RQdjlQYUxEZGo0YTJ4VzN0eVBsaWthcUJNT3pGYjdfdzJ4VFNITXF0c3liTmxtVmZvaDhSR2hEcEhrMTdKV2dHbjFJMHdPeDdidzF2RmNvZjhOM0IwZlFEVjNJeTJIdmpJV3BOeU5KVVBiSU1YdTRsNWNfUDJRQnlJbHZKUGZTUEliYkY4a2NvTXBBTlJkU1R6UHJpRWJ3RFFsbjhRc0gzUHlQaDJfMVU2Z2JBZw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-18T12:04:02Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "04ef9b63fe6a07",
    "title": "COMMENTARY: BoE surprise, Nvidia roller coaster, and the cyber tax: The financial week in five charts",
    "summary": "",
@@ -490,6 +500,16 @@
    "date": "2026-12-18T12:00:00Z",
    "score": 3.0,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "b0f9901f6b024f",
+   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-18T12:00:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "dc442662d080d4",
@@ -592,16 +612,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "2edc99a38dd187",
-   "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYzlUYnNkRVFwUEt2TkFvcXF5VWx1UlpsYk1VS00zZ3hKdGhzeVlUYlg3bENLRkdFdUZXQTc1MjZqeDFILWxpQVlwVHJ2Sko5QUQ3WktQRmRhcmlUczFYaW5JOTJrTXQzT09jYWRhcl9rbG5HZ1Y4SDhEc3dkRFBmek5QMjhYRmkwZF9tWEc2WVBmOXAyNkE?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-18T11:40:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "43c2ae479d3804",
    "title": "AI profits are ‘on steroids,’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
    "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
@@ -679,6 +689,16 @@
    "source": "Moneycontrol.com",
    "date": "2026-12-18T11:20:09Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "2edc99a38dd187",
+   "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZW44eFVGZ3lKakZUNzFWSDhOYUx5a3VaTkpxQ2ctRDNIT0J1SlJ3RFBNNmtxOGpjcklQVWNvYlk4dlh0YnhzOFJnWG95Rndwb05ZQ2JVVng2QVlNaFc3ZmFoQVg1TlZJZGJvTjdxT2FTTV9WeDVuTW91YnRVUVRrY0hkUjgzNmhXeC1QT0RfdURQY2RTMl9qTHZ1WXJsaEJVZFRWWjhGQWJ0RnNYVHFJbVlxMVRZLXc?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-18T11:20:02Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -840,6 +860,16 @@
    "date": "2026-12-18T10:31:41Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "58a95b759644c4",
+   "title": "From Bharat Forge, Sona Comstar to Polycab, Dixon: 10 sectors & stocks set to win post India -US trade deal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNNDhrQi14Y3Q5R0dkSFZWTFlaek5TdDg2b2I2VjdsakJJUGxGQUNSc1VvblY1NEc2dlFEdGg4WkdIWEVpd2xWUFhjQzJBQXJFMkdCR2s3VTBoRV9jNjBpbWdwS0tHeDJIb0JzbFBSOC05cUxqZnBrbFoyOGlZY0pCeldmVExBenFkcjlmZTlGaXdOWW9NZVk0YXQ2YTA5akRsbi1JeU9zNGtfV3UxLW10Rzd2THRYQnptSVhhS3dBSndQUFB0R1dNS24tajk1bHpET09qVG9OTV9waDhxMU5PUC1jV2NoVjkxTkYyM0NiM3VXWUVkWVUtZHFDdy0wQ2VUa1ZLU00xdmxMM3A1dWRQWlRHbV9YbTEzWnlMVnRNbUxBSmVacXZTN2dzMHY1UGJxWXU2cURjdHJmb0RZTWl0ZFgwd3MzS2hDVWJfUUFBNWZqZUE?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-18T10:30:04Z",
+   "score": 5,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "a86081ecfa20c2",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-18T09:18:40Z",
    "score": 8,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "b7953633f9d023",
-   "title": "Nasdaq Futures Fall 0.91% as U.S. Index Futures Trade Mixed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mbG1mRTBJbDktVUtSdU5udFZ1bUxCMDBNT2Z2TDRCQkR1SGJpeGlWVkYxenVCdWxXZXA0UDZkVHM5YmFpcVkwbGpPaVFKMlAtbWFGRmxVRENTUQ?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-18T09:11:38Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e973f558372d55",
-   "title": "Mercedes Limits India Price Cuts to Restore Margins as Tariffs Drop",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUVjOTRRbUpoQTJ5M09tU24yX0FPRExVSFhKX1J1WHVNYlZ5X3BNVElqLVZwZTMtWEh1UUFSRFpRaXhnVXk2LU5EU3gyWlhnNGhrazUyZDdZcU1HazEyTk5rZFVneTVkTnRyWm1rUC1ITHZ0SFI1dkZVSXZmRXdLXzJHRDVCRjdqazFkaldIclQyUXMzSlRzcUtvMDRuQQ?oc=5",
-   "source": "Global Banking & Finance Review",
-   "date": "2026-12-18T09:07:08Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "eafa40d0effe8c",
-   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-   "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-   "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-18T09:07:00Z",
-   "score": 5.0,
-   "category": "Macro"
   }
  ]
 }
