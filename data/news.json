@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T13:26:17Z",
+ "updated_at": "2026-12-18T13:31:16Z",
  "items": [
   {
    "id": "a7250815f763d2",
@@ -9,6 +9,16 @@
    "source": "CNBC",
    "date": "2026-12-18T13:24:32Z",
    "score": 4.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "376d6817705d9f",
+   "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+   "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+   "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+   "source": "CNBC",
+   "date": "2026-12-18T13:21:41Z",
+   "score": 4.5,
    "category": "Tecnológicas"
   },
   {
@@ -250,6 +260,16 @@
    "date": "2026-12-18T12:18:39Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b88b845cea5b17",
+   "title": "Bank of Japan rate hike: Japanese yen outlook for 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVEtcEdJeGtaLUs5Z3R3NkJVVGtiZy1mbjFTc1o0bm5BeVFJUG5sM2c2RXFQSUZkZUxBMkwyZlF1MVNmZlItQzZZWDNKRWNRaWlkR3FnUlJ1WTNKMy1DYjFfeUhFTENoeVJES3IyU29qVVNfSlV4cTRYanBacDI1dWs4UVhZSzJ6T3VhNngxWi1SbG9CcVVJaUlfalkxOXJRdUE?oc=5",
+   "source": "Equiti Global",
+   "date": "2026-12-18T12:14:30Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "59d09758598c58",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-18T08:55:00Z",
    "score": 7,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "01e269e112f31e",
-   "title": "Bitcoin Rally Reverses as Micron Drags Nasdaq Futures Lower",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2dlczljclNiS09ZeGt6emdreHZGVnozZkxPeXA2WEQ3THVQNlFfTlZkU2l3YXpzNmVoVzlsamV2ZTFQY3ZfWU1xYkg1MThCSGE5NzJ3a3gtRnZmdEdCcVBXaEVCVUdNTTNLSi1nOW94amFVX2NNQlR2SXE0Y3l3bzNkeUZJVF9vY0pncFhPdU5QeXhFOVpVNTBxRzhSOFJrRHdZdEtB?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-18T08:40:11Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1f588c1a93c79d",
-   "title": "Dow jumps over 1,050 points, Nasdaq leaps 4% in tech rally - Honolulu Star-Advertiser",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2QzTldta08wc0otTzRycWpta0VYRlBtZmJjWllyQTdsdGpTa1IwR19tZ0s0TkhBLTZaX0xFejRsWnhLci1hNEFqTlNFYTlWSU1tY0lLeVdNa2ZXSjczdW9OMnR1VFFWUEZONV9XQXlkWldob1pTbFYwREx6MWg5N05HWmZrS3VsZVZVcXZ5eHRHSS01SEl3V3V5V3A4aDVpVGJDQUZiNWJ0aFJNQThNRG53?oc=5",
-   "source": "Google News",
-   "date": "2026-12-18T08:38:38Z",
-   "score": 6,
-   "category": "Tecnológicas"
   }
  ]
 }
