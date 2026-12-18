@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Las principales compañías tecnológicas superaron las previsiones de beneficios en sus últimas presentaciones trimestrales. Sin embargo, la reacción del mercado ha sido dispar, con caídas iniciales en valores clave como Nvidia antes de experimentar rebotes y una marcada dispersión según las guías futuras.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general con fuertes sorpresas positivas en semiconductores y consumo, impulsando al Nasdaq. El mercado ha reaccionado de forma favorable ante la resistencia del crecimiento en IA y ventas estables.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Supera previsiones de beneficio",
-    "resumen": "Reportó un BPA de 39,93 dólares frente a los 38,44 estimados, con una sorpresa positiva del 3,9%.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Sólido beneficio pero toma de beneficios",
-    "resumen": "Batió ampliamente con un BPA de 5,66 dólares frente a 4,94, aunque la acción sufrió caídas mientras los inversores digerían las cuentas.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Impulso en chips de IA y mejores guías",
-    "resumen": "Superó previsiones con un BPA de 3,91 dólares apoyado en el crecimiento de chips de IA, lo que impulsó sus perspectivas hacia 2027.",
+    "empresa": "MU",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 superando el estimado de 38.44, mostrando un impacto positivo en el sector tecnológico.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Cumple sin grandes sorpresas",
-    "resumen": "Presentó un BPA de 6,38 dólares frente a los 6,33 esperados, logrando una leve sorpresa positiva del 0,8%.",
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Reportó un sólido BPA real de 5.66 frente a los 4.94 esperados, impulsado por mayores ventas y provisión de clientes.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea con previsiones",
+    "resumen": "Obtuvo un BPA real de 6.38 cumpliendo prácticamente con las estimaciones de 6.32, manteniendo la estabilidad en software.",
+    "resultado": "En línea",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom impulsa crecimiento por IA",
+    "resumen": "Presentó un BPA de 3.91 superando el estimado de 3.82, respaldado por un fuerte incremento en la demanda de chips de IA.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Bate estimaciones entre alta volatilidad",
-    "resumen": "Superó el BPA esperado con 2,68 dólares frente a 2,48, acumulando una caída del 18,3% tras el informe antes de registrar un reciente rebote del 12%.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia supera expectativas",
+    "resumen": "Registró un BPA real de 2.68 por encima de los 2.47 previstos, aunque la acción ha digerido volatilidad posterior.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "La próxima tanda de resultados clave comenzará con Netflix (21 ene), seguida de ASML, Meta, Microsoft y Tesla (27 ene) y Apple (28 ene).",
-  "que_vigilar": "Vigilar si la monetización de la inteligencia artificial y las guías de cara a 2027 justifican las elevadas valoraciones del sector tecnológico.",
-  "sig": "43eb51da73e9fe",
-  "generated_at": "2026-12-18T10:24:00Z"
+  "proximos": "Los próximos resultados clave comenzarán con Netflix el 21 de enero de 2027 y el grueso de grandes tecnológicas a finales de ese mes.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes de beneficio en los gigantes de semiconductores y la demanda real de inteligencia artificial.",
+  "sig": "d48a66a1f3f736",
+  "generated_at": "2026-12-18T13:26:33Z"
  },
  "updated_at": "2026-12-18T13:21:34Z"
 }
