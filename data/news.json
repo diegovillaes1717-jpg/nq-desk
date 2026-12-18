@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:31:45Z",
+ "updated_at": "2026-12-18T20:36:33Z",
  "items": [
   {
    "id": "2cbdf77b12ae64",
@@ -140,16 +140,6 @@
    "date": "2026-12-18T19:42:00Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "a1525ac70ac78b",
-   "title": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVEVfZUN3T0U0NzUxd3NzRmY1RXVJMHRYSEgtMmpzbEVqTkhzUzhmYVlHYmhsT3k4QVhaTkhBU3RRZlF3VDQ2RUVmMmhOeXdYY0lSYzJ4WENTMUE1ZnJwRl9sS09vc095UkxiMko1RFJyY21ma2RQOEpzV2ZJc29GQkxKWklNLVpCaTk3T25jVjJoX3pZOUkzWTVJaXZ4Y29UWUxfWjVSbzNTRlpyWGlTaGhPMnFFY2Z1MF9jVkNqOUxwZ0h0Sk5neGZGOFROZVpYTlVsVk9yUGdBSHpwZXllLUFfMEpHamk1UDNIRE9ReFViTlhQb3VleGJFR2J6WFk?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-18T19:38:25Z",
-   "score": 5,
-   "category": "Macro"
   },
   {
    "id": "6d16aa3d8e1608",
@@ -589,6 +579,16 @@
    "source": "Barron's",
    "date": "2026-12-18T17:51:00Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "6a39abb1c83be4",
+   "title": "Micron’s $800 Billion Fantasy: Apple Deal And Q1 Earnings Won't Stop The Plunge (MU)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdXdWMtNlFCMl9sNk5LNmRmMnMxT1NVRTd0UDMzeWhFX1hndURud01FMndpS01QR2xSZHBxOWVrSldIWE94bmx4OE9TOEZFcXd0YU1CM3hsWVp3bDhIVGFrTXNPdTJ5OXZIVnhSX29rbnVwRng1cklGQ3VXenRWUnQ3R3hBcDhtOGxnZFItX1l6Wjk3OHJJRVM2ZXh2U05tZzNlbTRCQVZTVVRpUU5Pbg?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-18T17:50:36Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1092,8 +1092,8 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "debcc5dcc96bf9",
-   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
+   "id": "b0f9901f6b024f",
+   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
    "source": "Bloomberg",
@@ -1102,8 +1102,8 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "b0f9901f6b024f",
-   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
+   "id": "debcc5dcc96bf9",
+   "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Vote",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzhJX0c5T3BJVzRmUGszLUprMjZmWS1vaE5FY2Y2VFlXUTUycUVEZkZNOTNBVzBHUHBOMWFJNzVrbUtIR1RVOXpyaTVZVHV3Um5rNV9taFFLdjYyTEJRcGJpNUFLdHluQWg3bGVmc1p0QnBxcnd0OEZMM29hblN3ODdpRjQ4TzU5OVJpWmtMV29LSjZLNDZiS0JMWkpxT2RsX3VIOWY3d1hGZ0ZXckxnRw?oc=5",
    "source": "Bloomberg",
@@ -1196,7 +1196,7 @@
    "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaU5CWWgyUTQ3OXNSWDRmSVRGR0VUcGZZY284Vmp5aUNiSWZJcVlIc01kVXhSLTNyeWtuY3phRVhOMk1zR1VhSWxfWjdhdTRWUU82bnFOeDFoZHprZHlVbnJCY0VhUU9RNkhmdkFpUVBlcjFJcDZSbmtDS3dWS3JRSjRVQ3ZNcWpwbkdMVk9Tc2RCeW1IcDlsLVdwVnVQYWZlS3FCRDU4VEVGUmIwT0tYcm95NDlFUQ?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "date": "2026-12-18T15:32:29Z",
    "score": 11,
    "category": "Fed y tipos"
