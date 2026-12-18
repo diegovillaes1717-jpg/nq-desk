@@ -7,38 +7,33 @@
   },
   "mercados": {
    "ok": true,
-   "at": "2026-12-18T10:13:55Z",
+   "at": "2026-12-18T10:28:39Z",
    "errors": 0
   },
   "noticias": {
    "ok": true,
-   "at": "2026-12-18T10:13:57Z",
+   "at": "2026-12-18T10:28:42Z",
    "items": 120,
    "feed_errors": 1
   },
   "fed": {
    "ok": true,
-   "at": "2026-12-18T10:13:57Z",
+   "at": "2026-12-18T10:28:42Z",
    "items": 45
   },
   "trump": {
    "ok": true,
-   "at": "2026-12-18T10:13:58Z",
+   "at": "2026-12-18T10:28:43Z",
    "new": 5
   },
   "resultados": {
    "ok": true,
    "at": "2026-12-18T07:18:53Z",
    "items": 16
-  },
-  "resultados_ia": {
-   "ok": true,
-   "at": "2026-12-18T10:24:00Z",
-   "model": "gemini-3.7-flash"
   }
  },
  "gemini_model": "gemini-3.7-flash",
- "updated_at": "2026-12-18T10:24:00Z",
+ "updated_at": "2026-12-18T10:31:35Z",
  "demo": false,
  "gemini": true,
  "finnhub": false
