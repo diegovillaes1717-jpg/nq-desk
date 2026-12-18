@@ -259,41 +259,41 @@
    "tries": 0
   },
   "2026-12-14": {
-   "sig": "8daa1e95b49cfe",
-   "generated_at": "2026-12-15T14:14:58Z",
-   "resumen": "Esta semana la atención se centra en los precios que pagan los fabricantes y el estado de ánimo de los consumidores. La inflación de producción subyacente ha salido algo alta y ejerce presión sobre el Nasdaq 100, a la espera de los datos del consumidor el viernes.",
+   "sig": "aa07fe2ce1b9fc",
+   "generated_at": "2026-12-18T15:14:21Z",
+   "resumen": "Esta semana ha estado marcada por la inflación a nivel de productores y los datos finales de confianza del consumidor. Los precios al por mayor salieron más altos de lo previsto, lo que encendió alertas, pero la confianza cerró ligeramente mejor de lo esperado dando un respiro al mercado.",
    "items": [
     {
      "id": "28ebe86b554d6c",
      "estado": "Publicado",
      "resultado": "Peor de lo esperado",
-     "explicacion": "Los costes que pagan los fabricantes sin contar energía ni alimentos subieron un 0,4%, por encima del 0,2% previsto. Esto indica que la inflación (subida de precios) sigue viva, lo que suele castigar a las empresas tecnológicas.",
+     "explicacion": "El IPP subyacente (inflación de los productos sin contar alimentos ni energía) subió un 0,4%, superando el 0,2% previsto. Esto indica que la inflación sigue presionando los costes de las empresas, lo que suele ser negativo para las tecnológicas del NQ porque aleja la bajada de tipos de interés.",
      "efecto_nq": "Negativo"
     },
     {
      "id": "3bf7f5058e08a9",
      "estado": "Publicado",
      "resultado": "En línea",
-     "explicacion": "El precio general de los insumos para las empresas bajó un 0,1%, tal y como se esperaba. Al no haber sorpresas, el mercado recibe este dato sin grandes alteraciones.",
+     "explicacion": "El IPP general bajó un 0,1%, cumpliendo exactamente con lo que los analistas esperaban. Al no haber sorpresas en este dato, el mercado reaccionó de forma neutral.",
      "efecto_nq": "Neutral"
     },
     {
      "id": "1bd7e05ca0b806",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Mide el optimismo de la gente para gastar dinero; si sale por encima de 55,8 será positivo para el Nasdaq 100, pero si se queda por debajo provocará caídas.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Mejor de lo esperado",
+     "explicacion": "La confianza del consumidor subió a 56,4 frente a los 55,8 previstos. Un consumidor más optimista gasta más, lo que apoya los beneficios empresariales y suele gustar al NQ.",
+     "efecto_nq": "Positivo"
     },
     {
      "id": "e4b3b3c60929fd",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Muestra cuánta subida de precios prevé la gente en el futuro; si el dato sube del 3,5% anterior será malo para el Nasdaq 100, mientras que si baja dará tranquilidad al mercado.",
+     "explicacion": "Si las expectativas de inflación suben más de lo anterior (3,5%), el mercado lo tomaría mal por miedo a tipos altos; si bajan, sería un alivio positivo para las acciones.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-18T15:09:23Z"
+ "updated_at": "2026-12-18T15:14:21Z"
 }

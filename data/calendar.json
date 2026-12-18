@@ -522,9 +522,12 @@
    "category": "Crecimiento",
    "forecast": "55.8",
    "previous": "55.7",
-   "actual": "",
+   "actual": "56.4",
    "source": "Forex Factory",
-   "type": "Encuestas de consumidores"
+   "type": "Encuestas de consumidores",
+   "_tries": 1,
+   "_tried_at": "2026-12-18T15:13:56Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "e4b3b3c60929fd",
@@ -538,7 +541,9 @@
    "previous": "3.5%",
    "actual": "",
    "source": "Forex Factory",
-   "type": "Encuestas de consumidores"
+   "type": "Encuestas de consumidores",
+   "_tries": 1,
+   "_tried_at": "2026-12-18T15:13:56Z"
   }
  ],
  "fetched_at": "2026-12-18T15:03:56Z",
