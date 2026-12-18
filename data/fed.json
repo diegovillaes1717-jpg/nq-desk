@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:22:49Z",
+ "updated_at": "2026-12-18T14:28:19Z",
  "items": [
   {
    "id": "a733fd29c73a7c",
@@ -323,55 +323,62 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed mantiene la guardia alta ante una inflación que considera persistente y elevada, habiendo aprobado en su última reunión una subida de tipos de 25 puntos básicos hasta el rango del 4% - 4,25%. Su prioridad principal sigue siendo devolver la inflación al objetivo, controlando de cerca el gasto en inversión tecnológica y el coste energético. La fortaleza del crecimiento económico y el empleo justifican la continuidad en la contención monetaria.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto debido a una inflación persistente y un crecimiento económico sólido impulsado por la inversión tecnológica. Los funcionarios señalan que la prioridad sigue siendo controlar las presiones inflacionarias ante un mercado laboral fuerte.",
   "tono": "Halcón",
-  "tono_explicacion": "Un tono halcón implica mantener tipos más altos durante más tiempo o continuar subiéndolos, lo que suele presionar a la baja las valoraciones de las empresas tecnológicas del NQ al encarecer su financiación.",
+  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
   "puntos": [
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas económicas y política monetaria",
-    "resumen": "Confirmó su respaldo a la subida de tipos de 0,25 puntos hasta el 4%-4,25% decidida por el FOMC, señalando que la inflación sigue persistente y reduciéndola como prioridad.",
+    "titulo": "Subida de tipos y enfoque en la inflación",
+    "resumen": "Apoyó la subida de tipos de un cuarto de punto en la última reunión del FOMC debido a una inflación elevada y persistente, destacando que vigilará la inversión en inteligencia artificial y la energía.",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "11 dic",
+    "quien": "Cook",
+    "titulo": "Estabilidad financiera y nueva tecnología",
+    "resumen": "Señaló que la estabilidad financiera es un proceso de mejora continua, especialmente en un contexto de cambios tecnológicos acelerados que están remodelando el sistema financiero.",
+    "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado oficial de política monetaria",
-    "resumen": "Publicación del comunicado del FOMC tras su reunión de política monetaria de diciembre.",
+    "titulo": "Comunicado y proyecciones del FOMC",
+    "resumen": "La Reserva Federal publicó su comunicado oficial y las proyecciones económicas actualizadas tras la reunión de política monetaria.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "quien": "FOMC",
-    "titulo": "Proyecciones económicas de la Fed",
-    "resumen": "Presentación de las proyecciones macroeconómicas actualizadas del Federal Reserve Board y el FOMC.",
-    "impacto": "Medio"
    },
    {
     "fecha": "24 nov",
     "quien": "Fed",
-    "titulo": "Actas de tipos de descuento",
-    "resumen": "Publicación de las actas de las reuniones de la Junta sobre el tipo de descuento celebradas en octubre.",
+    "titulo": "Actas de la tasa de descuento",
+    "resumen": "Se publicaron las actas de las reuniones del consejo sobre la tasa de descuento correspondientes a finales de octubre.",
     "impacto": "Bajo"
    },
    {
     "fecha": "20 nov",
     "quien": "Cook",
-    "titulo": "La economía de EE. UU. en el contexto global",
-    "resumen": "Discurso sobre la situación y perspectiva macroeconómica de EE. UU. presentado en el Banco Central de Chile.",
-    "impacto": "Medio"
+    "titulo": "La economía estadounidense en el contexto global",
+    "resumen": "Discurso sobre la situación económica de Estados Unidos en relación con la economía global en la conferencia del Banco Central de Chile.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "20 nov",
+    "quien": "Waller",
+    "titulo": "Observaciones iniciales en el College Fed Challenge",
+    "resumen": "Comentarios introductorios ofrecidos en la Junta de Gobernadores de la Reserva Federal.",
+    "impacto": "Bajo"
    },
    {
     "fecha": "19 nov",
     "quien": "Jefferson",
     "titulo": "Política monetaria ante shocks complejos",
-    "resumen": "Disertación sobre los retos de la política monetaria en un entorno de perturbaciones económicas frecuentes y complejas.",
+    "resumen": "Debatió sobre la gestión de la política monetaria en un entorno de shocks frecuentes y complejos en una conferencia en Brasil.",
     "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Vigilar la evolución de las presiones inflacionarias, los precios de la energía y la sostenibilidad de la inversión en superinteligencia.",
+  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
   "sig": "1ec98f210c5063",
-  "generated_at": "2026-12-17T14:20:23Z"
+  "generated_at": "2026-12-18T14:29:39Z"
  }
 }
