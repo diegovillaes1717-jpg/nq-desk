@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:34:32Z",
+ "updated_at": "2026-12-18T17:39:27Z",
  "items": [
   {
    "id": "f0c74fd13de4eb",
@@ -282,6 +282,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "5227af393bfcd3",
+   "title": "US stocks rally a 3rd straight day as companies keep reporting fatter profits",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTUpUWTZ0TjVGVEYyZXJuaTJESVQ0eWFLZnF3NFBYZW5PXy1LNFgxVzdZdklsU3E1MmQ2dV9OOU9vaFZzVm01NDJYVXRVNTFXWFAzcUxkaFp0QWs1YXI4aEtpeDltUWtYTHBXNjJB?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-18T15:49:47Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
    "id": "b0f9901f6b024f",
    "title": "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote",
    "summary": "",
@@ -462,6 +472,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "8b82905cdfc15b",
+   "title": "Nasdaq slips as Micron forecast disappoints and Fed warns on AI inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhhMFRsRXJuaEpVMk1nLXR5eUZXOTFYd1BZeXFscnZDMjhuWjEwTHY1NjRrNTlJR19BdVJTeHY2YldpMzAyNXQwbVRXc2lxQlk4aFlhOU5NM0luM3ZnT1lCNHJlSUkyWFdlWDhZd20xWmVaZndJT3g4QWFHRGNaRHJLb2NiS3BYX193ZkJBdEpycFVWSUFPUFRFRFd2MGVBbUZ6eXk4dURDb0FlZ0FuazFn?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-18T15:05:33Z",
+   "score": 15,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "be65b6348332f9",
    "title": "New York Fed President Williams Cites AI Investment-Driven Persistent Demand Shock, Hints at Further Rate Hikes",
    "summary": "",
@@ -612,6 +632,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "bd75eff51ceaec",
+   "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdEUwNjZLZ2p6LUYxaXZZNG5YN21WMmhCR2kwX3NpU1huRGJXTEZkLTcwZWhROVFVdE9vRTRkMnJlUkxFdmNGTHVFWDM5TkMxazd2bEh3VHZNMVRoa0QzMlp4VzR3XzFyNlU3ZG1sXzlOX3h6ZmZQTVA5S2haaFVqejZBaU9kcklZOWl3VUZmLWIxYW1zTlpydG43Yy1ScFZ2aXZXWFJnSVBuVG0wZ3VSSnVoQlBmT0U?oc=5",
+   "source": "Kitco",
+   "date": "2026-12-18T14:48:38Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "a0ecade74eb6f4",
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
@@ -619,16 +649,6 @@
    "source": "CNBC",
    "date": "2026-12-18T14:48:16Z",
    "score": 12.0,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "8b82905cdfc15b",
-   "title": "Nasdaq slips as Micron forecast disappoints and Fed warns on AI inflation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDZEbFduRWgyUXk3UDctZzlfbE9rMlZQaUJjM3lOazM0YVoyVzN4UXY5RWVBNWgzeTlVbjdaWVVzY01WQVRCYVpqVXpmRXcxTGd2eUhtZmw1Mkk1NEFOdExMaU5vMGRrU3o4b3g3LUh3dmdDR2ZRQTVoUllKS0ZiRUgxQzgwR2RNbFNwS09tWEhFbjg3d2FLbmhNQzNrY0pweUZrR2V3eDBkUXlnMmc?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-18T14:48:01Z",
-   "score": 15,
    "category": "Fed y tipos"
   },
   {
@@ -848,16 +868,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzNRVk9OVVVkVGdrdlFzdGZsd3NuNlRSZ19kVk1uRjNUQnNJTHZEZUxxSUNpeHZidXh5dXk2RWRLdC1lay1BUXlXQUp0TkRMU0pLb2NoQ0VxS1FoM3ZJX3Yzb3NISUotSGsxT1kzcEpLU3ZVZWh0Nm1rZXpWUEQ4VElMZy0yZWJtRkkzZU5hWFZaaXN2UmU5UU5qOGd2cldaS0pKODMyTmZDbWpBY0s5ZlBnMmp0cUZiYndNZWItTzFlOFkwTkE?oc=5",
    "source": "FXStreet",
    "date": "2026-12-18T14:05:10Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "bd75eff51ceaec",
-   "title": "Gold Heads for Second Straight Weekly Fall on Hawkish Fed Signals, Dollar Strength - ASHARQ AL-AWSAT English",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcTBSQ3ZocW4wQ2c4VDZ5eGw5X1hxTkM5aWx3MldiWHJiaEFnZnFSNmdfUEktNWtSZzlJaF9KbW9FY0cxdDJfMmRWY0RPMC02bXZobXA4SzJXRE81R25UWnNGbmwxMjRKaE0waWJ6aUNJd1FwOWNjdHFfQzdRc1Vtc1lSWkplTUpOZjNLWnQtOHlOcHg4LW80WFZQSjgtYVBvS2pmQmFGWVpnTDdwM1N4eVJtNnhuQ0FUd0E?oc=5",
-   "source": "Google News",
-   "date": "2026-12-18T14:03:45Z",
    "score": 5,
    "category": "Fed y tipos"
   },
@@ -1189,16 +1199,6 @@
    "source": "CNBC",
    "date": "2026-12-18T13:21:41Z",
    "score": 4.5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "891b9edd36008b",
-   "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower -- Update",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPalRtM0k2UW00aVFvTjdRcFBrRUlLRW5ldnFQQXI5ZDBsUDM5d2IzSWNSV21SU3l2dmJWMXNyZl9pZVRWeEtxZTJRYUVVWVdlWWhXZ0w1S0FCRWZadDIwdHRERHhDUC1POU9sMVd1TGNrQUllYzRuWGpaLUVwbnBzTUwtYVdMdUVwVEthZjQ5eUZZT0ZQanVXWWl1enRhSUt5XzBSLWNhNkNWcUI5WnlpVUN5NnprajV1bEhRMA?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-18T13:21:28Z",
-   "score": 7,
    "category": "Tecnológicas"
   }
  ]
