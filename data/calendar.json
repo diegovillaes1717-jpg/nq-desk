@@ -525,9 +525,9 @@
    "actual": "56.4",
    "source": "Forex Factory",
    "type": "Encuestas de consumidores",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-18T15:13:56Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-18T15:13:56Z"
   },
   {
    "id": "e4b3b3c60929fd",
@@ -546,7 +546,7 @@
    "_tried_at": "2026-12-18T15:13:56Z"
   }
  ],
- "fetched_at": "2026-12-18T15:03:56Z",
+ "fetched_at": "2026-12-18T15:33:47Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
