@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-18T16:00:11Z",
+ "updated_at": "2026-12-18T16:06:37Z",
  "items": [
+  {
+   "id": "53651bec0867c7",
+   "title": "Bowman, Opening Remarks",
+   "summary": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "source": "Fed · Discursos",
+   "date": "2026-12-18T16:00:00Z"
+  },
   {
    "id": "a733fd29c73a7c",
    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -170,14 +178,6 @@
    "date": "2026-11-10T20:30:00Z"
   },
   {
-   "id": "8dff82acb990d3",
-   "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-   "summary": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
-   "link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-   "source": "Fed · Discursos",
-   "date": "2026-11-10T09:00:00Z"
-  },
-  {
    "id": "828729079c6201",
    "title": "Federal Reserve issues FOMC statement",
    "summary": "Federal Reserve issues FOMC statement",
@@ -323,62 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto debido a una inflación persistente y un crecimiento económico sólido impulsado por la inversión tecnológica. Los funcionarios señalan que la prioridad sigue siendo controlar las presiones inflacionarias ante un mercado laboral fuerte.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico más fuerte. Los oficiales advierten que vigilarán de cerca las presiones inflacionarias y el ritmo del gasto en inversión tecnológica.",
   "tono": "Halcón",
   "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
   "puntos": [
    {
+    "fecha": "18 dic",
+    "quien": "Bowman",
+    "titulo": "Condiciones económicas regionales fuertes",
+    "resumen": "Se destaca un fuerte crecimiento del empleo y la actividad manufacturera en Arkansas, con un mercado laboral ajustado.",
+    "impacto": "Bajo"
+   },
+   {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Subida de tipos y enfoque en la inflación",
-    "resumen": "Apoyó la subida de tipos de un cuarto de punto en la última reunión del FOMC debido a una inflación elevada y persistente, destacando que vigilará la inversión en inteligencia artificial y la energía.",
+    "titulo": "Subida de tipos y persistencia inflacionaria",
+    "resumen": "Se explica la reciente subida de tipos de 1/4 de punto en el FOMC debido a presiones de precios persistentes y un crecimiento económico acelerado.",
     "impacto": "Alto"
    },
    {
-    "fecha": "11 dic",
-    "quien": "Cook",
-    "titulo": "Estabilidad financiera y nueva tecnología",
-    "resumen": "Señaló que la estabilidad financiera es un proceso de mejora continua, especialmente en un contexto de cambios tecnológicos acelerados que están remodelando el sistema financiero.",
+    "fecha": "14 dic",
+    "quien": "Bowman",
+    "titulo": "Actualización sobre supervisión y regulación bancaria",
+    "resumen": "Testimonio sobre los avances en la modernización de la regulación bancaria y la reforma de los requisitos de capital.",
     "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
     "titulo": "Comunicado y proyecciones del FOMC",
-    "resumen": "La Reserva Federal publicó su comunicado oficial y las proyecciones económicas actualizadas tras la reunión de política monetaria.",
+    "resumen": "La Reserva Federal publica su decisión oficial de política monetaria y las proyecciones económicas de la reunión de diciembre.",
     "impacto": "Alto"
    },
    {
     "fecha": "24 nov",
     "quien": "Fed",
-    "titulo": "Actas de la tasa de descuento",
-    "resumen": "Se publicaron las actas de las reuniones del consejo sobre la tasa de descuento correspondientes a finales de octubre.",
+    "titulo": "Actas de reuniones de la tasa de descuento",
+    "resumen": "Se publican las actas de las reuniones sobre la tasa de descuento de octubre.",
     "impacto": "Bajo"
-   },
-   {
-    "fecha": "20 nov",
-    "quien": "Cook",
-    "titulo": "La economía estadounidense en el contexto global",
-    "resumen": "Discurso sobre la situación económica de Estados Unidos en relación con la economía global en la conferencia del Banco Central de Chile.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "20 nov",
-    "quien": "Waller",
-    "titulo": "Observaciones iniciales en el College Fed Challenge",
-    "resumen": "Comentarios introductorios ofrecidos en la Junta de Gobernadores de la Reserva Federal.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "19 nov",
-    "quien": "Jefferson",
-    "titulo": "Política monetaria ante shocks complejos",
-    "resumen": "Debatió sobre la gestión de la política monetaria en un entorno de shocks frecuentes y complejos en una conferencia en Brasil.",
-    "impacto": "Medio"
    }
   ],
-  "que_vigilar": "No hay próximos eventos o citas de la Fed programados en el calendario actual.",
-  "sig": "1ec98f210c5063",
-  "generated_at": "2026-12-18T14:29:39Z"
+  "que_vigilar": "No hay próximas citas o datos de la Fed programados actualmente en el calendario.",
+  "sig": "92660b355c5647",
+  "generated_at": "2026-12-18T16:06:51Z"
  }
 }
