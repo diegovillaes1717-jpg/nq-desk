@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:56:36Z",
+ "updated_at": "2026-12-19T12:01:34Z",
  "items": [
   {
    "id": "99b92ef39ec03d",
@@ -832,6 +832,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "a11f449b65f8a4",
+   "title": "Stocks Mixed on Disappointing Micron Earnings",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRGRkZ1lRYmN3VzMxX05LWnJ2LV9Fb2ZMNS00T0RMRkRXbXpMOE4yTEZtVXJPTjQ1ZGlHMTlleV84eXJlZzlGcFZFTUxjUmVRd2hrTDlfR2FHV0JKTTVvRk1HMTJmWVNRc3BQWXRSSzBPTjYwMWJxcHJxdHRyWTQ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-19T00:27:00Z",
+   "score": 3,
+   "category": "Mercado"
+  },
+  {
    "id": "1ef23a6b450fcf",
    "title": "Stocks close higher for third day but Micron weighs on chip rally",
    "summary": "",
@@ -920,6 +930,16 @@
    "date": "2026-12-19T00:09:58Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "2fbfcdd01e49a3",
+   "title": "Tariffs, investment, and the missing trade collapse",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVEJKQjE3MUY3UHA2YUFQaDg5ZVlJWF8tZk5nUUhnZGRPNFYyeTdQeFJnVG52NHdQdm56UFZMVWNObXdwaDdhTnQ3MXRwRDZCZkhkYzBENFllNHVWSVdsQWtsUWYzWUxTY1hRYlRiVldHM1gwcWo4MG5leXZPb3lZSEFn?oc=5",
+   "source": "CEPR",
+   "date": "2026-12-19T00:03:25Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "91c79263a232dc",
@@ -1132,21 +1152,21 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "4228d22786dedc",
-   "title": "Gold resumes sharp slide on Fed rate-hike outlook",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1pHeHp6cEU0blNMc1RBYXd5cDY0MTRaTHdWQmQyVkV5YWppX202bm44Y0JwQlI4eldCb3o2Smdrb2lzb0RmVFZyaHhIdEpEUVRZN0NhUGtwM0Z1ZEJmdXpHajUtTjBmeHVBbEVPcW9JVDNoRkhyeXpVSkUtblRiNG1wV05CdWtLeVRrVmtucUtubWVoZ0FBRVRwQnVfRGVBVmJjazZ0cnhyai1SVllsYTZn?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-18T22:40:19Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "b7e63e00d25111",
    "title": "Gold resumes sharp slide on Fed rate-hike outlook (GLD:NYSEARCA)",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN09kb3lPYXRyQkpReEFuRWJNQjUwR3NTZkhmOTBvRGRfV0c2VnZQTFNCeThrNW9aOTRha1ZtNlpVWHhlb1p1Uy1MUnBpbU9vam9qbXVfZFNIbHA5TVJSM0s5SDJqMFFOOGl5a2Y5TDdVTUQyc3pwU3FQbGZkeWlOcjhtUFlyYzJuU0Zzd2FBYmc?oc=5",
    "source": "Seeking Alpha",
+   "date": "2026-12-18T22:40:19Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "4228d22786dedc",
+   "title": "Gold resumes sharp slide on Fed rate-hike outlook",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX1pHeHp6cEU0blNMc1RBYXd5cDY0MTRaTHdWQmQyVkV5YWppX202bm44Y0JwQlI4eldCb3o2Smdrb2lzb0RmVFZyaHhIdEpEUVRZN0NhUGtwM0Z1ZEJmdXpHajUtTjBmeHVBbEVPcW9JVDNoRkhyeXpVSkUtblRiNG1wV05CdWtLeVRrVmtucUtubWVoZ0FBRVRwQnVfRGVBVmJjazZ0cnhyai1SVllsYTZn?oc=5",
+   "source": "TradingView",
    "date": "2026-12-18T22:40:19Z",
    "score": 4,
    "category": "Fed y tipos"
@@ -1180,26 +1200,6 @@
    "date": "2026-12-18T22:31:09Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "3ae5574ee52099",
-   "title": "S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5YzhXSnZiOVZiQkVpbzhHLTE1cXB5elZicFlHYlFvOVVYU2dQSi1LS21nSjBxM1NXcFltTm5jdkNkMnpkenpqWUtiNTB1OTNWWUoyT1NyR1htWTZGR0hnQUQxZVJZVFdMamJZ?oc=5",
-   "source": "CEO Economy",
-   "date": "2026-12-18T22:30:00Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "0ba41970f0d9ed",
-   "title": "Nvidia: We Had No Choice But to Bring Back Our Philandering CEO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY29vanVqSnlqakRHdDBIQ3BXWnJaY1FZLTRLU2VHOC1fbWZVQW9EeGc1MlpTaXc2N1F1My16TkhiTFBmeGlqM1ppYVdfUWhHWWtsak4xYkljZDlpUHZRRzZYVmN4ODVWajRLcGJ5QlVFNDRONWdJajloM3hKemRWcGhXYUY3X05SS3ZJNW5qUHp1TTBOTDM1SQ?oc=5",
-   "source": "Gizmodo",
-   "date": "2026-12-18T22:23:33Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
