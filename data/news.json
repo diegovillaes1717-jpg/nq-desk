@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:08:45Z",
+ "updated_at": "2026-12-19T00:13:30Z",
  "items": [
   {
    "id": "65a03d320e9002",
@@ -10,6 +10,16 @@
    "date": "2026-12-19T00:01:48Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "0b261e31074cfa",
+   "title": "US Fintech Weekly: Fiserv Expands Amex Pact and Quantum Defense as Inflation Pressures Lenders",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPc1lOUlBwMkp0ZHNaUS1BejFrUy1McWV4UnpoNXVOc21hRUZZSzd1X1UyQ1RTMUtYU0tIWDlWQlpZSm42VlBjb1l5OWxYYXRIa0Z1NWYzMVNBc0ZMNmJFMDl4VnBtaV91RWRoVjNBQktZRFFneXdPQzNpTTNJenpoTDhpaW04SU82NWJuLWk0M3ByTmg0NDlyd0g4MUZiT2NSeUJSaVpDTU5BckpxbGRxUVVQY2NBNnFVVUJ4TG11eVF1MmhnRFJ1T2ZneEtmUzBzNVdHX0VHTXJoRl9PeDFDUUdWZ1J5cVJPd1E?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-18T23:51:36Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "db7479b74f835c",
@@ -40,6 +50,16 @@
    "date": "2026-12-18T23:27:43Z",
    "score": 6,
    "category": "Macro"
+  },
+  {
+   "id": "3ab7c0f598182b",
+   "title": "NY Fed chief flags further tightening, warns AI boom is stoking inflation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xZ1Rncnp0UTd3SWpVaERqbF91cDN1WUJmRkt5UDF0czRjVDZiX0JBVUpjZzkyQkgxR2tfREc1QkdSZDRhMXA2THVJTzZrZWVjTjEzMDJVaw?oc=5",
+   "source": "헤럴드경제",
+   "date": "2026-12-18T23:15:51Z",
+   "score": 11,
+   "category": "Fed y tipos"
   },
   {
    "id": "7a40cb5525fece",
@@ -90,6 +110,16 @@
    "date": "2026-12-18T23:01:26Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "d0775d02f8e4db",
+   "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+   "source": "Bloomberg",
+   "date": "2026-12-18T23:00:57Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "bf1d7fa51d0f93",
@@ -532,6 +562,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "963cf2131e1545",
+   "title": "US stocks rally toward the finish of their best 3-day stretch since two Aprils ago",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQmpROU9sb3U3dTJfdWVmNjliendRbHE1R0pDVWhaN3hFaTdYdW5RSW9VNGtfaEg2dXlCMWNEbVhienlnTGRyUlJWcW8yZ1VkdDBkTU9LYlU3VEFUOXU5bkhLbUpHVTRVMU9SWTMwb3VMSklzNFUxeENPUkJNNk1nRjhsS0stMm93MjBrcERFbHFkbDEwOC1vblYyYkNIMUI0UmhZV2JBN3RmbnZXdUk4RmNGcVZIamZpRENBbXRSVTJKbTFlMU40TzBpNHFZRUd0bnAyOVVNdVdUSHN1dlh4cUJCMXJVd1YzX3kzZ3c4NkdISlZqUjI4?oc=5",
+   "source": "The Globe and Mail",
+   "date": "2026-12-18T20:48:03Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "03327a64a49fcf",
    "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
    "summary": "",
@@ -572,8 +612,8 @@
    "category": "Macro"
   },
   {
-   "id": "0b2f0d8543ead4",
-   "title": "NY Fed's Williams: AI Spending Lifts Prices and Likely Means Higher Rates",
+   "id": "415b878136d230",
+   "title": "NY Fed's Williams: AI Spending May Raise Rates",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTdTVTRfaWpPNVFsNERZN3l0OU1ac0RZSDBQWGptOUJvWjBUbndiXzduQkRtNlNIbzFBcFA0RW5qYnRuUVRYUHEyZ0IyMzh6VTRpUU1FVW84aFdvajdGNFZYTV9LS3J6a2dIeXR1T3o2Sk1zM1hIcHozekNaWHhWQnUtQjdsd2MwLW1BOFpXNlg?oc=5",
    "source": "Briefs Finance",
@@ -582,8 +622,8 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "415b878136d230",
-   "title": "NY Fed's Williams: AI Spending May Raise Rates",
+   "id": "0b2f0d8543ead4",
+   "title": "NY Fed's Williams: AI Spending Lifts Prices and Likely Means Higher Rates",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTdTVTRfaWpPNVFsNERZN3l0OU1ac0RZSDBQWGptOUJvWjBUbndiXzduQkRtNlNIbzFBcFA0RW5qYnRuUVRYUHEyZ0IyMzh6VTRpUU1FVW84aFdvajdGNFZYTV9LS3J6a2dIeXR1T3o2Sk1zM1hIcHozekNaWHhWQnUtQjdsd2MwLW1BOFpXNlg?oc=5",
    "source": "Briefs Finance",
@@ -832,6 +872,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "de0e62b15007af",
+   "title": "Beyond NVIDIA: 1 Beaten-Down AI Stock That Could Soar in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTy1OanZqMC03RnBQZ1BzenhIV2c0U0F1d2NaaHpuZ0J1X29MWHFNS2tHZWJ1bWJhdDhGb09zdE9XcDB0cHdXYXAwSkNUTURUTjNYZ0lEZHBqeWQyQTNuRzdhSkZLazF2RjhOdy14NDZYNUxxQmxGTjBpU0Y4eTZwRnlfYTZLMDZETUlXVzZ2Rk5iLUVPTWUtSU9ZaW9mdjloRnFV?oc=5",
+   "source": "Zacks Investment Research",
+   "date": "2026-12-18T19:31:22Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "8dd1e355fe6b8f",
    "title": "Will the Fed Have to Keep Raising Rates Next Year? Hammack Sees \"Several More Hikes,\" Goolsbee Worries AI Boom Is Fueling Inflation",
    "summary": "",
@@ -957,16 +1007,6 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
    "source": "WSJ",
-   "date": "2026-12-18T19:00:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "de0e62b15007af",
-   "title": "Beyond NVIDIA: 1 Beaten-Down AI Stock That Could Soar in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDBFMk4wdUI3S0Q5YXBTZnFpa0czTktQMjhJSmFjQldGcjJ0RG1UclVmZll1dXQxeS1RMmFYcldOZHFuTlJzNTJzczR2Z1RSa2FrTzNkVUYza2ZuR3dvYXRaWEcxaUtWSjk4cUY0SUF6TmhZaHpWM2owUUhUY3Fob0c1NDNEcWE2QXQzYg?oc=5",
-   "source": "Nasdaq",
    "date": "2026-12-18T19:00:00Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -1160,46 +1200,6 @@
    "date": "2026-12-18T18:14:00Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "86e34bec2bd782",
-   "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDFBT3NZSnR0WHVMcHhyM2treXhmXzNkMGlZYlh0TjY5N2ZIMllBRTNVZGpaa0cyYkN4eDQyWHNlbTAzcnNKUXNYMWo3Wng2OERqdlZNUmIxR3lPZ3FVT2lkQjJqUUh5b3JJcUp1bW5PeUg1S3YxUW1kZVJJbkNwT2hFd0JvVXFZYUFVOTVFZGVDVVp0aThkMFFqT0JuVzhWUkdneTlIZy1hY1MzdzZXdWpwdUhyNEQ5c0ZSbVozemNaZHg1Q0U3SlRwU2s2R1Z6empRUWpxZTFCMGFLQmFncDdobGhhTkgtWlRNYw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18T18:13:07Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b32b47b3562f30",
-   "title": "Fidelity Nasdaq Composite Index ETF (ONEQ) ETF Price and Holdings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFRFRENPaGczMXBVOTkyb29FVzJ3cWZ5QzZjc2E2dFpfZGdWLTYweWRaU05yekk1dHJ2VWhzcXQxLVZQYi1LSW16aXRud2JnTkljQklBajZmaWIyUjdVejV1U3BLYnhIRGtOWVBUanVWLWFma0Qwbk5CNWQxWmNZbVhCSFRPZml5ZnpKdGNVd3ZSVFY1VGVhYg?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-18T18:09:40Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "776d58539d1ae7",
-   "title": "CES Focuses on AI Across Industries as CTA Seeks Federal Rules",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1FpWE0yekxmVjlkNDFLY3lBUmxVeTk0YVphdG1SbFlqQTFRMm5ZNE9sNm1OQkV0V1o2ZDVsU2hVZ0NhMjhlSWduR2w4NmpwZnFMZ3hkRVpuN2hJdlpTWWtCVmZhaFZQWmIyXy1DVGU3aWVWdUI1RmVqLW9uVng3cklPVjNDTlFrbzUxNE81VkN4WkhuSlE?oc=5",
-   "source": "JournalArta",
-   "date": "2026-12-18T18:06:32Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1c58b6b6de500e",
-   "title": "Cleveland Fed’s Hammack expects a few more rate hikes in 2027, while stocks rallied and Treasury yields rose.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0F4UFhIU19DOFZabGlUT2d6U3hYSEE0VG5vR3NjaVg0clQtdjVmMmZyQWJMLTA1ejkzSkd0RmQ5YzZWbFpWZDIxb1AxSmJQTmN0bHZYUGJlbmtNemlEaU83Q0NNOEJJNnk3R1hjeVZWS0RPZmVObVhwSHR0RjZDSWN6OVR2Y2gxRTJaVHNJRTNEOVlrUlJOY0dwVWEtUQ?oc=5",
-   "source": "Pluang",
-   "date": "2026-12-18T18:05:40Z",
-   "score": 9,
-   "category": "Fed y tipos"
   }
  ]
 }
