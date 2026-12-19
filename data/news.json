@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T01:01:12Z",
+ "updated_at": "2026-12-19T01:05:57Z",
  "items": [
   {
    "id": "9ab8c5e28983ef",
@@ -15,9 +15,9 @@
    "id": "3f44fae4c20de4",
    "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONFp2SXhDZjhQUFBieE9CbE1tV3kxcmFvUktyemRXZXh3dGpTSlg5UXk0bVRYYUdOMWw0NkFleEo4RFgtME1fN1pFQ3VGNVNjQnRYZTNfNVNWQ2FnM3BqaGdHWjZoYmV2WjdUeGh3WmJ5cXR1eDRaYzNDQWRxQ1g0c2hZUjFLNWRseElaLUlzYnJYOVBnU1o5YzYxV250MUY5Tl9SZkJ2Wjh6N1JoMi1EY1U1VWVoWXpTclV4b1dSeGxIZW5CdU5vdTBuV3JnRW8?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-19T00:33:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0oySFpKWUh4aGUtXy04bllrQjM4Z1U5UThfamE0UUtWT2o0YnhfQTI4Q2p1blhyVk9uRG5odVV5MTlBU19xdS1EMHd5TDc2U1VaVDB2cUszSlA3TnVHazZGOWpWRWxEY0ktMkNOQVZuSzcwbndoRVU1V21kS2ZNNVNuZldSOFZzZGVlWmEzajVvdDhreXc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-19T00:53:00Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -99,6 +99,16 @@
    "source": "Foreign Policy Journal",
    "date": "2026-12-18T23:44:00Z",
    "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "bf4fefa711866a",
+   "title": "CBO’s GDP and Interest Rate Projections",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa3ljM3hFV2g0Si0wZWpVLTB0VzFLQlpickpacnZKWS1CSFFqRTNMY0gwMW5TQlRHcWhEMEdIOC1RbGlBU3NHSWJGUG16ZGIzME5fWmhSZC1WcW9VUlN2VXBXV2IyS2M0cjlnUUdVOXk0TFZwdUxHVHVhV3A5bERkMDN4VDVVZw?oc=5",
+   "source": "Econbrowser",
+   "date": "2026-12-18T23:43:13Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -292,16 +302,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "f838ad9245d585",
-   "title": "Apple and 4 More Stocks Get Analyst Attention",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXdxanFFUXpleDlfRzVWWHo0bFBFeTNGdXhOd3JFdjN2OUQ1a3I3dElyQW1kTjhHaTBtWC1xMkRjaDRUV0JJYjhBZXdFOElFdS1FOUs3RXBlNmRJbzduRzUxdGtDelFyc3ZiVnBmb2NOZFJ0Mmo5WTVOSmh4emF5VVU1Mk5ocHlHVWluR3ZLZFM?oc=5",
-   "source": "Barron's",
-   "date": "2026-12-18T22:34:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "a11f449b65f8a4",
    "title": "Stocks Mixed on Disappointing Micron Earnings",
    "summary": "",
@@ -310,6 +310,16 @@
    "date": "2026-12-18T22:34:00Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "f838ad9245d585",
+   "title": "Apple and 4 More Stocks Get Analyst Attention",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXdxanFFUXpleDlfRzVWWHo0bFBFeTNGdXhOd3JFdjN2OUQ1a3I3dElyQW1kTjhHaTBtWC1xMkRjaDRUV0JJYjhBZXdFOElFdS1FOUs3RXBlNmRJbzduRzUxdGtDelFyc3ZiVnBmb2NOZFJ0Mmo5WTVOSmh4emF5VVU1Mk5ocHlHVWluR3ZLZFM?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-18T22:34:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "190a7927734c08",
@@ -1188,16 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFRmNWZFSFVQakk3dFlIaTZaaGpxLXNaREZ5NmlobGo3UENiaU9WemZmd1oxR0x2NndBQzB0cHhrSzVNT1ZtWTBrSVcwMEhNTWlZc2xKVnNHVUtqS1pvcEtHdWVTSW50d3p1MEVZdGJBLU1aM0gyZXhDTXB0eks1RHZVaHNiZmZNZWJJdTFxUENPZ1ROZFFPUXozV21DOWpzMlpTSTM0OVFXSmcxOFl0UjRDb21JY0w5UXZ3MUFDTjNLZlFjSzYyM1dyd1RsUllxQlNfWTNZVjdHdGJxN2c?oc=5",
    "source": "Barchart.com",
    "date": "2026-12-18T18:44:58Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "bad262a8bbab33",
-   "title": "Nvidia Stock Price Prediction 2027: Is the Worst of the China Probe Over?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNek1KYWFUeG5MUko4cjJlYV9MRmpYOE1tTmV5RDNmV0JCUV92djJEU1NsOGd0QUkyZXl5UG5WYVhNcmZIaHFxWnVSSkp0ZFhOVHQ5U2hrMlhwbkktREswQXM3QlhEcGRwNDNqQkU0bDNnYnNaclJ4SlFjelZBVXJCaDVkY1hMUUZuSTJ1N29TaXpNS2s2SzNxX0xVdXNVdkY3?oc=5",
-   "source": "Coinpaper",
-   "date": "2026-12-18T18:38:47Z",
    "score": 5,
    "category": "Tecnológicas"
   }
