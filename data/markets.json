@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T05:28:35Z",
+ "updated_at": "2026-12-19T05:33:21Z",
  "main": [
   {
    "sym": "NQ",
@@ -94,11 +94,11 @@
   {
    "sym": "YM",
    "name": "Dow Jones (futuro)",
-   "price": 50017.0,
+   "price": 50003.0,
    "prev_close": 48970.0,
-   "d": 2.14,
-   "w": 2.01,
-   "m": -1.64,
+   "d": 2.11,
+   "w": 1.98,
+   "m": -1.67,
    "mode": "pct",
    "market_time": "2026-12-18T21:59:58Z",
    "spark": [
@@ -184,11 +184,11 @@
   {
    "sym": "CL",
    "name": "Petróleo WTI",
-   "price": 81.05,
+   "price": 80.69,
    "prev_close": 81.51,
-   "d": -0.56,
-   "w": 4.99,
-   "m": -1.64,
+   "d": -1.01,
+   "w": 4.52,
+   "m": -2.08,
    "mode": "pct",
    "market_time": "2026-12-18T21:59:53Z",
    "spark": [
