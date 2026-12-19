@@ -37,8 +37,8 @@
    "date": "2027-01-27",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 4.85298,
-   "rev_est": 96690191080,
+   "eps_est": 4.85089,
+   "rev_est": 96665390130,
    "eps_act": null,
    "rev_act": null
   },
@@ -47,8 +47,8 @@
    "date": "2027-01-27",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 0.50687,
-   "rev_est": 29050181190,
+   "eps_est": 0.50146,
+   "rev_est": 29089947860,
    "eps_act": null,
    "rev_act": null
   },
@@ -68,7 +68,7 @@
    "hour": "amc",
    "estimated": true,
    "eps_est": 0.52291,
-   "rev_est": 2674889040,
+   "rev_est": 2674219070,
    "eps_act": null,
    "rev_act": null
   },
@@ -108,7 +108,7 @@
    "hour": "amc",
    "estimated": true,
    "eps_est": 2.49111,
-   "rev_est": 244964608360,
+   "rev_est": 245001670860,
    "eps_act": null,
    "rev_act": null
   },
@@ -157,8 +157,8 @@
    "date": "2027-03-24",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 43.50159,
-   "rev_est": 68063966109,
+   "eps_est": 43.59166,
+   "rev_est": 68548971780,
    "eps_act": null,
    "rev_act": null
   }
@@ -353,5 +353,5 @@
   "sig": "15102d2d51fb16",
   "generated_at": "2026-12-19T04:55:24Z"
  },
- "updated_at": "2026-12-19T01:25:48Z"
+ "updated_at": "2026-12-19T07:28:35Z"
 }
