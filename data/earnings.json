@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general liderado por el sector de chips y semiconductores, destacando las sorpresas positivas de Micron, Costco y Nvidia. El mercado ha reaccionado de forma favorable en estos valores gracias a la fuerte demanda de inteligencia artificial, impulsando al Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un comportamiento mixto, destacando sorpresas positivas en gigantes como Nvidia y Micron, pero con caídas notables en Meta y Google. El mercado ha reaccionado con volatilidad y selectividad, castigando a los valores con previsiones más débiles mientras premia la fortaleza en IA.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "MU",
-    "titulo": "Micron supera estimaciones",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, con una sorpresa positiva del 3.9%. La acción y el sector tecnológico recibieron un impulso alcista.",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Presentó un beneficio por acción de 39.93 frente a los 38.44 estimados, impulsado por recompras y optimismo en semiconductores.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
     "empresa": "COST",
     "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un BPA real de 5.66 superando los 4.94 estimados, logrando una sólida sorpresa del 14.5% y generando buenas revisiones en el mercado.",
+    "resumen": "Registró un BPA de 5.66 superando el 4.94 esperado, apoyado por mayores ventas y clientes acumulando provisiones.",
     "resultado": "Supera",
-    "impacto": "Bajo"
+    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "ADBE",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con lo previsto por el mercado.",
-    "resultado": "En línea",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "Obtuvo un BPA de 6.38 superando ligeramente los 6.32 estimados, manteniendo una reacción estable en el mercado.",
+    "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "AVGO",
-    "titulo": "Broadcom impulsa guía de IA",
-    "resumen": "Presentó un BPA real de 3.91 superando ligeramente los 3.83 estimados. Su fuerte crecimiento en chips de IA impulsó sus previsiones futuras y el optimismo bursátil.",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Presentó un BPA de 3.91 frente al 3.82 estimado, con un fuerte crecimiento en chips de inteligencia artificial que impulsó su cotización posterior.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "NVDA",
-    "titulo": "Nvidia bate previsiones",
-    "resumen": "Obtuvo un BPA real de 2.68 frente a los 2.48 estimados, superando en un 8.3% gracias a la sostenida demanda de chips de inteligencia artificial.",
+    "titulo": "Nvidia bate estimaciones",
+    "resumen": "Reportó un BPA de 2.68 superando los 2.47 previstos, aunque la acción ha sufrido correcciones posteriores en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y un bloque fuerte encabezado por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda sostenida de infraestructura de inteligencia artificial ante los reportes de las grandes tecnológicas de enero.",
-  "sig": "8215ef1df63e5b",
-  "generated_at": "2026-12-19T17:03:39Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y el grueso de grandes tecnológicas a finales de ese mes.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos por IA y la evolución de los márgenes en los gigantes tecnológicos durante la próxima temporada de resultados.",
+  "sig": "8484d8f700656a",
+  "generated_at": "2026-12-19T20:06:15Z"
  },
  "updated_at": "2026-12-19T19:37:18Z"
 }
