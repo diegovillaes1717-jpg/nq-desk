@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general con batidas notables en gigantes como Nvidia, Micron y Costco, impulsando el optimismo en el Nasdaq. El mercado ha reaccionado de forma positiva a la fuerte demanda de chips de IA y a las sólidas ventas del sector minorista.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron solidez en chips y consumo, superando estimaciones en Nvidia, Broadcom y Micron. El mercado ha reaccionado con alta volatilidad en semiconductores, destacando un fuerte rally en Broadcom y rebotes en Nvidia tras dudas iniciales.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y apoyando el rally del sector.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco bate expectativas",
-    "resumen": "Registró un BPA real de 5.66 frente a los 4.94 estimados, superando por un 14.5% gracias a unas ventas fuertes y provisiones.",
+    "empresa": "Micron",
+    "titulo": "Supera previsiones de beneficio",
+    "resumen": "Reportó un BPA de 39.93 frente a los 38.44 esperados, logrando una sorpresa positiva del 3.9%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe cumple estimaciones",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con lo previsto con una sorpresa del 0.8%.",
+    "fecha": "10 dic",
+    "empresa": "Costco",
+    "titulo": "Sólido beneficio impulsado por consumo",
+    "resumen": "Batió ampliamente con un BPA de 5.66 frente a 4.94 estimados (+14.5%), apoyado por un aumento del 26% en ganancias.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "Broadcom",
+    "titulo": "Fuerte impulso por chips de IA y rally del 20%",
+    "resumen": "Superó estimaciones con BPA de 3.91 vs 3.83 proyectados y sus sólidas guías para 2027 dispararon la acción un 20%.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados en línea sin sorpresas",
+    "resumen": "Presentó un BPA de 6.38 frente al estimado de 6.33, cumpliendo con las previsiones del mercado con una leve sorpresa del 0.8%.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom sube con fuerza",
-    "resumen": "Presentó un BPA real de 3.91 frente a 3.83 estimados, impulsado por el fuerte crecimiento en chips de inteligencia artificial.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
     "fecha": "17 nov",
-    "empresa": "NVDA",
-    "titulo": "Nvidia supera previsiones",
-    "resumen": "Cerró su trimestre con un BPA real de 2.68 frente al 2.48 esperado, superando en un 8.3% y reavivando el interés en el sector de chips.",
+    "empresa": "Nvidia",
+    "titulo": "Bate expectativas en plena volatilidad",
+    "resumen": "Reportó un BPA de 2.68 frente a 2.48 estimados (+8.3%), viviendo gran volatilidad en el precio antes de rebotar con fuerza.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Netflix el 21 de enero de 2027 y ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de la demanda de chips de IA y la guía de ingresos para el próximo trimestre en las grandes tecnológicas.",
-  "sig": "7d3373fcdc286c",
-  "generated_at": "2026-12-19T07:57:28Z"
+  "proximos": "La nueva temporada arranca el 21 ene con Netflix, concentrando su mayor impacto el 27 ene con Microsoft, Meta, Tesla y ASML, y el 28 ene con Apple.",
+  "que_vigilar": "Vigilar si el gasto en infraestructura de inteligencia artificial sostiene el crecimiento de ingresos y justifica los múltiplos de valoración de las grandes tecnológicas.",
+  "sig": "ad9c50ad6cf29f",
+  "generated_at": "2026-12-19T10:58:16Z"
  },
  "updated_at": "2026-12-19T07:28:35Z"
 }
