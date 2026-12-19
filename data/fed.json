@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T16:06:10Z",
+ "updated_at": "2026-12-19T16:10:56Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,48 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico más fuerte. Los oficiales advierten que vigilarán de cerca las presiones inflacionarias y el ritmo del gasto en inversión tecnológica.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés 0,25 puntos en su última reunión de diciembre debido a una inflación persistente y un crecimiento económico fuerte. Los funcionarios destacan que la prioridad sigue siendo controlar las presiones de precios ante un mercado laboral sólido.",
   "tono": "Halcón",
-  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
+  "tono_explicacion": "Tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Condiciones económicas regionales fuertes",
-    "resumen": "Se destaca un fuerte crecimiento del empleo y la actividad manufacturera en Arkansas, con un mercado laboral ajustado.",
+    "titulo": "Declaraciones sobre la economía local y regulación",
+    "resumen": "Se destacó la fortaleza económica y del empleo en Arkansas, manteniendo el foco en la supervisión bancaria y la gestión de riesgos.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Subida de tipos y persistencia inflacionaria",
-    "resumen": "Se explica la reciente subida de tipos de 1/4 de punto en el FOMC debido a presiones de precios persistentes y un crecimiento económico acelerado.",
+    "titulo": "Perspectivas de política monetaria y tipos",
+    "resumen": "Se confirmó el apoyo a la reciente subida de tipos de 0,25 puntos para combatir una inflación persistente, vigilando de cerca la evolución energética y las inversiones tecnológicas.",
     "impacto": "Alto"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Actualización sobre supervisión y regulación bancaria",
-    "resumen": "Testimonio sobre los avances en la modernización de la regulación bancaria y la reforma de los requisitos de capital.",
+    "titulo": "Testimonio sobre supervisión y regulación",
+    "resumen": "Actualización sobre la modernización de la regulación bancaria, la finalización de reformas de capital y el apoyo a las entidades comunitarias.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "11 dic",
+    "quien": "Cook",
+    "titulo": "Estabilidad financiera",
+    "resumen": "Discurso centrado en la mejora continua del análisis de estabilidad financiera.",
     "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado y proyecciones del FOMC",
-    "resumen": "La Reserva Federal publica su decisión oficial de política monetaria y las proyecciones económicas de la reunión de diciembre.",
+    "titulo": "Comunicado oficial de tipos y proyecciones",
+    "resumen": "La Reserva Federal subió los tipos de interés en un cuarto de punto, situándolos entre el 4% y el 4,25%, acompañados de nuevas proyecciones económicas.",
     "impacto": "Alto"
    },
    {
     "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas de reuniones de la tasa de descuento",
-    "resumen": "Se publican las actas de las reuniones sobre la tasa de descuento de octubre.",
+    "quien": "FOMC",
+    "titulo": "Actas de reuniones de descuento",
+    "resumen": "Publicación de las actas de las reuniones sobre la tasa de descuento de octubre.",
     "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "No hay próximas citas o datos de la Fed programados actualmente en el calendario.",
+  "que_vigilar": "Evolución de la inflación y datos de empleo que determinen los próximos pasos sobre los tipos de interés.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-18T16:06:51Z"
+  "generated_at": "2026-12-19T16:11:05Z"
  }
 }
