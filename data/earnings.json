@@ -305,29 +305,29 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuerte protagonismo del sector de semiconductores e inteligencia artificial. Empresas clave como Nvidia, Broadcom y Micron superaron expectativas, impulsando al mercado y renovando el apetito por el riesgo en el Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general liderado por el sector de chips y semiconductores, destacando las sorpresas positivas de Micron, Costco y Nvidia. El mercado ha reaccionado de forma favorable en estos valores gracias a la fuerte demanda de inteligencia artificial, impulsando al Nasdaq.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Micron presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones del mercado.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco reporta sólido incremento",
-    "resumen": "Costco superó ampliamente las estimaciones con un BPA de 5.66 frente a 4.94, generando optimismo en los inversores.",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, con una sorpresa positiva del 3.9%. La acción y el sector tecnológico recibieron un impulso alcista.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Reportó un BPA real de 5.66 superando los 4.94 estimados, logrando una sólida sorpresa del 14.5% y generando buenas revisiones en el mercado.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
     "fecha": "09 dic",
     "empresa": "ADBE",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Adobe reportó un BPA real de 6.38 frente al estimado de 6.32, mostrando estabilidad en sus resultados.",
+    "titulo": "Adobe cumple expectativas",
+    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con lo previsto por el mercado.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
@@ -335,23 +335,23 @@
     "fecha": "09 dic",
     "empresa": "AVGO",
     "titulo": "Broadcom impulsa guía de IA",
-    "resumen": "Broadcom superó ligeramente las estimaciones con un BPA de 3.91 y elevó su guía de chips de IA para 2027.",
+    "resumen": "Presentó un BPA real de 3.91 superando ligeramente los 3.83 estimados. Su fuerte crecimiento en chips de IA impulsó sus previsiones futuras y el optimismo bursátil.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "NVDA",
-    "titulo": "Nvidia bate expectativas",
-    "resumen": "Nvidia reportó un BPA real de 2.68 frente a los 2.48 estimados, impulsada por la fuerte demanda de chips.",
+    "titulo": "Nvidia bate previsiones",
+    "resumen": "Obtuvo un BPA real de 2.68 frente a los 2.48 estimados, superando en un 8.3% gracias a la sostenida demanda de chips de inteligencia artificial.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán en enero de 2027, destacando Netflix el 21 de enero y Microsoft junto a Meta el 27 de enero.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes de beneficio en semiconductores y la evolución de la demanda de inteligencia artificial en las próximas presentaciones.",
-  "sig": "8f3a0a4a0b0383",
-  "generated_at": "2026-12-19T14:02:15Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y un bloque fuerte encabezado por ASML, Meta y Microsoft el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda sostenida de infraestructura de inteligencia artificial ante los reportes de las grandes tecnológicas de enero.",
+  "sig": "8215ef1df63e5b",
+  "generated_at": "2026-12-19T17:03:39Z"
  },
  "updated_at": "2026-12-19T13:33:25Z"
 }
