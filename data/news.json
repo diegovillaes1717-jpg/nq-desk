@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-20T19:26:39Z",
+ "updated_at": "2026-12-20T19:31:36Z",
  "items": [
+  {
+   "id": "dc2e36b4639c0e",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source": "CNBC",
+   "date": "2026-12-20T19:30:58Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "9fb9af3d9d3e9a",
+   "title": "S&P 500 Futures Rise 1.53% to 7,372 as the AI Rebound Lifts Wall Street: What to Expect Before PCE Inflation and the Christmas Week",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd3FSNFF6R2I1djlnSUlBcGJ3N0ZscWZuVVcyaGNjMjZjVFczaXZMb0xlZ2RCaUhuYkN6TWVrUXFlcG05WUtqZ2JyUVhYOVRNVDRYZUY5VThGUEtSdzZMc0NpVFEyY2lvcEYxdDkzbHBTenBsUFRNSHJBbUk1ZVZ6bi1YakNjWi1yQlluZHRjdTRpeWw1UVBFNE5sWERDWTJWU05YTFBwWHVEVWxzUmRLZHpOTG5DSXItV3NnRXE5Q185MnBIZ2dibV8yTHl5RVFVbE1GUFZfUThBQ0poSTJQLUpMbk1EMXZ5T1JkbWt1enM2T3hhUUk4?oc=5",
+   "source": "BBN Times",
+   "date": "2026-12-20T19:13:45Z",
+   "score": 9,
+   "category": "Macro"
+  },
   {
    "id": "12ff710f5baa1a",
    "title": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows",
@@ -22,6 +42,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "6fed7f008adbc8",
+   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWRiRlk0NEdWM0lGWmNXZWpJOGdtZ1poMTBvLXY1UE45YTlpZUJ4UHZsNXlIQWVaU2FWNzRaYk5wdlNjZ3IyQVFQcnZwWDZXV1E3Tk9Za24zenZzSlFLNjV2MXZXb3Y1eDZaN1had0E1THZTOFFjeEdBRE91Z1E0TEdBX0xXczRETlJyWVZUYw?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-20T19:05:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "150f9ca6d5076d",
    "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
    "summary": "",
@@ -30,16 +60,6 @@
    "date": "2026-12-20T19:00:00Z",
    "score": 8,
    "category": "Macro"
-  },
-  {
-   "id": "6fed7f008adbc8",
-   "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkVna3NnRzVuY3YwV3VSWmxFUGp6NmRwZUFrR3llY1o2QVI2WEVxZkJOQXhza0luZFotdV8wQmUxRnNKYkZuSVVaODJiaFA3Z0NZODJvUmJRSFBtY0hpTmlzNDdYcnFEbDBsLS1PS19hbUIzb3hneDdUdk8ydEJIQnBPWkdGbWFSS0tZLWZVYWFzT21TbnlzbkpCRXNYdC1jN29HTG1IMjJ0WFFH?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-20T18:45:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "d0f04bf333c4c9",
@@ -90,16 +110,6 @@
    "date": "2026-12-20T18:19:40Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "dc2e36b4639c0e",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "source": "CNBC",
-   "date": "2026-12-20T18:19:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "62f55815bbc8d1",
@@ -392,6 +402,16 @@
    "category": "Macro"
   },
   {
+   "id": "a9a32a249c1e80",
+   "title": "Nvidia’s Board Told Congress It Had No Obvious Successor to Jensen Huang. That Keeps the Key-Man Discount in Place",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEhCMFNjSUd6SjRxYjV1NmhJVF95NlV3ejNSemo0akI2Y00xR0ozU2hsT3U1ZHJMQkpxOVNlTkRFZEVMeE1CbmFhSWhyamg1X2pGMnV3SzNER21QLXl0VEVPb3o1SFNCclVyQnZWSzZfb1NIV3l3VEdPQTBYekY0eXBpS29RVjZZVFFJQnVabDI5R19vWUNLeUtlRGJkQXd5YWhkRXVJbzRFdlM0cFNBODd4X29TaHIxNl9iNkFBRExpb2I5ei1GUVNTQXBRZkxLN3VKWg?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-20T15:57:58Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "385a079e43870d",
    "title": "Anthropic Tops $2 Trillion Before Nasdaq-100 Debut",
    "summary": "",
@@ -452,6 +472,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "e5e871b6f3b2ea",
+   "title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGxBaXZYUUNlbjNwZUFTYWtQVW5Jei1rOHc1T0R4N3o1eUVhUF9QNEV2V0JiQmszWlV2dllocWNzUnloVDlfOXkzdklydHVjZ3BqU1o0Nng2bnJWcy1Kc2NNMUpldHJ1M3VPSzhocFJDc1o4T19RY2FLS2kzNnVQUGprSWVoTEJoanhLWFl0VWFHSTdvNjkzMGNUTUdFWHczWVl5cmg0V1F6OGFvY2VlSkltbGUtR0JpLXN0aXVaVFBDalhaLXQyRnVSNmlJQQ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-20T15:19:59Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "5dfda7f20b68a1",
    "title": "Will Interest Rates Go Down in 2027? What the Fed’s Latest Hike Signals",
    "summary": "",
@@ -489,16 +519,6 @@
    "source": "Altcoin Buzz",
    "date": "2026-12-20T15:02:41Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e5e871b6f3b2ea",
-   "title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVVpadGJobTI5U1NKb01XTkFBUFhaVHpqVk9wUDlwTXZqUXpMZENUR1otSy05Z190MXlrTGdMRTN3YVFpemVweXp4d3VwcE9mTFpjR3Atb0tpb29WbERMVHJhQWxMRDlZSUd3SGpOcEdfU0pkX004VTg5OTY1WXBLb2FzSElsSjFLX1JqMmo5bk5GYWFlVEJXa1pxS0g1cWh1Yi11U1NIVVUyMTVYNE1KNGFOemczNEZSMGM4SDZMZVNjQW1RTkluNHcxRFVvNE9xQ1h2bXNTVzNnLVVPS3dNWVB5YkdHaDdBbnZzVmFhUlFWQXo5ZjhIVjZQUTlPU09fS084cQ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-20T15:00:36Z",
-   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -562,16 +582,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "26c0865c2f9c8c",
-   "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2dwMHRzSW5NOE9HbzZOU1lSTjFDdnh4WmV5b3lpWUtSOUpmeGxiakpJbnBHb1FJLWY4aU1iT3doUFRWS0NQcW5JT21iaFJlNS05aU1NSXRsX2JaeUJRSkFtT2Q1TzR3LTFNSU9zZEc5QnlmWFFua2NZbHZZaDV5NjkwbDJoVVNlOFNBSXFqR05ZVGNIYUlZV0ZKMW5VVUJSVkxvLTJ5ZmduRGdZ?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-20T14:32:24Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "7fcdbee68cb2e8",
    "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
    "summary": "",
@@ -600,6 +610,16 @@
    "date": "2026-12-20T14:27:17Z",
    "score": 4,
    "category": "Macro"
+  },
+  {
+   "id": "26c0865c2f9c8c",
+   "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2dwMHRzSW5NOE9HbzZOU1lSTjFDdnh4WmV5b3lpWUtSOUpmeGxiakpJbnBHb1FJLWY4aU1iT3doUFRWS0NQcW5JT21iaFJlNS05aU1NSXRsX2JaeUJRSkFtT2Q1TzR3LTFNSU9zZEc5QnlmWFFua2NZbHZZaDV5NjkwbDJoVVNlOFNBSXFqR05ZVGNIYUlZV0ZKMW5VVUJSVkxvLTJ5ZmduRGdZ?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-20T14:26:15Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "ce7fee52430109",
@@ -1102,6 +1122,16 @@
    "category": "Mercado"
   },
   {
+   "id": "c7e450aa9cf547",
+   "title": "Japan Raises Interest Rates to a 31-Year High: What It Means for the Yen Carry Trade",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tYmJ5Q0FBSXdUbmRxaXRaUUNqLUV5bnNETGlvWXRLTzRKX2xJTWRtelY2S2hZaVFSOFVzY0FfVmZMdGNmNlZOSjVKWThaQ3U0d0hUeTlmOElFeEdKLU9nNnJKc2dnR2dOTzk2VnRTVmxHZm94cFRQdw?oc=5",
+   "source": "Finance Monthly",
+   "date": "2026-12-20T11:26:00Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e5bf7721e88d8a",
    "title": "The Fed has raised rates twice in 2026, and off...",
    "summary": "",
@@ -1152,6 +1182,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "2fd5690b70a823",
+   "title": "Peter Schiff's Debt Warning, Robert Kiyosaki's Crash Call and Trump's Tariffs Reshaping Alliances: This Week in Economy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxON1hGNXpITm5weVdVTHFrTVU3aDBQN1d1bkpROGYwdGhNcVhHdGJLbE9UcW9mXzBsWV94WTdnTXFYTzBzbC1NRk1iRzh5NUFETXQwX01xUHRYTzE0TFMwWC1CYUNFcksxcTVaTEtjWnNxX1UtZ2xKc01tQUF4VHpXTktXc1h3VTY3VlJra1VaTmE3MXFLazVsUW15bnRSM05Id0Q5TmYwSlNpX19yZDBOemlEX0EzY0xSeEJuVWExaEZtU1RUU1BreDJkQVduTW1mbUg2dmhYejdEUEZtYTAwMjBKZURJRERENXhiU0otOUhZVXJoZzhpNkd1NFo5dGVwUFBzUEg4MA?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-20T11:00:05Z",
+   "score": 6,
+   "category": "Macro"
+  },
+  {
    "id": "10008113450f89",
    "title": "Anthropic (ANT) Stock Surges 13% Ahead of Nasdaq-100 Debut. Why Is It Limiting Claude’s AI Research?",
    "summary": "",
@@ -1160,46 +1200,6 @@
    "date": "2026-12-20T10:59:06Z",
    "score": 7,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "a60c34e9dfad33",
-   "title": "Philippine government bond yields fall as BSP cuts inflation forecasts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY2h3UnE0cWQ0ZmJLWFU4cE02a0JLaG5wY3N2dFNJczZlSVQtSUhqZU5ka1czTUJMdmhOMU81dTJpTHJHc29VaFh5TlIteDBray1URFNOTllMbU9kTUR4d3RUOXdDaXJCRTUyVmFpU200TVFITUFSRk5TNUhYN3RpLUVDZTRkNG1pSW5oc1JLc2UyOWFoUGVjcEN3?oc=5",
-   "source": "Traders Union",
-   "date": "2026-12-20T10:56:26Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2c6a6994566b97",
-   "title": "Chicago Fed President: Size of Rate Hikes \"All Depends on Inflation\"; Warns of Low-Hiring, Low-Firing Trend That Predates AI Investment",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iS2dYTUZ1Sk56d29NdnZNTThLOVBWbWZjQTY4VjhEZXEyV2FadWlxQ0R2Sy02R0diOHZJblAwQms3UUtUbW92Umtidkc0aUx3YTFUNGxCVHlxWk85QzlMV3F6TS04bXRsSFljSkJjUUlPZkhuVUE?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-20T10:55:03Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "8cb40036d1b841",
-   "title": "Cathie Wood’s Ark Invest trims Nvidia stake and buys AMD",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02clJEOWlWN05qUEotYzZuRXR6cDdrWE4zZGxfUVVBYkR2OW5qSlVCNkxvUTVDTVlESHFjU016dHFZWW4yaXJiS1dSVS1oQW1ET0VhWE5zQlI2aExqM3pHaVdMbGR5Ni0yQWd6Zg?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-20T10:51:29Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b680ac072205c9",
-   "title": "What To Expect In Markets This Week: DAVA, ZENA, OTLK, LNAI, CTXR Earnings, Q3 GDP, November PCE Report And More",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYk9ZV19SdzFQaUh3N2tMU1loQVdFc2x5VTBnVjRqMUV1Zm9FNTJyTmE1cjNWV1Z5bjk2anl0TGtNcktVTUZNNFhGX0RtcVVKOXQ3d2JFRE4yRE13Q1pVamstSmlsRThlN0N5MkVJNEtCZWRCM2NoejlGbFFKOHRZeFp6NjJBZ19jMk82dlNRZVVLRGpOYjRqb09vV1JlM09rYlFsbWF3alJ2TWM2TlBxSERRbjM5SlJnd2YzUm9kSDNEYUhGS3pZNm8xUlBhWUNha0lubHRLalR1ZXZxaFh0dTNtclpIZ09DMmgyV1YyVDBISXZpZjd5Z0tB?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-20T10:50:02Z",
-   "score": 7,
-   "category": "Macro"
   }
  ]
 }
