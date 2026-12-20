@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T07:24:26Z",
+ "updated_at": "2026-12-20T07:29:10Z",
  "items": [
   {
    "id": "f93cd62129c5c3",
@@ -69,6 +69,16 @@
    "source": "Benzinga",
    "date": "2026-12-20T06:24:51Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "64028b172bfa07",
+   "title": "Apple Futures - Volume & Open Interest",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCbFdKTmdLMkVBcHN1dGhfcmQxV0w0RlRoTXcxNWVNTlRrXzlzZEp2dzV2THZTTEVBdXAyY3o2YXp5MzNhOUhna1hGYlNfaUxBekhqTGowbEJpRGpfSnpOQ0R3Unc5SWV2VDJ5VVFRMU1FbVVDbFE?oc=5",
+   "source": "CME Group",
+   "date": "2026-12-20T06:21:19Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -772,6 +782,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ab5351e7135f78",
+   "title": "Direxion NASDAQ-100 Equal Weighted Index Shares (QQQE)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVm1tbHc1aVZHbmlzbzcxdDBKMVIzWENwZnZ0eXFMS0lMcmlpTmxGUndYSVRfRUE4dDlaUHJtQ0VhR1pNQ3dLdmRrYTRZbkZjZjBkR2ZiUVhKUkRiVHFPNHlVSWVOWmduM1N4czVwOV9ZTDdDYUxJeXhyVWxQZXJkaTdNTnZaSVZsYlYtUzd6VVQ1dw?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "date": "2026-12-19T20:52:27Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "7ead74b61d04fd",
    "title": "AppLovin Stock Nears Golden Cross Despite Warning From Analyst Who Flagged Nvidia Risk",
    "summary": "",
@@ -1112,16 +1132,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "c42477426596e5",
-   "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcGd3RnFGVC1fUjhyQmZyRjlReHp1YkRucEFHUm1LalUxV2pUT1FXUEhXMGRIaG5NQjVQbm9HZjluZWxsZWtIeWIwcGhtRlR3bjFfMy1tWV9BdTMzeVV1bkt2UHpTM3lsOC0zR0R2ME1pd2R0UFlabEVHVjQzWVVUOUllS0tSMkUtbm1lZ0xsT0hNa045bWhuS3oxNHREdGNkeEc2OFIyQnp6TTRtRjdMTXlQUGQxTjQyM003ejVJY3B1RjlpV0VuMHljMHlxT3A0VEtlQndETWRoWGo5dUFtZTFjT2EwR0VoTU5SXzYxVUcxNHpRWFdvMmQ1d01TQzJ4OEZRemFIUjA?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-19T18:06:32Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "5a2658aa20b9e4",
    "title": "Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat",
    "summary": "",
@@ -1130,6 +1140,16 @@
    "date": "2026-12-19T18:06:26Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "c42477426596e5",
+   "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-19T18:06:00Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "d406eda2e4e586",
@@ -1178,26 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd29HVGZWWHM3ZTgySFVSRk8xVDhhOE5LNHk2TEkxZ0toZFo3TF9OYnZDTEVpT01BVlV0akxsV3hMcVN0WkxpeUZHd3VMWWxyVUpydmZHNktlLUwtV2V3MU16clhua2xrdWk2UlRKQThRX1NJcWhwR2xDemJmV3Q0c0d5Wm1Bczg1N1FrM25WTDBaS0NwQ1pfd3I1dHhfYXVVMm9ibUVVVkJlRDhpSUd4dU1Sdm04TXZXNHYteVFUWVA?oc=5",
    "source": "WHEC.com",
    "date": "2026-12-19T17:52:35Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e717e58ef18ab5",
-   "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2hFOVRwTkpuUlVkb3UzbFlwN3ZiY044dW5nX0dkYS1ua3dNYjZiNFgwVXhqTHpNalJnWEZMZ2F3SW1EVFR1djZqSmd4TDJPNC1kc1h2UEVlQ3hiRG9nVG50NEh1TnBReDgteGdHa2tETVh6ZVdxR0lCY3Q4MjZOY0tpRlJUTE9YZUh0eDhNYktOWWNHRFdKTldNRERQUzFuSld6djg1SmRQQmJQT0ZrOFBWWnFBb3d5Tk9j?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-19T17:33:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d7b76601a562d3",
-   "title": "Nvidia stocks fell 35% in 2026 as AI chipmaker faces fresh challenges",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd09uYXItMGd0cG9JZWl3bmNLZTc3Y2NvUXZISmRWN3VaUFNOY3g5a2dnVVdqMjA2bEIxNzFwMFo0enBvM1BqdmhUYWRsbVpNamxkbzBSTGV0Rnd6aDRpZk1INVJIRW5udThHNmFURV9maEw1MGVPV1QtbHQ3eTZQUHZXNHQ4WFNlUTlpUFZMTG1vclNWYUJOc2JoaFMzUUJWMWdHeFBremVBcVY4X2RJ0gGrAUFVX3lxTE1aNDB1QmRxRWkwempNRU1ua3pwc1M3d3BfMm9Xd2Q4cTZCNFRVMDByaWFpVmFVUHlYVHM2ejRWU181SlIxQ29WdU5uQnNaNFd1QUEyMU4yQkkwVjlIdi1FNXltaEtVbG5nbTBlaUZrYk93VWlSNllxaUpHeW9wb0stRXhFUFJ4dVg0MlltbF95dnFnVjBLcEJQQzU2dklJOGZHWDNER1lXS3JxQQ?oc=5",
-   "source": "The News International",
-   "date": "2026-12-19T17:33:00Z",
    "score": 5,
    "category": "Tecnológicas"
   }
