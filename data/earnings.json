@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, impulsando el apetito por el sector tecnológico. El mercado ha reaccionado con volatilidad selectiva, premiando a los líderes en IA y consumo mientras vigila de cerca las valoraciones exigentes en el Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas de la temporada superaron las expectativas de beneficios, lideradas por semiconductores y consumo. Sin embargo, la reacción del Nasdaq 100 ha sido dividida, mostrando fuerte tracción en nombres como Broadcom tras sus guías de IA, pero toma de beneficios en gigantes como Nvidia.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera estimaciones",
-    "resumen": "Presentó un BPA real de 39.93 superando el estimado de 38.44, generando optimismo con recompras y un sólido atractivo en el sector.",
+    "empresa": "Micron (MU)",
+    "titulo": "Supera estimaciones de BPA",
+    "resumen": "Presentó un BPA de 39.93 frente a los 38.44 estimados (sorpresa del 3.9%). El mercado analiza sus recompra de acciones y el impacto de su acuerdo con Apple.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco bate expectativas",
-    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados, impulsado por mayores ventas y clientes aprovisionándose.",
+    "empresa": "Costco (COST)",
+    "titulo": "Sólido crecimiento del 26%",
+    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 esperados, registrando una sorpresa positiva del 14.5% y un incremento interanual del 26% en sus ganancias.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe cumple previsiones",
-    "resumen": "Registró un BPA real de 6.38 superando ligeramente los 6.32 estimados, manteniendo la estabilidad en sus resultados.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom impulsa guía por IA",
-    "resumen": "Presentó un BPA real de 3.91 superando los 3.82 estimados, respaldado por un fuerte crecimiento en chips de inteligencia artificial.",
+    "fecha": "9 dic",
+    "empresa": "Broadcom (AVGO)",
+    "titulo": "Rally tras elevar guías de IA",
+    "resumen": "BPA real de 3.91 frente a 3.83 estimado (sorpresa del 2.1%). El fuerte crecimiento en chips de IA impulsó una subida del 20% en la acción desde la presentación.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
+    "fecha": "9 dic",
+    "empresa": "Adobe (ADBE)",
+    "titulo": "Resultados ligeramente superiores",
+    "resumen": "BPA de 6.38 frente a los 6.33 esperados por el consenso, superando previsiones por un 0.8%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia supera con fuerza",
-    "resumen": "Reportó un BPA real de 2.68 frente a los 2.47 estimados, consolidando el rally de la inteligencia artificial en el mercado.",
+    "empresa": "Nvidia (NVDA)",
+    "titulo": "Supera BPA pero sufre corrección",
+    "resumen": "BPA de 2.68 frente a 2.48 estimados (sorpresa del 8.3%). A pesar del buen dato, la acción cedió un 18.3% desde el informe entre dudas sobre sus previsiones y aumento del interés corto.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 de enero, seguidos por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar la sostenibilidad de los márgenes en IA y si las altas valoraciones actuales justifican las próximas guías trimestrales.",
-  "sig": "74cc6cbface694",
-  "generated_at": "2026-12-20T13:14:05Z"
+  "proximos": "Netflix abrirá el nuevo trimestre el 21 de enero, seguido a finales de enero por la batería clave de ASML (27 ene), Meta (27 ene), Microsoft (27 ene), Tesla (27 ene) y Apple (28 ene).",
+  "que_vigilar": "Vigilar las previsiones de demanda en infraestructura de inteligencia artificial y la sostenibilidad de las altas valoraciones frente a las guías para 2027.",
+  "sig": "be3ec92748b243",
+  "generated_at": "2026-12-20T16:14:55Z"
  },
  "updated_at": "2026-12-20T13:43:02Z"
 }

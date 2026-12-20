@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:05:15Z",
+ "updated_at": "2026-12-20T16:11:27Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,55 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés 0,25 puntos en su última reunión de diciembre debido a una inflación persistente y un crecimiento económico fuerte. Los funcionarios destacan que la prioridad sigue siendo controlar las presiones de precios ante un mercado laboral sólido.",
+  "resumen": "La Fed subió los tipos de interés en diciembre un cuarto de punto, situándolos en el rango de 4,00%-4,25%, debido a que la inflación continúa elevada y persistente. La institución mantiene como prioridad frenar el avance de los precios apoyada en un crecimiento sólido impulsado por la inversión en tecnología. Este endurecimiento monetario confirma que la política restrictiva continuará presente.",
   "tono": "Halcón",
-  "tono_explicacion": "Tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
+  "tono_explicacion": "Una Fed que sube tipos para frenar la inflación encarece la financiación y tiende a penalizar las valoraciones de las compañías tecnológicas del NQ.",
   "puntos": [
-   {
-    "fecha": "18 dic",
-    "quien": "Bowman",
-    "titulo": "Declaraciones sobre la economía local y regulación",
-    "resumen": "Se destacó la fortaleza económica y del empleo en Arkansas, manteniendo el foco en la supervisión bancaria y la gestión de riesgos.",
-    "impacto": "Bajo"
-   },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas de política monetaria y tipos",
-    "resumen": "Se confirmó el apoyo a la reciente subida de tipos de 0,25 puntos para combatir una inflación persistente, vigilando de cerca la evolución energética y las inversiones tecnológicas.",
+    "titulo": "Subida de tipos y persistencia de la inflación",
+    "resumen": "Confirmó y apoyó la subida de tipos de 25 puntos básicos hasta el 4,00%-4,25% debido a presiones inflacionarias más persistentes, destacando la fuerte inversión en superinteligencia.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "14 dic",
-    "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión y regulación",
-    "resumen": "Actualización sobre la modernización de la regulación bancaria, la finalización de reformas de capital y el apoyo a las entidades comunitarias.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "11 dic",
-    "quien": "Cook",
-    "titulo": "Estabilidad financiera",
-    "resumen": "Discurso centrado en la mejora continua del análisis de estabilidad financiera.",
-    "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado oficial de tipos y proyecciones",
-    "resumen": "La Reserva Federal subió los tipos de interés en un cuarto de punto, situándolos entre el 4% y el 4,25%, acompañados de nuevas proyecciones económicas.",
+    "titulo": "Comunicado oficial de política monetaria",
+    "resumen": "El comité anunció su decisión sobre los tipos de interés correspondiente a la reunión de diciembre.",
     "impacto": "Alto"
    },
    {
-    "fecha": "24 nov",
+    "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Actas de reuniones de descuento",
-    "resumen": "Publicación de las actas de las reuniones sobre la tasa de descuento de octubre.",
+    "titulo": "Proyecciones económicas del FOMC",
+    "resumen": "La Fed publicó la actualización de sus proyecciones macroeconómicas para el crecimiento, empleo e inflación.",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Fed",
+    "titulo": "Actas de la tasa de descuento",
+    "resumen": "Se publicaron las actas de las reuniones de tipos de descuento de finales de octubre mantenidas por la Junta de Gobernadores.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "20 nov",
+    "quien": "Cook",
+    "titulo": "La economía de EE. UU. en el contexto global",
+    "resumen": "Analizó la situación y evolución económica de Estados Unidos en relación con el panorama internacional.",
     "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Evolución de la inflación y datos de empleo que determinen los próximos pasos sobre los tipos de interés.",
+  "que_vigilar": "Sin eventos próximos en el calendario, vigilar la evolución de las presiones de la inflación, los precios de la energía y el ritmo de gasto en superinteligencia.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-19T16:11:05Z"
+  "generated_at": "2026-12-20T16:14:23Z"
  }
 }
