@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-21T14:29:18Z",
+ "updated_at": "2026-12-21T14:34:02Z",
  "items": [
+  {
+   "id": "580feeed34dfa9",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "source": "CNBC",
+   "date": "2026-12-21T14:33:17Z",
+   "score": 5,
+   "category": "Macro"
+  },
+  {
+   "id": "c3fa01b8a27c2a",
+   "title": "EU and UK Delay EV Trade Rules to Avoid 10% Tariffs Until 2028",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVliSUM3U19MZVZnMFpWLU1wbnhDaFZHeWwtOHZCS1J6QzNjNEtfTkFGcHhjdVZXaDcyWWdMMEtNMTZXT2daYk1DeFJyTVJQYkc4NktSNVJBOEc4NFlFNGRzaHpYajFDY290eWFVNzFjaFZtYndNWXFWNjFnWGtpTzh4ZzJuQ1pWOWUwa3I2NElobW8?oc=5",
+   "source": "Global Banking & Finance Review",
+   "date": "2026-12-21T14:31:06Z",
+   "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
   {
    "id": "fdd270b5f078e3",
    "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips",
@@ -22,14 +42,14 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "c4fdc771099db4",
-   "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
+   "id": "e612f032179d68",
+   "title": "Nvidia Stock Shrugs Off Senate Crackdown on AI Chip Exports, Rises Above $140",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDJKejAtTkp5MkVqNnJkT1RmTEUyenNSQUlYQlBKb09WN0xSTnZ3MHJocEFPck1CeDdhakQwSzlCcXdVZmlKVUlESmFSZTJ0WkJreHNGd0tPRlBUZ0d5VUNvVm5XMmJMY2lETE1GbXFyN1VFMUMwdzdhVEdocGx3d09JTzc5M2dpcWhrZWgzVFM2U3B3RnF1OHdzamRPVmc5Q3p4RUpSVGh0ZC1PVmZZ?oc=5",
-   "source": "Kitco",
-   "date": "2026-12-21T14:21:53Z",
-   "score": 8,
-   "category": "Fed y tipos"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3BqaGJFdlpuOFFENXdyZ2RnYjFPSzlUaG9KY1FydmMxYkdCN2Zxdnl4cHVBOHYxSlNmZE1COFItWExLWmVKMXBZb3lqQ0x4ZFZFS04wSGpsZmUwelFaNHB5R09yaUloZlJSNld2dTBEZmd4Y0ExZnlLSGxHUndNSkFMSS1aWGNndUFxbnFIODRiWlFXUXpKaHZwSWU2VzBzQTRjYm5ZdEdPdkRWSUdXS0lR?oc=5",
+   "source": "CoinCodex",
+   "date": "2026-12-21T14:22:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "9d29df2cf4c881",
@@ -189,16 +209,6 @@
    "source": "MLQ.ai",
    "date": "2026-12-21T13:51:36Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "bc6135632b5794",
-   "title": "Why is Anthropic stock falling ahead of its Nasdaq 100 inclusion?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWhDU3JtNVJRRHBHTWg1NExDUHg3SkxkWHdLQmQ4SzRmTjk4THlrQXVyalVydmRhUTZWUExLTFliYVNQVWIyYVNydmZzMFNraXRnSTkwYUZLVE1KNzJqY0RNdG1Hc2NVNlM4dUlocVdabnlDcmtmYnJoOU9ibmlMM0ZlRkRBSndWQjg0YnRNQVVqSVZwVU9xY3Zkb0RMcjFzdGR4ZUVn?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-21T13:51:11Z",
-   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -372,6 +382,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c4fdc771099db4",
+   "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-21T13:18:25Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "fde849f9bb072a",
    "title": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
    "summary": "",
@@ -532,6 +552,16 @@
    "category": "Mercado"
   },
   {
+   "id": "bc6135632b5794",
+   "title": "Why is Anthropic stock falling ahead of its Nasdaq 100 inclusion?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMGd6YmtwLXk1c1BxOHJWcjFkNnNoNFZ3RWdTaERTMFE4clR3M2wycE5hdDFuM1VjRnhDU3RKYVE2SE1Jbk5BUzZ4RzNGWUZVc09kdHdPd2tLVmVVQ29pUldxSTJUamRNdnhHWTc4TmJSWTZ3aXNVWjJ1S08xc0dQQlVTY3FSUklnbGVZVnpMZ1EzbkV5eld3cy0yT3pFQ2plTndkVFdBbjg0NW52YnB0dWljMlNScnBYUWotakl3?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-21T12:59:09Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "9f2c67cf58e9f9",
    "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes",
    "summary": "",
@@ -559,16 +589,6 @@
    "source": "Seeking Alpha",
    "date": "2026-12-21T12:47:57Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "43b6625a63ab05",
-   "title": "Apple’s AI Deadline Is 2027. Miss It and There Are “Some Tough Conversations,” per Mark Gurman. Holders Should Keep Score.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVNHdTRoMFZEM2Z6Uzl1eFZYdlNicXM2SHl0RF96V3U3bUVYZ2F2UDZvWER4S2RRT2VLY1RrdU1UbTNvVG1DUlA4UjVIZHRmVEVFVnQ4Um1kM2tad0d1YktvMzVNdGhKRV9BZWNsaF9JTkF1NU5uVU5QM29WbzJBNHl4UzdfTzFVWjllNnVCandfTHlselRuZVZWemFwU2J5S0hEekEwZ3VPWE40V1NtMkRpS1ZFSWczbXRSRkFXanJXMms1MlB1cTRpTjA4UVAzck5fbnRINlJvZU1sNWhnZ0pneGZpcW96T3c?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-21T12:45:00Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -942,6 +962,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "43b6625a63ab05",
+   "title": "Apple’s AI Deadline Is 2027. Miss It and There Are “Some Tough Conversations,” per Mark Gurman. Holders Should Keep Score.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbGJTdzltWENWNi1FMldUa014R01HXy1EQWJ4cW9oTHJRRVU5bHk5TU9HY3RPQTdVUEIxaVkxWGxtZ0xfeWxQSnoxWUpxVFQxYzYtMTJ0dnpRS1RvQlJFQjFqYldJcTdsX0JCOGw1SEpWWklza04yYjhvZktHRXNHNjUwRGpqeHNuR09td3VPVU9fNXhVYno4dkZXaW1ycUFpRmVOTmdXd2FZM2hGY2ZMTFlGV0FLSzMyR0x3NVREU2s3WVY3TG1GLVdLbEhGNHpVdzVESW4yUDNUUEo2TU9kTUpFTjZUcGI5YVBkMS1HWVhlNWlBRGY1U2xHQVl5aEtfQXRBNFl2N1Z0MFIzdUxR?oc=5",
+   "source": "TIKR.com",
+   "date": "2026-12-21T11:58:15Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "b2cf10b9dacee8",
    "title": "WuBlockchain Weekly Outlook | U.S. PCE and GDP Take Focus as Anthropic Joins the Nasdaq-100",
    "summary": "",
@@ -1097,7 +1127,7 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2dpTGczbDlPT0RvSTdjQ1JKZUI0ZEVUSm1haXB3QzA0c1k4Z19vaFRXek9aR0RUT0NzU2ZBaE9FVDZBVmRLbERBaDByMWlhYXVZdW9ENnIwcEkwelB4MUphbFFyZjJMX1R2eThDVHlBcmhVdXFpZ0pka19FVWJOZjN2Smw5dWhyVHZiM2hUMFNydl9OejdhdE9TbkE0TTlHWVE3b3BtdEZUcy1GTWJkeWpJejNLdDhGbVBiNUdpN0kwNXpDVGZFdjRiN042MHhC?oc=5",
    "source": "TIKR.com",
-   "date": "2026-12-21T11:38:32Z",
+   "date": "2026-12-21T11:37:30Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -1170,36 +1200,6 @@
    "date": "2026-12-21T11:32:29Z",
    "score": 5,
    "category": "Macro"
-  },
-  {
-   "id": "fa31cb9e078938",
-   "title": "Nvidia Stock's 12% Rally Exposes a Lingering Risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSk1xUExNWEsxcEx1NXVpUTlnRVBObXY2Z29pTS1kaF9CMGtBdUplWEJMbmVOOHZZR2tnMWstS1dJYkhMeHZnbml3dEtJVXhCUEVOQUV0UzFyNEg2MEJkTlFXOV9MX2x5UzJEdll6dlZDRFMxbm9EZkNsb3M0RTNHYU1nM0k0NjNpZEZUcU5ELU4zbTNIbmFMc0xOeEg1VXBBYUZPVjJQOGx4OWM3?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-21T11:29:25Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8c759fb9aba34f",
-   "title": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWVTcmJJMXRkOVN1akx0NWFtZE5PMXJGcTBhS1huRTFrbEZYMm5YdEtucU50Wl9hNGRyUEZzcnZMMXhjTGVha0k3bW5ueUoxYXBIMy0tV25jbmpUS1Z1QjEzNW94WUJGaEhjNDMtSWczdVVCM3E0WUdKM2xRQWFlLU9KRTF1OEVfc29qOEVqQnRWa01RcHllMlYxeFRhMjJ4YXRyeWROOWdxakdBdEphU1ZmbGFqOXc?oc=5",
-   "source": "Forex.com",
-   "date": "2026-12-21T11:29:11Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9deeeb35c1e41a",
-   "title": "Anthropic Joins Nasdaq-100 Monday: Share Unlocks Could Require More Index Fund Buying",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFJxMUdHQ3lCYjVMM3huNllrdURWS0hfRXFwa2NueDhYVFNHWFhBcVBrTjd6MVJqaFctOVE1SzhMZGxEbVdLbUdkZzdINkRrVl9YM0F2b0VwZWl1ckktTWE3YjNobzRKU0RBUExfY3ZpWjA3ZW9EVGlkSFBjQ3laRTZ4V2ZVbFZiUjdsdVJNaWhHVFoxWDl2U3Fnd0w2cENtZ1FWWGREcEpxUGhfQzVvWXlnM1JlNDFsTDVSZE5lRm5ZR193TGhXOGVRa2pMWkx5eGZLX19B?oc=5",
-   "source": "Tech Times",
-   "date": "2026-12-21T11:28:43Z",
-   "score": 4,
-   "category": "Tecnológicas"
   }
  ]
 }
