@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-21T20:02:06Z",
+ "updated_at": "2026-12-21T20:06:59Z",
  "items": [
+  {
+   "id": "53ab35caa7c1a5",
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "source": "CNBC",
+   "date": "2026-12-21T20:03:45Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "80b1bb0d44a9f6",
+   "title": "GM Stock Jumps On Goldman's Auto Profit Call And Nasdaq-100 Debut: What's Going On?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMlIybkN2dGE5OU5lM1ZURHV3WE0xRWdpQzJUMGZITm02d3JhMklGM3FNY3dKdWhTNEM1UGdhU1BCTHM0dGRibTg5cG0zb3dock1kQl9ESnpiZWM0cVAxTGFmMzAyV1FVT3hrd0RQNGJVb1NRMHQtdDRRVnlXczd0WDVoOWhxcG43V0FXWWpEdVh6WDhtdnBPUjdGYm52emxveDJ2MXAtWkpwZzZ0OGNoVGVyTnJPQWgtTnFYTHNPT0FZTEFudzJxa093dWhManNqOWdtWHR4Yw?oc=5",
+   "source": "Benzinga",
+   "date": "2026-12-21T20:00:11Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
   {
    "id": "6b3132804390f5",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -9,6 +29,16 @@
    "source": "MarketWatch",
    "date": "2026-12-21T20:00:00Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "09a4e46222a8ce",
+   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5",
+   "source": "New York Post",
+   "date": "2026-12-21T20:00:00Z",
+   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -22,16 +52,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "146f9630989bfd",
-   "title": "Inflation, Unemployment, and a Choice",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxYkE3THZ5bVZqa1VJTHFZbDNPTnVJMVRXSDhmNE5kcmwycFdpRE9DdzRQNU9YbmozZ09Mb3lXakhQc1JqRmk4bUN0allmUlVqcG14bkhySnhtYm9WQkRCUmlHVDZTTEkzajVES3pkMG51cDZI?oc=5",
-   "source": "Haver Analytics",
-   "date": "2026-12-21T19:54:13Z",
-   "score": 7,
-   "category": "Macro"
-  },
-  {
    "id": "931d3ef995f008",
    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
    "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
@@ -40,6 +60,16 @@
    "date": "2026-12-21T19:53:42Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "146f9630989bfd",
+   "title": "Inflation, Unemployment, and a Choice",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxYkE3THZ5bVZqa1VJTHFZbDNPTnVJMVRXSDhmNE5kcmwycFdpRE9DdzRQNU9YbmozZ09Mb3lXakhQc1JqRmk4bUN0allmUlVqcG14bkhySnhtYm9WQkRCUmlHVDZTTEkzajVES3pkMG51cDZI?oc=5",
+   "source": "Haver Analytics",
+   "date": "2026-12-21T19:53:30Z",
+   "score": 7,
+   "category": "Macro"
   },
   {
    "id": "e4c8140406ab67",
@@ -335,8 +365,8 @@
    "id": "0b444c4696a5c3",
    "title": "Citrini Spooked Wall Street With Its AI Doomsday Scenario. Now It’s Betting on Zero Rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVdBTElzemtfWmVqRjdwUUs0TVIxb1dFc3Jhek1HVEVvS3hzZWUtdExLMFQ1VTNQWW1WTmJDcldqdFI5T1N1dmQyTnFKNWU0YmFobHlDdVVKVXdPMjBvTVlIajd3SmNhUUNXbHlBM2RNR19zOHZMMHR1Y2QtalNlLWJKMmpsMVFtNHl1dkdHcmU0VmRCNEZKU080NlJtRDJjVXpjWHM1TWlrbmdXd1E1YUp3?oc=5",
-   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORFIzQ2h5dGNKSnpJSEVySWF3aXp0eEZRTHlldHhtUHBfdEsyZHc3UkQ1T0FfT3RlV2hSUFUzUXBQeVlIX1V1U1g4OUNocjB4RlV1Ymdybmh2SjRaaGQwcjVPLVkwc181cGozd3NlT2J1WWQ3MFdVTmJWOUMxWlloblZ2NHpnQy1SNTdCallCYmtJWWFTbjZFTEIyYzFBU2VIbkFRU29xaGV1cUhUUDZQdVVEbk9VdTIzQnA4VkdxOE9wb0pvNWJoUmNnZ2txM2R0OHcwTnNOb0xvT2xvcV8tbA?oc=5",
+   "source": "TradingView",
    "date": "2026-12-21T18:28:17Z",
    "score": 5,
    "category": "Tecnológicas"
@@ -1170,36 +1200,6 @@
    "date": "2026-12-21T16:11:01Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "b4d4d705971cf8",
-   "title": "NinjaTrader plans more single-stock perps as Nvidia leads early demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXlfU2lkZDBxX0ozeWFZR19CTjlwcG5yQUxNOENmT0UzQ2w5VGpYT3dIenBrb0xKNGFTWWNMUTZMQ1BlcEdXSVJmbHVmN3d0MEJzUk9oUlFKNWhSM21IbXpYQ3RmUHhmVFRWR0pKWGxIVG1RUnRBMTgxOU1xY2hQN1ZtV3oxWGo5Rm9WZllmQVI5TnhGUVFXTkM1VDBSZU9DSHV6UGNiN2FoeU1fbXFJbDFsWlBkX1ViUUlrRFplVDlpdw?oc=5",
-   "source": "StreetInsider",
-   "date": "2026-12-21T16:10:41Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e201d2a8e9750e",
-   "title": "Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-21T16:10:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "80c5e1f5244e60",
-   "title": "Senate bill slams Nvidia with fines, enforcement, and federal chip registry",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXFJQkI4eVJyR2IzLXhDRUEzQ0cwa1d3ZFRBT3Vnc290SkpaMGlsdmFFYVp3Q3IwQ2p0VW1GTHR6dUF6S3QxbVpsV3ZlcUFHTUlmWVo2V3RWdG5IZ0p2ampkOTJxR3VIMVp3LVB6dGtjZmx2OVdvaVktZVd4RzFNOHJHQ0JYM1YtTWVOM0tSR0RyWHNXaEZQUWJpMVhDY2tHb0tXMEwtX1VDZkZwd0ZQbA?oc=5",
-   "source": "CryptoRank",
-   "date": "2026-12-21T16:03:37Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
