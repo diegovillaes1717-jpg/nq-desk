@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-21T21:00:27Z",
+ "updated_at": "2026-12-21T21:05:23Z",
  "items": [
+  {
+   "id": "931d3ef995f008",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "source": "CNBC",
+   "date": "2026-12-21T21:04:44Z",
+   "score": 3,
+   "category": "Mercado"
+  },
+  {
+   "id": "0e0eb9c3b83331",
+   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-21T21:01:32Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "c9e1f9ee1c15ef",
+   "title": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-21T20:58:36Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
   {
    "id": "fe1f2c59ec17c5",
    "title": "Jensen Huang Tells Nvidia Employees: ‘I Let You Down’",
@@ -29,6 +59,16 @@
    "source": "Nasdaq",
    "date": "2026-12-21T20:47:00Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "7334023d0c8902",
+   "title": "Invesco NASDAQ 100 ETF declares quarterly distribution of $0.4924",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUjlRN0ZNNjVqZkF6RVZmS2t1bHY3T0lrTDgzV2VSeDljaldmSVRGM1pScmp3bzc3TFpxbDNxcW5iVFZMcy1uVGlrMm81MlVEWml4aXN3MnhndFMwcTJjTWdKX1V6UnA4el9WSncwVmtPcUh4bjdQRDZ1Mk1uYWt4SzNMMEFHSXdMRjI5MFp0MzhmaWZOSlk4TllnQWQ3eV9yeXhBNzJva29sWEtIcjhTTzZYQWhVVFVscGhFOGNsWUNXa2FWT0E?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-21T20:42:37Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -132,6 +172,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "09a4e46222a8ce",
+   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21T20:00:10Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "6b3132804390f5",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
@@ -139,16 +189,6 @@
    "source": "MarketWatch",
    "date": "2026-12-21T20:00:00Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "09a4e46222a8ce",
-   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5",
-   "source": "New York Post",
-   "date": "2026-12-21T20:00:00Z",
-   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -180,16 +220,6 @@
    "date": "2026-12-21T19:56:26Z",
    "score": 7.0,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "931d3ef995f008",
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "source": "CNBC",
-   "date": "2026-12-21T19:53:42Z",
-   "score": 3,
-   "category": "Mercado"
   },
   {
    "id": "146f9630989bfd",
@@ -250,16 +280,6 @@
    "date": "2026-12-21T19:32:00Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "0e0eb9c3b83331",
-   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-21T19:31:32Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "b3759ce2e17c6a",
@@ -1179,26 +1199,6 @@
    "source": "Brookings",
    "date": "2026-12-21T16:48:32Z",
    "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "1f7d12891abc4e",
-   "title": "ANT Stock On Track For Worst Day Since IPO, Sheds Over $200B On Nasdaq-100 Debut",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3dCc2Q3dUZ3OG1HV3RkLWViTlFDR2NnaHJkTHRfQjIzZHQ5SDFwbXpWYzdoc3hDZVA5TUNpaUhkNmlHcjJVaWVWVW01RnlGTVVuX202QVpwRGZMa09jbTN6SEZiaXFMekptdkI1a01Hd1ZJRWFHRldmUVdIRy1NaFhGY2RPUlJnMWszcExiSmdaMU1uVUxyMm1QbkJtdm1pb2prRkxYdEZuSlhqTkNkQ2FWekVZNEtSazhXX2ZfU0tMU0owRkpqa1BvSDJYTTMxMUdoNHJn?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-21T16:48:29Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ed07a53671d640",
-   "title": "Bond yields rise to start Christmas week",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fS2luZnpLekJlMXo3S1NsaUlid1N0RTJNcHcteWRrQ1NRYnFLR3E3UEtJOGVhUXd2UW1aMjh1ek0yWkxmNHpWSlIzUlh5N252ZFNxOXN6N3NhVm9FclRvT1pYdU9XVEwyMkptVGYtWkozTTRZYkFZM9IBfkFVX3lxTE5fRFJRemVsZmVhU05MdmV0SEw1MktzaklxN0N2R2VXeDBUcG41RENoYXVzc0VtQlZ1Q1F5QXVfeG1oMzFSZG04eHBhbVkwU2V5NzV5cnhkLU9hV1VVbEc0Nm9SLXZnUDZzYXpyTW9wTzRPYmptVVpDRzE4TlFFZw?oc=5",
-   "source": "The Hill",
-   "date": "2026-12-21T16:48:00Z",
-   "score": 3,
    "category": "Fed y tipos"
   }
  ]
