@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-21T21:30:15Z",
+ "updated_at": "2026-12-21T21:35:04Z",
  "items": [
+  {
+   "id": "70cddcefe40656",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-21T21:34:36Z",
+   "score": 8.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "98e663d06d3599",
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-21T21:30:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "781e392ff40abc",
    "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
@@ -9,6 +29,26 @@
    "source": "PYMNTS.com",
    "date": "2026-12-21T21:27:33Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "f126a1404d2364",
+   "title": "Canadian Stocks Advance As Gains In Energy Sector Override Canada-U.S. Trade Deal Concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVpHUTNzVTNicXpZRExuVFdINUxYUWpEdk1YM1ZrZ29xekFfaHB1RkpHaU5BZzZYSE52R20ySHZtbERNdEl6VHBwQk91T2FyWGtvckwybUZyaXBsTzJqcTR2cU1tbXp3RXhJWjJzYnplUXRHZUNPeG5ZRnRQOTI0NEhLWkk1VEhJQlVFS19GSVdkaXhRQUJkU0ZJUXMwTUVZTnl5WldPd3AyUnZ3eEFJZDd0NHg?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-21T21:25:00Z",
+   "score": 5,
+   "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "771d311dda5ed0",
+   "title": "Trump says GDP growth would be double its current rate if the Fed would cut rates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1QtVmJTQXZycXFfX2tsdTNic2FqRk1RQVM2MDE4TF9ZXzBzTnRnLUgzVTA4bXdYSkxseWpWVHZ2eXNtakQ1QWpORERRVy1xNUFjWTM0Q3BieV9IeVFEN3VEWnc4VWh6alVlWlVhNkdENk4wQ1ZDeXBsZkxEamtyVV8xeVlmSmUzbXJOSXN4S2xVMHdpaEYyYzVEbEVzSjNyeDZXYjE2NG11ZjY3U2pjSjBtN1VWQQ?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-21T21:22:24Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -222,6 +262,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "09a4e46222a8ce",
+   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5",
+   "source": "New York Post",
+   "date": "2026-12-21T20:05:29Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "53ab35caa7c1a5",
    "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -239,16 +289,6 @@
    "source": "Benzinga",
    "date": "2026-12-21T20:00:11Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "09a4e46222a8ce",
-   "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZlVPSm1TU3laOVhrb1VOMDVtTmRpYUVqV3JhUERoWjA2QjBuMnB3MmhoR1pTM281eTBWZENZWGZUaTZqWWhvUEUyRzRNVUpzbHYzeW80ZDNlRTkxMW1NVEVENE8tU0VER1BmbDNYQTJLTTdjWFYwUU9Rb0d3UVp1UjNHempka0ZhSG9aQnBhSE9MUlJQeGdxU2djLVdfUQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-21T20:00:10Z",
-   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -279,16 +319,6 @@
    "source": "Oninvest",
    "date": "2026-12-21T19:59:55Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "6457821eb71ba9",
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-21T19:56:26Z",
-   "score": 7.0,
    "category": "Tecnológicas"
   },
   {
@@ -429,6 +459,16 @@
    "source": "Invezz",
    "date": "2026-12-21T19:15:45Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "6457821eb71ba9",
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-21T19:15:23Z",
+   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -739,16 +779,6 @@
    "source": "Arageek",
    "date": "2026-12-21T18:06:51Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "98e663d06d3599",
-   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-   "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-21T18:02:00Z",
-   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1169,36 +1199,6 @@
    "source": "Reinsurance News",
    "date": "2026-12-21T17:05:44Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e6e877474252d1",
-   "title": "Cars Will Probably Get More Expensive Next Year As Automakers Stop Paying Billions For Tariffs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWhZVVdWV25ITW5LU1lvUEh4Tkd1cVZSdmN6Zm02Y1JGdzBIOWtMWGFCVEJlaGhTTmdCQXZjZEQxXzZKU3VwekxuQnFRN3FZWmFDMTFUYjdCUTM3enRpUjVtZ25BQXFFQlQxQjRZbUhCczRSblJDV3FHMlRoYzBhcU1mY2UxdlRwQlFxS2VnLWlwTjJEa3FIS2g2aC1kekVBc1k4cHNTU3RkbUEwaWkzUFF6YlU3dkJsOXFTb0NQY1g?oc=5",
-   "source": "The Autopian",
-   "date": "2026-12-21T17:03:57Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "67a46567acf00f",
-   "title": "Wall St eyes fourth day of gains as megacaps rally, offset chip weakness",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamRYU2pXRzBoTUx2ZXBiSDV3R3lVWDBHZ1JZaTFqWmo1SnlCMjlReUFfUGV5TmNkT2l6ZnI1RnNaVE40bXFYUUlITmlRQUNEa0RmTEtZdHhhOXlPcGdLTTZMM2FDUkpZVkszTjc5bTg4Y1liaFdPdlg1VmduZmw5UEY3RmNDdm5Pbmxfc2NkOVh3Sm5xdkww?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-21T17:03:20Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "69ed24c5e5834c",
-   "title": "Anthropic joins Nasdaq-100 and falls 10% as neocloud gains unravel",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2paNjFNN1lKNW5FeUF5NnV1aXcyMW9MTkJzbVYwRV94Q1dzSUMyNWVydFl0YVY2VHFFbkdfZzNGRm54dzF3YWg0cjAxNkZzVC1obU1kWjNUaUstN2F0bkUtVVllWC1aQkZsb2ZoRFZLUzZCRGRsb0lfVHdwd0l6Wm9mYS1GaERDQXBoM245cThrSEFJbC1N?oc=5",
-   "source": "PrimeXBT",
-   "date": "2026-12-21T17:02:24Z",
-   "score": 4,
    "category": "Tecnológicas"
   }
  ]
