@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mayoritariamente positivos, destacando fuertes sorpresas en gigantes como Nvidia y Costco que han impulsado el sentimiento alcista en el Nasdaq 100. A pesar de algunas decepciones puntuales, el crecimiento en IA y semiconductores sigue marcando el ritmo del mercado.",
+  "resumen": "Los últimos resultados trimestrales de las grandes tecnológicas han sido mixtos, destacando sólidas sorpresas positivas en semiconductores como Nvidia y Micron, pero con caídas notables en gigantes como Meta y Alphabet. El mercado ha reaccionado con volatilidad selectiva, premiando el crecimiento en IA y castigando las desviaciones de beneficios.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Sólido reporte trimestral",
-    "resumen": "Presentó un beneficio por acción de 39.93 frente a los 38.44 estimados, superando las expectativas del mercado.",
+    "empresa": "MU",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando por un 3.9% y generando optimismo en el sector.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "BPA e ingresos al alza",
-    "resumen": "Superó previsiones con un BPA de 5.66 impulsado por mayores ventas y provisiones, generando fuerte atención bursátil.",
+    "empresa": "COST",
+    "titulo": "Costco sorprende con fuerza",
+    "resumen": "Reportó un BPA real de 5.66 superando en un 14.5% las previsiones, impulsado por fuertes ventas.",
     "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Reportó un BPA de 6.38 cumpliendo casi exacto con lo estimado por el consenso.",
-    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Impulso por IA",
-    "resumen": "Registró un BPA de 3.91 superando lo previsto, lo que desató un fuerte rally posterior en sus acciones.",
+    "empresa": "ADBE",
+    "titulo": "Adobe cumple expectativas",
+    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.33 estimados, mostrando estabilidad en sus resultados.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom al alza por IA",
+    "resumen": "Presentó un BPA de 3.91 superando ligeramente el consenso, lo que ha impulsado un fuerte rally posterior en bolsa.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Fuerte batida de beneficios",
-    "resumen": "Presentó un BPA de 2.68 frente a los 2.48 estimados, consolidando su dominio en ingresos por chips de inteligencia artificial.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia mantiene su fortaleza",
+    "resumen": "Registró un BPA real de 2.68 batiendo la estimación de 2.48, confirmando la sólida demanda en chips de IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes llegarán con Netflix el 21 ene, seguido por ASML, Meta, Microsoft y Tesla el 27 ene.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda real de infraestructura de IA en los reportes de finales de enero para operar la volatilidad en el NQ.",
-  "sig": "00efc8afc301e3",
-  "generated_at": "2026-12-21T07:27:14Z"
+  "proximos": "Los próximos resultados importantes arrancarán con Netflix el 21 de enero y un fuerte bloque de tecnológicas el 27 de enero como ASML, Meta, Microsoft y Tesla.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes en semiconductores y la evolución del gasto en inteligencia artificial en la próxima temporada de reportes.",
+  "sig": "5ba097550327b8",
+  "generated_at": "2026-12-21T10:29:41Z"
  },
  "updated_at": "2026-12-21T07:51:11Z"
 }
