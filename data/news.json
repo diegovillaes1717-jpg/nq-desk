@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-21T19:57:06Z",
+ "updated_at": "2026-12-21T20:02:06Z",
  "items": [
+  {
+   "id": "6b3132804390f5",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-21T20:00:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "6457821eb71ba9",
    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
@@ -42,12 +52,22 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "0530dcf909e50b",
+   "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-21T19:40:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1ace731c3ebbae",
    "title": "10-year U.S. Treasury yield retakes 5% ahead of PCE inflation report",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzctTjQzcTMxVk9VNlZIU3dPNUdlQm10Ull5b1k2M0o3bU16RXUwR3ZvTnU2cGVuYUhZeVlzdU5DdEt1Rmx1SVBUX0Jlei1YY1FRd2c4Nm1PYy1iMkJoV3NicnBjVXIwdGxkckxTRkxoZEdBUmJSZHllRGJIdEZ4Zmx6bWU4a3o2c1BfTTZnUQ?oc=5",
    "source": "MLQ.ai",
-   "date": "2026-12-21T19:35:42Z",
+   "date": "2026-12-21T19:38:53Z",
    "score": 7,
    "category": "Fed y tipos"
   },
@@ -79,6 +99,36 @@
    "source": "CNBC",
    "date": "2026-12-21T19:31:01Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0d0ef5f2e8bee3",
+   "title": "Cathie Wood Dumps Nearly $50 Million Worth of Nvidia Stock",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV04yakdsMmpTLWpFVnhQNWZ4RXpZdlc0c0RYS1c4ZlFsZHlYRG83RkREU21hX25oVVJLam9HWTREWkZsWVlURUY4M2dqNFkwWEFoNGR0M2RmUXY2ejhrSi1ra1V2eG5VSVVWTENsWGpZXzJhblNsMXZSeXA1OUhqbnlJSHRrdHNzWGl3NHQ2ZDVaTTZCQVBjMGhVX212Z3BEVEpTY0F0X2NKNzVndndwM1A0WnU5QVdr?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-21T19:26:56Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "35102ee3578f9a",
+   "title": "Cantor Raises CoreWeave Stock Target to $104 on the Day It Leaves the Nasdaq-100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRE1rNHRWUG1mWXhxcTZIdzllemlqalFFQkxPaWV3RzJrdEJQSTE2VHFfd3I5Q1o3eVZ0OUlDd2dxVmpVR3VnV1k0UnFxOVFkaGc5SWJZS3VMVG5YZW5CNlNwMC1QTTduand0Sk5pU1VPXzJWTFNNamw4M2VWWTJDWDJnQ2xodzdRbHRkWDRWQWJXRzR0Tm1RUHNLNEZDQ1YzX0ZsNU4xX1NrUy1LQmJRR2gzOWFLVENvbnRBbHQ4cS1hWExwa0ttNzc0YWppekUtVU1DY2ZB?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-21T19:26:23Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "18051ebef49b3f",
+   "title": "Nvidia Stock Edges Lower as House Votes on China Chip Curbs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3VKUnE5Z2Zzd2Q1QXB2MkYyZG9lazE2d1B3VGFwNVI5Zk52MG5ZNl9kNUYzQXlvYnF2TzdDYkVlaUhqbmhDMTBsTTZSS3F5NDJZRERaeU5OUi1leUxoc01fN0ttVkFwYnRFZUd6NTJydEJsOUpyRTQxRm05Z2gzTXc5ejlkeXdIQXZaQWhVeHA3N0c0SnRWeFdOMjh3d0QwZGpXVlY2UXk4ZWdueWdJWGJTUlp4bWdaOEpN?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-21T19:25:27Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -262,16 +312,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "b03da15e5d9347",
-   "title": "NY Fed survey finds wage needed to accept new job at record high",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3BCRHlUTUlBUEtzaVRqOUFmV0RoLVpaSEp5bmJSNVluRFk1N1prMjIyVkVuenRLXzNGdXljVC0wamtEeEhJUG9QMzNOMmtxS0pYREhIVERZVUVsSThnX0wxMVFCNktkLVVvUV9XM05Db0djNFVqdWRmb2pFeTQzYjhNTXh4ZGIxbmdSbnhXNHZLQVFZbk9lTWdVVk5rSWYtQURDNnVUNXdaMW9UaFRSNkdXdnoxVkU?oc=5",
-   "source": "StreetInsider",
-   "date": "2026-12-21T18:31:04Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "3b8504521ac078",
    "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
    "summary": "",
@@ -280,6 +320,16 @@
    "date": "2026-12-21T18:30:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "b03da15e5d9347",
+   "title": "NY Fed survey finds wage needed to accept new job at record high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hMFp1M1QyQkdoNXNRUXZkREM0bHhRcEhNMEdaa2tYaHRLdmRxaExRQVNtX0Rld1RTSFdZSjFWNkMxOS1tSEFZMDN5Xzh6SXJTSThIZTN3Mm8yaTBaQUF2SXp5a1ktc0pzS2ZMLS1pekFKN3dkZ3ZvSUZ2SWgtZw?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "date": "2026-12-21T18:29:04Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "0b444c4696a5c3",
@@ -792,16 +842,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "67a46567acf00f",
-   "title": "Wall St eyes fourth day of gains as megacaps rally, offset chip weakness",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-21T17:04:22Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "e6e877474252d1",
    "title": "Cars Will Probably Get More Expensive Next Year As Automakers Stop Paying Billions For Tariffs",
    "summary": "",
@@ -810,6 +850,16 @@
    "date": "2026-12-21T17:03:45Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "67a46567acf00f",
+   "title": "Wall St eyes fourth day of gains as megacaps rally, offset chip weakness",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamRYU2pXRzBoTUx2ZXBiSDV3R3lVWDBHZ1JZaTFqWmo1SnlCMjlReUFfUGV5TmNkT2l6ZnI1RnNaVE40bXFYUUlITmlRQUNEa0RmTEtZdHhhOXlPcGdLTTZMM2FDUkpZVkszTjc5bTg4Y1liaFdPdlg1VmduZmw5UEY3RmNDdm5Pbmxfc2NkOVh3Sm5xdkww?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21T17:03:20Z",
+   "score": 9,
+   "category": "Tecnológicas"
   },
   {
    "id": "69ed24c5e5834c",
@@ -1012,6 +1062,16 @@
    "category": "Macro"
   },
   {
+   "id": "d3e94e5b15ccff",
+   "title": "Anthropic shares sink on first day in Nasdaq 100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjFrd3pwZVFvd2plR1dmQW42Z1FreV94SkZjendVc040am05SEgtMHNLRVV6Q1VhdXlRMVFWMF9FUXctZG52RTZqVmt2M3VJMjFEUDdxS09mYXVnLUp3REJoYnJFY1JOZnNWcHhRcXozNDN2RFlaMDhYRmNJdlBuZmNfTWNHeTJvV3h2SmF4SndNdlJONV83aFA4ZENHYVdmLUdIWDJCZVY?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-21T16:30:58Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "9708d2841bb1c4",
    "title": "Anthropic Stock Dives After Replacing CoreWeave in Nasdaq 100",
    "summary": "",
@@ -1132,72 +1192,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d3e94e5b15ccff",
-   "title": "Anthropic shares sink on first day in Nasdaq 100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjFrd3pwZVFvd2plR1dmQW42Z1FreV94SkZjendVc040am05SEgtMHNLRVV6Q1VhdXlRMVFWMF9FUXctZG52RTZqVmt2M3VJMjFEUDdxS09mYXVnLUp3REJoYnJFY1JOZnNWcHhRcXozNDN2RFlaMDhYRmNJdlBuZmNfTWNHeTJvV3h2SmF4SndNdlJONV83aFA4ZENHYVdmLUdIWDJCZVY?oc=5",
-   "source": "Investing.com",
-   "date": "2026-12-21T16:07:30Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "80c5e1f5244e60",
    "title": "Senate bill slams Nvidia with fines, enforcement, and federal chip registry",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXFJQkI4eVJyR2IzLXhDRUEzQ0cwa1d3ZFRBT3Vnc290SkpaMGlsdmFFYVp3Q3IwQ2p0VW1GTHR6dUF6S3QxbVpsV3ZlcUFHTUlmWVo2V3RWdG5IZ0p2ampkOTJxR3VIMVp3LVB6dGtjZmx2OVdvaVktZVd4RzFNOHJHQ0JYM1YtTWVOM0tSR0RyWHNXaEZQUWJpMVhDY2tHb0tXMEwtX1VDZkZwd0ZQbA?oc=5",
    "source": "CryptoRank",
    "date": "2026-12-21T16:03:37Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b25a8757d76c91",
-   "title": "Anthropic Slipped On Its First Day In The Nasdaq 100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTm1aX2dhNTlUMEY3bG9ZeFQ1TUh6MU1XX0JEa3h3cG1mZGp2ajh1TkpzTmhHQ0tXZ2pLamJoM2I3SFF2SmhXTVM1Y040dHhWSnBEdkw2NmMzRHVaUV93bGU3SURBVklGVW91R2h3enA4Tmhzd2swNkxCc0ZrMUMzMEpUNXFjME5C?oc=5",
-   "source": "Finimize",
-   "date": "2026-12-21T16:03:28Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5c32e57ed25f4a",
-   "title": "EU and UK suspend tariffs on each other’s EV exports until 2028",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXYyUkxja29Valp3akJuUTl3OHVnMUNaWFNwZ2dwUFdkZ2lEbDVXa0tCZTBaM3ZmWkpWRDRJemVCX0xpSGp3N3JwdDV4RG5NMnhNM1M2dG13X3VnTU9VN28xemM1RU1taTlQS3h6U3hwVnl4a2g4RTliTDZ4VlRoM0xmYXlmNmtFYnZVTmxHZVd3Xzg?oc=5",
-   "source": "PrimeXBT",
-   "date": "2026-12-21T16:03:26Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "b3732fbac2328f",
-   "title": "Where I Expect to Buy Anthropic After Nasdaq 100 Update",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVdBT242aDE1ektkQ09qQjZ2X1M0ZVJvazBreFpvMjFtQnBFMTE3U3ZlYkFqRmdBZ2g2aVcwS2FSckk4a0YzejNXcWJaWkszMzNCRWtmdXRPMjJ3ajZ3MUpOeWNOYnZEckM0RjNWblVjR21SVVpyU1IteHBRTlp0VHFjS04yY21lckxBaHpqZHFpZWtvZlhfeQ?oc=5",
-   "source": "RealMoney Pro",
-   "date": "2026-12-21T16:02:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "96b5060472f6bf",
-   "title": "Microsoft Stock Climbs Nearly 3% After Satya Nadella Warns AI Is Making Software Flaws Easier to Exploit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGNLVXVPVktMVUltN2hTQTR6ZjFubkpMTEF0OWFvMTBZNnF3Yzd2X1ctSm9pd3M3anpTT0J4NWd6Y1dHWUxlal95TWY2U3EyeGFiMHJpLURXa190SnVKd1U5cUpEWmtqSGQ5OU9kdWJray04b19zd1ptYjZXYnhfdnY5cG54ejE0c2V0MnBHNGEyV3M?oc=5",
-   "source": "International Business Times Australia",
-   "date": "2026-12-21T16:00:40Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "168a7b168d1db9",
-   "title": "Nvidia Stock Rises Nearly 2% as Senate Passes Tougher AI Chip Export Curbs and House Prepares Fast Vote",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVYwaVVTT3ZOMVB5SEVYM0c5Sk8zRXZFRjFqd0ZzRnhzWW9meWFEVjR0LTljaHgtWFlQbDMzaGltN3FkRUJXTkUzTUVnX05fZFNHMS0zTC1uUEJWdzJFdEVLTmZXcXhmVWFoOEJOYWJpaDJzWGhGSHlsQURFdlJmU1dOZkdLdkhs?oc=5",
-   "source": "International Business Times Australia",
-   "date": "2026-12-21T15:59:56Z",
    "score": 3,
    "category": "Tecnológicas"
   }
