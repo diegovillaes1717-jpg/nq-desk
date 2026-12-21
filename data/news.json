@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:26:50Z",
+ "updated_at": "2026-12-21T19:31:43Z",
  "items": [
   {
    "id": "32b2dbde35d1ac",
@@ -20,6 +20,16 @@
    "date": "2026-12-21T19:17:13Z",
    "score": 5.0,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6457821eb71ba9",
+   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+   "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+   "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-21T19:15:23Z",
+   "score": 7.0,
+   "category": "Tecnológicas"
   },
   {
    "id": "6e7a4bec16444f",
@@ -210,6 +220,16 @@
    "date": "2026-12-21T18:26:29Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "5165dcc172d9e4",
+   "title": "AI competing for capital - From Fed rates to quantum fears: 5 forces hitting crypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTDczOWQ5d09hck92UUtvNDlWR0ZCS0x0eVJOQ2JHT2UtQ21zbzdvMDVjVGFkTlpNbnVYUktQQVN4dDJNRnJ1amxQQ2lQMlBwcENIX1M0VTBhV2RzMEs0Qk5uaGxYTUdnLUwxdXFJemVpOTB3MHM3QnctRENndlNfMjhJc1JUZjJRcnVRZXNISmdDQ1ZFdGh0eFpDTWdfbW5WUlQ4NldJQm9tMEpZQk1nd3ZxbjFDdTFLT2FTNHg3ajFNRDYwYjN5VHpzcVJtRUxfNzc2eXZyZlZRZXN4SDV6ZWpWVjhKQWRuc0FtMWRkNFFwc1ZKTHNRaXp2dVc?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-21T18:21:34Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "883b128d9cd718",
@@ -455,9 +475,9 @@
    "id": "088fd5320f3516",
    "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLTJKdVpEZk9WX3htN3hUdGRNSmFub1hHVHhSdmpWZ29WSWNiT0N3aWZoR0hjVzIwb1hUYlFkTlAxaHJnZU0xcHdTNUFDZHYyaVBKb3N2dnVXaGtzSnRMaEc2b0c2MUJ1LXNZV1NiZ1BadURycHlQXzVhWWVsck01M2xjRjllWkdmdHhsalFsdDVUbFVFV2VVN2RQSDdMTXdBV1dPUGZDOWF4MkZrLTlNNHlhb3BrOUZLUzNrbXVfY3ZfME95T3Y0d0NiR095c3hfUFBkTU00U3FTUjY1eTNMbTUybXRDMjNMS3ZMSlhPVWZxUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeUhfTk9sREpLZ01jSHBqVzgtNnp3ZjIzbm10YUZJTVRWR0V1UEdXRWNoWTd6ZzQyQnJ0SE42SEktTnFncmw1XzllQzkzdGlLZGM1RV80NklQWEJhSS1LNkVvZDk3bVFmbFBlbGIxVnYtSXJ0ZFR2T0dUcDFlNk5xY3B1MmlDanRBaENaZkdDa1VyZlVhUnhVVTZucWhNamwtNHNYSUdDU002djlvN3dTY3pGaTAyOFRjQWl4UENjdGtkeTVMc09pX3VuS2NGVHFZZVBScGMyTG5hYlprcmNqcjVqdjRmYTNPTXotWW9DZzhudw?oc=5",
    "source": "The Globe and Mail",
-   "date": "2026-12-21T17:41:58Z",
+   "date": "2026-12-21T17:41:15Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -1179,26 +1199,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-21T15:53:54Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "580feeed34dfa9",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "source": "CNBC",
-   "date": "2026-12-21T15:53:48Z",
-   "score": 5,
-   "category": "Macro"
-  },
-  {
-   "id": "e8df8413a30f8b",
-   "title": "Anthropic shares fall 11% on first day in Nasdaq 100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTTdWcUo3RE1ZS3EtYVlDVjF2dVQ5TkoxT0NOV2l6NktPT3JkaGdQRC1yZ0lfX2pEczVIakpBOERZWU5Ra1ctd0M0a3Jmakg1X193bExtOEg3bmVJa0U3MGw2QmxmZURISTFFQkh5RGdUdkY5Uk9sWlhlLWlIQWg1TVEwZ0x4N3BCSEtJ?oc=5",
-   "source": "Oninvest",
-   "date": "2026-12-21T15:52:24Z",
-   "score": 6,
    "category": "Tecnológicas"
   }
  ]
