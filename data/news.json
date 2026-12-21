@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T04:32:44Z",
+ "updated_at": "2026-12-21T04:37:28Z",
  "items": [
   {
    "id": "6b3132804390f5",
@@ -55,8 +55,8 @@
    "id": "ea69750479737d",
    "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5",
-   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkZNcVZoSklRVjNBNEtERVZlSTI2SS0wVjNJNVM5MTJTclgzeVJuSVQ0WVhLUDRRdjJycG9HU18wSHg5UDFnX2JkdGlaSnYwZ0ZfQndfYUxVVEp5UGZmWEVoYjBoTHJwdDNFSmdRNC1tZkxlMTA2d2lwUVZvRUcxZ0o4Y1Y1bkFWaFMzTnd0ZG0zal8yNEI5QVJETG1YTU5BN3JJLXpoWnJqNGZZUTBFR0JfWmJVSkEzRk4tQVRaQkE2dzUtU016MURMMjl4RG5yRHpfYjRnT0dXeWpQa3VMNVFQZlZ0RU81WDZPZDB5XzM5RS1YSjdDeXNRRUVMNWlfMXAzZ0o3cktONkVQeFp1NUpzcEo?oc=5",
+   "source": "TradingView",
    "date": "2026-12-21T04:01:00Z",
    "score": 8,
    "category": "Tecnológicas"
@@ -282,16 +282,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a05c31d3c26757",
-   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVzhqOEllV1RpaWJHTE11MjVOMVlldi1WQVhTb3lsQkZ5Rm5SdWMwaklDeDV1Z0tCY0lkUnFEWkNraWhwM1gzWnB3RHc1NG5raC1lYVUzLTZUaVVoVzZobGNYY3g1UVhCYXM4V2NGQVI5U3A1REEzSVhGU2d0WnQ1ajh0MkNGY1VFMTEzUDlKQnZ2ZVc1SERuS0M5SUVtdXNPbWk1MXVRUldkQURnR1ktWVV1ZzluYmV6aVkyM3dYZDB3R3prTWlONEIzQTRRRlV4R3FGQWlzeHN4VUtQbFRKUEZ0Y1pFMlJpMUZjUw?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-21T02:39:13Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "4b7236813866ce",
    "title": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres - People Matters",
    "summary": "",
@@ -359,6 +349,16 @@
    "source": "FXLeaders",
    "date": "2026-12-21T02:12:14Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "a05c31d3c26757",
+   "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW5hb1M3aUswbXBSSUtaamxoTXdHYnJwbHFtTHNUTzVGMzdoTzlEMkRwa2JIeTdLUldmRENaY0ZmWFl2a2hmWE9hVG9VQWN6bjJ4enlDanJNMnBJbm5BWHpKM2F6ZzZ0X2dMeXhpZ0daNXB2NjlCWGtRRFRPQUMzalRIMWN1Z0hNNmw3SG0yTE5XaHN1S2hkOHBMNkxZX0hVZ2hRRVJUV3RBVXp5VWFVUDdWdzd4dw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-21T02:11:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -662,16 +662,6 @@
    "category": "Macro"
   },
   {
-   "id": "527ed7404cbe12",
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTld0M2hva3NLMExsQ2x5aW5XMUR4ZWYtVWktQ2JLVHdxUnk0VjRoRVFqUmFyMllZdlliWW5iVWpqeE9aRzZwQzNvYkxoMi1BNlBEcjhKblozVmpmcmwzYW1QNXRBalNQVkxienZqcUZ4T2NqWEZlZW8weDFnN2pCRHZVdjVKeUFqdldNdHNSSVBMY0hTZ2ItZ3RBZmVkaGJOckgxMFlSZlRKV2JOVXFScUVFX3NMVlpG?oc=5",
-   "source": "Free Malaysia Today",
-   "date": "2026-12-21T01:01:26Z",
-   "score": 9,
-   "category": "Macro"
-  },
-  {
    "id": "1d234fde0fb09c",
    "title": "Nasdaq 100 Forecast: NVDA’s -50% Drawdown Drags NDX Lower",
    "summary": "",
@@ -770,6 +760,16 @@
    "date": "2026-12-21T00:52:34Z",
    "score": 7,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "527ed7404cbe12",
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-21T00:51:27Z",
+   "score": 9,
+   "category": "Macro"
   },
   {
    "id": "8116918675b8df",
