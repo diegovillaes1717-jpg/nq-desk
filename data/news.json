@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-21T12:23:47Z",
+ "updated_at": "2026-12-21T12:28:31Z",
  "items": [
+  {
+   "id": "e68ca6bb3a6ae5",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "source": "CNBC",
+   "date": "2026-12-21T12:26:24Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "11a397264f5aa4",
+   "title": "Here are the biggest ETF holders of Anthropic as it joins Nasdaq-100 (ANT)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmQyTDYwYV9jUXdDQ1lYWF9rMmtuM2p2TTNZVHRPeWQ5MzV3bEZ1S3pPY0NzV0VJNC1ZSjB5LW9IZ3o3R0tFVzByOUpDMnB3SS1HSnZRQkoyMHRhM0EwU0d5MkREb1AxdnRwRnVjMkczNmVILXM5bkd4X192ckstTnd1aXp6Qk54WU5SU2k5Ukk5VVp4RWpwaVVvbml3T1RoSUJfSkpjSlhYQQ?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-21T12:24:38Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "e619b6399f7fba",
+   "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+   "summary": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
+   "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-21T12:24:00Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
+   "id": "98d3970067357d",
+   "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+   "summary": "The market maker attributed stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-21T12:24:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "6b3132804390f5",
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -52,12 +92,22 @@
    "category": "Macro"
   },
   {
+   "id": "49944b6b1b96c0",
+   "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-21T12:04:34Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "413af9b15c0ce9",
    "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDVRVF9KN0ZRWmdWeTZtZUJ5TFJXMTRuc0xjaDhPQmk1dDE1WFVUVm1QZXc3NkVZY2FHMmV4ajg2QlhVdDNaSU15Yy13VjZVVUlneUdHRE56ZUxPN2RsMVpRM3phRFFlRC1vcHN2bXlWU0pHNllrSzBuX2UxUDlHZHF6Q1h0SVRKZFpRRWF2akgxdw?oc=5",
-   "source": "moneywise.com",
-   "date": "2026-12-21T12:04:19Z",
+   "source": "MoneyWise.com",
+   "date": "2026-12-21T12:03:46Z",
    "score": 7,
    "category": "Fed y tipos"
   },
@@ -352,26 +402,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d73e49cbf2ed09",
-   "title": "Nasdaq 100 Forecast: NDX set for weekly fall as AI financing worries hit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHN5a3hFUGlDaW53dFA3b0M3cnI3aWExQlkwU1ZDRlRORERaOTRGN1ZuSGc3V0xuSVYzbEZJaFhEeWhTVkN4ZWJkUlR4RG1HWlA2WWVhX2dvcG9HZG1MMXpzZGZtN0I5LThGaWdielhzTnNoS2dsUnhFVHJhQXZPX3hwdm9yU0pDaWJIQTQyR0JJbnBZSDFiVzNrcURkc2hReUwzRG5BVFpoSERWX0ZPT0s1eEN4TzYyWXc?oc=5",
-   "source": "Forex.com",
-   "date": "2026-12-21T11:26:03Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "62c9649d43fcaf",
-   "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnhKd1lBa0FlanhsN0pqQlpIWllxOGE5LUVBZVNVLUNHY1NyZWRyUUNvN0JjQ1pTaVdYTnN2ZkM4TmMzbTVtRzdZN0NGQ0REOUdHM2xYVWVIWnNLZHVtd1kzLVQzNUJ1YlFFejdKZUFyeTBveEtRQTUxRmQyS1ctNHdJWkEwczhjb3A2U0l4YnRXSElOcndmeFZTTlF5NmhEajJHS1pn?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-21T11:26:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "8cc276349b1e25",
    "title": "Anthropic Joins Nasdaq 100 as Index Funds Target 19 Billion",
    "summary": "",
@@ -512,16 +542,6 @@
    "category": "Macro"
   },
   {
-   "id": "98d3970067357d",
-   "title": "Citadel Securities dodged the AI stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-   "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-21T11:08:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c271e7cb3f5758",
    "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
    "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
@@ -549,6 +569,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-21T11:06:05Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "62c9649d43fcaf",
+   "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcGJHbGRQYTRDNUVVZjFUSGZXUTRRU0RjcFpRSVlyd0o1NW8tZzZLWmRlc2VzMzlWa0YxTnMwYnBtUEZqMWJEcmJ2VnFVdjNwdHJncjh1eWZyWXhDeEdqRnBPempZTTVmUTVhdmwzZG5fZlNJblNicTBldkZfTC1wQndmOG4yQUN6REQzTnV2NjZnVUhPYXdWZ2RjSHRGMEJxckJEVjVNVUdSdVJOZi15Vmx1a2ZKYkhBWElVYllJbjNFWVZDT2cwRE9YYkVOOExlelRJVg?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-21T11:06:01Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -802,16 +832,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "49944b6b1b96c0",
-   "title": "Gold slips on hawkish Fed rate outlook ahead of US inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-21T10:14:03Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "63d5790024f0ac",
    "title": "Nvidia adds more than $110 billion in premarket value despite Senate chip export limits",
    "summary": "",
@@ -879,6 +899,16 @@
    "source": "www.tokenpost.com",
    "date": "2026-12-21T09:58:50Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "1a09d179de3a40",
+   "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmRQdlVvaDZaTDNhMnYyYnNVdFZUbE9hZWRBclR6VjU4aE10V3NjZXRhXzcyZk9lUnduSVdFeHVnQkowaDcxdHpQTXBTVnlKYXB2bDA4ajNESXZCLVhhTTdpblVIYVc1bTEzMHJ3dXVMYl9qZVQzbW00RU1KTEdxdTZ1MzhLZHNRX0wtZHo4WC0ybF9XbG5vNzlLMWNBTXJHUkZubQ?oc=5",
+   "source": "Morningstar",
+   "date": "2026-12-21T09:57:07Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -972,16 +1002,6 @@
    "category": "Mercado"
   },
   {
-   "id": "1a09d179de3a40",
-   "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTNZTVNJUFNyVmkzTjZYbWFfcWdvVXJzUW9WODg2THBPUDhraDNSYzRPVElhNzRiLWJKZWFCWjNYN2loRDVLMlF6RnRLUzJGdEFkdElHWGppMUd3dGVzd21nM09yLU1jNG9KYWI0M2ZOT1k3bjd2bjQ5YURTWnZ5Ull5OVFYSU5BVTVlWEc2MUtNbUd0RWNpaWtDMUkwUkFPblFPVw?oc=5",
-   "source": "Morningstar",
-   "date": "2026-12-21T09:40:18Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "d46976634d49e0",
    "title": "Nasdaq Tries to String Together Recovery Even as NVDA Fears Grow",
    "summary": "",
@@ -999,6 +1019,16 @@
    "source": "Yahoo",
    "date": "2026-12-21T09:37:04Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "f72a666a2cd180",
+   "title": "Nvidia stock: could renting AI chips deliver better economics than selling them?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmpRcUZsZ0J5cFVUZW9QYkotX01fM2NtbFhxeERMNUI0TFpUSUFVRDdTcE8zZDJBOGliTFktVkdQaTgza21Yc2lURFNmSVlYSXljRk4taGs0aGN1Y3ZzY21mZFJNOXlRZnlfbzBGZGVfcnJhaUxndi10WmJ6dk9TeDlKZnlVRUYtSWVVVkVJUENGNGpkNGM4STBFQkdPYS1QeWtxWHBUemhfUkFqc2JuNllfTFhQaXBs?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-21T09:36:11Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1058,16 +1088,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUd0d0FvRHJkSjJrbkt5X01FXzRSNTF5dTZxWGtObmIyWVRxX0ZnZHB5U3ZVUy1DS1pNV2Vic0paOEFqbnQzS2FRNVIyY1NZN3k5Ny1BRjdNU01EVDdQYzBXTWpPVHZTLXJtaVl0SktUUkFra2JVZTZpdkVQdVJVRFRNdWpjNExkRXZ6QUl5dDNaanoyNVU3WDNBZVV6TGQwdDNYYzNjNWhWSmpCVWc5b1ZoU2M1TW04?oc=5",
    "source": "Moomoo",
    "date": "2026-12-21T09:27:46Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f72a666a2cd180",
-   "title": "Nvidia stock: could renting AI chips deliver better economics than selling them?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXFQcF9pUExQdWRRYl9RNnY5T1Y3QTYtUnJkTjRpSUhOSVpVb1h0SzB0U0VWUEFYVWkxTW1uZjJncDY3YzZvVkRsLWVleElqUDBJQTdRQkxLTTFMSTNERVpOc1NHWUphYVZjeWxORk5KZVZFZXU5TjV0QjVyWGdjSDMzWmZDak9teGd2X2dXVU1rTUdQM3F6ZWQtOGs5WUJYV1BWNXdhdlBpMlE2c0FjeDdDUTZoNVBi?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-21T09:26:57Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -1179,26 +1199,6 @@
    "source": "TradingView",
    "date": "2026-12-21T09:09:02Z",
    "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "f66e8a4ab965a1",
-   "title": "Apple's earnings per share more than quadrupled...",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zLVpEQjkwUUtDX0tQczVSeTYzclBCbV9tMVRERDJTVXc5aTNrdjBOQUhKb1ZocnVpaHBCTXZEcDFWTWY2bnNzT09EbmlMZURwOVVISFdaUy1BQUg0QjZrRjhvOFdqWWRoQklUMFRiSQ?oc=5",
-   "source": "Pluang",
-   "date": "2026-12-21T09:07:54Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "39db01df8ecb48",
-   "title": "Federal Reserve: AI rebound revives rate hike bets - Deutsche Bank",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUd0bHdXNXB2cHNKLTdyZDVxdm5aUUJjb0g4LTJIUkF6ZEkyOFowb250N19Fb2RLbVhSMHBLcXhyWU9JZ1pYbFRoelVxZFQxRkZ4UkRTNDJsNU5hRXVncGstdGxGSU84b0pTaU41dFpFd1puVEo3TURBZmNmNmZkX1BCTl9LQjEwSV9jOFFhRFV2aURGc0doOE45ZkN0YS1ERER3dUxWUDRWZw?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-21T09:07:01Z",
-   "score": 7,
    "category": "Fed y tipos"
   }
  ]
