@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general con fuertes sorpresas positivas en gigantes como Nvidia y Costco, impulsando al Nasdaq. El mercado ha reaccionado con optimismo, valorando especialmente el crecimiento en el sector de chips y semiconductores.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Micron, impulsando selectivamente al Nasdaq 100. El mercado reacciona con optimismo ante el crecimiento en IA, aunque vigila de cerca valoraciones y posibles restricciones.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y generando comentarios positivos sobre recompras y su negocio.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un sólido BPA real de 5.66 frente a los 4.94 estimados, superando por un 14.5% y atrayendo la atención del mercado minorista.",
+    "titulo": "Micron supera expectativas con fuerza",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando por un 3.9% y generando reacciones positivas por recompras y demanda.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende con gran salto",
+    "resumen": "Reportó un BPA real de 5.66 superando ampliamente el 4.94 estimado, con una sorpresa positiva del 14.5% que impulsó el interés de compra.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
     "fecha": "09 dic",
     "empresa": "ADBE",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, cumpliendo holgadamente con las expectativas del consenso.",
+    "titulo": "Adobe cumple con las previsiones",
+    "resumen": "Registró un BPA real de 6.38 frente a los 6.32 estimados, quedando prácticamente en línea con lo esperado por el mercado (0.8%).",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "AVGO",
-    "titulo": "Broadcom impulsa la guía de IA",
-    "resumen": "Presentó un BPA real de 3.91 frente al 3.83 estimado, superando ligeramente y destacando por un fuerte crecimiento en chips de IA que guio al alza.",
+    "titulo": "Broadcom sube con guía optimista",
+    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el 3.82 estimado, impulsando un fuerte repunte en bolsa gracias al crecimiento de chips para IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia marca el ritmo",
-    "resumen": "Reportó un BPA real de 2.68 frente a los 2.48 estimados, superando por un 8.3% y consolidando su posición como motor clave del Nasdaq.",
+    "titulo": "Nvidia bate expectativas de nuevo",
+    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 esperado, logrando una sólida sorpresa del 8.3% que mantuvo el fervor alcista en el sector.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y la ronda clave de grandes tecnológicas a finales de ese mes.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes de beneficio en semiconductores y la evolución del negocio de inteligencia artificial de cara al 2027.",
-  "sig": "03594e779852d4",
-  "generated_at": "2026-12-21T16:33:45Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 ene, seguido por ASML, Meta, Microsoft y Tesla el 27 ene de 2027.",
+  "que_vigilar": "Vigilar la sostenibilidad de los márgenes en IA, las previsiones de ingresos y las restricciones regulatorias a las exportaciones de semiconductores.",
+  "sig": "45cf2969f46220",
+  "generated_at": "2026-12-21T19:37:10Z"
  },
  "updated_at": "2026-12-21T13:55:18Z"
 }
