@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:13:23Z",
+ "updated_at": "2026-12-22T16:18:12Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,34 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico sólido. Los funcionarios señalan que la prioridad sigue siendo contener las presiones de precios ante un mercado laboral fuerte.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto hasta el rango de 4-4.25% en su reunión de diciembre debido a una inflación persistente. Los miembros de la Fed recalcan que bajar la inflación sigue siendo la máxima prioridad ante un crecimiento económico impulsado por la inversión.",
   "tono": "Halcón",
-  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
+  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo cual suele pesar negativamente en las tecnológicas y el Nasdaq 100.",
   "puntos": [
+   {
+    "fecha": "18 dic",
+    "quien": "Bowman",
+    "titulo": "Resumen económico regional",
+    "resumen": "Se destacó la fortaleza de la actividad económica y del mercado laboral en Arkansas, con un desempleo por debajo de la media nacional.",
+    "impacto": "Bajo"
+   },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "resumen": "Confirmó el apoyo a la subida de tipos de un cuarto de punto en la reunión del FOMC y advirtió que la inflación sigue elevada y persistente.",
-    "titulo": "Subida de tipos y persistencia inflacionaria",
+    "titulo": "Perspectivas de política monetaria",
+    "resumen": "Se confirmó la reciente subida de tipos de 25 puntos básicos y se insistió en que la lucha contra la inflación sigue siendo la prioridad absoluta.",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "15 dic",
+    "quien": "Bowman",
+    "titulo": "Modernización regulatoria",
+    "resumen": "Intervención sobre la modernización de la supervisión financiera y el mantenimiento de la estabilidad en el sistema bancario.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "14 dic",
+    "quien": "Bowman",
+    "titulo": "Testimonio sobre supervisión y regulación",
+    "resumen": "Actualización al Senado sobre las reformas de capital de Basilea III, pruebas de estrés y apoyo a la banca comunitaria.",
+    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "resumen": "La Reserva Federal publicó su comunicado oficial y las proyecciones económicas de la reunión de diciembre.",
-    "titulo": "Comunicado y proyecciones del FOMC",
+    "titulo": "Declaración y proyecciones del FOMC",
+    "resumen": "La Reserva Federal decidió subir los tipos de interés en 1/4 de punto, situándolos entre el 4% y el 4-1/4%.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "FOMC",
-    "resumen": "Se publicaron las actas de las reuniones del tipo de descuento de octubre.",
-    "titulo": "Actas de descuento de octubre",
-    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "No hay próximos eventos programados en el calendario de la Fed.",
+  "que_vigilar": "Evolución de los datos de inflación y la persistencia de las presiones de precios de cara a las próximas decisiones del FOMC.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-21T16:14:55Z"
+  "generated_at": "2026-12-22T16:18:23Z"
  }
 }
