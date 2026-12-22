@@ -1,13 +1,23 @@
 {
- "updated_at": "2026-12-22T20:43:26Z",
+ "updated_at": "2026-12-22T20:49:12Z",
  "items": [
+  {
+   "id": "370d7b1e094b19",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22T20:46:58Z",
+   "score": 9.0,
+   "category": "Tecnológicas"
+  },
   {
    "id": "8f1d8e23ee5039",
    "title": "30-year mortgage rates at 7.47% as AI inflation risks rise",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXY0NuZEt4R0FkNnVRRmsxemxMMHRQS0VHYXhpSWk3TWFFQy1QTElnR0J2RS02Z3MwejlZeU5PeDU2VE9SSVV4UnluRFc3blBLLVNNMUIwNXhIV3h1NHBtbkxiRW9nQUpRT2NxNVhBelduU2c?oc=5",
    "source": "HousingWire",
-   "date": "2026-12-22T20:41:03Z",
+   "date": "2026-12-22T20:40:53Z",
    "score": 7,
    "category": "Macro"
   },
@@ -25,7 +35,7 @@
    "id": "a203383520ea1c",
    "title": "Who’s In And Who’s Out In Nasdaq-100 Reconstitution",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMklyWjh6ZjNSYXNMdURlUzIzYk9JMXlzYUFDLUVEOFRNS0hqaFdPVXZ4YzZKYWNNYjUzcUpnV1pTZlZLRU1CM1ZHVkh3TURBUS1NMEFYdldCbXUzUm1zUUZmVDhYVVRlSnpKRGdPQTVSYWlvOElUcV9la0RMYUxEOFI3TTB4MkZnVWFpRHhXak02QlVC?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmhQSUdtMU5HR0Q5ckl0T0tORVdiRXBFTUdLNTZMSDRrQzFxUHhGazVNNEVZMlRtM29hVVRKQk9LdEZwVXl2VDRyTXRremJpN1RSeTZKVW5sbk9jU1JLX1RrTkxRdU8xWnFpQllTZ1lGaDFrdmhzc3VDSHB2WjBDRVlUZllQbFJ4RkNfMDVKYlZEWmJ3VXJ2ZE5KaVoyM2U5VGJmX3ZwT25GdjFVME4wMTB3UE9tdVpZTzBtbV9RVU5CMnc5Ulhhaw?oc=5",
    "source": "Seeking Alpha",
    "date": "2026-12-22T20:30:00Z",
    "score": 4,
@@ -262,16 +272,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "370d7b1e094b19",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22T19:01:15Z",
-   "score": 9.0,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "f68526322a8108",
    "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500)",
    "summary": "",
@@ -500,6 +500,16 @@
    "date": "2026-12-22T18:15:33Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "cf7b9f9da28be0",
+   "title": "S&P cuts Nvidia's credit rating, cites governance and export-control risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZk1Bb0lyU0RFVmRDaVF0MXd1X2tyd3JYNTBKN0RfaW1LYnB1ZUZzdm1rbzJodDRpZGdTUW1STXA3R0gtcTJlZFhST0pwMUVrRVZaTEFpU0h4SkZmdHlIdFQySmZwZWltM2lIb0VCREZhZ25FN1ZPRlEzWHhmdw?oc=5",
+   "source": "Quartz",
+   "date": "2026-12-22T18:14:42Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "656750baebd1f7",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-22T16:02:43Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "0f7e5f6c165273",
-   "title": "Russell 2000 Slips as Consumer Confidence Plunges and 5% Treasury Yields Weigh on Small Caps Before Christmas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3AxSkFOc0lZLTU1SkVOYV9NVUUzVDNwV0ZOUFNtTU93SGkyYThaVklNeHBKdXAybjFYN21SVW1JSWVFckJtdkQ1YUVES0lkcWEtUUZTY05IRVRxeGVudXNiN3E2czFabmJ2MFl3bktFR043ZzhtUWhjSEpLbTdSMV9WY0RoZU8zRWhNdA?oc=5",
-   "source": "International Business Times Australia",
-   "date": "2026-12-22T16:01:54Z",
-   "score": 3,
-   "category": "Fed y tipos"
   }
  ]
 }
