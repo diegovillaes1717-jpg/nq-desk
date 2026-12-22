@@ -28,7 +28,7 @@
    "hour": "amc",
    "estimated": true,
    "eps_est": 8.71875,
-   "rev_est": 75172731880,
+   "rev_est": 75193859560,
    "eps_act": null,
    "rev_act": null
   },
@@ -47,8 +47,8 @@
    "date": "2027-01-27",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 0.50228,
-   "rev_est": 29105940100,
+   "eps_est": 0.50388,
+   "rev_est": 29129106770,
    "eps_act": null,
    "rev_act": null
   },
@@ -68,7 +68,7 @@
    "hour": "amc",
    "estimated": true,
    "eps_est": 0.52291,
-   "rev_est": 2674219070,
+   "rev_est": 2673354110,
    "eps_act": null,
    "rev_act": null
   },
@@ -77,7 +77,7 @@
    "date": "2027-02-02",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 2.93236,
+   "eps_est": 2.93762,
    "rev_est": 17056738549,
    "eps_act": null,
    "rev_act": null
@@ -88,7 +88,7 @@
    "hour": "amc",
    "estimated": true,
    "eps_est": 3.24875,
-   "rev_est": 142267911850,
+   "rev_est": 142259825570,
    "eps_act": null,
    "rev_act": null
   },
@@ -97,8 +97,8 @@
    "date": "2027-02-03",
    "hour": "amc",
    "estimated": true,
-   "eps_est": 2.25456,
-   "rev_est": 10821305400,
+   "eps_est": 2.26624,
+   "rev_est": 10832793650,
    "eps_act": null,
    "rev_act": null
   },
@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados del trimestre han superado ampliamente las expectativas de beneficio en empresas clave como Broadcom, Nvidia y Costco. Pese a caídas iniciales en Nvidia y Micron tras sus informes, el empuje de los chips de IA en Broadcom y rebotes recientes han devuelto el impulso alcista al Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas superaron en general las estimaciones de beneficio por acción, impulsados por la solidez en chips e inteligencia artificial. Sin embargo, la reacción del mercado ha sido mixta, acumulando episodios de fuerte volatilidad en nombres clave antes de sus recientes rebotes.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Batido de beneficio tras acuerdo con Apple",
-    "resumen": "Superó estimaciones con un BPA de 39,93 frente a los 38,44 esperados (+3,9%), aunque la acción sufrió ventas tras la presentación.",
+    "titulo": "Supera estimaciones pero sufre ventas",
+    "resumen": "Reportó un BPA real de 39.93 frente a 38.44 estimados, superando previsiones. A pesar del batido y de anunciar acuerdos, la acción sufrió una reacción inicial de venta.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Solidez operativa y superación de estimaciones",
-    "resumen": "Reportó un BPA de 5,66 frente a los 4,94 estimados, lo que supuso una sorpresa positiva del 14,5%.",
+    "titulo": "Batido de beneficios con sorpresa del 14.5%",
+    "resumen": "Presentó un BPA de 5.66 frente al 4.94 esperado, impulsando un fuerte crecimiento interanual en sus ganancias.",
     "resultado": "Supera",
     "impacto": "Bajo"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Fuerte demanda de IA dispara la guía",
-    "resumen": "Superó previsiones con un BPA de 3,91 (+2,1%) y elevó sus perspectivas para 2027, logrando un rally posterior del 20%.",
+    "titulo": "Sólido impulso en IA y mejor guía",
+    "resumen": "Superó previsiones con un BPA de 3.91 frente a 3.83 y elevó estimaciones para 2027, desencadenando un rally del 20% tras los resultados.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Resultados ligeramente por encima de lo previsto",
-    "resumen": "Presentó un BPA de 6,38 frente a los 6,33 previstos por el mercado, registrando una sorpresa del 0,8%.",
+    "titulo": "Cumple expectativas de beneficio",
+    "resumen": "Registró un BPA de 6.38 frente al 6.33 previsto, superando por escaso margen las estimaciones del mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera estimaciones pese a volatilidad posterior",
-    "resumen": "Batió expectativas con un BPA de 2,68 frente a 2,475 (+8,3%), sufriendo un retroceso posterior antes de iniciar un fuerte rebote.",
+    "titulo": "Bate previsiones en un entorno de alta volatilidad",
+    "resumen": "Superó estimaciones con un BPA de 2.68 frente a 2.47, aunque el título retrocedió en las semanas posteriores antes de iniciar un fuerte rebote.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Netflix abrirá la próxima temporada el 21 de enero de 2027, seguida el 27 de enero por ASML, Meta, Microsoft y Tesla, y Apple el 28 de enero.",
-  "que_vigilar": "Será clave vigilar si las guías para 2027 y la aceleración del negocio de inteligencia artificial justifican los exigentes múltiplos de valoración del Nasdaq.",
-  "sig": "00e000386d98b6",
-  "generated_at": "2026-12-22T17:00:56Z"
+  "proximos": "El calendario se reanuda el 21 de enero con Netflix, seguido a finales de mes por el bloque pesado del Nasdaq: Tesla, Microsoft, Meta (27 ene) y Apple (28 ene).",
+  "que_vigilar": "Habrá que vigilar si el crecimiento real del negocio de inteligencia artificial justifica las elevadas valoraciones actuales y si la guía para 2027 sostiene los rebotes recientes.",
+  "sig": "a9cbb43ac730b5",
+  "generated_at": "2026-12-22T20:14:43Z"
  },
- "updated_at": "2026-12-22T14:03:47Z"
+ "updated_at": "2026-12-22T20:08:51Z"
 }
