@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T22:24:47Z",
+ "updated_at": "2026-12-22T22:29:32Z",
  "items": [
   {
    "id": "938827336c3605",
@@ -22,13 +22,13 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "7f7c3f84fe9415",
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "id": "78d887a53491eb",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
    "source": "CNBC",
-   "date": "2026-12-22T22:12:24Z",
-   "score": 3,
+   "date": "2026-12-22T22:15:00Z",
+   "score": 8.0,
    "category": "Tecnológicas"
   },
   {
@@ -613,10 +613,10 @@
   },
   {
    "id": "f68526322a8108",
-   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500)",
+   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVhvRUtmQjVENmxkbmxfWW5MaHBfWE9tcVJWTmNVN0Y1aHR4YjJkTVVodUQ2aWFOYk5RWHlEUkpZRmdmVVdNZzRoaUNLdGZGWVVpYndPdkc5ZkNtUnBILTdlZ0hpLW93cTkwUXVBVU92YjZUOUNpVnFXQTZKYnp0NHlkUmxQVnYzN3doS1JHalRkV19LRGdLcXpWcHcta1JneVNiUGp5b1RHaDRFMFlRaU9ERVdqWEhqU3I2dklKWXR4ZjQ?oc=5",
-   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNW5iZXlMWEtheUN6d1BTQmw4QV9yQi0teHhPQ2lLU3BCeGlNWDVOQjFqdTJlS1NaVkVwLUpVaEZVbFhzVXRJUC1qQmxfMUtiS2p3MDBTR2JNRHNYcjRzbXhlT2gwN1VyT2d4MHBEcVBQNDh6YVJ5bGx3a1UyRFFaTldUVkE5aXE0NW04U3VQbDZfOF9WRl8xOXFmQVNEZU1Fb3ZDY2t1YXNISkg5MDdnSFpva3hTY3ZLTEdsTFEwV1lIUWtNR25GOVZGQTllYS0wUldkeVgyWmxrd21EUmFNaWtwQTRQUQ?oc=5",
+   "source": "TradingView",
    "date": "2026-12-22T19:00:08Z",
    "score": 6,
    "category": "Fed y tipos"
@@ -872,16 +872,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "7c77a590bc4e4e",
-   "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjJJUGtWYm9la1ljY3dkc2w1YnhIQWplSEgxRktqU2dKdkFhQ1AwTFc2bFZta3NsTmhXNTRVRFNobVVZWTA5d1hwTkd2X1hNczRsMmdEdWNKa0RXdmJfT0ZFNzFhOUllckxXbFZva2hVWEFBc1dMS1JJMERhdWI1ajM3MHZNUWVNYWlxeC12dEozclg1MWNJN2tDSG1nZw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T18:07:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "2e2b8a88e57941",
    "title": "Chip-Trade Restrictions, S&P Downgrade of Nvidia Push Tech Stocks Lower",
    "summary": "",
@@ -889,6 +879,16 @@
    "source": "WSJ",
    "date": "2026-12-22T18:07:00Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "7c77a590bc4e4e",
+   "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjJJUGtWYm9la1ljY3dkc2w1YnhIQWplSEgxRktqU2dKdkFhQ1AwTFc2bFZta3NsTmhXNTRVRFNobVVZWTA5d1hwTkd2X1hNczRsMmdEdWNKa0RXdmJfT0ZFNzFhOUllckxXbFZva2hVWEFBc1dMS1JJMERhdWI1ajM3MHZNUWVNYWlxeC12dEozclg1MWNJN2tDSG1nZw?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T18:07:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1113,12 +1113,12 @@
   },
   {
    "id": "4bf6f2274e5514",
-   "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia,",
+   "title": "$500 billion wiped out from US stock market today: Why are Nasdaq, Dow and S&P 500 falling today? Nvidia, AMD, Sandisk and Intel shares tumble after China chip export curbs; is the Santa Claus rally now at risk?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOZHU4dEJVZF91X09iRWR3UkNVTE1Uc1JybWxpUGtoTFBnTmZsZlBnYVBmMzdKV3Q0R3gybm95M0E3TmxpS3JnZ09wWUxScjhTdlN0OUJpbVprNzJmWkVuVlhaTEZNb2dwaHhGbGhSbUFJcV93cFZYX2MzTlZmbnZxYWFkX084Uk1wLWhSTmNYenhSRW5LT3M2RWxiV2g1Y3FCRGUwVUFkdExHTDU3ZUhyT191UlhtS3BiYWZJNlE0aVI3eFVWSG5zUVlRZDlVSHAxV3l3a2xHZWNXUU84N1Rtd3VrMzk5bFZrdWdUelFHcU8tY1dZaGVucUVFYUxsbDhTdHRaSTcyVUt6RnBqYXNUUHB2WUJuSmVabFBCZU03XzU5MjNCQ2p5WnI3U25JUFpPVlN5T1dUOEJyMk5sUTdYX185ODZNbUZ6YURJR3hNT05aOEYwelY5ZU50djljeEVmQzVyUlZsSDlKeDktUjRCNmFwT2lmeFNLY25yNVN6TjdWb1ZLcFHSAYsDQVVfeXFMTXpCM1hsdUpialV1cElmTUdfSVRGTFpOYUNwTmtJOUZENjI2LWxpQzhtcXRRM3VwNnZRWHlwbi1FUmI2ODFoRFdBS3pCczUtZ1pTUFpkT1FwTGNVN182NFlLN1BCXzBZSUtaY1NZMXhNWVFkemVjdUMzOFIxQ3U5Q2x6OGZid3dmcDBCUXktVzVUY3hZSHRTWTVHWS0tUE1oM196bVJFZGsyUVA3OXo3YmEtdFFkUmtXdmgxcUVCZ2ttTXVhQ3NKeVIxczJtblRoRGd1bWF1aW15QTIwSEp6OFdhTTFrTlNiODZtMFdBdjh5ZWRsTV8xX0xqdTZrTUcxV0gzenNTdVdkVEF1RlBEaU55UTJ2N1Y3UE1aTzJic3V1ZUROaDV6d1p3aGVVTWNOc0lDdlZJY25MYnNtcktVbWZCcUNQbG4wWXdNTUMwT3FHZnVsSGo0NU5xZjhlX3RBSTI4RDNGRWhLaUNCaXRXLW9UNUgyWGR6U2l2ODRjRWpteUk0WF8tdFp6b2s?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQaFZzUWQxbzVXT0s4NG5OWDRtcTNxaWdXaGYyY19xaXNxTDVPUVdReURpQ0NDSkg3ZEZ1T2wxQVc1V2daQWRvVzhBZGViNE9uWXJXSnk1TjV3QWdUTjRDV3Y0UUM5S1V4WFRLX2NoYVdzclVGbFpqMEU4ZXA4QlI1eV9IRWdLOEtrOHIwUjJIUGJtY1RqUDFEUVlzenoxbnVWZjJXTmxYUWpCaDVkYTd2OF9URHYwTmZRMkFabEZidnU1TWc5c3RlWER5Wi02STliRHU0aWI5dmtKeUxBcjJmTno1ZURXRlZGakRxSWRvMHJ2RXExWTZpNmo0RHdfd1hfLWZvMUFjY01iRGo3dVEzbTh5TjR1MFVBWUFoaXZaN3k2UHZzT0g4RWZhNTE3TFU3OHRUNVBmVlI4MHlJTXV5YnhpTUItSmpyeWp5UklBa2FfXzhyM3ZtY3RIZVhIZy1TWEhQNXF6andjX3EzV1hYdU9EZzA2U0VqV3NFN2taOWxHd3pIMlRGQ3k3OEZSOWxLMzlLUnA0LW5ZbXd2YmZmcnp0a0J5d2lYc0g4MUJHbXYzSVg3WHJ0YXlQa3Y0Rk9MR0VNSmJiN3daNmhkZGI2aVdkQ3c3NUtNSTVxMmRvZkh0OEk?oc=5",
    "source": "The Economic Times",
    "date": "2026-12-22T17:22:54Z",
-   "score": 9,
+   "score": 15,
    "category": "Tecnológicas"
   },
   {
@@ -1172,6 +1172,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "7f7c3f84fe9415",
+   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-22T17:12:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "75afbe7fc0dc77",
    "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
    "summary": "",
@@ -1189,16 +1199,6 @@
    "source": "Crypto Briefing",
    "date": "2026-12-22T17:08:51Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "ebcdbd32036583",
-   "title": "Two Weeks After The Fed’s Hike, Private Student Loan Rates Still Start At 1.99%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVlXVEprSWtpeVdiajBFUXduWnNzOXlZc09EWVhBWE1mMXBkVGRJVjJvN2tKdEJqc1dpYXFWa29TbkdYOUR4OEd6Y1VNTE1lYVRnY19iSGJOeTU1UXVQRkRjZVF5NXZlOXVLUElXNllwSGpGa0ZyNk9hd3lBYmRlSmF2TlJqQmc4b1E?oc=5",
-   "source": "The College Investor",
-   "date": "2026-12-22T17:08:14Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
