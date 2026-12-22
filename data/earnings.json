@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas superaron en general las estimaciones de beneficio por acción, impulsados por la solidez en chips e inteligencia artificial. Sin embargo, la reacción del mercado ha sido mixta, acumulando episodios de fuerte volatilidad en nombres clave antes de sus recientes rebotes.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general con batidas en gigantes como Nvidia, Micron y Costco, impulsando al alza el apetito por el sector. El mercado ha reaccionado con fuertes rebotes en valores clave de inteligencia artificial, aunque con cierta selectividad tras caídas previas.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Supera estimaciones pero sufre ventas",
-    "resumen": "Reportó un BPA real de 39.93 frente a 38.44 estimados, superando previsiones. A pesar del batido y de anunciar acuerdos, la acción sufrió una reacción inicial de venta.",
+    "titulo": "Micron supera estimaciones con fuerza",
+    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, apoyado por su acuerdo con Apple y perspectivas sólidas.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Batido de beneficios con sorpresa del 14.5%",
-    "resumen": "Presentó un BPA de 5.66 frente al 4.94 esperado, impulsando un fuerte crecimiento interanual en sus ganancias.",
+    "titulo": "Costco reporta sólido incremento",
+    "resumen": "Superó las expectativas con un BPA de 5.66 frente a los 4.94 estimados, generando gran interés comprador en la acción.",
     "resultado": "Supera",
     "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Sólido impulso en IA y mejor guía",
-    "resumen": "Superó previsiones con un BPA de 3.91 frente a 3.83 y elevó estimaciones para 2027, desencadenando un rally del 20% tras los resultados.",
-    "resultado": "Supera",
-    "impacto": "Alto"
+    "empresa": "Adobe",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "Registró un BPA de 6.38 frente a los 6.33 estimados, manteniendo un comportamiento estable en el mercado.",
+    "resultado": "En línea",
+    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Cumple expectativas de beneficio",
-    "resumen": "Registró un BPA de 6.38 frente al 6.33 previsto, superando por escaso margen las estimaciones del mercado.",
+    "empresa": "Broadcom",
+    "titulo": "Broadcom impulsa su guía por chips de IA",
+    "resumen": "Presentó un BPA de 3.91 superando los 3.83 estimados, impulsando la confianza y provocando un fuerte rally en sus acciones.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Bate previsiones en un entorno de alta volatilidad",
-    "resumen": "Superó estimaciones con un BPA de 2.68 frente a 2.47, aunque el título retrocedió en las semanas posteriores antes de iniciar un fuerte rebote.",
+    "titulo": "Nvidia lidera con contundencia",
+    "resumen": "BPA real de 2.68 superando el 2.48 estimado, lo que desató posteriormente un fuerte rebote alcista en el valor y en el Nasdaq.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "El calendario se reanuda el 21 de enero con Netflix, seguido a finales de mes por el bloque pesado del Nasdaq: Tesla, Microsoft, Meta (27 ene) y Apple (28 ene).",
-  "que_vigilar": "Habrá que vigilar si el crecimiento real del negocio de inteligencia artificial justifica las elevadas valoraciones actuales y si la guía para 2027 sostiene los rebotes recientes.",
-  "sig": "a9cbb43ac730b5",
-  "generated_at": "2026-12-22T20:14:43Z"
+  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 de enero, seguido por ASML, Meta, Microsoft y Tesla a finales de mes.",
+  "que_vigilar": "Vigilar la sostenibilidad del rally de la inteligencia artificial y si las guías de las grandes tecnológicas justifican las altas valoraciones actuales en los futuros del NQ.",
+  "sig": "68669c1b44c8ef",
+  "generated_at": "2026-12-22T23:17:38Z"
  },
  "updated_at": "2026-12-22T20:08:51Z"
 }
