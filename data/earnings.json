@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado una tónica mayoritariamente positiva en gigantes como Nvidia, Microsoft y Apple, impulsando al Nasdaq. Sin embargo, algunas empresas sufrieron fuertes descensos por decepcionar en beneficios, manteniendo al mercado en alerta.",
+  "resumen": "La última temporada de resultados ha mostrado un comportamiento mixto en las grandes tecnológicas, destacando con fuerza las sorpresas positivas en gigantes de semiconductores como Nvidia y Micron. El mercado ha reaccionado con volatilidad selectiva, premiando el fuerte impulso en la demanda de IA mientras vigila de cerca los márgenes y las valoraciones.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando por un 3.9% y recibiendo una buena acogida.",
+    "empresa": "Micron",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un sólido beneficio por acción de 39.93 superando las previsiones del mercado, impulsando la confianza en el sector de chips.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco brilla en resultados",
-    "resumen": "Registró un sólido BPA real de 5.66 frente al 4.94 esperado, logrando una gran sorpresa positiva del 14.5%.",
+    "empresa": "Costco",
+    "titulo": "Costco reporta sólidos beneficios",
+    "resumen": "Registró un BPA real de 5.66 superando el estimado de 4.94, generando gran actividad compradora y múltiples revisiones en el mercado.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Bajo"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe cumple con lo previsto",
-    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con las expectativas del mercado.",
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32 estimados, manteniendo un comportamiento estable en bolsa tras el informe.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom impulsa la IA",
-    "resumen": "Reportó un BPA real de 3.91 superando levemente los 3.83 previstos, impulsado por el fuerte crecimiento en chips de IA.",
+    "fecha": "9 dic",
+    "empresa": "Broadcom",
+    "titulo": "Broadcom eleva previsión de IA",
+    "resumen": "Presentó un BPA de 3.91 superando las previsiones y elevó su guía de ingresos por IA para 2027, provocando un fuerte rally alcista posterior.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia supera con solidez",
-    "resumen": "Presentó un BPA real de 2.68 frente al 2.48 estimado, superando las previsiones en un 8.3% y consolidando su fuerza en el NQ.",
+    "titulo": "Nvidia supera expectativas con fuerza",
+    "resumen": "Registró un BPA real de 2.68 batiendo el consenso de 2.47, lo que ayudó a mantener el optimismo sobre el comercio de inteligencia artificial.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave llegarán con Netflix el 21 de enero, seguidos por ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes de beneficio en semiconductores y la evolución de los ingresos por inteligencia artificial.",
-  "sig": "c6c986f53bc655",
-  "generated_at": "2026-12-21T22:38:27Z"
+  "proximos": "Los próximos resultados clave comenzarán con Netflix el 21 de enero, seguidos por ASML, Microsoft, Meta y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes en los gigantes de semiconductores y el impacto de la demanda de IA en las guías futuras del Nasdaq.",
+  "sig": "a3168ec7daa97a",
+  "generated_at": "2026-12-22T01:47:51Z"
  },
  "updated_at": "2026-12-21T19:57:19Z"
 }
