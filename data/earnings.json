@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "La última temporada de resultados ha mostrado un sólido rendimiento general en las grandes tecnológicas, destacando los fuertes beneficios de gigantes como Nvidia, Micron y Costco. El mercado ha reaccionado de forma positiva a las sorpresas alcistas, impulsando el apetito por el riesgo en el Nasdaq 100.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando sólidas sorpresas positivas en gigantes como Micron, Costco y Nvidia que han dado soporte al Nasdaq. Sin embargo, algunas decepciones puntuales y las valoraciones elevadas mantienen al mercado en alerta ante la próxima temporada.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Sólido reporte trimestral",
-    "resumen": "Presentó un beneficio por acción real de 39.93 superando las estimaciones de 38.44, impulsando el optimismo en el sector de semiconductores.",
+    "empresa": "MU",
+    "titulo": "Micron supera con fuerza",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando expectativas y generando optimismo con recompras y su atractivo de valoración.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Fuerte salto en beneficios",
-    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados, lo que generó un gran interés inversor tras batir expectativas con solidez.",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Registró un fuerte BPA real de 5.66 frente a los 4.94 previstos, impulsando un gran repunte en sus resultados y el interés de los inversores.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Registró un BPA real de 6.38 superando por un estrecho margen la previsión de 6.32, manteniendo la estabilidad en la cotización.",
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe cumple expectativas",
+    "resumen": "Reportó un BPA real de 6.38 superando ligeramente los 6.33 estimados, mostrando estabilidad en sus cuentas trimestrales.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Crecimiento impulsado por IA",
-    "resumen": "Obtuvo un BPA real de 3.91 batiendo los 3.82 estimados, con una sólida guía de crecimiento para 2027 que animó al valor.",
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom sube con fuerza por IA",
+    "resumen": "Presentó un BPA de 3.91 superando los 3.83 estimados, impulsado por un fuerte crecimiento en chips de inteligencia artificial que elevó previsiones.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Baten expectativas con fuerza",
-    "resumen": "Presentó un BPA real de 2.68 frente a los 2.47 previstos, consolidando su liderazgo aunque con posterior asimilación en el precio.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia bate estimaciones",
+    "resumen": "Obtuvo un BPA real de 2.68 frente a los 2.48 estimados, aunque la acción ha buscado consolidar niveles tras el fuerte impulso previo.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero, seguidos por ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y las proyecciones de gasto de capital en los informes de Meta, Microsoft y Apple a finales de enero.",
-  "sig": "b3b0a2125ffef5",
-  "generated_at": "2026-12-22T04:48:24Z"
+  "proximos": "Los próximos resultados importantes arrancarán el 21 de enero de 2027 con Netflix, seguido por ASML, Meta, Microsoft y Tesla el 27 de enero.",
+  "que_vigilar": "Vigilar de cerca el crecimiento de los ingresos por inteligencia artificial y las altas valoraciones en las grandes tecnológicas para anticipar volatilidad en el NQ.",
+  "sig": "a9c1e898d01296",
+  "generated_at": "2026-12-22T07:48:40Z"
  },
  "updated_at": "2026-12-22T02:02:10Z"
 }
