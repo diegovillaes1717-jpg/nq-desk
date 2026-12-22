@@ -1,6 +1,36 @@
 {
- "updated_at": "2026-12-22T22:34:20Z",
+ "updated_at": "2026-12-22T22:39:05Z",
  "items": [
+  {
+   "id": "78d887a53491eb",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "source": "CNBC",
+   "date": "2026-12-22T22:38:03Z",
+   "score": 8.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "b9367631191ddd",
+   "title": "Retiring Congressman Sells Nike Stock for Big Loss, Bets on Nvidia, AMD - Apple (NASDAQ:AAPL), Broadcom",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1JTcDB4djFhV01WRWxDcDVla011M291blhXaFNSUjFSX3E1bVhCSE01ZnJJU05lSlpCSkF1WGdrNE5MdGZtWlpWaWRTMjNvOHpFTG9DOUp3a0VDLVNxM09sRHYwN2lmQ2Z4ZUhsLVdPZWdKWEFqbFlRZHRWREoxSU56WUZjcXVyNC1saU9odFBjdFBFT3VaM0JPUkpyT042T2FQRmRGMDctVnhFa0NwV2lPUWdROG5CdmxJdlJJUHQ3UHFmS0EzanlQa3lvMklsNnlFTWVnTQ?oc=5",
+   "source": "Benzinga",
+   "date": "2026-12-22T22:31:20Z",
+   "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "666303a1f770ba",
+   "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanhMcnRmUEdtU3Frb0J3QVJucXdwT2l3NVhRTUNNV2EwNXVpM1NtQVNwdGdDS09oMWFmdVBWUjF2Q0RWRFk2anRGaXZLbi1md2Q5LXl6RXVuRVh0dUh2T01SWnR1T3Bwd25QdW02SmJ5TzdPVHVkck5OblVaNmFhN1hhMFh5OWpLNzhnUmUxVVR6cW9mMDFudlNBNzh1eEoxU3o5NXJhUTBwOWJXQmJtMUs0OE0zelZVaHVaWkpXX3JiSVNSY1pyRVZqaGpnSEMt?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-22T22:30:03Z",
+   "score": 5,
+   "category": "Fed y tipos"
+  },
   {
    "id": "938827336c3605",
    "title": "WTI crude jumps 3.14% to $84.51 as Treasury yields hold steady",
@@ -19,16 +49,6 @@
    "source": "FXEmpire",
    "date": "2026-12-22T22:18:26Z",
    "score": 11,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "78d887a53491eb",
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-22T22:15:00Z",
-   "score": 8.0,
    "category": "Tecnológicas"
   },
   {
@@ -613,10 +633,10 @@
   },
   {
    "id": "f68526322a8108",
-   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna",
+   "title": "Stock market is pricing 4-5 interest rate hikes, totaling 100-125 bps – SMBC’s Joe Lavorgna (SP500)",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNW5iZXlMWEtheUN6d1BTQmw4QV9yQi0teHhPQ2lLU3BCeGlNWDVOQjFqdTJlS1NaVkVwLUpVaEZVbFhzVXRJUC1qQmxfMUtiS2p3MDBTR2JNRHNYcjRzbXhlT2gwN1VyT2d4MHBEcVBQNDh6YVJ5bGx3a1UyRFFaTldUVkE5aXE0NW04U3VQbDZfOF9WRl8xOXFmQVNEZU1Fb3ZDY2t1YXNISkg5MDdnSFpva3hTY3ZLTEdsTFEwV1lIUWtNR25GOVZGQTllYS0wUldkeVgyWmxrd21EUmFNaWtwQTRQUQ?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVhvRUtmQjVENmxkbmxfWW5MaHBfWE9tcVJWTmNVN0Y1aHR4YjJkTVVodUQ2aWFOYk5RWHlEUkpZRmdmVVdNZzRoaUNLdGZGWVVpYndPdkc5ZkNtUnBILTdlZ0hpLW93cTkwUXVBVU92YjZUOUNpVnFXQTZKYnp0NHlkUmxQVnYzN3doS1JHalRkV19LRGdLcXpWcHcta1JneVNiUGp5b1RHaDRFMFlRaU9ERVdqWEhqU3I2dklKWXR4ZjQ?oc=5",
+   "source": "Seeking Alpha",
    "date": "2026-12-22T19:00:08Z",
    "score": 6,
    "category": "Fed y tipos"
@@ -1180,26 +1200,6 @@
    "date": "2026-12-22T17:12:23Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "75afbe7fc0dc77",
-   "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-22T17:12:23Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c950888f0c0257",
-   "title": "Fed may pause rate hikes before hitting 2% inflation target: Delphi Digital",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRVRCTWFOdFp4TmQzdE9makRlQ2pDYzNpRXZUZzJVczFMSjZwQl9MS3Rmd3E4X3pnR3haOWlRdDFEdlJoWDdDbGZfRHBYTTJlSjJ5OVpsSTBXRmctQjgzR0lvRmtxTS1Wc0g1YnFEY2l3SFdnakRUX29VZlNNREtlN3p0ZjdNOXpIYTFTcHlDSUJ4TnhCcElwRnhJWnlYeGM2emZv?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2026-12-22T17:08:51Z",
-   "score": 8,
-   "category": "Fed y tipos"
   }
  ]
 }
