@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mayoritariamente positivos, destacando las fuertes sorpresas al alza en gigantes como Nvidia, Micron y Costco. Esto ha impulsado la confianza en el sector, aunque el mercado sigue muy selectivo de cara al Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado fuertes contrastes, con sólidos beats en semiconductores como Nvidia y Micron, pero notables decepciones en gigantes como Meta y Alphabet. El mercado ha reaccionado con volatilidad selectiva, premiando el crecimiento en IA pero castigando las desviaciones en beneficios.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Sólido impulso en Q1",
-    "resumen": "Presentó un BPA real de 39.93 superando el estimado de 38.44, mostrando un buen desempeño que impulsó el optimismo en los semiconductores.",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y generando atención por su acuerdo con Apple.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Notable incremento de beneficios",
-    "resumen": "Registró un BPA real de 5.66 frente a los 4.94 estimados, con un crecimiento destacado que generó gran atención en el mercado.",
+    "titulo": "Costco bate estimaciones",
+    "resumen": "Reportó un fuerte BPA real de 5.66 frente a los 4.94 estimados, superando en un 14.5% y atrayendo el interés de los inversores.",
     "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Adobe en línea",
+    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.33 estimados, cumpliendo holgadamente con las expectativas del mercado.",
+    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Fuerte crecimiento en chips de IA",
-    "resumen": "Presentó un BPA real de 3.91 superando lo previsto, impulsado por el crecimiento en IA que elevó las previsiones para 2027.",
+    "titulo": "Broadcom supera con IA",
+    "resumen": "Presentó un BPA real de 3.91 frente a los 3.83 estimados, impulsado por el fuerte crecimiento en chips de IA.",
     "resultado": "Supera",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Resultados en línea",
-    "resumen": "Obtuvo un BPA real de 6.38 cumpliendo prácticamente con las expectativas del mercado de 6.32.",
-    "resultado": "En línea",
-    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Sólida sorpresa trimestral",
-    "resumen": "Presentó un BPA real de 2.68 superando el estimado de 2.47, consolidando su liderazgo aunque la acción ha buscado consolidar niveles.",
+    "titulo": "Nvidia bate previsiones",
+    "resumen": "Registró un BPA real de 2.68 frente a los 2.48 estimados, superando las previsiones en un 8.3% aunque la acción ha buscado consolidar niveles.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero, seguidos por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar la sostenibilidad del crecimiento en la inteligencia artificial y las guías de ingresos para el año 2027 en los próximos informes.",
-  "sig": "3d428afa527594",
-  "generated_at": "2026-12-22T10:49:24Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y se intensificarán a finales de mes con ASML, Meta, Microsoft y Tesla.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes en IA y el guidance para 2027 en los próximos informes del sector tecnológico.",
+  "sig": "0cc0a902671c50",
+  "generated_at": "2026-12-22T13:54:13Z"
  },
  "updated_at": "2026-12-22T08:02:58Z"
 }
