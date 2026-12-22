@@ -555,11 +555,12 @@
    "category": "Crecimiento",
    "forecast": "101.6",
    "previous": "103.3",
-   "actual": "",
+   "actual": "92.2",
    "source": "Forex Factory",
    "type": "Encuestas de consumidores",
-   "_tries": 1,
-   "_tried_at": "2026-12-22T15:15:34Z"
+   "_tries": 2,
+   "_tried_at": "2026-12-22T15:39:20Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "50f75e8497f190",

@@ -295,34 +295,34 @@
    "tries": 0
   },
   "2026-12-21": {
-   "sig": "a51631ea270e98",
-   "generated_at": "2026-12-20T06:04:09Z",
-   "resumen": "Esta semana previa a Navidad estará centrada casi por completo en los datos de inflación del miércoles, especialmente el PCE subyacente. Si los precios muestran que la inflación sigue moderándose, el Nasdaq 100 podría tener un impulso positivo para cerrar la semana festiva. En cambio, si la inflación sale más alta de lo esperado, podríamos ver caídas por el temor a que los tipos de interés tarden más en bajar.",
+   "sig": "53dc7ee7fa4120",
+   "generated_at": "2026-12-22T15:39:42Z",
+   "resumen": "La semana navideña cuenta con datos clave de inflación y crecimiento económico que marcarán el rumbo del Nasdaq 100. Los inversores vigilan de cerca si la economía se enfría lo suficiente para calmar las tasas de interés.",
    "items": [
     {
      "id": "b5d45c4998371e",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Mide el optimismo de las familias sobre la economía y su disposición a gastar. Si sale por encima de 101.6 indicará solidez económica impulsando al NQ, mientras que un dato menor podría generar dudas sobre el consumo.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "Peor de lo esperado",
+     "explicacion": "La confianza de los consumidores cayó a 92.2 frente al 101.6 esperado, lo que muestra más pesimismo en la gente. Esto suele generar dudas en el mercado y afectar negativamente al NQ.",
+     "efecto_nq": "Negativo"
     },
     {
      "id": "50f75e8497f190",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Es la medida de inflación favorita de la Reserva Federal (el banco central de EE. UU.) para decidir los tipos de interés. Si sale por debajo del 0.2% animará al NQ al facilitar que el dinero sea más barato, pero si supera esa cifra presionará al índice a la baja.",
+     "explicacion": "Se espera que la medida de inflación preferida por la Reserva Federal suba un 0.2% mensual. Si sale más baja de lo previsto, el NQ subiría porque aleja las subidas de tipos; si sale más alta, caería.",
      "efecto_nq": "Depende"
     },
     {
      "id": "245164bac83fe2",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Muestra la subida de precios en los bienes y servicios producidos en el país durante el trimestre. Un dato menor al 1.9% confirmará que la inflación se calma beneficiando al NQ, mientras que una cifra superior reavivará el temor a tipos altos.",
+     "explicacion": "Mide la evolución final de los precios del crecimiento económico trimestral, esperando un 1.9%. Si los precios suben menos de lo previsto, sería un alivio para la bolsa.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-22T15:34:48Z"
+ "updated_at": "2026-12-22T15:39:42Z"
 }
