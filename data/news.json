@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:51:56Z",
+ "updated_at": "2026-12-22T16:56:41Z",
  "items": [
   {
    "id": "701cf700d71163",
@@ -9,6 +9,16 @@
    "source": "CNBC",
    "date": "2026-12-22T16:49:31Z",
    "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "8b012565e700f4",
+   "title": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkVmOUZkSm9kR3pPaDZ1VVFwRmN6Sm44X0dreVNUV0dKSTUtVklvVEl0WFg1YmJJak1RbEhBTmE1OF92Z2pGOElSbVFLNjBFNktUR2ZRQzVZUC1RZ3lMMHJ0ckRPckNSakdfbjlhZUZIYVRQZ0VtMjVsa1VNeGJrZXFXeHhUS0lfWER6cGd6cXY2V1Bh?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-22T16:49:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -192,6 +202,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "fd1353b67218bc",
+   "title": "Apple’s Next Big Move Could Catch Wall Street Off Guard",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd29Sb1huSHRQektYOFNmZjNQNGhqYU4zUjdIcUhpcFJKVEdwQW5aWUU5czJHM2dScVN0cExsQjA0azA2aUtsTXZtVy11Y3hfOVNLaXFVODJaNTR2NEJyLWFsN183NF90NWpPZlJDN3NMSGt5b2pNaGxSSmxOaXNuVDJIbmRWT0NmUW50R1owTGlWbWNL?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T16:03:37Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "625777e3ed8e1d",
    "title": "The Canada-U.S. tariff row is The Canadian Press news story of the year",
    "summary": "",
@@ -210,16 +230,6 @@
    "date": "2026-12-22T16:01:54Z",
    "score": 3,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "94616869c6d453",
-   "title": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMXZJMnJXLWJHSE82OEhsZVlLZFptTEhvTDFVZ05tNUtxZ2lkNEd0YWxoZjBsektuVXh3a1BKaTdPYVJtQS1NbTNiOFRYd1FsTjVjSDFxaktJc0ZvRUxLWkZWb3puUDlyQ2NaNHl6bmVfQWMwVFhjbXVFa3F1T1VjNHBoTEJnRE5GcV95aDNLY2RKb0c2ekE5QUN0RzFBY0lsZmdWYjBPanBYbXFxT0R6cVpqNmMtR1Vkc19JUUxqZ2doMlVtUTh5STRUdjlQaG14VnVGT1FXVFhQeXhIekRvSElzT19xcWZjRmlpUTRiVldRZ0lUUjZlTjh6cTU?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-22T16:01:05Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "e6d29fdd86d708",
@@ -292,6 +302,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "656750baebd1f7",
+   "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-22T15:52:23Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "220b2de1d78f39",
    "title": "Treasury yields above 5% reset the global cost-of-capital debate",
    "summary": "",
@@ -310,6 +330,16 @@
    "date": "2026-12-22T15:50:15Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "cb45b10261b8ea",
+   "title": "Nvidia, AMD, and Other AI Stocks Fall After Congress Passes Chip Export Bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-22T15:48:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "740adee4edb87d",
@@ -362,6 +392,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "94616869c6d453",
+   "title": "Anthropic’s $17 Billion Nvidia Financing Talks Make the Stock a Risky Chase Above $135",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcWE1ZEpGcUV1bW9kbDhhX054YVpJRWIzWEJhVWxuWllZTjFWWnZ0ZWxaa3JZaS1ndDl6bUNkakkydEJwUURBUXRWeWZNeWVSUGdQVEVRV1lTU1NfRTdUektIRzN2WDhKWGNXZWZjN2dTYU5uRGZxdGdXSzNHSUVybXMtUXliTTZpbU9Ma1RtbnJYZ3cwZGsxLUtxa0ZhSDhxUVdVa1hnZk9UUFFtWV9VdnZVMk5KZFN4VUdLb3RBT3BrRHdFT2c?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-22T15:37:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "0eed829463bb8c",
    "title": "Rising Oil Prices, Treasury Yields Help Stall S&P 500 Santa Rally",
    "summary": "",
@@ -392,16 +432,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "656750baebd1f7",
-   "title": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-   "source": "Barron's",
-   "date": "2026-12-22T15:33:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "0f32dd93170d6a",
    "title": "Nvidia and Other Chip Stocks Down After Congress Passes Export Control Bill",
    "summary": "",
@@ -429,6 +459,26 @@
    "source": "The Motley Fool",
    "date": "2026-12-22T15:30:02Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0fb65ee05ff6e2",
+   "title": "Nvidia, Marvell, ASML, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-22T15:29:00Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "e6f6739b935179",
+   "title": "Nvidia (NVDA) Stock Is Down 4.4% Today: Congress Passes China Chip Export Bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXUyTXVZQzg2bXFFZjZlRlVTdFc1Z1VuRWNNOU9VTEhQSm1LX29ORzl6MG5mVUFvMG9mQkRHVU01R2xXdTZzZWVpbkpoZU5ycy16RmJYWDdTdm9ONnhwbzAwd0NEaWM3SmNSbG00M3l5MVFiNUhLQUFOVkdnZTBZa2NWS0N1T2M0Y0ZRbTZjelNVRC1RTzF0bkJNV1NwZ1lXTlZFOC1Zb1NISzIxd3RmR05B?oc=5",
+   "source": "GuruFocus",
+   "date": "2026-12-22T15:28:21Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -592,6 +642,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "36982cdfb19f17",
+   "title": "Jensen Huang is ’all in.’ But has Nvidia stock already peaked?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejRkWVZuVVZ4T1FLdWEteG1CVVgtelhTcy1UYTQtY2pELXlvOUw3YThkRTdWbGJyLXdfdF9rQ29oSkV6RHRMNE5EQlU2Z2lPaHM0RG5QaE5LMVAzaG8wSVhiUWNqZ0lNOUNGNHJNclc1MjgzQklKYm0ybVVHUUUxZ291bVBIdmptZkdmX1hZUVFEWEpYenpaVV8wM241M2wxMGNqYlpGN2FaRnItUDRvaklGMDlIQQ?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-22T14:41:44Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "95cc1ee8f2647c",
    "title": "China and EU criticise US move to restrict AI chip exports",
    "summary": "",
@@ -700,6 +760,16 @@
    "date": "2026-12-22T14:20:26Z",
    "score": 6,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "a03f6e8602d7fd",
+   "title": "Is Alphabet Stock Priced Right Versus Big Tech Peers?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEJySTBKOUstWFhHTHNGM3hNcjM0NjB4d0lFZldNRnBsMW1RdVVlZFI0WGF0V1o2NXBjOVkzQ0hRT0lUSHVNUUdrOVVyZ1pjQkRaOTJnek5icW0xLUxlcUxHQ3BjOVdFMnY3dzhWd0VuWG9KQzdXOW1KY2JZWUp5alljWmtfeVBTRjFiYmNUeFBGRENEZGltcnpPMnRGUQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T14:20:23Z",
+   "score": 6,
+   "category": "Tecnológicas"
   },
   {
    "id": "b1985f1bd30753",
@@ -972,6 +1042,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "491fcb99c1b992",
+   "title": "Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcC14OURTQlM1c1A2THB0djFJdC13X2ZfSUE2cVlkSGNibUQ1Uk40TXJ5SElnWlY0cHZmZGNxWnBoNVZuUUM2RFkwTmhIRzZYdi1Obk9RaTdILXZyUC1iN3g4eW1hdjZITTkzSnBQUWZHZWxybkc5TXMtM2diMEY5MWF6cVJoTFlScHBENEdEd0ZhQ0w3OTR1RXFIWDhOY2l5dENGOC1peGNoMU1xUUpjaXVPRGdZVlduNW9MN0pYUks0clg5N284LTVCUTBVTWlmdVRmZ1VoRnE0UjFzaXJB?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T13:41:09Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "67979a2ded4b2f",
    "title": "Nasdaq futures drop 1% on chip export curbs, while Dow futures hold firm",
    "summary": "",
@@ -990,6 +1070,16 @@
    "date": "2026-12-22T13:40:24Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "b460a5a7dc73b3",
+   "title": "Gold extends losses as dollar firms ahead of US inflation data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT3JFNGxtcTc0WnFicDZLSGNzR0d2ZHg1NXdZbzlMVDVkWWVMbm1LQ0xKYUx3dFZqNGZFZXUxQ1lDbFhGV0hCY1ljTlFpaEo0RVctb0l3Z19BV0w5bTVnaGllZV85eHlIZEJqaUhyb0NUdWw2all6YXdiaHV6LVZuclNuamhRUlpiX0FkZ0hRUllPcW9WbFR5bDljV2w2VDFsczlmVW5NRXlFSEE?oc=5",
+   "source": "Kitco",
+   "date": "2026-12-22T13:40:20Z",
+   "score": 5,
+   "category": "Macro"
   },
   {
    "id": "8b06f51896789b",
@@ -1110,96 +1200,6 @@
    "date": "2026-12-22T13:28:07Z",
    "score": 11,
    "category": "Macro"
-  },
-  {
-   "id": "d8b4b16c256b79",
-   "title": "Brad Gerstner Still Owns 10 Million Nvidia Shares After a 23% Drop. A Raymond James Analyst Sees 150% Upside",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeF9DYXhqYUFORlJqRHZNOU1qZmItVU93RldvRllKajhsZTNoaW1hZkI3UGRuZTFEMU1qai1MeXlZNmV5MjFhM3ZadE5DOUdCakdiSGhsZ2R6b0EtNU5WNjJJY01zdDF0OGpFVGJKZXc4MzE3MkU5SU8yTVRyV1E3RElHY2Nwb1JxSnBkY2NtQmR6dXJaQ29feVRTbWpKOWxFWGh2MVgxMkJsWUMyVWtaQTdiRkdCYWg0MTV2OVpkXzJHV0dqcDM1UFY4UlI1cWt6UFFiM0RTRzV1ZDVTUmg0Y3VIQQ?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-22T13:27:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "ae85903164f2bf",
-   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "summary": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed.",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "date": "2026-12-22T13:27:00Z",
-   "score": 3,
-   "category": "Mercado"
-  },
-  {
-   "id": "f4119e9780980b",
-   "title": "Gold usually shines when markets are nervous, so why is it falling? How high interest rates work against g",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWkRDcWp1V1JEOVQ3YmdCbzhScDFqSWdhWXJyYjBhbkhVZmUxUlh4OUJaQkU5N1FzUGpKVVI5aHQ3YmczZV9YUmY1SjlWclRaWjNwVmxDalVsSGRCdk82U3kxZUNZQXk2Vko2NTloS0g4SHU4YUM2SzhzWTMtR0NnUk1GRklNWGdNWG5valNJZ0dsbWJybEEzVGVidTNpTENuc2xuVXVVMHIzZEUxdVJXd1VYM05jODVnMW9xdW5Jd3l4d25ZT09ObjBncXJ4eDJrV1NETmp1a1pxM3dVT3pRcmFtNGJCU0U1MWw1Y1hNYXhHRmE4NkJaUlhqTjZpa25VV2dyX3dTXzdJblVMNm9mSU9RUXNKZENoc1dLWkVoY2dtUUVzY19j0gGsAkFVX3lxTE9HQnQxaFgwS1k2Q282QUZpd0RtaWxlZDBKb0lRb21SNUtGTlhYa0ZaSjdqV0ZKV0pYU0RQa0RpRG5MSXdwLUN4cmhTVWl0Z3p3TGFhQ3lkM1VWa2lxLXRWbGpGb1E5Y2k4NGNVdlhTUVZ0ODJ1S0QtVlBGXy1acEgwbWUwemJlNVBUa0NuR1FVMTVRci0yd28yWnhpaXQyWWREWVFZVG1pU3IyanYxLVlKazZ0bFF0VHpyX09lakQ0anFkSEtqN3VYR3FLREN4ZVctbGx1NGJ1N202MWV1LVlpbGtmQ3VzRk5LcTlfaElxOFE2Z2FQX1V3OURGQVNKRWp2UzEzVFNRSzRCT3BzSTFPNE12T3NoQzVlTll6LVBvSktLNWtvaFNjZk1nbg?oc=5",
-   "source": "The Economic Times",
-   "date": "2026-12-22T13:26:42Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "b27fd7b1564527",
-   "title": "Dollar steadies ahead of this week's US inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-22T13:21:44Z",
-   "score": 5,
-   "category": "Macro"
-  },
-  {
-   "id": "e7c5070642754e",
-   "title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5",
-   "source": "investingLive",
-   "date": "2026-12-22T13:18:46Z",
-   "score": 12,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b460a5a7dc73b3",
-   "title": "Gold extends losses as dollar firms ahead of US inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-22T13:16:56Z",
-   "score": 5,
-   "category": "Macro"
-  },
-  {
-   "id": "8a369ca8e3f7a6",
-   "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-22T13:16:23Z",
-   "score": 7,
-   "category": "Macro"
-  },
-  {
-   "id": "02f3bbf86c904c",
-   "title": "Nvidia: The Bottom Is Likely In (NVDA)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblotN1dTcnpQd2paNzNuaXVaY3JWUlVNcWdkOFVjT3ZQamgyV25OeFBpYTVXM2RzOUd6TVVVWm9xTDRYVTllbVpWMEh5MjA1NXJ0U3VrTkttbUtNMDBob0l6MHlrZFpfNEVCYUFvMmU3VGZReGdkRW8xNWRwSEhvNExmZjZxNlROYUQxSDd0MGlQYzE3?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-22T13:15:36Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "438f73de5b952a",
-   "title": "US Stock Market Today: S&P 500 Futures Dip On China Chip Export Clampdown",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaHItc1N1ejRMNk1QOWptYzdjTVVyRDQzUmV2WUQ2VDV0ZWdiLWdEc2xCcHBrekxTakx0NEl3Q2dsZ0FMVWpWOVZOLVNyRkNqWmxYNUk5MTZYRVBkc3hGSjhXWnRJSDFfcTdCTjJZYktnMkNBazd6S2IyRVNrTDhVZ2xyMEZBUWVsRzZMSlVEYnlvVGc2UnVvRWNnYlNIVUZUSGE3OEJiaC1qMGVjazctYmRyLTNiSEJwdUo0WF9yVndhVEhwTXI5UW5tTy0tR3Q2ZlHSAdcBQVVfeXFMTS1pQnJiZEhfWkgtZ1l2RjBndnRpRjF5Uk5xSE56WWJqR1dmMTVWNEJ3bGJOWWVmdC1NSHB4c2dLQ0tVREtDMXBZMS0zT2gxTTVpT0ZpUFMtX01RMzZfQlByN0M0dllnQ1U0alBWVnpqczNlNTdIa05xSWlqMUc2NzV2YXE0eVpLWHdrYnphdVpBazd3dmxCQnVBb0EyMWN4SFM1QkFiVXVPUUlxU3VxTG5WXzk2X1lieDNFSDZlazhyQWhtREdFak9vUXBONFRhekZlSUQzNG8?oc=5",
-   "source": "Simply Wall St",
-   "date": "2026-12-22T13:13:26Z",
-   "score": 7,
-   "category": "Tecnológicas"
   }
  ]
 }

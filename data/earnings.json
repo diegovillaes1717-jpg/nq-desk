@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado fuertes contrastes, con sólidos beats en semiconductores como Nvidia y Micron, pero notables decepciones en gigantes como Meta y Alphabet. El mercado ha reaccionado con volatilidad selectiva, premiando el crecimiento en IA pero castigando las desviaciones en beneficios.",
+  "resumen": "Los últimos resultados del trimestre han superado ampliamente las expectativas de beneficio en empresas clave como Broadcom, Nvidia y Costco. Pese a caídas iniciales en Nvidia y Micron tras sus informes, el empuje de los chips de IA en Broadcom y rebotes recientes han devuelto el impulso alcista al Nasdaq.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y generando atención por su acuerdo con Apple.",
+    "titulo": "Batido de beneficio tras acuerdo con Apple",
+    "resumen": "Superó estimaciones con un BPA de 39,93 frente a los 38,44 esperados (+3,9%), aunque la acción sufrió ventas tras la presentación.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Costco bate estimaciones",
-    "resumen": "Reportó un fuerte BPA real de 5.66 frente a los 4.94 estimados, superando en un 14.5% y atrayendo el interés de los inversores.",
+    "titulo": "Solidez operativa y superación de estimaciones",
+    "resumen": "Reportó un BPA de 5,66 frente a los 4,94 estimados, lo que supuso una sorpresa positiva del 14,5%.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Bajo"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe en línea",
-    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.33 estimados, cumpliendo holgadamente con las expectativas del mercado.",
-    "resultado": "En línea",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "09 dic",
+    "fecha": "9 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom supera con IA",
-    "resumen": "Presentó un BPA real de 3.91 frente a los 3.83 estimados, impulsado por el fuerte crecimiento en chips de IA.",
+    "titulo": "Fuerte demanda de IA dispara la guía",
+    "resumen": "Superó previsiones con un BPA de 3,91 (+2,1%) y elevó sus perspectivas para 2027, logrando un rally posterior del 20%.",
     "resultado": "Supera",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados ligeramente por encima de lo previsto",
+    "resumen": "Presentó un BPA de 6,38 frente a los 6,33 previstos por el mercado, registrando una sorpresa del 0,8%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia bate previsiones",
-    "resumen": "Registró un BPA real de 2.68 frente a los 2.48 estimados, superando las previsiones en un 8.3% aunque la acción ha buscado consolidar niveles.",
+    "titulo": "Supera estimaciones pese a volatilidad posterior",
+    "resumen": "Batió expectativas con un BPA de 2,68 frente a 2,475 (+8,3%), sufriendo un retroceso posterior antes de iniciar un fuerte rebote.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y se intensificarán a finales de mes con ASML, Meta, Microsoft y Tesla.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de los márgenes en IA y el guidance para 2027 en los próximos informes del sector tecnológico.",
-  "sig": "0cc0a902671c50",
-  "generated_at": "2026-12-22T13:54:13Z"
+  "proximos": "Netflix abrirá la próxima temporada el 21 de enero de 2027, seguida el 27 de enero por ASML, Meta, Microsoft y Tesla, y Apple el 28 de enero.",
+  "que_vigilar": "Será clave vigilar si las guías para 2027 y la aceleración del negocio de inteligencia artificial justifican los exigentes múltiplos de valoración del Nasdaq.",
+  "sig": "00e000386d98b6",
+  "generated_at": "2026-12-22T17:00:56Z"
  },
  "updated_at": "2026-12-22T14:03:47Z"
 }
