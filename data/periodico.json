@@ -1,68 +1,88 @@
 {
- "edition_key": "2026-12-22-preapertura",
- "edition": "preapertura",
- "edition_name": "Previa de la apertura de Nueva York",
- "generated_at": "2026-12-22T14:03:59Z",
+ "edition_key": "2026-12-22-cierre",
+ "edition": "cierre",
+ "edition_name": "Resumen del cierre",
+ "generated_at": "2026-12-22T21:02:25Z",
  "ai": true,
- "model": "gemini-3.5-flash-lite",
+ "model": "gemini-3.5-flash",
  "content": {
-  "titular": "El Nasdaq 100 cae un 1,5% lastrado por los semiconductores ante las nuevas restricciones a la exportación a China",
+  "titular": "El NQ cae un 1,38% arrastrado por la sangría en semiconductores tras los nuevos veto de exportación a China",
   "en_pocas_palabras": [
-   "El Congreso estadounidense ha aprobado nuevas restricciones para la exportación de chips de inteligencia artificial a China.",
-   "Esta medida ha provocado fuertes caídas en las acciones de semiconductores, arrastrando a la baja al futuro del Nasdaq 100.",
-   "Además, la rentabilidad del bono americano a 10 años supera el 5% y el petróleo sube, lo que aviva los temores sobre la inflación.",
-   "Los inversores están pendientes de los próximos datos macroeconómicos para calibrar los tipos de interés."
+   "El Congreso de Estados Unidos ha aprobado un proyecto de ley que endurece los controles para exportar microchips y tecnología de inteligencia artificial a China.",
+   "Esta decisión ha provocado caídas inmediatas y abultadas en gigantes tecnológicos como Nvidia o AMD, perjudicando de lleno al índice Nasdaq 100.",
+   "Al mismo tiempo, la confianza del consumidor estadounidense cayó con fuerza y el precio del petróleo subió, lo que reaviva el temor a una mayor inflación.",
+   "El rendimiento del bono a 10 años de EE. UU. se mantiene alto por encima del 5%, encareciendo la financiación y complicando la valoración de las empresas tecnológicas.",
+   "Todo el mercado está ahora pendiente del PCE (el índice de precios del gasto en consumo personal, que es el indicador de inflación favorito de la Reserva Federal o FOMC), que se publica este miércoles."
   ],
-  "resumen": "El futuro del NQ retrocede un 1,46% presionado por el desplome de los valores tecnológicos y de chips tras las restricciones a China. El bono a 10 años en el 5% y el encarecimiento del crudo mantienen la tensión inflacionista antes de los datos clave.",
+  "resumen": "El futuro del NQ cayó un 1,38% hasta los 27.789,75 puntos debido al severo castigo recibido por el sector de semiconductores tras endurecerse las restricciones de exportación hacia China. El mantenimiento del bono a 10 años por encima del 5% y el repunte del crudo WTI condicionan el sentimiento a la espera del PCE subyacente.",
   "tono": "Negativo",
-  "tono_motivo": "El NQ cae con fuerza por el impacto de los controles de chips y la presión de los rendimientos de los bonos y el petróleo.",
+  "tono_motivo": "La aprobación de restricciones a los chips de IA provocó fuertes caídas en los pesos pesados del sector tecnológico e interrumpió el impulso del mercado.",
   "claves": [
    {
-    "titulo": "Restricciones a la exportación de chips",
-    "detalle": "El Congreso ha aprobado leyes para endurecer los controles de exportación de semiconductores de inteligencia artificial a China, golpeando fuertemente al sector tecnológico.",
+    "titulo": "Aprobación de severos controles de exportación de chips a China",
+    "detalle": "El Congreso estadounidense aprobó legislación para restringir las exportaciones de tecnología de IA y equipos de fabricación a China, mandando el texto a Trump. La noticia provocó recortes en Nvidia (-4,6%), AMD (-5,8%) y Broadcom (-2,71%).",
     "impacto": "Alto",
     "links": [
      {
-      "title": "investingLive",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5"
+      "title": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQaFZzUWQxbzVXT0s4NG5OWDRtcTNxaWdXaGYyY19xaXNxTDVPUVdReURpQ0NDSkg3ZEZ1T2wxQVc1V2daQWRvVzhBZGViNE9uWXJXSnk1TjV3QWdUTjRDV3Y0UUM5S1V4WFRLX2NoYVdzclVGbFpqMEU4ZXA4QlI1eV9IRWdLOEtrOHIwUjJIUGJtY1RqUDFEUVlzenoxbnVWZjJXTmxYUWpCaDVkYTd2OF9URHYwTmZRMkFabEZidnU1TWc5c3RlWER5Wi02STliRHU0aWI5dmtKeUxBcjJmTno1ZURXRlZGakRxSWRvMHJ2RXExWTZpNmo0RHdfd1hfLWZvMUFjY01iRGo3dVEzbTh5TjR1MFVBWUFoaXZaN3k2UHZzT0g4RWZhNTE3TFU3OHRUNVBmVlI4MHlJTXV5YnhpTUItSmpyeWp5UklBa2FfXzhyM3ZtY3RIZVhIZy1TWEhQNXF6andjX3EzV1hYdU9EZzA2U0VqV3NFN2taOWxHd3pIMlRGQ3k3OEZSOWxLMzlLUnA0LW5ZbXd2YmZmcnp0a0J5d2lYc0g4MUJHbXYzSVg3WHJ0YXlQa3Y0Rk9MR0VNSmJiN3daNmhkZGI2aVdkQ3c3NUtNSTVxMmRvZkh0OEk?oc=5"
      },
      {
       "title": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
      },
      {
-      "title": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
-     }
-    ]
-   },
-   {
-    "titulo": "Tensión en renta fija y tipos de interés",
-    "detalle": "El bono estadounidense a 10 años se mantiene por encima del 5%, impulsado por los temores de inflación y el posible mantenimiento de subidas de tipos.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "AD HOC NEWS",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdW51cm5Dc1ZQYzRqZHdQU0RLUnVGVUh3VDNnTVpqX3JJYVlVLTNCYkdGRXBQNlJEcVRjeGZ4ckRhZWdGZ3VJeXRiOHdFWjB6UU5za0FsdmxaT3YzVVRrVmtNSmdEcDh3STlIQWZ3MjQ5bWxHdDc5RzlvS1FpRW9DWWstX1JkX2d3bDhUT3oyNnBISkRuY3JkaFdjZ1BadzBQS0xwc25RaTRFaXVEN19lT0ZCRHR0c2xRLUcxenJJc3RsbVFkcWpFb1N1V1RnLUdsR2lucjBTeHJlSVB6OTN6WXcxb2twYU85aFZERG1nQzQ0V3d2LUM4WjhBX0N1dUhp?oc=5"
-     },
-     {
       "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
      }
     ]
    },
    {
-    "titulo": "Presión inflacionista por el petróleo",
-    "detalle": "El crudo WTI registra una subida del 3,64%, avivando las preocupaciones sobre la inflación global.",
+    "titulo": "Fuerte deterioro de la Confianza del Consumidor (CB)",
+    "detalle": "El índice de confianza del consumidor de la Conference Board para diciembre cayó drásticamente a 92,2 puntos, frente a la previsión de 101,6 y el 103,3 del dato anterior.",
     "impacto": "Medio",
     "links": [
      {
-      "title": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5"
+      "title": "Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDE3Zk9uVk9fUUt6VXdnQ09oMWZ0WDk3TGFfMDlCQ282SWxrOEowVG80NmNqdEdnSXRKZWtCOFZja2J6bXlYMnlBOFlVcEd1cjVNSlZTOTdGX1o2bndPM1ZMR1lBNXpMeFdkM3RrQzhEOFg3cDdwaFdwd293U3lUZ293MXp5ZzU0czJaM0JXMEcwZThiUEJmXzdWR2NmWGhRcndOSFRWbG5jcnlrd29odEpkYVNOYUE1dnp2SEc2aw?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "El crudo WTI repunta un 3,1% y el bono a 10 años sigue en el 5,01%",
+    "detalle": "El barril de petróleo WTI escaló a 84,48 dólares elevando la preocupación inflacionaria, mientras la rentabilidad del US10Y cerró sin apenas cambios manteniéndose por encima del nivel del 5%.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+     },
+     {
+      "title": "Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3hPVmwxNTNmbkpUN2RRRDhoUzladENOczZ1VmlyUmdKa1ktU1FXemo0VTFNVWwtcmN2akFWWHprMzV1SDI0UUgyT2dVOGhGdXEwbnNhbXJNSEtpeU9RM3NRclJ6VmZILUo4MzA0U2RLWjBHTDhIYzk4WjQxZTJyRi1sdmhoVkh1SVpHTGJMd1gwdw?oc=5"
      },
      {
       "title": "Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Anthropic se desploma tras su debut en el Nasdaq 100",
+    "detalle": "Las acciones de Anthropic cayeron hasta un 9% tras su rápida incorporación al Nasdaq 100, arrastradas por la corrección generalizada del comercio de inteligencia artificial.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tanJLZXJETnNCajB2ZVUwV1dkc0czWVphNWJrdU9aODhRYi1yZE14ZEZHbWw3VVY4S3JveGZmSGtQTUJhakE5S0Q3RnY5cWFMNW0zMFo4R0E1VDFUcXh4UDYwQzFoaVZmZ095eEg4clBncUNaU1pZ?oc=5"
+     },
+     {
+      "title": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdjFBM2JEODZaazV5Rk9PRnBobDAwWktyTzBpOGZiN2NLYzBhQTJhMjl0R0RpNkRyZFlzaWhyWUZqa3gzNHJzcU40azFuUW9uQlFJc2RXZ3lhOHBRU2dPWE9jdlNlOTlzVXc3azdiczFzUmhNYS15cE1KX1A5bGtIVS1Od1FQMnVtWmR0UjlfeENhcnRIVEllVDdkZGNMc0dLMVh1N3M3cEU3bG5Zby1z?oc=5"
+     },
+     {
+      "title": "qz.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tanJLZXJETnNCajB2ZVUwV1dkc0czWVphNWJrdU9aODhRYi1yZE14ZEZHbWw3VVY4S3JveGZmSGtQTUJhakE5S0Q3RnY5cWFMNW0zMFo4R0E1VDFUcXh4UDYwQzFoaVZmZ095eEg4clBncUNaU1pZ?oc=5"
      }
     ]
    }
@@ -72,43 +92,90 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "El sector de semiconductores sufre caídas generalizadas tras aprobarse nuevas restricciones a la exportación a China y advertencias sobre limitaciones en el servicio de herramientas.",
+      "texto": "Las caídas del sector de semiconductores estuvieron lideradas por AMD (-5,8%), Nvidia (-4,6%) y Broadcom (-2,71%), mientas Marvell se hundió un 9%.",
       "links": [
        {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+        "title": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQaFZzUWQxbzVXT0s4NG5OWDRtcTNxaWdXaGYyY19xaXNxTDVPUVdReURpQ0NDSkg3ZEZ1T2wxQVc1V2daQWRvVzhBZGViNE9uWXJXSnk1TjV3QWdUTjRDV3Y0UUM5S1V4WFRLX2NoYVdzclVGbFpqMEU4ZXA4QlI1eV9IRWdLOEtrOHIwUjJIUGJtY1RqUDFEUVlzenoxbnVWZjJXTmxYUWpCaDVkYTd2OF9URHYwTmZRMkFabEZidnU1TWc5c3RlWER5Wi02STliRHU0aWI5dmtKeUxBcjJmTno1ZURXRlZGakRxSWRvMHJ2RXExWTZpNmo0RHdfd1hfLWZvMUFjY01iRGo3dVEzbTh5TjR1MFVBWUFoaXZaN3k2UHZzT0g4RWZhNTE3TFU3OHRUNVBmVlI4MHlJTXV5YnhpTUItSmpyeWp5UklBa2FfXzhyM3ZtY3RIZVhIZy1TWEhQNXF6andjX3EzV1hYdU9EZzA2U0VqV3NFN2taOWxHd3pIMlRGQ3k3OEZSOWxLMzlLUnA0LW5ZbXd2YmZmcnp0a0J5d2lYc0g4MUJHbXYzSVg3WHJ0YXlQa3Y0Rk9MR0VNSmJiN3daNmhkZGI2aVdkQ3c3NUtNSTVxMmRvZkh0OEk?oc=5"
        },
        {
-        "title": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+        "title": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5"
+       },
+       {
+        "title": "UCapital",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZjd1h1MXA5cThGUTBEaGUyaUx2d2Vfb3JiNkkxdnRVcUxCdXJORlBPcjV1RnB5RU1iSHg1V3lNaU4za05uZ0pEeVhCOFcyaklOcHBheTF6S002cmNSSkp4MUV5QUpmcmpNQzRYdGFkUFhGcmhPYlp0T3BiUllsazBLcVFGNEhTUDVrNE1ZcFdoV2ZmU2xFYzc1UGw?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "En sentido contrario, valores de gran capitalización como Amazon (+1,19%), Meta (+1,32%) y Costco (+1,66%) avanzaron en la sesión amortiguando parte del retroceso del NQ.",
+      "links": [
+       {
+        "title": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOazUybU81ZGYwNHVZZWt6eGdRTm9WbGxFc01DRHp1aGZuZllyUG5zakNWZmE2Y2Jna3lyVWJzX3lqXzQ0Q0ZybTZ1aU5CT3RTNkc0SHZIdmhFNlRYcElfVTNIMGh1UnBpUjl6aE1oV2h2TFlFdEg2T3VXQ2ZGUUllTFhDaFZMd2IwOFd1Nm5rOTF1YlRmU1Y4ZC1DdnJsWG5YZnF3aWFUdVdYSmRNUzRsc2lCS0J2LW5IblNKa2NVWUUzMWVQNTVMcENIc0RaSm9VbTJ1YkMtNHhYTEVhWHJneTY1aE5lVEdzN0VlcWlHNkxtWk5WbjJPbnlIN25qRldiLWRzRw?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Macro",
+    "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "La rentabilidad del bono a 10 años supera el 5% mientras el mercado vigila la inflación de cara a los próximos datos oficiales.",
+      "texto": "El rendimiento del bono a 10 años se mantiene en el 5,011% antes de la publicación de las lecturas clave de inflación.",
       "links": [
        {
         "title": "CNBC",
         "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+       },
+       {
+        "title": "Briefs Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3hPVmwxNTNmbkpUN2RRRDhoUzladENOczZ1VmlyUmdKa1ktU1FXemo0VTFNVWwtcmN2akFWWHprMzV1SDI0UUgyT2dVOGhGdXEwbnNhbXJNSEtpeU9RM3NRclJ6VmZILUo4MzA0U2RLWjBHTDhIYzk4WjQxZTJyRi1sdmhoVkh1SVpHTGJMd1gwdw?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Donald Trump renovó sus peticiones a la Reserva Federal para que reduzca los tipos de interés con el objetivo de estimular la economía.",
+      "links": [
+       {
+        "title": "Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCSklxS0FTNUlhRzc3S0JxYVRXdDAteUM5YkJyOUhpZVpldTNUNTlHd2dwY0E4cllzYzBUd1ZMbmZjb3VqNXhKbkFmMUU4Vk9USGd3TTNB?oc=5"
+       },
+       {
+        "title": "Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aN1ZkMTRvQS1fNXh4b0c1SkNCT0ZhZUxFdUtySkI0ejZCUEZkTW5abGJ5OTBqOXVNczdvZ0RsMmg0a2tSQWE2ZHhZZWdaMmpyUEZWQ2Q5RkFYRDA?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Energía y dólar",
+    "nombre": "Geopolítica y aranceles",
     "puntos": [
      {
-      "texto": "El petróleo WTI experimenta un avance diario del 3,64%, incrementando los riesgos inflacionistas que vigila el mercado.",
+      "texto": "ASML advirtió de que las limitaciones en el mantenimiento de herramientas de fabricación de chips en China impulsarán alternativas locales en el país asiático.",
       "links": [
        {
-        "title": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5"
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+       }
+      ]
+     },
+     {
+      "texto": "Analistas destacan que China podría tomar medidas de retribución comercial tras la restricción en la venta de equipos y tecnología de semiconductores.",
+      "links": [
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html"
        }
       ]
      }
@@ -119,21 +186,155 @@
    {
     "hora": "Mié 14:30",
     "evento": "PCE subyacente m/m",
-    "por_que_importa": "Es la medida de inflación preferida por la Reserva Federal para orientar su política de tipos."
+    "por_que_importa": "Es la métrica clave de inflación observada por la Fed y marcará la trayectoria esperada para los tipos de interés."
    },
    {
     "hora": "Mié 14:30",
     "evento": "Final GDP Price Index q/q",
-    "por_que_importa": "Ofrece la lectura final de los precios asociados al Producto Interior Bruto trimestral."
+    "por_que_importa": "Confirma la medición final de la presión de precios a nivel del PIB trimestral."
    }
   ],
   "riesgos": [
-   "Endurecimiento de las restricciones comerciales de EE. UU. hacia China afectando a la cadena de suministro tecnológica.",
-   "Rendimientos de los bonos del Tesoro sostenidos en cotas elevadas del 5%.",
-   "Repunte continuado en los precios del petróleo que mantenga la presión sobre la inflación."
+   "Respuesta regulatoria o represalias comerciales de China tras el paquete de restricciones a los microchips de IA.",
+   "Presión sobre los múltiplos de valoración de las mega-caps si la rentabilidad del bono a 10 años se consolida holgadamente por encima del 5%.",
+   "Una lectura del PCE subyacente por encima de lo esperado que complique el escenario monetario de la Reserva Federal."
   ]
  },
  "archive": [
+  {
+   "edition_key": "2026-12-22-preapertura",
+   "edition": "preapertura",
+   "edition_name": "Previa de la apertura de Nueva York",
+   "generated_at": "2026-12-22T14:03:59Z",
+   "content": {
+    "titular": "El Nasdaq 100 cae un 1,5% lastrado por los semiconductores ante las nuevas restricciones a la exportación a China",
+    "en_pocas_palabras": [
+     "El Congreso estadounidense ha aprobado nuevas restricciones para la exportación de chips de inteligencia artificial a China.",
+     "Esta medida ha provocado fuertes caídas en las acciones de semiconductores, arrastrando a la baja al futuro del Nasdaq 100.",
+     "Además, la rentabilidad del bono americano a 10 años supera el 5% y el petróleo sube, lo que aviva los temores sobre la inflación.",
+     "Los inversores están pendientes de los próximos datos macroeconómicos para calibrar los tipos de interés."
+    ],
+    "resumen": "El futuro del NQ retrocede un 1,46% presionado por el desplome de los valores tecnológicos y de chips tras las restricciones a China. El bono a 10 años en el 5% y el encarecimiento del crudo mantienen la tensión inflacionista antes de los datos clave.",
+    "tono": "Negativo",
+    "tono_motivo": "El NQ cae con fuerza por el impacto de los controles de chips y la presión de los rendimientos de los bonos y el petróleo.",
+    "claves": [
+     {
+      "titulo": "Restricciones a la exportación de chips",
+      "detalle": "El Congreso ha aprobado leyes para endurecer los controles de exportación de semiconductores de inteligencia artificial a China, golpeando fuertemente al sector tecnológico.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "investingLive",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFNySDBTbVMxRmg1NllBZWpHZm14dTRycXZSaW5BNC1XZ2JaM1hkQkY5eW92RTE4cjQ2Vkp1WW5JbDZDdG5sQmtKX0xqUVB6c1B3S3l5alZvOWVPV2JNbTlUUm41d0kwRWdEa2syVzYwR3BpLS1PR1hibXZTOFF3bG42eDBXUnZWSDJ1ak9kNVYtdXAyVFNoT0JiMlk5TVZBMi04U2t2UkZiWnhVQXBrbmVyLVU5ZHItdy1GUk5ocWhsM1BnSE1zaUo1SGtOdw?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+       },
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "titulo": "Tensión en renta fija y tipos de interés",
+      "detalle": "El bono estadounidense a 10 años se mantiene por encima del 5%, impulsado por los temores de inflación y el posible mantenimiento de subidas de tipos.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "AD HOC NEWS",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdW51cm5Dc1ZQYzRqZHdQU0RLUnVGVUh3VDNnTVpqX3JJYVlVLTNCYkdGRXBQNlJEcVRjeGZ4ckRhZWdGZ3VJeXRiOHdFWjB6UU5za0FsdmxaT3YzVVRrVmtNSmdEcDh3STlIQWZ3MjQ5bWxHdDc5RzlvS1FpRW9DWWstX1JkX2d3bDhUT3oyNnBISkRuY3JkaFdjZ1BadzBQS0xwc25RaTRFaXVEN19lT0ZCRHR0c2xRLUcxenJJc3RsbVFkcWpFb1N1V1RnLUdsR2lucjBTeHJlSVB6OTN6WXcxb2twYU85aFZERG1nQzQ0V3d2LUM4WjhBX0N1dUhp?oc=5"
+       },
+       {
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+       }
+      ]
+     },
+     {
+      "titulo": "Presión inflacionista por el petróleo",
+      "detalle": "El crudo WTI registra una subida del 3,64%, avivando las preocupaciones sobre la inflación global.",
+      "impacto": "Medio",
+      "links": [
+       {
+        "title": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5"
+       },
+       {
+        "title": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5"
+       }
+      ]
+     }
+    ],
+    "secciones": [
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "El sector de semiconductores sufre caídas generalizadas tras aprobarse nuevas restricciones a la exportación a China y advertencias sobre limitaciones en el servicio de herramientas.",
+        "links": [
+         {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+         },
+         {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Macro",
+      "puntos": [
+       {
+        "texto": "La rentabilidad del bono a 10 años supera el 5% mientras el mercado vigila la inflación de cara a los próximos datos oficiales.",
+        "links": [
+         {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Energía y dólar",
+      "puntos": [
+       {
+        "texto": "El petróleo WTI experimenta un avance diario del 3,64%, incrementando los riesgos inflacionistas que vigila el mercado.",
+        "links": [
+         {
+          "title": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeDdEVE1UZTRlcUhCV1hucU85eUFvVDJ5OVJqM2p0OWYyR3R1dldqc0RTcHB1d2RZQ2lCc3BfY0Q1dlEwejI1NVk1dUNYQ1MwdTFaSGluRDFLSmp2ejFxQ2VZMlR2SVljS0Jwb3ljR0sxZ1QxczhtQk9RMlRlUXgzYXpPTG1TR3FidDBoQi1DbUlIaFowZjV5UEd4b1ROTC1Nd25XOG92TVdxUjh4UGMwc3RKd0RWMnlvVUpxLWdHSVlTVldtcjl0VGtBeE93bmNHeHZHdWhXZ1hOaWtrbE9OXzVmY2x2LUZnWTlyTWRwajc3MmtvYzlKajVwWGlVelRvVEpvczl2VjNrd9IBjwJBVV95cUxONU9fbFI4d2FFOFgzVXpXa0ZBTEZoQU9tN1lINWo4aVlLS2JOMjI0dDN3VnJNNzJRcllqY2MySnBRbGE3NG1GUFRza2dHTHV1RVgtX1IyN1NTUFkxeE9XZ3hSZ2NkZnpUM2Yyc3Fzdnd3S0dMZ1RNV05ETTh3bjNvNGt5djdQOFNSSm5aOVFBcm5xeW01T0Y4MWdlSW5XWGdSb3MyTkRKQUZWYnhYLWtXLXJGcGJvdTVPU1pDRkFya0F4RklXNkl1YVc4Q3U5a18taTVnRnhCZlpPcjctamxVbkE5cTlFdEx4eDRNaHk4eEtWWWIxTmhRYWlSUzRtcnNqTm9TeERnSmQ5cEZOanEw?oc=5"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "agenda": [
+     {
+      "hora": "Mié 14:30",
+      "evento": "PCE subyacente m/m",
+      "por_que_importa": "Es la medida de inflación preferida por la Reserva Federal para orientar su política de tipos."
+     },
+     {
+      "hora": "Mié 14:30",
+      "evento": "Final GDP Price Index q/q",
+      "por_que_importa": "Ofrece la lectura final de los precios asociados al Producto Interior Bruto trimestral."
+     }
+    ],
+    "riesgos": [
+     "Endurecimiento de las restricciones comerciales de EE. UU. hacia China afectando a la cadena de suministro tecnológica.",
+     "Rendimientos de los bonos del Tesoro sostenidos en cotas elevadas del 5%.",
+     "Repunte continuado en los precios del petróleo que mantenga la presión sobre la inflación."
+    ]
+   }
+  },
   {
    "edition_key": "2026-12-22-manana",
    "edition": "manana",
@@ -1714,159 +1915,6 @@
      "Ruptura al alza del 5,00% en el rendimiento del bono a 10 años, lo que tensionaría los múltiplos de valoración de las tecnológicas del NQ.",
      "Persistencia de la debilidad en Micron que termine contagiando negativamente al resto del complejo de semiconductores tras el rally previo.",
      "Discursos más agresivos de la Fed si se consolida la narrativa de que el despliegue de infraestructuras de IA alimenta la inflación."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-17-cierre",
-   "edition": "cierre",
-   "edition_name": "Resumen del cierre",
-   "generated_at": "2026-12-17T21:04:22Z",
-   "content": {
-    "titular": "El Nasdaq 100 se dispara un 5,1% impulsado por el rally de los semiconductores y el optimismo en la IA",
-    "en_pocas_palabras": [
-     "Las acciones tecnológicas han subido con fuerza hoy tras el optimismo generado en torno a la inteligencia artificial y los valores de chips.",
-     "Nvidia ha rebotado con fuerza después de que Howard Lutnick defendiera los controles de exportación de chips hacia China.",
-     "A pesar de las subidas, algunos miembros de la Reserva Federal, el banco central de Estados Unidos, advierten de que la IA y los aranceles amenazan con mantener la inflación alta.",
-     "El mercado vigila de cerca la rentabilidad de los bonos y las tensiones sobre los tipos de interés."
-    ],
-    "resumen": "El NQ experimenta una fuerte subida diaria del 5,13% hasta los 27.594,5 puntos, impulsado por el excelente comportamiento de los grandes valores de chips y la inteligencia artificial, a pesar de las alertas de la Reserva Federal sobre la inflación.",
-    "tono": "Positivo",
-    "tono_motivo": "Fuerte subida del Nasdaq 100 superior al 5% apoyada por el rally generalizado de los grandes valores tecnológicos y de semiconductores.",
-    "claves": [
-     {
-      "titulo": "Rally masivo en semiconductores",
-      "detalle": "El sector de chips lidera las ganancias diarias con subidas notables en Nvidia, AMD y Broadcom tras disiparse temores sobre las restricciones con China.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5"
-       },
-       {
-        "title": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
-       },
-       {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGdrTlk1Q0E1dDFEdzR0Mi1YQ3MyUU1OQmltV2p3aEhvdW9MR2lQWDVHQTVWTHNnNktxWmFWV2xMQTdTdS1Fc1plc20tbk5lUDhuSTB5aV9BN2Y0R0VVWTd0MWRJdlJkZXNSNlFRNXlDX1QxVnV2Uk9uLWRSVTIybDlWMDJaRXdhRWZrdjF5QnFyc2I3ZEk5cUFpcGI2ZS1SMFZDMURtclFmQy16eWpuYWwwbjIwdw?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Advertencias de la Fed sobre inflación por la IA",
-      "detalle": "Goolsbee, de la Fed de Chicago, señala que el boom de la inteligencia artificial y los costes asociados suponen una amenaza peligrosa para la persistencia de la inflación.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-       },
-       {
-        "title": "Rich Picks Daily",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzFSZ3lYLXh4V3JQZFZuRnNIcW9VbkhkMzJaVVhqTVR0RmVtbXVCMktQWEUtQldqeHQ3anlIYlhaUmdWRXk0Q2x2V3h0UzRnWTY0bDVCYjR6WWtDVjk2Zm9KamJ3YnZfSEZkTVRRd05wb29IcFZ6WVFkd1JJd005R1U1Tm1JTnlkQTlMemYtWnluY0toMXVPdGhJcw?oc=5"
-       },
-       {
-        "title": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW9fLU8zc18tVGEtci1GWFlVZDAyUmRIaUNPU181QlBmcVZmTEFsNXVYdFh2WkZFX3BXMU1pSHV0MXBhV1BjX29JcFdFdGFjYjdVU09VZ2NqR1AzWmRZVnBNTUtIOWU2Nk1MejNCc2p0cHJPWnRmUEJzSUNuWWhTd0xaUzdiMTlKU1lTblJ4Q3Q0LUUzRTB4SnBJNnUybmZoVEgyNnZiTQ?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Presión en los rendimientos de los bonos",
-      "detalle": "El bono estadounidense a 10 años se sitúa en el 4,97%, rozando el nivel clave del 5%, en un contexto de mercado muy vigilado por los inversores.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejdFZ1hCTU1lRlVYYjhTd1RPVHBySGZ4dmZiOHhmTWxZaXpmZXpGZmtJQ0s0MVA5UTdyNlFHWjBTS1dfVVJXYzRmaHk1NGJkQUhjMERHcGt5NTl6dTNneDdNam5NZHhFci1JNWx5R2JPRjBiMTI2WkhlMmN2MXYyRE05S1J4dmtJemppR1R0N3RfZE1KNFVRdkhBTEc5T3Nyd080?oc=5"
-       },
-       {
-        "title": "www.marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcU5NZ0NxVDBKdVdIS2hyVjN5WlBzQkt2LTFJUUwxR0hfMlZaZGRfQ21JckdRMmNBcU5RR0g1VVZydDI1czlCUkNrYk8xN3IyM292VU9iaFE3Rm12eE1JUHZpeE54UXNPOTJnZTM4d0EtNHc2a2pHdmpWZVFCMmZRc1pqdk1lRmZ3VUIxRXJlOG9fYWNiZFJfazloWVpJaFluNFRHUmFIQlZIMngtOGdzSzZJSXFTM2tF?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Nvidia, AMD y Broadcom registran fuertes avances diarios, impulsando con decisión los índices tecnológicos.",
-        "links": [
-         {
-          "title": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
-         },
-         {
-          "title": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5"
-         },
-         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories"
-         }
-        ]
-       },
-       {
-        "texto": "Howard Lutnick defiende los controles de chips hacia China, dando un respiro a la confianza del sector.",
-        "links": [
-         {
-          "title": "NBC News",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5"
-         },
-         {
-          "title": "New York Post",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMERJalBmR1VFenZtUWhWUFZSclZLQW5ZT3N5cGJENzgyVTRqS0RxbjJ6NU9jczc1UXVyb2ZERzRwMjZqak41MWw2OGF1OWpaUFhhaFlVVkRwckVfeHJVUlF0SHhIckc0OUdKM0NXWkh3UGRkSWVLenRTVWQwaUhpRmdJalJpQVlkb3FXX0pSSHRnbEpneDJheGU0LU1nNzdBN0N2a1ViVHJ0YzVPTnRUV0VaVmp0THpUZ3k2eQ?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "El presidente de la Fed de Chicago, Goolsbee, advierte de que el coste de la IA añade presiones inflacionistas.",
-        "links": [
-         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-         },
-         {
-          "title": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcW9fLU8zc18tVGEtci1GWFlVZDAyUmRIaUNPU181QlBmcVZmTEFsNXVYdFh2WkZFX3BXMU1pSHV0MXBhV1BjX29JcFdFdGFjYjdVU09VZ2NqR1AzWmRZVnBNTUtIOWU2Nk1MejNCc2p0cHJPWnRmUEJzSUNuWWhTd0xaUzdiMTlKU1lTblJ4Q3Q0LUUzRTB4SnBJNnUybmZoVEgyNnZiTQ?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Donald Trump expresa su desacuerdo con la gestión de los tipos de interés actuales de la Reserva Federal.",
-        "links": [
-         {
-          "title": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5"
-         },
-         {
-          "title": "bloomingbit",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44ZFVHSi05ZUJxbG52RGYxSHJlX1NjUWRMWGRrc2VSMncxeDVraWtHQkMxYjJaZDIwcF85ODJyX0lPbVNpZUJXWUpES1A0cVNEa1Etdw?oc=5"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Vie 18 16:00",
-      "evento": "Confianza del consumidor Michigan (final)",
-      "por_que_importa": "Mide el sentimiento de los consumidores estadounidenses y su posible impacto en el consumo y la economía."
-     }
-    ],
-    "riesgos": [
-     "Riesgo de que la persistencia de la inflación lleve a la Reserva Federal a mantener los tipos elevados.",
-     "Repunte continuado en los rendimientos de los bonos del Tesoro cerca de la cota del 5%.",
-     "Volatilidad derivada de la evolución de los costes de importación y aranceles vinculados al sector tecnológico."
     ]
    }
   }
