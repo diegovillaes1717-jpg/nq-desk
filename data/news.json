@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T10:25:43Z",
+ "updated_at": "2026-12-22T10:30:26Z",
  "items": [
   {
    "id": "2b1f175f51cdc9",
@@ -79,6 +79,16 @@
    "source": "CNBC",
    "date": "2026-12-22T09:50:54Z",
    "score": 9.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "dfa410af695881",
+   "title": "Anthropic extends losses after Nasdaq 100 debut drop; ‘DeClaude’ calls spread",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjFrd3pwZVFvd2plR1dmQW42Z1FreV94SkZjendVc040am05SEgtMHNLRVV6Q1VhdXlRMVFWMF9FUXctZG52RTZqVmt2M3VJMjFEUDdxS09mYXVnLUp3REJoYnJFY1JOZnNWcHhRcXozNDN2RFlaMDhYRmNJdlBuZmNfTWNHeTJvV3h2SmF4SndNdlJONV83aFA4ZENHYVdmLUdIWDJCZVY?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-22T09:50:30Z",
+   "score": 4,
    "category": "Tecnológicas"
   },
   {
@@ -165,7 +175,7 @@
    "id": "b2cba86b436972",
    "title": "Fed Remaining United On Fighting Inflation But Schism Grows Over Interest Rates",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNVlxRnk4MzhnUGw1S2haYXJ0SXBkM2g1eWFDaVBVaEFuaXJ6SXFiTmxvQWdVaGx3cFZvdnZrX3pTcmdoQ3k3Sm1QVXFvZzBvLWxobEFFUTJxbWxEVVNUODV0bEdtdkxFcGR4YVNuTnZGV2NIYkc0Nm0xWjMyUUtFN0xsOGNSN2RMUms2MDR2dzlVSDZhbVFBWmREakhVOHk5cXRkNVdNRWo5YWlUU0tDSmgyY1VIUzFhaGJtTlFORGlINlVBbUdzOVpJdWR3NG9URnI3MFQ0cmZ3Y1hKWTBGSTgyNTBCWEN3OHJhWA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdTNTSWZEM2Z0NzlRUEZYb1ZwNmh3Ylp6YkFqWXdVSmxFN3dsaDJJUFYzRWFzaHpaWEx1SlNkOXhZM204WTRsTzdfRk9yVnUyVTVFcnBQSVQ0dXpZeVJPX2h1dmo4NHg2bW5IMUpOdWdtMU9CSEFhQkdhTXlvYkVUeGxiV2VaRzdHRDJRN0FqZ3FmYmRZei0zNVRyUWxhbXdVZHpENnpiR1FQNE0wc1puOG5UTlduNWVYUGsxeFJ4LXdrYnA2cFU2RU5PVHFNMVRCbGNMeXhBbFhRSm04dHV6LUE5aGlfdw?oc=5",
    "source": "News Radio 1200 WOAI",
    "date": "2026-12-22T09:30:00Z",
    "score": 8,
@@ -190,16 +200,6 @@
    "date": "2026-12-22T09:22:03Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "3d56f494b69c21",
-   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm9uQ1d4QXJJVzY1THQyVTNFeThrTTY1UVJOMmNhWHVKU19zNjJjSWkwOS1aUW9QLU5CTENTQjFyV3B2SENlWElnd2ZVdlRfWG80NEpCYzVGMGhvOTVLVkNBSTZjaTd3WGNmTC1tckZKdWxrZVZOM2tZMXpqbEcxNTZIVzdTWlY4a1ZLZw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T09:21:01Z",
-   "score": 9,
-   "category": "Fed y tipos"
   },
   {
    "id": "2f7a0d85ee63eb",
@@ -279,6 +279,16 @@
    "source": "Bloomberg.com",
    "date": "2026-12-22T09:01:37Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "3d56f494b69c21",
+   "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-22T09:01:01Z",
+   "score": 9,
    "category": "Fed y tipos"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-22T04:24:00Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "c8772862875f7e",
-   "title": "Schroders See US Inflation Easing To 2.5% By Mid-2027, Turns Positive On Bonds",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLUtKYm9IN2NncVJxNnVHc21HTWpTTFNWTFpBRnk5X2xTYW9mMzVNSmdyZXlneXhObUhGY3lvbkppeWJtRExERy1oTkpQZlBwb3lWenlNNnBjWlpRdnMxMnA2WE5jVW93dXdEVk1JcmpvZUIyM1h1OWVVSGxGYkZyTW83blVUa3RlQk9Ra1ZVMFhHNFhUU1BVTlBJZThlT0ZCeEU5TGxHQWFwVDRweHhBa3BTTloyMUlBTkRoWW1n?oc=5",
-   "source": "BusinessToday Malaysia",
-   "date": "2026-12-22T04:20:11Z",
-   "score": 4,
-   "category": "Macro"
   }
  ]
 }
