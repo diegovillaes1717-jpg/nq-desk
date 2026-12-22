@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-22T14:41:55Z",
+ "updated_at": "2026-12-22T14:46:39Z",
  "items": [
+  {
+   "id": "6b3132804390f5",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-22T14:45:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "370d7b1e094b19",
    "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -20,6 +30,16 @@
    "date": "2026-12-22T14:37:52Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "89ebb19b58941c",
+   "title": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc1FzV1FLUExmdkExUHFva0VHWUdVU2RkajR5MTZIQXZwVm9Eeld6YWtKWU1BdG54SFhycU41MTRFQzhjSzZIUWZDOFpicXI2bFB0a0xkS0ExRlBPZHkzTHlCUV9wM21wN3I1X2tQSHFqT3NFSnUtSU5Tdy1sQzZZNHhIZWRBRUYtX1dqWG03bGpLbVZhVGdZZnBUa3lOWHRZZUZHcTlVSGh1RGlXTVVURHdYSE1pVmRVUlVwbkpGWXctYWJCS2JfZ21kcnFSTmx3T1FUXw?oc=5",
+   "source": "Durango Herald",
+   "date": "2026-12-22T14:34:03Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "b745378f0aa958",
@@ -380,6 +400,16 @@
    "date": "2026-12-22T13:35:01Z",
    "score": 6,
    "category": "Mercado"
+  },
+  {
+   "id": "2ec88ee299f557",
+   "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-22T13:33:21Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "6768c71c66970b",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-22T11:32:02Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "712852f51250be",
-   "title": "Nasdaq 100 Futures Drop 1% as Dow Futures Edge Higher",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15bjA0eVdtTU5RalhsbHVqSzBNU2R1VFpsM2JjdmFHSjVrMVpPa1A3RkV4aHdqVExKSENOeVVnN1V3cVVIYml0TnF4bGEzREtIVTdpNUNkQjVCZw?oc=5",
-   "source": "www.tokenpost.com",
-   "date": "2026-12-22T11:32:00Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "c33aef2e8e7937",
-   "title": "2 Threats Facing Nvidia Stock Beyond Chip Controls",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
-   "source": "Barron's",
-   "date": "2026-12-22T11:32:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5764bdc8f94d7f",
-   "title": "Jensen Huang Told Congress That Nvidia May Rent Chips to Some Customers Instead of Selling Them. Here's the Risk for Shareholders.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPczRDMzBVREZOQTV6aHotQ2VtbDZ3b2pseFpBdlhzQ21aZ0JBR2M0OFVBcVF3bUQxNG9xMDE5dEYzSmd4UzM0bl9YeWQ0UjZTRDJ0d2taTlRTRU1WQnRaOGZqSFdlRnVpQXFlcVVuVjhYODdNUFdOdXNPdEdvbWlodWxIczBhZEZ4ZHllY2lNeTFka3IxeVZFTHpOQlV4YmRpWHRZYUNJTEhBS0g3M1ZlSmZuSkJva2czdy1FM2FKUVFTMmtYaGo2a3FMMTdLLUlnQ3F1MC1XQU1KYm5fcEJCXzRkVDN5dm1jY0IweWJLTmhCaERFclhQV3llQzcwYUZl?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-22T11:30:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
