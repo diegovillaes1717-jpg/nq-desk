@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T08:07:41Z",
+ "updated_at": "2026-12-22T08:12:25Z",
  "items": [
   {
    "id": "3e62ecae287ba0",
@@ -39,6 +39,16 @@
    "source": "Anadolu Ajansı",
    "date": "2026-12-22T07:48:47Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "7bb3bc838c9abc",
+   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNXJraXlrRE5idHFWTkgyM3pjYURDUUN6RzNpMjA0OWlqS2FfVXRyemx2YkZaOGxNblJIaFhOTkNLVGhhVHE0NEZWSmdhaW1nc3B3eEI5dzdLYlhTSnJYLWt3MUNUWlhDRTVGMnFTM2VYc2pKOW1DbjVvQlNDYTA4aFh0NE5iNjRMUDhMRTh6dTZyUE0?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-22T07:48:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -119,16 +129,6 @@
    "source": "FXEmpire",
    "date": "2026-12-22T07:30:47Z",
    "score": 14,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "7bb3bc838c9abc",
-   "title": "Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFR6ZHY5UmdFUHJUVGlDZnc0dU1IeWF5RThOdGpQQnBDaFN5Q2RhRzVQM2gyRElaOUI4bzNGbW5pNXN0RDg4aERZTjJPVUJNUlZvUmVPNjJBcEIxWjVqM2Rmdlc5MllIZkVTbUU5cVhQWW5iY1VvYlFKNmd3bTM4OHlBRTQzSktRZk5NX1NfVVRrNjEwYlpmbWhWYnpqZW1ZbHJZeUZUSXNzX3E5MElN?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-22T07:28:11Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -222,6 +222,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "60f94b459bede3",
+   "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNC1YSUVUZVltSEhYUDllVUJlengxd2VDWk5MVmtXNm9yR2UtaGhJOWwyaUZnQUxqc29TNE5LdkdZOTI3WXpxNU53WFU2SWJYNW5Oc01ZYTczbTlpTHpTRE9XNkUxTkJRb1lXYl8tWm9BSzNMWTVXX2sxR3hPeVVjZzBQZmlNVTB4a3hUR2w1Y215eGpLa2xQT3Jqei04NnF1bXc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T06:43:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "1ce329ef027740",
    "title": "SPX: S&P 500 Extends Winning Streak to Four Days Despite Treasury Yields Crossing 5%",
    "summary": "",
@@ -260,6 +270,16 @@
    "date": "2026-12-22T06:20:48Z",
    "score": 5,
    "category": "Macro"
+  },
+  {
+   "id": "014ea27af4a077",
+   "title": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWFjdFg2QVhuLXdnUzdRWUxwUjYzWTZTNWxyb1ZNUXVyQ2g2eHJhdVpBTWFJLWsyQUgtMmJZTHNwc2tISGVrTy1PejRzcXgxV0xzTURadUVaLTNwYVNWX192c2xzYzBxeW5oR2NXdEZGR2FacTN4VlhMM1h4VDZ1M3ZrWDhsTG45MDhZVy1kNG9GXzZWNTJoajFOZGFFY3JjbHpEbUM0M2FEd0xFcjlrQ3psYmJKOEdkSzAwQmNVNTh5M2VQZV96aA?oc=5",
+   "source": "www.stonex.com",
+   "date": "2026-12-22T06:16:37Z",
+   "score": 11,
+   "category": "Fed y tipos"
   },
   {
    "id": "67fdbb04de91a2",
@@ -362,6 +382,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ea6c62cea3fb39",
+   "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-22T05:25:00Z",
+   "score": 7,
+   "category": "Macro"
+  },
+  {
    "id": "203e75f5066af7",
    "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
    "summary": "",
@@ -389,6 +419,16 @@
    "source": "FXStreet",
    "date": "2026-12-22T05:13:23Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "1ac60b11bda644",
+   "title": "German Federal Bonds: Ten-Year Yield at 3.21 Percent – why does the US Treasury yield about 180 basis points more?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1FxanhPamNqMGp6TDRVdDFHeGVHYTlCam93cm81ZmoybmN3QWdyVTZ6Y0VjcURZZXpNTXIzSUlrSVNVSS1QNlM2c2dqaGpDT1paV1BpQS11VmNqQ3Z3cFQyeTRmbW9za1NuNTBzd0lfMm93UVNnOHltYURZVzExZk9WNDFXeFVzR1VxblE3MmlCV3pKWDBSQnBn?oc=5",
+   "source": "AktienCheck.de",
+   "date": "2026-12-22T05:11:15Z",
+   "score": 3,
    "category": "Fed y tipos"
   },
   {
@@ -1132,6 +1172,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2a740c97830bdb",
+   "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmRnaWNvVEx4QWFnU1ZoNjV6YVpBOVBCZnNTV3FBdW4xVEVVd21uTGtqZWNkZFJHYWNkUVNEb1V3RUtxUDh4MldKYmZwSUVOc1ZYcGVDRFE1akJCaS1vN0VsQ3BBMW9UOFdlczQtaXBtR3E2c1ZnU3FmMUVUb2xRdW5jcGNobnpTTWNaUDRMZElCcXZneG1kYjh2enV5SS01eTJhRE1ub3dmWFJaNEJhcWpjQmh0LVdLd0J2RzYwRFlJQlhya0RNSUtjdmFFVEZWUlQzTF94d0tIR1JQaFJ6aUY5U045c2M?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-22T01:26:13Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "5f0da8f3dedc6d",
    "title": "AI Investment Could Raise Inflation, Fed Warns",
    "summary": "",
@@ -1149,56 +1199,6 @@
    "source": "Newsquawk",
    "date": "2026-12-22T01:20:00Z",
    "score": 10,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "014ea27af4a077",
-   "title": "Nasdaq 100 Forecast: NDX rebounds despite hawkish Fed expectations & AI concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWFjdFg2QVhuLXdnUzdRWUxwUjYzWTZTNWxyb1ZNUXVyQ2g2eHJhdVpBTWFJLWsyQUgtMmJZTHNwc2tISGVrTy1PejRzcXgxV0xzTURadUVaLTNwYVNWX192c2xzYzBxeW5oR2NXdEZGR2FacTN4VlhMM1h4VDZ1M3ZrWDhsTG45MDhZVy1kNG9GXzZWNTJoajFOZGFFY3JjbHpEbUM0M2FEd0xFcjlrQ3psYmJKOEdkSzAwQmNVNTh5M2VQZV96aA?oc=5",
-   "source": "www.stonex.com",
-   "date": "2026-12-22T01:14:17Z",
-   "score": 11,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "628430847c5e43",
-   "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-22T01:01:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "6d002e46287047",
-   "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFFQbVFsdWJZZ19zVEdqdFBnbHppVWlib3pWb1FCV0tYc0xWRndmVElNZV85alh1VW44dEMyS0N4NWY3MEJNMkZtem1HVXM3cFRydGJKdmx0OENzVm5TTmVSb21rbkF6b00wMWdMOWdaVHg5bnI0eDdOZFRkWHhmMjZrcw?oc=5",
-   "source": "Complex",
-   "date": "2026-12-22T01:00:21Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "aa302c7c3b56c4",
-   "title": "Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzUnpHaXVad3hzSFdRbnExZWZTWmo1ZWh5SXhUY2JVTlVINHFXcTZBaGZEUVlhUHVfSk9ZMFdOa3psVURDcWEyRFZJLTNCVGlhLU9MSFNjT1VURUZ4ZUM3WVg0amhYM0pVM09JaDFkcXF1eWo0aVdvR2QzMDQ0cTFNSzlSb0lxLVlvWjBpNEI2NTI1c2lvMG96ZDdVV1BEdnZn?oc=5",
-   "source": "CEO Economy",
-   "date": "2026-12-22T00:54:20Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "c4762ba20c142b",
-   "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2k2d2M1YnM2bVdOSk5XaW1KS1pESHZLb2hSNlVOWm45cWhpOWM0d1NnYlNoWTlObU90SVFjclR6SkdFWUZqbGt6aUlkVGZCaFltZFV4Q3dJX3M5c2FUOEhQY1BXM0hmcTd5eG5fNHlaNXVCaXhMczhubFFMNXN0ajhTekdrS1A5U2x0UUFOelRPUkFiRGs2Z3Jn?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-22T00:50:00Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
