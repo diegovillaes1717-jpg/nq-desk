@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T23:36:53Z",
+ "updated_at": "2026-12-22T23:41:43Z",
  "items": [
   {
    "id": "a685814b24acad",
@@ -42,16 +42,6 @@
    "category": "Macro"
   },
   {
-   "id": "0c671262557182",
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc0p0aExTa1hUV0pvRVoteDZnRVZlSlI1aThPS3RDZklzYmRSLVJyVzZDWGxnRXpJRjZpM1YxMGJmVzJweUh3Snd2YzhKRHRjNEtOUnZMRVlZRHZWTC1KRFdtb0JMQmdTYThxMWdnNlFCMWNnLVlXN3NPaURVWG5UYmhHNG9lTVloRDRuLU9CbnJzaFhBaU1YRm5iSzVoRW02N3FMVy01b3hBb3J6WDlVeUVaMXFiVnpvaTdHNWFCZ0ZJWlRQblh6QmFrZWU4UDBDZzBiaDVxZTFucE4zbFZ4bk1fSTJqclY0eHIyeldHb3JTWWZabzFab01SZ2pydExR?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2026-12-22T23:13:01Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "a1cb097e5bd96b",
    "title": "US bond market today: 30-year, 10-year, 2-year US Treasury yield note muted as Strait of Hormuz deadlock p",
    "summary": "",
@@ -89,6 +79,16 @@
    "source": "MarketWatch",
    "date": "2026-12-22T22:45:00Z",
    "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "0c671262557182",
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHp4ZXg1M0sxZjhxVFdNZzNsTHBuUTlSZGhWQjVhdW1RdENmSE9nZ2Q4UnkyMGduc3NpYXVEeVY0SVhxMVRDUDNvLUl1QXJoem9TZ0VSRGVTenkxQnd0MFJmaFFVV1RFWjB4dy1rOEM4SHZNTktnUnZYdFFsZ2VPLVZOcl9Galh3Qk82M0hrS2ZkMVFUbmhzdEo3N1llQlB3V0hucWcyQS1pZlZqOHlENjRDQ2llVjNpNEhj?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-22T22:40:00Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1182,22 +1182,22 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "c3da6cc2929259",
+   "title": "Consumer Confidence Drops Amid Inflation Concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXBHOVZycDNaRnQ0QUMyQ2FIcGZPMy1QU2N4YmROQWRrbHp3R2oyT1JVWUstTW1XYlRHREZZMzN2WWNzUi1KeWZGcllzUG5YRk13M2YwcHBTTjRXN3B1eVBPNjhLeDZjdDZRLUhpT2s5Y2JYZ2NQb2g2Y3ZCUk1IN0pkRHozZ08wZkljdTRrcjJDbFQtaUdJ0gGfAUFVX3lxTFBybU5hdnRmbU9DVXlrZWxWYmQwd25tREtHS1Y4SGN6NFdsUXBoT2lxRVVxamRoVXZIa2lfMFZudnUxWG1HRUN5STZmNUgwUzVQZTd3VUVtTEZnUVZzekNsUjAwT1d6LTNFQ3lqWjVLWWw5QnEzd0xBM3Vod1JWbU5OMUFPTGxWUnJMYjBPRlV2SE5fVWdZdWFIWU01SDFVZw?oc=5",
+   "source": "iHeart",
+   "date": "2026-12-22T17:47:49Z",
+   "score": 4,
+   "category": "Macro"
+  },
+  {
    "id": "1f9bb3f6d7ef71",
    "title": "S&P Lowers Nvidia’s Credit Rating",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZ0JpTGxTTnJHS2RDZ2VicUFVWEdmLTBhMmZ4YklyV2k3cFVzT000WFAwRGphMm0tTnh1U2RBaXpnTmNmcnRLMnBBQk1INmNkNU80elhSa0RnYVRXWDZiM1pET0FJXzNBdWxES3hac2xnaXFQTFgzTGFB?oc=5",
    "source": "WSJ",
    "date": "2026-12-22T17:47:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "deebe674fa223f",
-   "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHpJM1U0bjVlZ1FLY3dEcDZTTnpaSE1uUTRJSmVkbjdSVUFaTWtPZ1RjOW5CVXJGcld6VWVrUW1Ld2ZrT0xvdDR3QVc5U2x4a0VpR3pEM19PNnJicXlVZjMxcHRWMm1tNnVYODJoeC1HQ2xOVkxkNnRTRFVBYVNOOGswWGFnWkZWRmpBbXhjVE5fVUFVWFJN?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T17:45:53Z",
    "score": 3,
    "category": "Tecnológicas"
   }
