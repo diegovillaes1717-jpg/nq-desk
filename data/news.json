@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-22T15:49:17Z",
+ "updated_at": "2026-12-22T15:54:02Z",
  "items": [
+  {
+   "id": "370d7b1e094b19",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22T15:51:46Z",
+   "score": 9.0,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "c5fa83a3c59790",
+   "title": "US Inflation Keeps Federal Reserve Rate Expectations in Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazBWVXlUa1l1ZFBoNkxPNGdtRjl4VDZSR1BhMDk4djdMUC1HUUc3bm93ZzJKRlk5YWNnUHdGUEFlVU9Cay1TcmRja0JSY2RZdkcyM1JsazR4VU12ZlFOaHNqQ3RRNUJZaWpLMG9Xc0s1cFdCZmVyXy0xb05sVFdJVm9JRlRfZk8zV01CZW54RklvUzVxODkzV1ZNQUVnUXlv?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-22T15:42:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "f0c00d3eeed623",
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
@@ -20,6 +40,16 @@
    "date": "2026-12-22T15:36:00Z",
    "score": 8,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "a957d3e3e5049a",
+   "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-22T15:35:57Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "49aee9a82806e3",
@@ -160,16 +190,6 @@
    "date": "2026-12-22T15:04:18Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "370d7b1e094b19",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22T15:04:08Z",
-   "score": 9.0,
-   "category": "Tecnológicas"
   },
   {
    "id": "4abf8d4d0a50e2",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-22T12:20:00Z",
    "score": 3,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "7f0ca07d6d68ac",
-   "title": "LONDON MARKET MIDDAY: Stocks mixed, Nasdaq futures down on chip fears",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFpUc3BTXzh3MjVkUUhJdG5tV1lxRDJza3ZzTjh0S1psRlhJOGlmUEVrTEMxWnNIOW4zM3M2MlJEY01OZWYtQXUxSnozbVFEc3p2WTZUQzBLSldPSlZieVNqYlRfU1ZBdHRnZUJFU0lkSjJyYVptVnVxeXNzTHVEWXhhbEpYUkUya2Y4MkFLdFZvNTBreGMxUVhTQjJUSi1KQkhtNkR0TmxyYjFWbXc0eTlBRENEZw?oc=5",
-   "source": "London South East",
-   "date": "2026-12-22T12:17:00Z",
-   "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "68a3e1d8827930",
-   "title": "Fed Chair Kevin Warsh Just Said 7 Words That Should Have Dividend Investors Looking at Healthcare Stocks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR0VPcGFUcTNIMXdEelBOTV82VDVIMmg2ejBLd2VuamJzM3pWeVBGSGlpWnF4Ujh6d3hMYkREZXZSMXZOZzF4NlNLbTBWYmxaaHhPbzlsU1RlaUwyMU1UdVNsMlh3RDBDOEFPMEFDRkR0eGQycTQ0YkJlX1VreXNaYXhyZWQ3ZXdYMmFIN185OFhwWWZ2U2xoSkNrSnhRV1VWZHp4emRpNTFtUWUwWFVrMjRNZS01bmRGNDVBTFNyT0NyUHR3S2JtTHpxQXpPc0k3NzhGMEE1LVJBYzEzOWdjSw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-22T12:15:01Z",
-   "score": 6,
-   "category": "Fed y tipos"
   }
  ]
 }
