@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T18:27:49Z",
+ "updated_at": "2026-12-22T18:32:34Z",
  "items": [
   {
    "id": "7f7c3f84fe9415",
@@ -9,6 +9,16 @@
    "source": "CNBC",
    "date": "2026-12-22T18:25:04Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "9050a7607ea5b1",
+   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM01ZZHpmWUJEd3psOUZqNXlLWFR4VmRjUHcxTGRTTG9JWjhfSlJfYTBtM01IZG1VdWdZWHIxRTBRdDNZZU9WTmkxdXZIMFcxRzhFWEs2Uk1YNVBoT2s4Uy1FWDJUVTlHZHNLRDJDUjRuWm1HUXROOXJSd1VWcm9ESnB1d2RCRkJ1eXAzTExyeExHUTNwa1E?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22T18:24:03Z",
+   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -29,16 +39,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-22T18:07:00Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9050a7607ea5b1",
-   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-22T18:04:03Z",
-   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -105,7 +105,7 @@
    "id": "c3da6cc2929259",
    "title": "Consumer Confidence Drops Amid Inflation Concerns",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXBHOVZycDNaRnQ0QUMyQ2FIcGZPMy1QU2N4YmROQWRrbHp3R2oyT1JVWUstTW1XYlRHREZZMzN2WWNzUi1KeWZGcllzUG5YRk13M2YwcHBTTjRXN3B1eVBPNjhLeDZjdDZRLUhpT2s5Y2JYZ2NQb2g2Y3ZCUk1IN0pkRHozZ08wZkljdTRrcjJDbFQtaUdJ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXBHOVZycDNaRnQ0QUMyQ2FIcGZPMy1QU2N4YmROQWRrbHp3R2oyT1JVWUstTW1XYlRHREZZMzN2WWNzUi1KeWZGcllzUG5YRk13M2YwcHBTTjRXN3B1eVBPNjhLeDZjdDZRLUhpT2s5Y2JYZ2NQb2g2Y3ZCUk1IN0pkRHozZ08wZkljdTRrcjJDbFQtaUdJ0gGfAUFVX3lxTFBybU5hdnRmbU9DVXlrZWxWYmQwd25tREtHS1Y4SGN6NFdsUXBoT2lxRVVxamRoVXZIa2lfMFZudnUxWG1HRUN5STZmNUgwUzVQZTd3VUVtTEZnUVZzekNsUjAwT1d6LTNFQ3lqWjVLWWw5QnEzd0xBM3Vod1JWbU5OMUFPTGxWUnJMYjBPRlV2SE5fVWdZdWFIWU01SDFVZw?oc=5",
    "source": "iHeart",
    "date": "2026-12-22T17:44:46Z",
    "score": 4,
@@ -635,9 +635,9 @@
    "id": "6011696e63b84c",
    "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3B6Qm9vdXNVUUFrTFVUM3dUMWxxdDVJbmRSa0FhRElYYi1yZTYwWFg2RWZkTmhDQzM5cUFPUHZINDVFcWdtd2Iya3NZREdrX3p2SjF1dUthX1FwOVRpbWxKZUl5a2FlVHh1Zzg1T0VIUmxXRExFaWZhWklkTk9IYTZBbllHRHd0dTRaNmxEWFpwLVFhWEp3cmFn?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T15:57:53Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVNad1JaS2plVG1aWVNfZDRXTnJmLVJKZVpiMTNyRXVCcHdSX3lZQzlYbHNpa08xRGhNS1lac19yMkY3aHNsdFVJRExMUFZxdjdXd0NEZWl3SVJWMm9yU0x1R0s5Y2dudHhSVmdwclRfclZVVUQxLWc1VTdXcXUxLU14TGRpQkl1YWR4Z3B0SVdsSHhyQk9GRGEwMG54ZlJVWXRSNHEzb3pPOUxiR0FFOWRtM1NIdmNiQWZDWXIyb3pQcmY3dndR?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-22T15:57:00Z",
    "score": 7,
    "category": "Tecnológicas"
   },
@@ -710,16 +710,6 @@
    "date": "2026-12-22T15:50:15Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "740adee4edb87d",
-   "title": "Why Nvidia Stock Dropped on Tuesday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFVGOGVDYXZhRzlrdjFETHJabGF6SVRrLVFTNjBIWE1jUkotLXo5eXRHQWtvbndteFlSci1oRkNScWlrQkh4cjNJZ2xGVTFDWUJwTHJaeWNJYTdsNGdrRDJnTWJGNDU1RHBWTmlSNXVPNU1HVUtqbFUxOWZha3JkZHBkblNtZ25EazgyS3lRN3NrUjZqVW1OUE5jYW1pQQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T15:47:34Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "7ce5f461f2fd4f",
@@ -902,6 +892,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "740adee4edb87d",
+   "title": "Why Nvidia Stock Dropped on Tuesday",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUZBa0ZYanBYMjRMYW9QVWNuVVhlZHg2dWtyMEJYQlVuemR2NmhHbUpaN3pMc3NCcklodGJjUG5OYm5zbko2SUt1YkcxM0ZfWmx2ZEM2bHF4X1d5OXdkWDRxOEMwdXBiTzVyOFZ0ZUY5SElSY3drQ1BzMEN4amI0VG4zcHU?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-22T15:27:34Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "aed782d7afd4c8",
    "title": "US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&P 500 also fall; Nvidia, Intel and Sa",
    "summary": "",
@@ -909,6 +909,16 @@
    "source": "The Economic Times",
    "date": "2026-12-22T15:25:19Z",
    "score": 9,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "742799b2e3fd6b",
+   "title": "Anthropic shares fall more than 11% on their first day in the Nasdaq 100 index",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXpoM25ReF9BWDBzSmVOQnpSWUJoR1pVc3dmelZpd3c2WEROR1Q3dUlielRFTlIwZG4tVURiN195SDIzTU5iakhFNUR4b0RKa2pZdWJ6VHdydFRVNnBBQS1JRVJYenRLY3NFbXpCM1hLMXFLeG1mczhKcnEwSW5lOTNTY2Ryb0ljaS1xN2dzdEtNdlNwclp0VGpSVQ?oc=5",
+   "source": "صحيفة مال",
+   "date": "2026-12-22T15:24:19Z",
+   "score": 6,
    "category": "Tecnológicas"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-22T14:20:26Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "a03f6e8602d7fd",
-   "title": "Is Alphabet Stock Priced Right Versus Big Tech Peers?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObEJySTBKOUstWFhHTHNGM3hNcjM0NjB4d0lFZldNRnBsMW1RdVVlZFI0WGF0V1o2NXBjOVkzQ0hRT0lUSHVNUUdrOVVyZ1pjQkRaOTJnek5icW0xLUxlcUxHQ3BjOVdFMnY3dzhWd0VuWG9KQzdXOW1KY2JZWUp5alljWmtfeVBTRjFiYmNUeFBGRENEZGltcnpPMnRGUQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T14:20:23Z",
-   "score": 6,
-   "category": "Tecnológicas"
   }
  ]
 }
