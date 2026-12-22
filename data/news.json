@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-22T19:01:14Z",
+ "updated_at": "2026-12-22T19:06:01Z",
  "items": [
+  {
+   "id": "9a0a199abca75d",
+   "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+   "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22T19:03:40Z",
+   "score": 6.5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "370d7b1e094b19",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "source": "CNBC",
+   "date": "2026-12-22T19:01:15Z",
+   "score": 9.0,
+   "category": "Tecnológicas"
+  },
   {
    "id": "98b6c2aea82884",
    "title": "Nasdaq 100: Chip Sell-Off Puts Four-Day Stock Market Rally to the Test",
@@ -19,16 +39,6 @@
    "source": "Quartz",
    "date": "2026-12-22T18:53:20Z",
    "score": 9,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9a0a199abca75d",
-   "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
-   "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
-   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22T18:51:16Z",
-   "score": 6.5,
    "category": "Tecnológicas"
   },
   {
@@ -310,16 +320,6 @@
    "date": "2026-12-22T17:44:46Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "370d7b1e094b19",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22T17:41:51Z",
-   "score": 9.0,
-   "category": "Tecnológicas"
   },
   {
    "id": "9d2eb57f66bd0a",
@@ -802,16 +802,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "6011696e63b84c",
-   "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3B6Qm9vdXNVUUFrTFVUM3dUMWxxdDVJbmRSa0FhRElYYi1yZTYwWFg2RWZkTmhDQzM5cUFPUHZINDVFcWdtd2Iya3NZREdrX3p2SjF1dUthX1FwOVRpbWxKZUl5a2FlVHh1Zzg1T0VIUmxXRExFaWZhWklkTk9IYTZBbllHRHd0dTRaNmxEWFpwLVFhWEp3cmFn?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T15:57:53Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "54876312e09bb4",
    "title": "I/O Fund’s Beth Kindig Flagged a Roughly 200-Fold Jump in Anthropic’s Agent Work. Today It’s Dropping 7% as Its Nasdaq-100 Slide Continues",
    "summary": "",
@@ -820,6 +810,16 @@
    "date": "2026-12-22T15:57:00Z",
    "score": 4,
    "category": "Macro"
+  },
+  {
+   "id": "6011696e63b84c",
+   "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVNad1JaS2plVG1aWVNfZDRXTnJmLVJKZVpiMTNyRXVCcHdSX3lZQzlYbHNpa08xRGhNS1lac19yMkY3aHNsdFVJRExMUFZxdjdXd0NEZWl3SVJWMm9yU0x1R0s5Y2dudHhSVmdwclRfclZVVUQxLWc1VTdXcXUxLU14TGRpQkl1YWR4Z3B0SVdsSHhyQk9GRGEwMG54ZlJVWXRSNHEzb3pPOUxiR0FFOWRtM1NIdmNiQWZDWXIyb3pQcmY3dndR?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-22T15:57:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "32832718e808d0",
@@ -912,16 +912,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "68efc64597f42e",
-   "title": "The Bond Market Outlook For 2027, According To Experts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2NLcEJFek1NX0p3T1RqbXNvRGNiWkZYcTNtTTJJYzdwaDBQUHkzVEhnNUdySmJpNVRPblFPWnJ2VzNqN0dhVGdGLWJ4QnhQZWkwNVlfSHFNY1AxSHpuZDJ5bTVsY2ZoYzBfeGVwS3A2YWJhQkRTMGNiR3QtQ2ZDVg?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-22T15:44:42Z",
-   "score": 3,
-   "category": "Mercado"
-  },
-  {
    "id": "dd4f4b871ec980",
    "title": "Wall St falls as chip export curbs jolt AI trade",
    "summary": "",
@@ -930,6 +920,16 @@
    "date": "2026-12-22T15:44:14Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "68efc64597f42e",
+   "title": "The Bond Market Outlook For 2027, According To Experts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2NLcEJFek1NX0p3T1RqbXNvRGNiWkZYcTNtTTJJYzdwaDBQUHkzVEhnNUdySmJpNVRPblFPWnJ2VzNqN0dhVGdGLWJ4QnhQZWkwNVlfSHFNY1AxSHpuZDJ5bTVsY2ZoYzBfeGVwS3A2YWJhQkRTMGNiR3QtQ2ZDVg?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-22T15:44:00Z",
+   "score": 3,
+   "category": "Mercado"
   },
   {
    "id": "c5fa83a3c59790",
