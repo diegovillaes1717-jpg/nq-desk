@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-22T14:32:23Z",
+ "updated_at": "2026-12-22T14:37:11Z",
  "items": [
+  {
+   "id": "f64ccb1bd0ad0c",
+   "title": "US mostly down at open, Nasdaq leads losses",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQVZDckt3LW1FME5OQXV0RW9Kck9TX2xFeG5WdzdpcUZlVDV0QmZwTG9hXzRCRm1uMk9tSkFXNy1UVTd2aERUZGRheW9DOU1PdUNTdUM0cWJJUnlpMW9jZHBjcEdwTEpzRlZKeElVX1hTeGVuX3pGUnNWMmxWZWhsQXlhQjBlLS1adXp4b29ya0M?oc=5",
+   "source": "Breakingthenews.net",
+   "date": "2026-12-22T14:30:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
   {
    "id": "6b499ea2f15446",
    "title": "Wall Street is Betting On a January Fed Rate Hike. Moody's Warns Americans' Financial Resilience 'Is Not Infinite.'",
@@ -12,6 +22,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "c396e99983d92b",
+   "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmF2eDFhWjFzdHN3VkxpNzVxNVl1MHpaZ3FZMkFfZ2hiaTBRZGotUm1rSmV4Q3ozQnpBV19EOUp4aXNZSk9rdlB3Q24ycm5mZnFTYlJMMjNlSEhLcU50WFpTOFlmd3owMENZNkJwLWFydXNnZjFfR3ZaTDlENlRTaGsyMTY0RDUwZ3VrR2xSb0dpSjNtV1I1UDFDOHZoRzZoYnZzalJuOG9hUzRoNTlCOA?oc=5",
+   "source": "The Washington Post",
+   "date": "2026-12-22T14:26:15Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "bc6b8ef8681feb",
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
    "summary": "",
@@ -19,6 +39,16 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-22T14:24:00Z",
    "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "22cb8bbfe60ea0",
+   "title": "Chip Stocks Fall As Congress Approves Tougher China Export Rules",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGRidzR2SFF5aXpySk5wQ214X3lpaXc1VVRhWjFoelItN1NSQzBXN0dNNjhHUHFQTTNlamc0c2FSZlAxbmwwMUc1Yi1XNWdXaTMxOEdZVk9UbFhFaUJjTkQzUThxY0VuZjV5SlptNGtxMkY3NHRHcFlPaHlHQVR4bFBHTFRiTng3SkpTZWRlRHBwcVFqdjlFeFREZmkxdC1JY0RVSERKSQ?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-22T14:23:00Z",
+   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -262,16 +292,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d0306a2ba8db17",
-   "title": "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTkhET0N1b1l1cTRzS1JRWGFkT0pVZ05qcmc2c0UySkY4X1ZNOFFDbTM3YXJNZ1Jac1k2cXlmNE1jVU1yZEVkMUN6QnhNenZ3cUVyNzduSWZvQXdfTzA1R3ZVUjdiLVpYQV9ZMkVRT3NIbE1PNTRSTjA1X3NKRFF6cDZfdUZOWnctb2lUNHloWGJKa20wXzFMVU1zbFF2V0Y0MWFkcWp2M3ZWNXVoU2ZPR2JTemhjSlBaUnk2cVNiM1NORTlGTENYUHo1dTI2VmlMS2RNWnJWZmZVdFdYWGxMc1g2Q1FVUQ?oc=5",
-   "source": "Kalkine",
-   "date": "2026-12-22T13:43:29Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "67979a2ded4b2f",
    "title": "Nasdaq futures drop 1% on chip export curbs, while Dow futures hold firm",
    "summary": "",
@@ -495,21 +515,11 @@
    "id": "b157e0c84475e4",
    "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUpWUndmVGxHWWN0NmhLMjdUUHpyMGYtQmpra3RkRDQ2a2FUaEJ1OTZDRXZscmVIUkQxbGpoZzA0bHRuWFdlUjQyMUVFaDBpY3dTY283NzZiM0JHYlN3blk2VGpqRFRPS0hjNGd5bHFiRjVXUGdLYk0tZnRFTnhMbWlzUmhhblVwcFkwaGk3bXhXYkQwYlN3?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22T13:10:46Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5",
+   "source": "Trefis",
+   "date": "2026-12-22T13:10:10Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "c396e99983d92b",
-   "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmF2eDFhWjFzdHN3VkxpNzVxNVl1MHpaZ3FZMkFfZ2hiaTBRZGotUm1rSmV4Q3ozQnpBV19EOUp4aXNZSk9rdlB3Q24ycm5mZnFTYlJMMjNlSEhLcU50WFpTOFlmd3owMENZNkJwLWFydXNnZjFfR3ZaTDlENlRTaGsyMTY0RDUwZ3VrR2xSb0dpSjNtV1I1UDFDOHZoRzZoYnZzalJuOG9hUzRoNTlCOA?oc=5",
-   "source": "The Washington Post",
-   "date": "2026-12-22T13:04:53Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "d91d8acd8b9398",
@@ -540,6 +550,16 @@
    "date": "2026-12-22T13:00:43Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "e6f0d742e3ffca",
+   "title": "Anthropic Enters The Nasdaq 100: The SpaceX Analog And My Bullish Conviction (SP500)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbzZEUzhyZ3RwMWpDYjN6VVNlMEZrOUhRYUEydDRDUjRmRm1odXVkWExWdk9NWEs4ZEhJTUZVQUpOOFUyZXdXN2xVUExzVHNNTkh1cjlrN2NQX082UTh3TFJRbm16bUp1WjhuQVFxZXhCMnBfeV8tM2tnSWVBMWZteVFSX2VNc096UG1mS2gta3RFOHh5Y2VzNkduNU15NEIyUkhENGVFVmdLZjJjZlpjaG5tN25JSE0?oc=5",
+   "source": "Seeking Alpha",
+   "date": "2026-12-22T13:00:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "cb982bc4145522",
@@ -720,6 +740,26 @@
    "date": "2026-12-22T12:34:54Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "d0306a2ba8db17",
+   "title": "What Is Holding the US Dollar Index Near 100.4 While Treasury Yields Climb Before Wednesday's Inflation Figures?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTkhET0N1b1l1cTRzS1JRWGFkT0pVZ05qcmc2c0UySkY4X1ZNOFFDbTM3YXJNZ1Jac1k2cXlmNE1jVU1yZEVkMUN6QnhNenZ3cUVyNzduSWZvQXdfTzA1R3ZVUjdiLVpYQV9ZMkVRT3NIbE1PNTRSTjA1X3NKRFF6cDZfdUZOWnctb2lUNHloWGJKa20wXzFMVU1zbFF2V0Y0MWFkcWp2M3ZWNXVoU2ZPR2JTemhjSlBaUnk2cVNiM1NORTlGTENYUHo1dTI2VmlMS2RNWnJWZmZVdFdYWGxMc1g2Q1FVUQ?oc=5",
+   "source": "Kalkine",
+   "date": "2026-12-22T12:32:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "0240c255f87f21",
+   "title": "How Did the 10-Year Treasury Yield Return Above 5% With 85% Odds of a January Hike, and What Does It Mean for iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT)?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNU91c3NTTTRsN0I5Slg0UGk4SUcza3B3VDV0QWJWWWtZWFRoS0t3T2VVMk1EQlU0c3Z0TkloZWNyQWhISTV3RnFYamRaVEVlOThmZmJCVkNuRXMteUZ5Znl3VXJlUFJZeG1SaTdFeHR0RW9JeFlpaGJzZmkxdWN3TDI2UEg2bFVxZGoxQmctWVpkWGtUTDdSbkNqVl9FemxkXzhfal9pUF9aeWlPVkVJNVNxMXE5VU1NTW0xcjVuNkthV1ZSd1E4N1lWUVE2bHROU2hKZGRPNnhYRDBSR2lzUkxPelUwUTNZLWNrc09CYWZaa1lmME43WnhSS2NNNERNZXdpckJtcTlaWUFhcE96c1I5eHhRbU12WVZjVg?oc=5",
+   "source": "Kalkine",
+   "date": "2026-12-22T12:32:00Z",
+   "score": 9,
+   "category": "Fed y tipos"
   },
   {
    "id": "36eefb3b92a94e",
@@ -1159,46 +1199,6 @@
    "source": "Investing.com",
    "date": "2026-12-22T11:22:08Z",
    "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8a329ae5839bf0",
-   "title": "A $500 Investment in Nvidia Could Be Worth This Much by the End of 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOUFXVC02YXRGNWZkdHRWbkNqTldYaUtPRDE0dmVLajM3SklFb05oVlJpb2pqNl9kMk02ZnpSTm83MmU5d1ZyYmQtNE52X3Nram9sTm9TM0VXSFpTMy1BUUhSOVVrNFdUVWk0dWRJRjN3WFkwdkxuOVQ4MlVGYXRJRXVCby1zeXF5TkxCRVo5VjFwU0lFVVJ6dDZMa3BCSjdPOG9ITVk1UXBzNkg2aWVhRGJPMHZVQTQ?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-22T11:22:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9a63c5dff3db14",
-   "title": "Bitcoin Slump May Signal Weakness in US Stocks, Treasury Yields",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ab24yYVpxZDYybG9YT040VWp4cFhyS3pXYTJwRXRHa0pmSm9LUFg4TkNBekhXYUoxWTJYVXpyYkxHQ3E5eDlDYXFfX1dFbThRLWwxTg?oc=5",
-   "source": "bloomingbit",
-   "date": "2026-12-22T11:20:27Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "9551d583bf100a",
-   "title": "INTC Stock: Intel Eyes $22B China AI Chip Deal as Nvidia Faces Restrictions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0dGWmhRby03am14SEM5eV9UTmhCSnM0TTZsZFItS2JxS1JRT2JWMGFpaEVLNFVLclJLeWhPX0p1MkJZeWhsY1p5MGR2Q1RyWl8zbmRXRHhsVHlIQ0k1aTFUSlJscTBSUEpQdzVlZ1REYk5vMGlhZHlmWDlhNzI3bkZWRnl6SUhUZV9vaGJxQUdfMFp3UWktMDZ5eW1ITXVESmRURGMzTU5HV25ydl9IZWtVRdIBuAFBVV95cUxQVWN2eExvYVpiYnFLaGw1X2ViQlZkcW9IZ0RZWUlGUy1fZTk0OVl2TFNBZ3F0b1hRQVd2dzVSXzJwa0QtdVZMQTN3NWlTMzlJbERCN2hXNDlTYzE5S1c3blJ0bE5pUzM0bjZlWlN1MG84Rk44eWhlRGV6SzNoTUR4OUh3bHpxRVpWdHFaVFFGQ2xjdDd0M1UzekJOWGJGTTJfTThBMWdMWV8xQnVTMERwVXVGdnVXTVVq?oc=5",
-   "source": "Coinpedia",
-   "date": "2026-12-22T11:15:40Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "2f6f7646c07e2d",
-   "title": "3 Factors Behind Anthropic’s 12% Drop on Its Nasdaq-100 Debut",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRW9tZzhDSml6T3FzSzlpNkpxX1g0MjFPN3BqX2JVendBQnNGNW83ZjF0aHQxRFZSb3Y5MGtGU251eExSM1c0OWRmZTF2SHgyMkgtMDdfRzZha24wREkzWjl2LTdwdWtJRFFjN3c2Vlc3c2tpRkVKWUFvXzR6QTV5RHJCNDJib2t5ZG5DOS04N0dpbjZiMGJoVzRsaDRBSGZkMHNsLVZB?oc=5",
-   "source": "Investing.com",
-   "date": "2026-12-22T11:15:20Z",
-   "score": 4,
    "category": "Tecnológicas"
   }
  ]
