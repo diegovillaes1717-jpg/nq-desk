@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un sólido rendimiento general con batidas en gigantes como Nvidia, Micron y Costco, impulsando al alza el apetito por el sector. El mercado ha reaccionado con fuertes rebotes en valores clave de inteligencia artificial, aunque con cierta selectividad tras caídas previas.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando sólidas sorpresas positivas en gigantes de chips como Nvidia y Micron, aunque con fuertes tropiezos en beneficios de otras como Meta y Alphabet. El mercado ha reaccionado de forma muy selectiva, impulsando con fuerza al Nasdaq en los valores con fuerte demanda de IA y castigando los informes más débiles.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron supera estimaciones con fuerza",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, apoyado por su acuerdo con Apple y perspectivas sólidas.",
+    "empresa": "MU",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Presentó un beneficio por acción real de 39.93 superando los 38.44 estimados, impulsado por acuerdos estratégicos, aunque el mercado reaccionó con recogida de beneficios.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco reporta sólido incremento",
-    "resumen": "Superó las expectativas con un BPA de 5.66 frente a los 4.94 estimados, generando gran interés comprador en la acción.",
+    "empresa": "COST",
+    "titulo": "Costco destaca en beneficios",
+    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados, mostrando gran solidez y generando fuerte interés inversor antes de fin de año.",
     "resultado": "Supera",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Registró un BPA de 6.38 frente a los 6.33 estimados, manteniendo un comportamiento estable en el mercado.",
-    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom impulsa su guía por chips de IA",
-    "resumen": "Presentó un BPA de 3.91 superando los 3.83 estimados, impulsando la confianza y provocando un fuerte rally en sus acciones.",
+    "fecha": "9 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe cumple con creces",
+    "resumen": "Superó ligeramente las previsiones con un BPA real de 6.38 frente a 6.33 estimados, manteniendo la estabilidad en la acción.",
+    "resultado": "Supera",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom crece con fuerza en IA",
+    "resumen": "Registró un BPA de 3.91 superando las expectativas, respaldado por un crecimiento sólido en chips de IA que elevó la guía para 2027.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia lidera con contundencia",
-    "resumen": "BPA real de 2.68 superando el 2.48 estimado, lo que desató posteriormente un fuerte rebote alcista en el valor y en el Nasdaq.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia lidera el repunte de la IA",
+    "resumen": "BPA real de 2.68 superando con solidez los 2.48 estimados, lo que desató un fuerte rebote alcista en la acción y en el mercado general.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 de enero, seguido por ASML, Meta, Microsoft y Tesla a finales de mes.",
-  "que_vigilar": "Vigilar la sostenibilidad del rally de la inteligencia artificial y si las guías de las grandes tecnológicas justifican las altas valoraciones actuales en los futuros del NQ.",
-  "sig": "68669c1b44c8ef",
-  "generated_at": "2026-12-22T23:17:38Z"
+  "proximos": "Los próximos resultados relevantes comenzarán el 21 de enero con Netflix, seguidos a finales de mes por gigantes como Microsoft, Meta y Apple.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda real de infraestructura de IA en las próximas presentaciones de Meta, Microsoft y Apple.",
+  "sig": "e9f03d02e947eb",
+  "generated_at": "2026-12-23T02:20:04Z"
  },
  "updated_at": "2026-12-23T02:10:28Z"
 }
