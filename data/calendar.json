@@ -575,9 +575,9 @@
    "actual": "0.2%",
    "source": "Forex Factory",
    "type": "Inflación",
+   "actual_source": "Noticias (IA)",
    "_tries": 1,
-   "_tried_at": "2026-12-23T13:42:42Z",
-   "actual_source": "Noticias (IA)"
+   "_tried_at": "2026-12-23T13:42:42Z"
   },
   {
    "id": "245164bac83fe2",
@@ -610,7 +610,7 @@
    "type": "Festivo"
   }
  ],
- "fetched_at": "2026-12-23T13:33:13Z",
+ "fetched_at": "2026-12-23T14:02:34Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
