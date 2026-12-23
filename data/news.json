@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T18:40:58Z",
+ "updated_at": "2026-12-23T18:45:43Z",
  "items": [
   {
    "id": "4941f87808364a",
@@ -29,6 +29,16 @@
    "source": "CBS News",
    "date": "2026-12-23T18:36:32Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "21b7f893e39320",
+   "title": "SpaceX, IBD Stock Of The Day, Stock Pops 5% After Double Catch, Nvidia Report",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmkzOEpJNHRTdWVGdTZDd1FYWXF2ZkdsTUpqbmp5Mjl1MDE0MGxZZjJBOS1LWWdWLXJhUDBYbngwWHNVbmhBUzV2VTlYS1ZhVE9YXzQ1Rkd5Z2dZdG4tRUpwQ1gtX0NZTFRJUEdwRXhWOERTdFd2WGRtYS0xeHFLOG5vcXhQeFM4a1hmdlQ2anFQVWJiUFBWWkJQR293ZUlZVnNHaWlLV1RmM3FPeU9jaG1sS3lWZkE0bFRXVXZsbEU?oc=5",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-23T18:36:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -162,16 +172,6 @@
    "category": "Mercado"
   },
   {
-   "id": "d368abe627f04d",
-   "title": "Inflation proves increasingly difficult to tame despite falling energy prices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcklCbHNUbm54Umd0RU9qbXJsQXZMNTFGR2J3WjNma3lXelpBSU9qQXdZRkVuRE1nUlpnTnR6MGoxcDh2a1VHTHJXRE03YTdnUUlic3ZpeWdQaDRaRWxFakpfc1hWdHpjQmVjeUxrY04tOU9BVl85MkVLNUlYa1Y4dFFKSS03d3JnWlZxUnF4VzdDczhSdmI3OGhYaUJYTFB4S2JZYV82WnZOcWJGQU9uNkRhdnViMVBTQUVtdA?oc=5",
-   "source": "WBFF",
-   "date": "2026-12-23T17:48:33Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
    "id": "66f6c7c57ddff6",
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
@@ -180,6 +180,16 @@
    "date": "2026-12-23T17:48:13Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "d368abe627f04d",
+   "title": "Inflation proves increasingly difficult to tame despite falling energy prices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcU1JeTFxOU5TZl9hR0I5NnJrdkNPNnFXREtnVzFNRzZPNm5aaWxTT3RSb05TNWx0SFNwRjN4OUIxd3hDdy1pVEVHNXJFRy1uM2lJa0l0UnF3akUtMnZYd0p2MVAxUDFVYUpDYUtnSTZUZWU5empsNTYteXV1U0daSTNYX3JWT29YYUpvdkV1SHRLSkxEZlVQcExnSjhZcFdXaEZoV0tvNXJwZENOZ3lvY0VEN0ZQU1U?oc=5",
+   "source": "KOMO",
+   "date": "2026-12-23T17:46:18Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "51f4b74cfd799d",
@@ -592,6 +602,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ffe3d8fc20dcec",
+   "title": "November Core Inflation Hits 3-Year High, Bolstering Fed Hike Expectations",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXpBTjlhVEtwTzFtQjMzSnV1NkQ4bW1oMkg3VjZqV3poMGRHMTFQWGJfVmdfb2pRNFhKeVlvLVVZdDhwcWthQlJLRnN0MTJwbWMwVGpFaXlldXBVbGxiaU5OVTJDQmxpV2pqTndWRXlueWgzQnpLSC1NVUhIUVRhblVFcUpwMmltaEk4NWZXdGU0NEVXbXhEVjJqbmpBUENVdXI2WkV2VQ?oc=5",
+   "source": "Moomoo",
+   "date": "2026-12-23T16:40:12Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e687880aebe384",
    "title": "US core inflation at 3.8% in November, making rate rise likely",
    "summary": "",
@@ -882,6 +902,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b470bdbe2de4dc",
+   "title": "Why Anthropic shares are rallying over 9% on Wednesday?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY2N4LXYxRlJrTmRRTFdRWUJEa3BnZjBVVXZTZExQVzZpMTZVZ25sVTRfUUdCODJsTko5UGd1Y2tVUk9KVDFZdVdLTEg4eFd4bUFtcDgzQXYzY21SRG85X0VnU0N3WEZRTEZ3aGh1Q3FBSHhRdzliMG0zMEdKa2E5X1NJeU84d0VVcWdrQmt2N1EzQzBubVhSOWxqaFdPcjd0?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-23T15:41:47Z",
+   "score": 4,
+   "category": "Mercado"
+  },
+  {
    "id": "ee8c22190e9a02",
    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
    "summary": "",
@@ -950,16 +980,6 @@
    "date": "2026-12-23T15:38:52Z",
    "score": 8,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "b470bdbe2de4dc",
-   "title": "Why Anthropic shares are rallying over 9% on Wednesday?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmFGb01kX1VqQWFldWFIUmJBNXBDTzZPU0hKa0E4MmNnYzZrbnZTUEtSRTV1Yy1KQTFZT0ZyMjZyOExhQktoUTQ4dWI1SDJFU1BJUGVQOFBDN3A4VVQ3amFNN1NGLUp4TmZEU2p1T1gyUk9EeTFHZGZwN18wNUVNUlZyVXNVTnlLbE05OWkwN1U4eWs?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-23T15:38:09Z",
-   "score": 4,
-   "category": "Mercado"
   },
   {
    "id": "04b8b27bd014c8",
@@ -1179,26 +1199,6 @@
    "source": "New York Daily News",
    "date": "2026-12-23T15:11:02Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "91f99e1334b013",
-   "title": "Hot Inflation Data Raises Rate Hike Concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0FBVWFYUGZJVV9sSG1FVnZwMjdyMmpIVGZna2xFS25CbHp2NG9EQ0VxdElSOVVHenBoVktaQTh0TUQtbVY4MXA4NEJteTVxQ0NpRDRKRnNabGNfWXl2a3N2S0h4MFFIMHVhQ0NxNmRLSW9MSmV2V3draTdaVTB4dFdIUW1xZw?oc=5",
-   "source": "Yahoo Finance Australia",
-   "date": "2026-12-23T15:10:00Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "b3ceac6fbceb76",
-   "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRi1qZ2xOQVVkekFwU1JIUU1IWUZfQ0ZudlBkS3JHRUZpZmtPeUE5aTcySEhYZW5ZVXRna285RUlBTzZTTG1MTk1HWFk0NGVNRi1hOVNHQXNWaGtGWmtVUUdYcFJXVTAzQm9NVmt5UzZaVXBrM0hIVXJyZDNZdUpMZS1SVi1OU21lM1R6Uk5sbjc1RHBhNnZrWG9iWWFUcGRNWmNockpsdFRzT2VDdl9tSVJRcnA2TjhRS2JN?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T15:07:33Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
