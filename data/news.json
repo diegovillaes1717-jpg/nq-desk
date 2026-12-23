@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:54:38Z",
+ "updated_at": "2026-12-23T20:59:21Z",
  "items": [
   {
    "id": "967fd9776f6cc1",
@@ -210,6 +210,16 @@
    "date": "2026-12-23T19:45:02Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "97c6faaedd24b6",
+   "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-23T19:42:24Z",
+   "score": 9,
+   "category": "Macro"
   },
   {
    "id": "f2faa974719972",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-23T16:05:39Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "78d887a53491eb",
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC",
-   "date": "2026-12-23T16:04:16Z",
-   "score": 8.0,
-   "category": "Tecnológicas"
   }
  ]
 }
