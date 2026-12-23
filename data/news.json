@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-23T21:09:18Z",
+ "updated_at": "2026-12-23T21:14:02Z",
  "items": [
+  {
+   "id": "5320a1deecb7ef",
+   "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-23T21:10:57Z",
+   "score": 9.0,
+   "category": "Fed y tipos"
+  },
   {
    "id": "3c94c99a625588",
    "title": "US core inflation hits three-year high of 3.4% as Wall Street indexes hold gains",
@@ -312,6 +322,16 @@
    "category": "Macro"
   },
   {
+   "id": "e4bd2a006da41e",
+   "title": "NVIDIA stock trades reported by Lucia McBath",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNanB2RS1KSUxyOGlWMDhmZ1RFZ0FjbWs1dVVTRFZjU3BSbVF0MWtPUXl1X1dybjZRbklqVXMwWlFxb0JoajRjVDFycDdWdjIzUWpZQ29XSHBMX1J0RTlzRjRpenZRbzJ3c1BJLWZGN2hTdkNEUnp4YWZYLVNhMDNmYm9IZXlOQUlCRkpHUElOZGJYMWUyTndGM3V1TG04ZDVXU0pUZGRnQ3g?oc=5",
+   "source": "Investing.com Australia",
+   "date": "2026-12-23T19:21:04Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "23a66cc8dd3e22",
    "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
    "summary": "",
@@ -339,16 +359,6 @@
    "source": "CBS News",
    "date": "2026-12-23T19:13:54Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "e4bd2a006da41e",
-   "title": "NVIDIA stock trades reported by Lucia McBath",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNanB2RS1KSUxyOGlWMDhmZ1RFZ0FjbWs1dVVTRFZjU3BSbVF0MWtPUXl1X1dybjZRbklqVXMwWlFxb0JoajRjVDFycDdWdjIzUWpZQ29XSHBMX1J0RTlzRjRpenZRbzJ3c1BJLWZGN2hTdkNEUnp4YWZYLVNhMDNmYm9IZXlOQUlCRkpHUElOZGJYMWUyTndGM3V1TG04ZDVXU0pUZGRnQ3g?oc=5",
-   "source": "Investing.com Australia",
-   "date": "2026-12-23T19:13:00Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -430,16 +440,6 @@
    "date": "2026-12-23T18:50:01Z",
    "score": 6.0,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "266bb5b8df5ed9",
-   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "date": "2026-12-23T18:46:41Z",
-   "score": 9.0,
-   "category": "Fed y tipos"
   },
   {
    "id": "ff79b455fb3018",
@@ -632,16 +632,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "51f4b74cfd799d",
-   "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR251MW1FUFRnU1FuTTdUMElKY1RTSXFfN08xNHp4aFdsajh6MV93MmVYVVE4V3hqRjBSckhFZ2dzTG1ZdGNnQXZhaWJtcWtkS2JhVUlFZkdWcWh6d0NvRVBPX2xWOGE3QnZXMHUxa3l3OGo3aUtyT3FaMXpCaUdVNE9qYjk2dTBOY2huTVppUjZzelBVbHBQQTlOZUdzUQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T18:05:01Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "66699e34ebdf91",
    "title": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
    "summary": "",
@@ -690,6 +680,16 @@
    "date": "2026-12-23T17:47:09Z",
    "score": 4,
    "category": "Macro"
+  },
+  {
+   "id": "51f4b74cfd799d",
+   "title": "If the Fed Goes Against President Trump in January, History Says This Could Happen to the Stock Market",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV3NGS2ZReDZ0WElpZlhfUl9aNDFFQWs0Q21TYzdwMi1TZ1R2ejhfY3NOSXhPc0k0YVJsQkJQNU91RFpjWkFscTJoNmdGZkpvSFRVclRMZ1lmWW5xWGk0ZElhUFpMRGVQQm9ZZW5memZmYklIaHRZLTJPNHdKM1NKU04tN29GUjU1MUpCLXpycjNTbkVhdkxra21xUWxETXE0WWZYa09Ia3d1VWVaSnZGOHloWVZwdUZPa1NEZEZMRjhUZUtDd0RxNmtLVFd5Wkl4b0RYOHNDVWZJQWNr?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-23T17:45:01Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "fb5293fb9b5a47",
