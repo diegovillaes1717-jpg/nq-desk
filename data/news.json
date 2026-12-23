@@ -1,24 +1,64 @@
 {
- "updated_at": "2026-12-23T13:48:33Z",
+ "updated_at": "2026-12-23T13:53:18Z",
  "items": [
+  {
+   "id": "3eb0553664f249",
+   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "source": "CNBC",
+   "date": "2026-12-23T13:52:47Z",
+   "score": 9.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "fe73a16fc72b9c",
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "date": "2026-12-23T13:52:31Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "36f230b544b9be",
    "title": "US Core Inflation Rises to 3.4% as Monthly Pace Slows",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1FzZ2lHNkZRNjA3WE9oMGZGWHlLWkwzSkNydXJKa1RUTlZraDlDMG85MEVxR0tnTlV4eVFVOFNqSEUyYmFhNmNSOGVJMElEdTM3dnlZQXhENDFzR2xyWFJtc1lQRVN2dDBYUzhhdC1IMjlFOFo0VFRlMldocG5nNURQcjB1T1pvdENaZGNidEk?oc=5",
    "source": "The Defiant",
-   "date": "2026-12-23T13:46:26Z",
+   "date": "2026-12-23T13:52:17Z",
    "score": 4,
    "category": "Macro"
   },
   {
-   "id": "cb2145afcccf3d",
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "id": "7d08d0bc19829e",
+   "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRGw4dkUyTzlGd19rbjVObHA3NFVteXdaOEpCUjNhWE16UDJqY2pRblV2NjFrTThURXVxUlg1LTZGYXJFNXlWemVCczhoa1FvcXU4cGZ4aDFpVkxMMk5XNTdNT2l2NjY1c3hQRmc5Z1JpekpER2FsVUpXT205UnpwMi1OX0NIZXN2eHljekxUX3YwODktSE83SEs1SGxkRjRTX2UwblpFWmpjOXRyTkw0bVpCUXpjc3J6YlJJbFVYZ1FYbjZiM2RPUw?oc=5",
-   "source": "WRAL",
-   "date": "2026-12-23T13:45:43Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23T13:50:02Z",
    "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "51a5c0f67d8095",
+   "title": "Forget Nvidia. This Stock Could Surprise Investors in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpkbU5JclVBbFU5TWhLelVvaW44Q1cyLTZsa1J1Q0g4d2xqQ3d3SXV1U1NCX05KamtfX3dwT1NrZzYtUS1oRlo2M09nSHVVUjJLb3N0RmZ5eDlMUWtMcEx4N0Rwam5QN211Y3hMU21xUm5sbEZTdktKSTQxY3c5MmRmc3RpcGg3SVE2MldMQnZIYUE2elN4Zmw2bVh1alRSd05Z?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-23T13:47:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "a168625c16729f",
+   "title": "Traders bet on further Fed rate hikes in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-23T13:43:56Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -55,20 +95,10 @@
    "id": "5abc6ab484f64a",
    "title": "Fed’s preferred inflation metric held steady in November",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUFqNFpDTERNN0pmODN1TGFDcko4QVFuYUEzSUJlUEEtWUZ6czV6cmFGUGk3NnItX0hYTGpuaFRrRDdWN0x3a0dtaHREX1lpWDhnckJWSjNKenZabDNjd19IazBJUm44LTlpYUNSWEducDRIQzR2NU8xVGlrdll1MGVkdzVXVFl4dGd0SWtmQk9tQkZFYzQ3T2hxVdIBoAFBVV95cUxOdWJVOHRvb3hXdU00NW1DZDFEZE9XQkZhM1FpaXlfOXBBWTJqRTBQazQ5WXpQQ1FLbWxZYWpvU0xFbzhNbkh4WU5qb3FnSHAxYTVDZmgwNjBRdklWYzZRUFljOVhPaGlpOUFQM0x0SFhxUHNyTjh1YmJuLWRZdGIyZHhGQWNFQ3dFakNPdndaTjVHVllNZnZFY05FMlBQYW5G?oc=5",
-   "source": "WSYR",
-   "date": "2026-12-23T13:42:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUdOai04V0dxMkZza2NsRU9RMm4tMHptWE5oeDZibVViNUhLVU0yRHVtZ0o0ZVJTSlM4Mk4yTWMzQnYtNzBLbmpxSFVzbUpHUXIyczV5RFlsb2dMQTZBSXdoUUJWNEJSX29XblNDekdtVnkyV2F5RGExNG16M3pWQ3pYeFE1eWxmdVY2QjROYUrSAZYBQVVfeXFMT01yNjdnOUpsZlNfa3FPaTRISTJ1bmxlVFk2MjZGWUhicVBJaG9LWHd5djlOUmNsWFNHaWhUcUZ4VzdiYkk1bkVjanR6dFYtVW9hUmhKWm5NczAzQmNhOURGaS10OU1tSXJMeXpCNGtFQndhekdsamR0Q1p4V0lmS3dLaU5hUVZaZWstdEFZT3ZSR1FGLWRn?oc=5",
+   "source": "KFOR",
+   "date": "2026-12-23T13:41:36Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "3eb0553664f249",
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "source": "CNBC",
-   "date": "2026-12-23T13:41:21Z",
-   "score": 9.0,
    "category": "Fed y tipos"
   },
   {
@@ -92,16 +122,6 @@
    "category": "Macro"
   },
   {
-   "id": "326ff0f8380f93",
-   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "date": "2026-12-23T13:37:35Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "29330a0d29de63",
    "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
    "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
@@ -109,6 +129,26 @@
    "source": "MarketWatch",
    "date": "2026-12-23T13:36:00Z",
    "score": 8.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "58b8eafaa8f338",
+   "title": "Wall Street's 2027 Wish List Is Out: 2% Inflation, S&P 500 at 8,000, 6% Mortgage Rates — but the Fed Isn't Delivering Gifts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ucGZEZTN0RWQyZFlZakZoam1lX0M2TFA5UkNsMDBlaTBhNks3ZjdqcFhpUGlMOFp4VFRvUjFFYmlLUkxFMnFQR1U3OW5DeUtPVzZ1ZXppLXNYVHN1RGtXYjM3VVpJX2JKV1NkSHhjM2tDT3Ywcnc?oc=5",
+   "source": "BigGo Finance",
+   "date": "2026-12-23T13:35:00Z",
+   "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "326ff0f8380f93",
+   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-23T13:33:39Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -130,6 +170,16 @@
    "date": "2026-12-23T13:33:00Z",
    "score": 8,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "cb2145afcccf3d",
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGlxaGpTcTltMl9OSkppa2FkeDJGU3ItcnVMZGhDNy0yaFFoR2owT01ZdFNhbE9QeWx2RWc1Z3J0SU5nQ3VrLWNZMG54elNtdUVyYjM1RlI5RXlpcHFxZFFGZE9ZZ0NXVHVBWndwSmF3ZjZJTUxTcDFGb3ZmV3VGaEd5S3E2LTlLanBmWWxuSms5Q3FqN0NqUVprVkZyTGxoQ000SkNpZGxBSmxEYzhoZl9zMEZISEZ0cjU1OHhmUFBEZ0k3YzBIcWNqeTBzajQ?oc=5",
+   "source": "MyNorthwest.com",
+   "date": "2026-12-23T13:32:30Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "e02fd77bde8023",
@@ -220,6 +270,16 @@
    "date": "2026-12-23T13:00:00Z",
    "score": 13,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "b0e486cd0375f6",
+   "title": "We’re Pulling Our Nvidia Stock Pick. It’s Time to Take Losses and Move On.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy1oaUFfZUxRYVN5VWxSNWtwY3l4bnltc2RsRWY4MWRZV1NRX016eEZ5V0NCWFVpdlAwVkpMcm54S21zbHM0YUdkUHJEdzVlaVBCdDYybDNrSklBc3pmMU4tb29IU2xqWUt3T2ZsRC1Fb1JRYTZIZzNmZDhHc2o1am00eHBEYVJtc3ZYSg?oc=5",
+   "source": "Barron's",
+   "date": "2026-12-23T12:57:09Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "eaf5c360d81267",
@@ -1042,16 +1102,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "1278326ccf6810",
-   "title": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR1h5bEt4N2RqVDFSQWM1YTFNZW5fbFE2NE5VNllhUF8ycXJ3UTZrU1RTRmxMM083eGlWa3UycXFzQWlBaFVzTUZ0TzlaaUdxMW13SXN1N1NYOHYtMzZTd2VYWFNkd216QTVsLVdHU1BwNGJmdFpmNXJqLU0wVWIyOTZBcTQxNWRLYWZ0eG5IX3Z2blB2TWRuYWJ0UnpIQlVqb29Md3Q3VEU2TEJ0aG80Z1JBZW5pM3pfRHVkSW1jOHNZNXZlNDNiLURNY1NnV0E1RUpBN3UzVVZ1VEhVNVE?oc=5",
-   "source": "Toronto Star",
-   "date": "2026-12-23T10:05:01Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "90b5c295f034c9",
    "title": "Nvidia salary data reveals a vice president of legal can make up to $661,250",
    "summary": "",
@@ -1150,56 +1200,6 @@
    "date": "2026-12-23T09:32:00Z",
    "score": 6,
    "category": "Macro"
-  },
-  {
-   "id": "01c1c4a51dd7cc",
-   "title": "Stock futures muted ahead of key economic data (SPX)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjZydzFaSmQtb2cxaDF1emZtTnRfYWFaVEMzLU9Kc0FuZTIzc0M0M1FNUzFIMjhfT20xNUdLenNrQk1VV25RNUtuNTZUS2Fob3ZRUktnVHRsRE4wOXBUNHlWOUh6TzR2WXlNOExTYVprTlFOOEhRZFp6dnJKalFTcDNvOGYxZUUw?oc=5",
-   "source": "Seeking Alpha",
-   "date": "2026-12-23T09:31:33Z",
-   "score": 4,
-   "category": "Mercado"
-  },
-  {
-   "id": "6f230350d2fc8e",
-   "title": "Euro holds below 1.0700 with all eyes on US PCE inflation report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnVZU0d1eEJtTWJESlkxTHRjNmZLMm1ucmRQbFRoUWdyV1ZheHpXalBvaExSVWdiblFFZlc1dE93UWJPSkhRUjFkWVRlM0ZTemNfd3RKNHNoV1I0bUJ5ZWc2djNJNjR4azZmLXZ3RjZpd292el9QbmhXM1N4ZVRlcGhmT1BOdzZqMXFlNkxzb1VzaFd4WGhfQkM1ZVFleE1XajAyRnlnWV9mQQ?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-23T09:26:44Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
-   "id": "591b378e16e618",
-   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-23T09:22:47Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
-   "id": "9c53861ee1248d",
-   "title": "Nvidia Just Lost Its AA Credit Rating. But 93% of the Stock’s Drop Came Before the Downgrade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmdUWTBDT2NqMEdDNTRReUdhXzVWZjhRQkdOUk5jOFBpOG4yU3ZHWW9XcVN5RjN2YWIxazc2UVcySkNxanBMN1BFS05FZHJKaFRxeGhZeTMzRlpJaEl3XzVQRXpHN1pPaW1iZmR4cjd1NDlJUGhaZW85Mnl5WmM3ZG9Bdk1WQQ?oc=5",
-   "source": "FinanceFeeds",
-   "date": "2026-12-23T09:21:04Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "81aea413565109",
-   "title": "Nvidia Stock Price Falls 4.6% After S&P Credit Downgrade as US Chip Export Curb Raises Fresh China Concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGNSaFB3VjVjb3hhb0VxV0hfUkh6T0xlWFF1blNWdHoySFZFaEh6Rl9FdnZDTGtPdFdDaVhNRmdWclI1TldLbGllVG5zX0tZbzkzMkxuMi1jY0d6VlZ1eGh0U1U0WGdibDYyMU5rekwwRFZVQURjTF9KQjU0enAzUGFZRjNaR0ZMX2RudFJtTTRfbjhIQ1JCZnBxeXdPVkNMaE5HNHRTeGJmdzZiLXBrVGhyWno0NFJtT0c5aHh3V091ZmNrdmcxZWR1YWJPb1NHVjdLTVJzTDNYQkFmSnc?oc=5",
-   "source": "Kotak Neo",
-   "date": "2026-12-23T09:17:56Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
