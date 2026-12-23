@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "La última temporada de resultados ha mostrado un desempeño mixto en las grandes tecnológicas, destacando las sólidas sorpresas positivas en gigantes de semiconductores como Nvidia y Micron, lo que ha impulsado con fuerza los futuros del Nasdaq.",
+  "resumen": "Las principales empresas del Nasdaq han superado las estimaciones de beneficios en sus últimos reportes, impulsadas por la demanda de IA y semiconductores. La reacción del mercado ha dejado alta volatilidad, con ventas iniciales en valores como Micron tras presentar pero fuertes rebotes posteriores en Broadcom y Nvidia.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Micron supera estimaciones",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las expectativas del mercado.",
+    "titulo": "Supera estimaciones con presión vendedora tras el reporte",
+    "resumen": "Reportó un BPA de 39.93 frente a 38.44 estimados (+3.9% de sorpresa). Pese a anunciar recompras y un sólido caso de inversión, el título sufrió ventas tras la publicación.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un BPA real de 5.66 superando notablemente los 4.94 estimados, mostrando una fuerte solidez en sus cuentas.",
+    "titulo": "Fuerte bate de beneficios con aumento del 26%",
+    "resumen": "Logró un BPA de 5.66 frente a 4.94 estimados, con una sorpresa positiva del 14.5% apoyada en el fuerte crecimiento de sus ganancias.",
     "resultado": "Supera",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Obtuvo un BPA real de 6.38 frente al estimado de 6.32, cumpliendo con las previsiones de los analistas.",
-    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom supera expectativas",
-    "resumen": "Reportó un BPA real de 3.91 superando ligeramente los 3.82 estimados, impulsado por el crecimiento en chips de IA.",
+    "titulo": "Crecimiento en chips de IA impulsa las guías y la acción",
+    "resumen": "Batió estimaciones con un BPA de 3.91 vs 3.83 estimado (+2.1%) y elevó sus previsiones para 2027, generando un rally del 20% tras los resultados.",
     "resultado": "Supera",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Cumple ajustadamente con el consenso",
+    "resumen": "Presentó un BPA real de 6.38 frente a los 6.33 esperados, logrando una ligera sorpresa positiva del 0.8%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia bate previsiones",
-    "resumen": "Presentó un BPA de 2.68 superando los 2.47 estimados, reafirmando el fuerte impulso del sector de inteligencia artificial.",
+    "titulo": "Supera expectativas y lidera el rebote posterior",
+    "resumen": "Reportó un BPA de 2.68 vs 2.48 estimados (+8.3%). Tras una corrección inicial tras los resultados, la acción protagonizó una fuerte recuperación ganando 349.000 millones de dólares en un solo día.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027, seguido por ASML, Meta, Microsoft y Tesla el 27 de enero.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos por inteligencia artificial y las proyecciones de gasto de capital en los informes de enero y febrero para anticipar la dirección del NQ.",
-  "sig": "ee8f5f8ca14c74",
-  "generated_at": "2026-12-23T11:35:08Z"
+  "proximos": "Netflix abre la próxima gran ronda el 21 ene, seguida por el bloque clave de ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
+  "que_vigilar": "Vigilar el impacto del aumento de costes en inteligencia artificial sobre las márgenes y guías de beneficios para 2027 en tecnológicas como Meta y los fabricantes de chips.",
+  "sig": "298c9f1856f94a",
+  "generated_at": "2026-12-23T14:36:22Z"
  },
  "updated_at": "2026-12-23T14:15:46Z"
 }
