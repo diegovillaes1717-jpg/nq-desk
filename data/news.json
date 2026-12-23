@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-23T08:44:46Z",
+ "updated_at": "2026-12-23T08:49:29Z",
  "items": [
+  {
+   "id": "72850f86863779",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC",
+   "date": "2026-12-23T08:46:15Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
   {
    "id": "3bf0d7df3ea36a",
    "title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
@@ -70,6 +80,26 @@
    "date": "2026-12-23T08:02:22Z",
    "score": 10,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "6ce3b56df93b1c",
+   "title": "Key facts: CoreWeave announces funding; exits Nasdaq-100; Cantor raises, Mizuho cuts targets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN25jOUs3THN1NFo5UW9XWTdfNXV2b3oxd0pQb24wX2tERXUwSjlrZUszVVE5S0VQalZRWkZBZThiRC1yQXppR3ZPdi0zZXlGcmVSRzZhU3BXLXNNNHZJM0RQZTQwUGY0NjEwUEJkM0lCSC1nZWc0Q202M3h3UGJUYmZ4Tlcxdk1MOGtVZUxsdnhxQnFaQmhZR0RuRUdhMVdJZ2FZZnZuNFlmUWdUTUNBTnFmVzJCYmgtU3JJVlhOVlo0Q3BkdEM3MGk3NzRnaGEyTFhBTTVCUzc1ZWlNajRTMUNtdkQ?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-23T08:00:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "84d3e5f96b1394",
+   "title": "Key facts: Anthropic faces AI suit; reportedly weighs $17 billion for chips; joins Nasdaq 100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU1XbXhJR0h5RDd0c09RTTR5ZzNSY09mMGViRmVMel9RX2ttc0FXaVhSamFKT0FDR3ZiMkxUZEFzb3c2d1U0ZktCbWhtLWtrQl84ZFFCay1FeW0tYzFfYUJMMXY0MEZTOVJsYm1PS0FCY3RlbDBNMWhJME1GSVhpUGJrWkpDR0V1eWVNTUVkR1A0bS0wRFc0MXZfWmYxRkt0UjJoUGhUUXFPTU9OanhreTYxb01scmNjdG9jWFduZkZmSTN6U2Nmcm1pU3pLUUY1UnI2dXhGN2YtcDFJbVFySlFZeDRpdw?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-23T08:00:00Z",
+   "score": 7,
+   "category": "Tecnológicas"
   },
   {
    "id": "c44e552f2ecf2d",
@@ -319,16 +349,6 @@
    "source": "Kotak Neo",
    "date": "2026-12-23T06:00:37Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "72850f86863779",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-23T06:00:01Z",
-   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -1176,26 +1196,6 @@
    "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbG1JMnNkc3oyaGV5V2JHRU51ZUx5WnpYYUdoTDJVSy00SjZ3eFdjNHlOZDQyUEJ3NUZ5dTRNakxkTVgwbndxUkxrVE1PV1NfdmZEeFFBdFRTYU1UY1o3Y1J4cmJtWm5CeTEtVHo0dDZJSl96eUtveXJ4Z2c3X3NhR0FJYWE1X0ZUMjNBVWJVM0hIR0w3NEFzTE5hT3RjWGV5U0E?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T00:13:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "5fb13a8b95de9a",
-   "title": "Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDBLOUtWcHdLR3BoNW1hU1A5dGhDNGtFTGtLSng0djJlVWZkdkxHY1czLXZoc3FqU1FfWnY4aUZRSzZOaGp4T0RMa0FKUEFoaGVVWnZGcE13b1MySUFzN2JNTmVTT3g0T041Y3Y3YVFDU3lVdHo4RGRuc3JrWVQxTjZtc05rd0R6SnBELXpzM1IwZV9FTGc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T00:13:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "b1902a2c814a76",
-   "title": "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMERiVWpYaWQ3NGtYSTZKMlh1Z3ZRdkx1QkxER2h2TjBzOWp6aGdYSTJuMGRYa3owYVZaRFdXSmtFVE1iMWhrbEdiZTdIOTFyV05pdnh4WVIxZDcwTVphOGpZbHVva3NTRXIydFNBSW1CNDlSYUV1QU9oQm93WGtVc0hOTUxULUtaLXk2ZktzYzFseHZvT3lsT1h6cXMxZXp4dUNj?oc=5",
    "source": "Yahoo Finance",
    "date": "2026-12-23T00:13:00Z",
    "score": 3,
