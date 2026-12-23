@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T13:53:18Z",
+ "updated_at": "2026-12-23T13:58:02Z",
  "items": [
   {
    "id": "3eb0553664f249",
@@ -7,8 +7,18 @@
    "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
    "source": "CNBC",
-   "date": "2026-12-23T13:52:47Z",
+   "date": "2026-12-23T13:57:06Z",
    "score": 9.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "0cf4766a824dc7",
+   "title": "Sticky inflation is squeezing Americans as markets put 85% odds on a January Fed rate hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkVTbDZTWUJrSThOQ0J4OEJxYzJ4TFlsaXN3dnFpemZZQl9LeGxaMUo0V2pvOWpjQmtLNkV0Y1RfXzlfbGJYcmNwT0I1UXYzR2dhZVM4WXNjZnJjWld4T2R6Vm9XMTNWSXByS1cwZVlHOVl6alFNeENDVFQyMVpfSktUeFVvc0E?oc=5",
+   "source": "International Business Times",
+   "date": "2026-12-23T13:54:25Z",
+   "score": 8,
    "category": "Fed y tipos"
   },
   {
@@ -42,6 +52,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "23bb738e7b335c",
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% la...",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm5mT2VNUl8wQXN1ZmI3Wl9WSnJ5WG5aeWQ5YkduODhpdWFUTFRmM3R0X0VLcW1FbTRweDhBbTI5Zk11aUt4VDYtTW1jVUZRVUNaLVcxZlk4MGJUWXlGLU5pa2xRb3pqTHg0VWlac1JMZ3dfWkswNTJQYzdSdnY5MDdpRGhFZmFGczZwSXcyS3RobDlqTm5jTmlGR2ZrM1BWV0VWQ0VxMkZ1OEpDbDExR0JMNzhsTXJGU2oydFoxeEx2RzZtcUp5cU5RdjN3MWZFSjdSa2FR?oc=5",
+   "source": "seMissourian",
+   "date": "2026-12-23T13:49:54Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "51a5c0f67d8095",
    "title": "Forget Nvidia. This Stock Could Surprise Investors in 2027",
    "summary": "",
@@ -50,6 +70,16 @@
    "date": "2026-12-23T13:47:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "664ae0feae8019",
+   "title": "Monthly US inflation slows as expected in November",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23T13:45:19Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "a168625c16729f",
@@ -62,22 +92,12 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "664ae0feae8019",
-   "title": "Monthly US inflation slows as expected in November",
+   "id": "cb2145afcccf3d",
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T13:43:12Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
-   "id": "64e721485c1cf3",
-   "title": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5",
-   "source": "Investing.com",
-   "date": "2026-12-23T13:42:39Z",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYjlLS0E0MWdiV2FNLVFyZUtyMTJoaVdvZ2JKV0lGZ2hPa2Nza0tpX2xDa3NFdlJ6ZTNxZlpBbmN6TFdMbHVad2JZdjl2UHoyd2hIZ3hVV1VxMEtjSXJNbHlyVkt1ZER6aVFWbm9VdDZzM3J6VDFVQzdvTUg0SUZsWHJ4MkRLNXJqVkEzZEtpMjNhY01iZERLSzI2bENvTk5hV0lNZTR0QkZFVWxpZVlJdjZHQTdMeVp0dFdlLUdCTDBMUVZ0MGhrNHVmbFoyMnhmU3NUUTFkSFpuRUI5cVVHcE9JR2RWaGgtWjRnVkVVVnRnVmdSSG9OYjJJbUxlSWx1VVJIN0R6ZUZtVkFXN1I3TUs3WGk0b3djaFdieHVB?oc=5",
+   "source": "Ottumwa Courier",
+   "date": "2026-12-23T13:42:44Z",
    "score": 8,
    "category": "Fed y tipos"
   },
@@ -95,9 +115,19 @@
    "id": "5abc6ab484f64a",
    "title": "Fed’s preferred inflation metric held steady in November",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcUdOai04V0dxMkZza2NsRU9RMm4tMHptWE5oeDZibVViNUhLVU0yRHVtZ0o0ZVJTSlM4Mk4yTWMzQnYtNzBLbmpxSFVzbUpHUXIyczV5RFlsb2dMQTZBSXdoUUJWNEJSX29XblNDekdtVnkyV2F5RGExNG16M3pWQ3pYeFE1eWxmdVY2QjROYUrSAZYBQVVfeXFMT01yNjdnOUpsZlNfa3FPaTRISTJ1bmxlVFk2MjZGWUhicVBJaG9LWHd5djlOUmNsWFNHaWhUcUZ4VzdiYkk1bkVjanR6dFYtVW9hUmhKWm5NczAzQmNhOURGaS10OU1tSXJMeXpCNGtFQndhekdsamR0Q1p4V0lmS3dLaU5hUVZaZWstdEFZT3ZSR1FGLWRn?oc=5",
-   "source": "KFOR",
-   "date": "2026-12-23T13:41:36Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjRNWWlpWFBkUjVmQXRkRGxyMlVWUEhmUzl6WlVIeDNJMU9lNi1XaU9Ba2hEYXpoSVNLMTdvVXhEcFJReWp0VnFRSnd6N0tmY1JoUGg1a3ZKN2FzWVhqRG1ydnVQdVZuT0RMYVg4bmtHWXhNZ2pqV1BHUWtkdmJ2Yzd6ZDllWG5MblZsMXIyeVg2VkVKNUdyMlJITDFxVTDSAaQBQVVfeXFMTkhBV3U3ZDVPSlg2VjFZTVBibjVISHdURGdGNl9JZzZTUE8wcFdtQnpMWmQzbnkwcm9maUNxaVZIcVZPUHBkUWdNUklPd3FVX044SS1kWlRVRS1GNmdiVi1paG1ZSF9ZcDhjTUFQeWVWQ2dkcC1sRC1YNzhweVJrcHJCTVFNb01OYkk2cTBYSkFxWkI2Zkl1QS0zTVJQRGNkenJFMGM?oc=5",
+   "source": "FOX4KC.com",
+   "date": "2026-12-23T13:41:23Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "64e721485c1cf3",
+   "title": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-23T13:41:15Z",
    "score": 8,
    "category": "Fed y tipos"
   },
@@ -143,7 +173,7 @@
   },
   {
    "id": "326ff0f8380f93",
-   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
    "source": "CNBC",
@@ -170,16 +200,6 @@
    "date": "2026-12-23T13:33:00Z",
    "score": 8,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "cb2145afcccf3d",
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGlxaGpTcTltMl9OSkppa2FkeDJGU3ItcnVMZGhDNy0yaFFoR2owT01ZdFNhbE9QeWx2RWc1Z3J0SU5nQ3VrLWNZMG54elNtdUVyYjM1RlI5RXlpcHFxZFFGZE9ZZ0NXVHVBWndwSmF3ZjZJTUxTcDFGb3ZmV3VGaEd5S3E2LTlLanBmWWxuSms5Q3FqN0NqUVprVkZyTGxoQ000SkNpZGxBSmxEYzhoZl9zMEZISEZ0cjU1OHhmUFBEZ0k3YzBIcWNqeTBzajQ?oc=5",
-   "source": "MyNorthwest.com",
-   "date": "2026-12-23T13:32:30Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "e02fd77bde8023",
@@ -260,6 +280,16 @@
    "date": "2026-12-23T13:02:53Z",
    "score": 6,
    "category": "Macro"
+  },
+  {
+   "id": "3780a92d080e6b",
+   "title": "How Far Did Anthropic (NASDAQ:ANT) Fall After Its Nasdaq-100 Debut, and Which Pressures Drove the 7.17% Drop?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSi1MbU5yaXp1eXJrTm15Q1g4aFRhVF84d2U3YXhBLWVFVGYzLWtRMVdMUlM1WDJnelpueUp3Sk1FWjNkN3hFSFh4ZlpXRDA0TXZuSU5Mb1FEX2pEQUl1VXhhZkFUWlF4MFBDZzlXT29RXzBBM3NVdXBHSWZreHJIZFdNaVROQzNKeXFlYVJLUlluUHBXUEZ1TDhsdFJNWXhZRGMyeFMwUDQ3UVBFbTNOaUtvN2dkMFVNREhrRDhhLVcxRTRtdW04TktzX3ozNl9KOGtxZ01fTElmU1BaZmtVVE9JRXJPdDRlLXc?oc=5",
+   "source": "Kalkine",
+   "date": "2026-12-23T13:01:00Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "dc05ba14d0410d",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-23T09:40:17Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "8fb464d9059798",
-   "title": "Nasdaq futures slip 1% as chip curbs and oil prices weigh on sentiment",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObmFyTTBMZ0xEUXgySnh6WmJKaGhUT3JrbERXZDNXQU5zY3Z0RHo2N3hsQWtneFQ4Vzc2NzJPcG9GcDY2am9rRjEwWlh1SUo2eTQ5UUQtekJ2T1pKZm9JX2ZJS3dlSmg2NU9jX2Z6Qi1XR3BJQm5iTzNpaEZBcFJ1MkJBcXlGOVZIbHJsU0tjejJmTjE2SW13cDNtUlZBSUdLN0ZIRHNkbGMtZWFCMGgwYllR?oc=5",
-   "source": "Dosya Haber",
-   "date": "2026-12-23T09:38:23Z",
-   "score": 10,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "14488196d581d2",
-   "title": "Dollar Slips Ahead of US Inflation Data Amid Quiet Pre-Christmas Trading",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RTlpyOHlYc0NCd1RMVW9hMDRNSDVON05wV1Jzb0xqTlpoenJEcmpPenY2cmFobENaaFNjNkxPc05XaG5hbGFDSl95VGdHaC02cWxLMWFXZWJDaU8tSFVzNWdldHQ4dS1IZHZ3NFNGOUt2SlowY1E?oc=5",
-   "source": "BigGo Finance",
-   "date": "2026-12-23T09:35:00Z",
-   "score": 5,
-   "category": "Macro"
-  },
-  {
-   "id": "80e57636881951",
-   "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
-   "source": "WSJ",
-   "date": "2026-12-23T09:32:00Z",
-   "score": 6,
-   "category": "Macro"
   }
  ]
 }
