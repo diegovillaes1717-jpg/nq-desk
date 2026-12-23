@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales del sector tecnológico han mostrado fuertes contrastes, con sólidos beats en gigantes como Nvidia, Broadcom y Micron que han impulsado al mercado. El Nasdaq reacciona con volatilidad, premiando los fuertes crecimientos en IA y el negocio en la nube.",
+  "resumen": "La temporada de resultados recientes ha mostrado un tono mixto en las grandes tecnológicas, destacando con fuerza el sector de semiconductores e inteligencia artificial. Esto ha impulsado rallies importantes en valores clave, apoyando al Nasdaq con movimientos alcistas muy pronunciados en gigante como Nvidia.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, apoyado por su acuerdo con Apple. La acción reaccionó con venta en el mercado.",
+    "empresa": "Micron",
+    "titulo": "Resultados trimestrales sólidos",
+    "resumen": "Presentó un BPA real de 39.93 superando los 38.44 estimados, aunque el mercado generó cierta presión vendedora tras el reporte.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco destaca con fuerza",
-    "resumen": "Reportó un sólido BPA real de 5.66 superando la estimación de 4.94, generando gran interés en los inversores tras sus resultados.",
+    "empresa": "Costco",
+    "titulo": "Fuerte salto en beneficios",
+    "resumen": "Reportó un BPA real de 5.66 superando ampliamente las estimaciones de 4.94, generando gran interés en la acción.",
     "resultado": "Supera",
-    "impacto": "Bajo"
+    "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe cumple estimaciones",
-    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 estimados, mostrando un comportamiento muy en línea con lo esperado por el mercado.",
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Crecimiento en línea",
+    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.32 estimados, manteniendo un comportamiento estable en el mercado.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom impulsa guía",
-    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente los 3.83 estimados, impulsado por el crecimiento en chips de IA que elevó su guía para 2027.",
+    "fecha": "09 dic",
+    "empresa": "Broadcom",
+    "titulo": "Impulso por chips de IA",
+    "resumen": "Presentó un BPA real de 3.91 batiendo los 3.82 previstos, lo que desató un fuerte rally superior al 20% en su cotización.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "NVDA",
-    "titulo": "Nvidia lidera la IA",
-    "resumen": "Presentó un sólido BPA real de 2.68 frente a los 2.48 estimados, superando expectativas y provocando fuertes repuntes en bolsa por su negocio de IA.",
+    "empresa": "Nvidia",
+    "titulo": "Sólido reporte de beneficios",
+    "resumen": "Registró un BPA real de 2.68 superando los 2.47 estimados, consolidando el optimismo en el sector y generando fuertes ganancias bursátiles.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero de 2027 y ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad del crecimiento en ingresos por inteligencia artificial y las guías de los gigantes tecnológicos para el primer trimestre de 2027.",
-  "sig": "3612c605067624",
-  "generated_at": "2026-12-23T05:21:14Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y el bloque principal de tecnológicas a finales de ese mes.",
+  "que_vigilar": "Vigilar la sostenibilidad de los márgenes en inteligencia artificial y la guía de ingresos para el año 2027 en los próximos reportes.",
+  "sig": "aec9a4a722ecec",
+  "generated_at": "2026-12-23T08:30:37Z"
  },
  "updated_at": "2026-12-23T08:12:22Z"
 }
