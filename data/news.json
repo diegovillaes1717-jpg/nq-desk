@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T18:26:25Z",
+ "updated_at": "2026-12-23T18:31:23Z",
  "items": [
   {
    "id": "9e1eb4efdfdb37",
@@ -92,16 +92,6 @@
    "category": "Mercado"
   },
   {
-   "id": "d368abe627f04d",
-   "title": "Inflation proves increasingly difficult to tame despite falling energy prices",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcklCbHNUbm54Umd0RU9qbXJsQXZMNTFGR2J3WjNma3lXelpBSU9qQXdZRkVuRE1nUlpnTnR6MGoxcDh2a1VHTHJXRE03YTdnUUlic3ZpeWdQaDRaRWxFakpfc1hWdHpjQmVjeUxrY04tOU9BVl85MkVLNUlYa1Y4dFFKSS03d3JnWlZxUnF4VzdDczhSdmI3OGhYaUJYTFB4S2JZYV82WnZOcWJGQU9uNkRhdnViMVBTQUVtdA?oc=5",
-   "source": "WBFF",
-   "date": "2026-12-23T17:48:33Z",
-   "score": 4,
-   "category": "Macro"
-  },
-  {
    "id": "66f6c7c57ddff6",
    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
    "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
@@ -110,6 +100,16 @@
    "date": "2026-12-23T17:48:13Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "d368abe627f04d",
+   "title": "Inflation proves increasingly difficult to tame despite falling energy prices",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGZtUHR3TE4zRS1PSHg0anZSTlpyLVdkUmQ4UjhXa0hRMUZEMHhNWVlacnRTNWRNR00xSG91UEx2LW9uNE9hMnIxVkp4dHdoX21Xd2s1Zko4ZEpLUHhuekdSUmpwYUN4NUZVYmtFVHN6ZVJ2NUNqOWh5T3lDS3MwenBzRmkzQ1NTWXM3TWZld3NpZG9jTVprZV9HWnlQMlZZWGp0ZS1Nd3B5d2FPUzlLMVNKczJZa2hLY1Z2eA?oc=5",
+   "source": "WKEF",
+   "date": "2026-12-23T17:46:19Z",
+   "score": 4,
+   "category": "Macro"
   },
   {
    "id": "51f4b74cfd799d",
@@ -300,6 +300,16 @@
    "date": "2026-12-23T17:18:12Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "79d08b7873e662",
+   "title": "COMMENTARY: Why Trump’s Trade War May Benefit Canada in the Long Run",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHlMSnJ4MkN0YWlTbE9jdHZJWmVhbE84OXFaTzUySnNid0hIWVRFYVhyUXZNTFNtRDRuRjh5Y2IySnZRdkZER25PMVlGNUZqUzV2WTVkNlhKR2ZERGdiR093SUVjYlgzRTlVcE10WHdyTEROMEhDT2RZVkNJX010eTRvVVBiSXZfVEoxZzl0cVV4UFRCandfRlIzSnJOdw?oc=5",
+   "source": "EnergyNow.com",
+   "date": "2026-12-23T17:16:26Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "e23663211ffe56",
@@ -540,6 +550,16 @@
    "date": "2026-12-23T16:35:00Z",
    "score": 6.0,
    "category": "Macro"
+  },
+  {
+   "id": "a7550380e77388",
+   "title": "Persistent US inflation puts 'brakes' on Wall Street – Fed close to new hike",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWZycWhoR3dTRVJYb3cxSEdZSHhNZ1RsUU5hMm5oNjJxVVFxcUJZLVdDa1d6Z2V0dVJrcWp1a3ZlUnJTQXUtRDM1WGd4Q0o2VHR1MDJReE0wcTN3OXVfZ3hKclBScmJLQWllb1V0RnVRS01TbGxNTGxzelRDZ2tWWjRKMFFlejNNczMxQUtzQXhYR3hoX284TTVGR29YTzZSSkww?oc=5",
+   "source": "Ink.com",
+   "date": "2026-12-23T16:31:00Z",
+   "score": 10,
+   "category": "Fed y tipos"
   },
   {
    "id": "84cc1f79292dbf",
@@ -1112,6 +1132,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "03adb3e37ff8eb",
+   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2RLUlV1b0RPNDdTcW9idGlRWUd1dzNGZ2pleEpQQ0xpSlkxeVNfT0pXR3FDaXh1ekNFUGFpSnNxR1N0TWRqcEdSRkFNdEkyeEhKRkc1RGFUNHRiQjBvSFdJLWZtbWpLWTEwdjN4YWhkRUFyNGcyYTU1Yzl3NDcxM1ZtZTI2VmU0dmYtOEZyWnl4NFlnUDRqZTU1RGpGNFZIc3lSVzd1ZEpnNWtfamEySw?oc=5",
+   "source": "Invezz",
+   "date": "2026-12-23T15:09:02Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "b3ceac6fbceb76",
    "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
    "summary": "",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-23T15:02:40Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "89d7e36ff880f9",
-   "title": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTcyelBIWGxLZGRnX2VLVnNWMUpIWmFPOG9SNVNFSERnWGFZTlZhUzdycmxtdXRFU2FQUnJseG05aFA3WDRRYWlIeDZ0Yl9YQlR4dXRWZFhuaUhYLVQzZWZLUldWUC1lVzVCeFdCa3dYSTdQellpWkNXV0RxTEdHVk5jc0U1aW9yTjR4ckRuazhJS3piX3BCNnk0NW1Ud3J0eVRBQXM3aVRPQjB3Zjg3Z0Fn?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-23T15:00:00Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "03adb3e37ff8eb",
-   "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmxmbC1xenhpYVlKU2lzS3hsbXJnTXdUaEFMWVdJMDl3N0pkNWlEZWNiaFQwZjFqZXg5UTJIRGZXMmNlRzZ4MDVzNGZHekl1SXZtdHZyOEZxM2RlQ01uQ3RGdDVrMmttb1ZuSzFBMmo0MGFOcVljNTNsc1d6VjM2RFVxWGNPTWQ2YUhPSzREcDMzVVJiaEdnMS1JejJvQ2FKWjJNaV9IeFdwRjh2NEZtaQ?oc=5",
-   "source": "Invezz",
-   "date": "2026-12-23T14:58:58Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "fdc1163aceddeb",
-   "title": "US Treasury Yields Edge Higher As Inflation Stays Elevated",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFJySjZGb0IweWFXYjJyUVZtT1BJZC1CZHVJTmZ6SnQ4RzU1WjRnTV9xYW1ILXVkWkgwUmtvVlAydnd5SGNzTi1ZeGhHNGszbF9IR0tCWW1aaUxxbEx0QndMMW0tejdYc0UxUEdwVWxPbE1LY25QVTg2bnZTOThxU2tqM3FMYmk1MVVVQnkwUFU?oc=5",
-   "source": "Finimize",
-   "date": "2026-12-23T14:58:29Z",
-   "score": 7,
-   "category": "Fed y tipos"
   }
  ]
 }
