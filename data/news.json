@@ -1,6 +1,46 @@
 {
- "updated_at": "2026-12-23T13:33:24Z",
+ "updated_at": "2026-12-23T13:38:09Z",
  "items": [
+  {
+   "id": "29330a0d29de63",
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation rate in four years.",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "date": "2026-12-23T13:36:00Z",
+   "score": 8.0,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "cb330e6f6050d8",
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "source": "CNBC",
+   "date": "2026-12-23T13:33:26Z",
+   "score": 3,
+   "category": "Macro"
+  },
+  {
+   "id": "6ffa51e7caecf6",
+   "title": "Trump Says the China Chip Bill Could Send Chip Stocks \"Down Very Substantially.\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEk5YjNRNFBQVkk4d3NqZUI3ejdPdHlDVTMyU1VsQ3R1S3BoMmFKeUJ2aE5wMk05VjJVMUg3VnhYSFdsa0pWM19OZ0J0dkp0YjU1TGt0c1hJRW5YT0pNOEFieUtTcmV2VjR5Rlg4ZUlick9vc192bldzVnZRQlJycmdlM2k1eU5tYXFyTThWS29FOU55bnozRzFPWDUtdk1qUTVqSlUxdmhCVUVTcWV6cmNYTWJEOTVlbk1tV3FB?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-23T13:33:00Z",
+   "score": 8,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "e02fd77bde8023",
+   "title": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUNSLWxxemwxYXM0SWdaVkJGWW5ybFQ5N2pPMjR0c1U2VTRXeWI1RUJ0ZlM2eHEtczgyb21mTjNsNnRuYjRBZjhHSVhmU3hYOUI3ZGVYeWlzd255b2NYUTcyb0NBRTVCOXZQaVNxc0R2SGFBX0hhN1ltSkFBeEdjT25ibmVGVnM1YzRlQl9iRmJocDB0eXdjZUd0Uk5UemtPeHhUR2VYd0dyQQ?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-23T13:30:02Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
   {
    "id": "25d2051020c912",
    "title": "Dow futures add 187 points as investors wait on the Fed's preferred inflation gauge",
@@ -52,16 +92,6 @@
    "category": "Macro"
   },
   {
-   "id": "cb330e6f6050d8",
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "source": "CNBC",
-   "date": "2026-12-23T13:00:01Z",
-   "score": 3,
-   "category": "Macro"
-  },
-  {
    "id": "dc05ba14d0410d",
    "title": "Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due",
    "summary": "",
@@ -110,6 +140,16 @@
    "date": "2026-12-23T12:47:19Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "a43b85175caa8d",
+   "title": "The Perils of Pressuring the Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zcHNXRlphaXl4UzFzZ1N5RWpyQ0M3WlZHVU1Ndl9WZEhORlQ3ZnRWTlM4Wml3X0dJOU5IcFBmcm96RFVxbS1pOE13V2J2Q25iYkw1S0VkcFJqRFhEQ29ZajY3UWgtRU1ZaFU5Y2NEMEcyXzdtRF9FUQ?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-23T12:39:50Z",
+   "score": 4,
+   "category": "Fed y tipos"
   },
   {
    "id": "43a26929cc980a",
@@ -392,8 +432,8 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "75ffbb53e01148",
-   "title": "Gold Futures Rise 0.40% as PCE Wait Limits Momentum",
+   "id": "26bffad5603dd6",
+   "title": "Gold Futures Gain 0.40% Near $3,600 as PCE Wait Limits Momentum",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2cyREpPSmwwdnVIeDhPTzBkMU9Vemd3RWYxSWotcC11OTY1M2tOSzJaMDhudHVPQVZZbHdkMGY3d0VuejhCem5lNHpaUUlKYjNlSU9GdWM3RExqR0NpYmhuX0lFUXNNTUk0amtZeVFKUmNFSlpOVTVudFhXM0lmSnVyZG5KamNOeTc1LUVkU2czR3ZfQS11eVB0cTl6OVdv?oc=5",
    "source": "JournalArta",
@@ -402,8 +442,8 @@
    "category": "Macro"
   },
   {
-   "id": "26bffad5603dd6",
-   "title": "Gold Futures Gain 0.40% Near $3,600 as PCE Wait Limits Momentum",
+   "id": "75ffbb53e01148",
+   "title": "Gold Futures Rise 0.40% as PCE Wait Limits Momentum",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2cyREpPSmwwdnVIeDhPTzBkMU9Vemd3RWYxSWotcC11OTY1M2tOSzJaMDhudHVPQVZZbHdkMGY3d0VuejhCem5lNHpaUUlKYjNlSU9GdWM3RExqR0NpYmhuX0lFUXNNTUk0amtZeVFKUmNFSlpOVTVudFhXM0lmSnVyZG5KamNOeTc1LUVkU2czR3ZfQS11eVB0cTl6OVdv?oc=5",
    "source": "JournalArta",
@@ -1158,46 +1198,6 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzNm4tSG1XbzZKOVFudF9jbzRuNHdpTmlxUUtiVTMzWm1OQk5rY3ByTlFCOTNzM2RCeGhwelFhMU1wa3F2TDN0X1hQc2dsc1NrTFZicUJsWQ?oc=5",
    "source": "Focus Taiwan",
    "date": "2026-12-23T08:54:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "59c07b70f5572e",
-   "title": "Nvidia’s Jensen Huang Just Pledged to Do This in the New Year. Here’s What It Could Mean for the Stock Price.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZGFSRmxPZW1hUUR0TnRCLWJBQm9XMmVaUzNfQkV3bGJvd2t1cEgwWkRLaEdaN0pVWEpLVEE0cVZJcXEzbFBGZVJnMy1jZGN1RmxXaVdoWVAtQm5DUk5FREdwd1ZHTG5UTGpVejdReXNTQm8zLThFQlJ6ZGRhQUJEeFh6Q1hYbThFeFY2dC1zQ2w0QVhSQmV6djVPRC14d1d0N1NVbVFmMzVjb3ZJQ1dNZ3luNUVUdHRyY3hUVXRRUTFLZS1BcjhWMVpvcG9jRkJHczF2Qmx6amw2ckF2TEJOYnJqOW0?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-23T08:50:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d3df46f1ce2b27",
-   "title": "Stock Futures Slide as Investors Await Fed Inflation Data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fUVVfX0V6dHo1dkhwSkQwMUt5NlhBVHlQMjFza2IyVjVRM1R4TjRFdUJlRE5FS0RJOGhKUTMyYmpjYVgzQXBHajBJSWVkcG1JZTJUNXE4c09PYUN4c21TMkxpX2VPMDg?oc=5",
-   "source": "Peradaban.id",
-   "date": "2026-12-23T08:47:42Z",
-   "score": 10,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "e6ab5fa5d67e41",
-   "title": "Markets Slide as Fed Inflation Report Raises Rate Concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sdEk2dnZkTDU2cFdXZ0laVFhwaU9sNG5GZm93RG92Nm5GZXZMTnB4U2tTUXo4R3BLWGQ1eC1kTFBBNzNUc3A1NE8xTnpjNWVHZ1pJd1pzOHpTc3FvNmhyc3JZbHhsa3Q1?oc=5",
-   "source": "cwibc.co.id",
-   "date": "2026-12-23T08:46:41Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "72850f86863779",
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "source": "CNBC",
-   "date": "2026-12-23T08:46:15Z",
    "score": 3,
    "category": "Tecnológicas"
   }
