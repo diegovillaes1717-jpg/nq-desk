@@ -295,34 +295,34 @@
    "tries": 0
   },
   "2026-12-21": {
-   "sig": "53dc7ee7fa4120",
-   "generated_at": "2026-12-22T15:39:42Z",
-   "resumen": "La semana navideña cuenta con datos clave de inflación y crecimiento económico que marcarán el rumbo del Nasdaq 100. Los inversores vigilan de cerca si la economía se enfría lo suficiente para calmar las tasas de interés.",
+   "sig": "743f65666e9f88",
+   "generated_at": "2026-12-23T13:42:58Z",
+   "resumen": "Esta semana viene marcada por un enfriamiento en el ánimo de los consumidores, cuyo gasto sostiene gran parte de la economía. Sin embargo, la inflación medida por el PCE se ha mantenido bajo control situándose exactamente en lo esperado, dando respiro al mercado. El Nasdaq 100 cotiza en un entorno de cautela pero sin el pánico que generarían sorpresas al alza en los precios.",
    "items": [
     {
      "id": "b5d45c4998371e",
      "estado": "Publicado",
      "resultado": "Peor de lo esperado",
-     "explicacion": "La confianza de los consumidores cayó a 92.2 frente al 101.6 esperado, lo que muestra más pesimismo en la gente. Esto suele generar dudas en el mercado y afectar negativamente al NQ.",
+     "explicacion": "La confianza de los consumidores cayó a 92.2 frente al 101.6 esperado, mostrando un mayor pesimismo en los hogares. Esto suele perjudicar al Nasdaq 100 porque un consumidor precavido gasta menos en tecnología y productos de grandes empresas.",
      "efecto_nq": "Negativo"
     },
     {
      "id": "50f75e8497f190",
-     "estado": "Pendiente",
-     "resultado": "Pendiente",
-     "explicacion": "Se espera que la medida de inflación preferida por la Reserva Federal suba un 0.2% mensual. Si sale más baja de lo previsto, el NQ subiría porque aleja las subidas de tipos; si sale más alta, caería.",
-     "efecto_nq": "Depende"
+     "estado": "Publicado",
+     "resultado": "En línea",
+     "explicacion": "El PCE subyacente, que mide la inflación favorita del banco central excluyendo alimentos y energía por ser muy variables, salió en el 0.2% previsto. Al cumplir las expectativas exactas, ofrece tranquilidad al mercado al no avivar temores de subidas de tipos de interés.",
+     "efecto_nq": "Neutral"
     },
     {
      "id": "245164bac83fe2",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Mide la evolución final de los precios del crecimiento económico trimestral, esperando un 1.9%. Si los precios suben menos de lo previsto, sería un alivio para la bolsa.",
+     "explicacion": "Se espera un 1.9% en este índice que mide la inflación interna del producto interior bruto. Si se publica por encima de lo previsto sería negativo para el Nasdaq por miedo a más inflación, mientras que un dato inferior ayudaría a impulsar las compras.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-23T13:38:10Z"
+ "updated_at": "2026-12-23T13:42:58Z"
 }

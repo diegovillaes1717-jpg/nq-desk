@@ -572,9 +572,12 @@
    "category": "Inflación",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": "",
+   "actual": "0.2%",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-23T13:42:42Z",
+   "actual_source": "Noticias (IA)"
   },
   {
    "id": "245164bac83fe2",
@@ -588,7 +591,9 @@
    "previous": "1.9%",
    "actual": "",
    "source": "Forex Factory",
-   "type": "Inflación"
+   "type": "Inflación",
+   "_tries": 1,
+   "_tried_at": "2026-12-23T13:42:42Z"
   },
   {
    "id": "2615f8cf8f1abd",
