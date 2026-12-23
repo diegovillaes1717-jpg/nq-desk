@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T05:06:54Z",
+ "updated_at": "2026-12-23T05:11:39Z",
  "items": [
   {
    "id": "00a6e32b251802",
@@ -20,6 +20,16 @@
    "date": "2026-12-23T05:00:58Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "f3207f8db21b63",
+   "title": "Morning briefing: The US treasury yields remain higher but stable",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaWNFdDhjYzB6Y1FpVTVZbTZTSW9Tb2RzOURVNTJyTUtVQjNUUE9MQ2pzbWpkZzVmY1EyMzE5T3c2QUZMZlFOdm11WHJJNDZrU3NZYjVYQUtTeVZfb00taWZCWmRjZ1FwTGVvZEpFM3hwQlo1ZXZ2SmtkNnNBSk9lcDdVNGM4UWViRHgwWHlXbmwzY3hYVGtMaVdBRzU3UDZuQk1jMGZWZjNPYS1QakRMLQ?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-23T05:00:34Z",
+   "score": 3,
+   "category": "Fed y tipos"
   },
   {
    "id": "d892c8ca702921",
@@ -1189,16 +1199,6 @@
    "source": "Yahoo Finance",
    "date": "2026-12-22T21:24:07Z",
    "score": 10,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "370d7b1e094b19",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "source": "CNBC",
-   "date": "2026-12-22T21:20:19Z",
-   "score": 9.0,
    "category": "Tecnológicas"
   }
  ]
