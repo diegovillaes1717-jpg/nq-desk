@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T04:47:48Z",
+ "updated_at": "2026-12-23T04:52:33Z",
  "items": [
   {
    "id": "58a528aac2db91",
@@ -12,6 +12,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "a37ff5fa8f3809",
+   "title": "Japan bond yields rise as oil price surge fuels inflation concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEJMakI1YjNnSGZxU2tuSHVpb3FadlE3U0hMYl9wTHlUZDhiOTVZeE1XOEtIVTA4SDdDb0F5V2FRNElMZExPdDNVbjl1TGM2dDRMRkh2Sk1ycTgxR1lRY09TT3VhT3RvTWhyb2d3dnM2ZzNDUjVFUmpVODhlc3U5VUVRRVliLThaTVBFZnZkUjFyVHNVQldOTGl4SUVhRThNVjFDRk1ySUJMelpQNzBjcEYwejN4ampOZmZzbXpxWTFrR1hfeUJpWHgwNVVGMElzU2ZOOWpRZUVwYlXSAeABQVVfeXFMUGlMbHhWSjdlTlRobDRIRHA4dGJFbVRSU0JhQUJrNFBhZThkNG41d1VwVjk1V2hoOUN4dXdjYXp1U2x6VkNMVkdlRk8xaUk2SmFjSkNJZkN2UXBZaU9tUGVOanAzZ0IyZEJKLXlkV2xUcDFPa0dkRVBlTXBRSHVKU3NJLVBDNXJBdFlfTm9iY0hneXdOU0k2Q2NmUE9ubDlxSGpmOFhwY0FzM3BnSmVDOGpGNm1nc0tYdWNaMjNzdVY4ZDlmNzduWnZLUFQtMnhoMkxrS3EzY3FsQi1hQk1nM0Q?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-23T04:41:12Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "7d46b35c15e195",
    "title": "Trump's Nvidia Trades Amid CEO Turmoil",
    "summary": "",
@@ -20,6 +30,16 @@
    "date": "2026-12-23T04:37:00Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "bde5ed07db6e8e",
+   "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbFk3VVJLRWJJQkRMcmV6amdIMmFXNHRtQ3JmNE9hX2JvdFNvNDctUkJVUEVWd0xrclNvUFdhRDBBU1hpbUhNcWdPZF9RRS1NbzZrcjJkMjZpWUZ4d2xVMXVMVDhFNUlwS291Q1VRbkZFRTc5V2xZczdnTTRkSlhiVF9nWmhNWlhSbVdvUXJpOGJYNDlIMXA1MWttXzE2dXlGd2E4TTJpZ21Xa1EweVFxZXdVVHhFT0VnTHVUSTJPVU5ETzVpdjRPSm8yald4THNLVS1LNllzQnEya0JoWGNPc2trZ0J6LXUzeVQ0eVhfNm1lSXJCRE91ZXBEZEZsczBxWU0xWVBnTmdwbEFL?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-23T04:34:00Z",
+   "score": 15,
+   "category": "Macro"
   },
   {
    "id": "d1a72adc6c80de",
@@ -1179,26 +1199,6 @@
    "source": "Forbes",
    "date": "2026-12-22T21:16:08Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "53bd3fb8e995c2",
-   "title": "Nvidia Stock In 2027—What Investors Should Watch",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-22T21:16:08Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "041ba2fe1d3cb8",
-   "title": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-22T21:16:01Z",
-   "score": 7,
    "category": "Tecnológicas"
   }
  ]
