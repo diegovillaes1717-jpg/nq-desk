@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Las principales empresas del Nasdaq han superado las estimaciones de beneficios en sus últimos reportes, impulsadas por la demanda de IA y semiconductores. La reacción del mercado ha dejado alta volatilidad, con ventas iniciales en valores como Micron tras presentar pero fuertes rebotes posteriores en Broadcom y Nvidia.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas superaron en general los beneficios esperados, destacando casos como Nvidia, Broadcom y Costco. A pesar de los buenos datos, el mercado mostró volatilidad inicial en gigantes como Nvidia antes de experimentar fuertes recuperaciones.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Supera estimaciones con presión vendedora tras el reporte",
-    "resumen": "Reportó un BPA de 39.93 frente a 38.44 estimados (+3.9% de sorpresa). Pese a anunciar recompras y un sólido caso de inversión, el título sufrió ventas tras la publicación.",
+    "titulo": "Supera estimaciones de beneficio",
+    "resumen": "Presentó un BPA de 39,93 frente a los 38,44 estimados (sorpresa del +3,9%), impulsado por recompras de acciones y acuerdos estratégicos.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Fuerte bate de beneficios con aumento del 26%",
-    "resumen": "Logró un BPA de 5.66 frente a 4.94 estimados, con una sorpresa positiva del 14.5% apoyada en el fuerte crecimiento de sus ganancias.",
+    "titulo": "Fuerte batida de ganancias",
+    "resumen": "Superó holgadamente las previsiones con un BPA de 5,66 frente a 4,94 (+14,5%), impulsando sus ganancias un 26%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Crecimiento en chips de IA impulsa las guías y la acción",
-    "resumen": "Batió estimaciones con un BPA de 3.91 vs 3.83 estimado (+2.1%) y elevó sus previsiones para 2027, generando un rally del 20% tras los resultados.",
+    "titulo": "Supera previsiones y dispara la cotización",
+    "resumen": "Reportó un BPA de 3,91 frente a los 3,83 esperados (+2,1%), provocando un rally del 20% posterior a la presentación.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Cumple ajustadamente con el consenso",
-    "resumen": "Presentó un BPA real de 6.38 frente a los 6.33 esperados, logrando una ligera sorpresa positiva del 0.8%.",
+    "titulo": "Cumple ajustadamente las expectativas",
+    "resumen": "Presentó un BPA de 6,38 frente a los 6,33 estimados, registrando una leve sorpresa positiva del 0,8%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas y lidera el rebote posterior",
-    "resumen": "Reportó un BPA de 2.68 vs 2.48 estimados (+8.3%). Tras una corrección inicial tras los resultados, la acción protagonizó una fuerte recuperación ganando 349.000 millones de dólares en un solo día.",
+    "titulo": "Bate resultados pero sufre volatilidad",
+    "resumen": "Presentó un BPA de 2,68 frente a 2,47 (+8,3%); aunque cayó un 18,3% tras el reporte, posteriormente protagonizó fuertes subidas.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Netflix abre la próxima gran ronda el 21 ene, seguida por el bloque clave de ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
-  "que_vigilar": "Vigilar el impacto del aumento de costes en inteligencia artificial sobre las márgenes y guías de beneficios para 2027 en tecnológicas como Meta y los fabricantes de chips.",
-  "sig": "298c9f1856f94a",
-  "generated_at": "2026-12-23T14:36:22Z"
+  "proximos": "La nueva temporada comenzará con Netflix el 21 de enero, seguida por el bloque clave de Tesla, Microsoft, Meta y ASML el 27 de enero, y Apple el 28 de enero.",
+  "que_vigilar": "Conviene vigilar si el incremento de los costes en inteligencia artificial presiona las márgenes de beneficios y si las elevadas valoraciones justifican los nuevos precios.",
+  "sig": "5d559d8d8c4140",
+  "generated_at": "2026-12-23T17:48:30Z"
  },
  "updated_at": "2026-12-23T14:15:46Z"
 }
