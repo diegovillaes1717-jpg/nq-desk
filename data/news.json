@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:22:06Z",
+ "updated_at": "2026-12-23T15:26:50Z",
  "items": [
   {
    "id": "88bfa14a3805e6",
@@ -10,6 +10,16 @@
    "date": "2026-12-23T15:21:13Z",
    "score": 5,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "f88a6aadee8cbf",
+   "title": "Dollar gains as inflation, growth data back Fed hike bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-23T15:18:46Z",
+   "score": 9,
+   "category": "Fed y tipos"
   },
   {
    "id": "fe73a16fc72b9c",
@@ -120,6 +130,16 @@
    "date": "2026-12-23T14:55:48Z",
    "score": 8,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "d568c9b84627a9",
+   "title": "Hot inflation and chips dent investor appetite for stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNW5CZ25VcFducHpndGc5aGNuM3VUOFZ5SjdBZ0hrcWNhdUx6UGRzZTJabVprMjlqNEVvaFhJOUJSMVV4OXBQUWJOQUpLRnhKZnFwbXRpdExJSldrTkI5UkptUjgxckpVWWlJc1NXZkF4aVFLVGtIY1BlNjBRblpQdmM2bk53T0xGSlVOYlpSQ0lNR0tySXNUR3poOF90Y3UwcEhyTWhNS08wMGpZazU1LW45S2dqV0w3M1hUSDJFSjZudWtmZmtIOHdKd0lySmZaS29DcEd6WXR2VjV3MFJwY201YWY?oc=5",
+   "source": "KMVU FOX 26 Medford",
+   "date": "2026-12-23T14:53:49Z",
+   "score": 9,
+   "category": "Macro"
   },
   {
    "id": "ae358d32a8360b",
@@ -262,21 +282,21 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "35457e4092ff30",
-   "title": "January Fed hike odds inch up after hot inflation data",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWFsNzlzR2IwZmV4azBFSEdSeXhzaWxMN2RLOTRNM201LUY3Z2JoUzlIcFFLMXNZNlpXU1FSMEZPdFhjZTBWUmJvSWF5OUJNbGFxUE9OM2t5WmJYQkZlb3dDOFhtQnJ1ay1ZT1hHMlpWTElsQXFCMTQxSWNwWU5SWjhwWkplTmM2NmJZUFBtaW9nVmVYY0daZVVObXFSeHZXUG9jY2Zvc05kRDJjc2l0SzhYMU9ESE5F?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-23T14:27:42Z",
-   "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "4809d582fe8b23",
    "title": "January Fed hike odds inch up after hot inflation data (US10Y)",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRDNlT3VST2dibjdZMWJLOTBaZVlYcUVDZ3RNeGI5bWI1ZWxTZjhjYnhMbE5SREEzSE90VUdRYXd0aGN6NGd4aWlDRkwyNWxkZTNZNEZnRE9SaktvYTRsclhwRllEY2F1ZjRUMThFVVMwcnV3a01nMEtTMjVKdkczQkdyT0FGVHp6YzNGWjNEVEFQRjQxR09z?oc=5",
    "source": "Seeking Alpha",
+   "date": "2026-12-23T14:27:42Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "35457e4092ff30",
+   "title": "January Fed hike odds inch up after hot inflation data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOWFsNzlzR2IwZmV4azBFSEdSeXhzaWxMN2RLOTRNM201LUY3Z2JoUzlIcFFLMXNZNlpXU1FSMEZPdFhjZTBWUmJvSWF5OUJNbGFxUE9OM2t5WmJYQkZlb3dDOFhtQnJ1ay1ZT1hHMlpWTElsQXFCMTQxSWNwWU5SWjhwWkplTmM2NmJZUFBtaW9nVmVYY0daZVVObXFSeHZXUG9jY2Zvc05kRDJjc2l0SzhYMU9ESE5F?oc=5",
+   "source": "TradingView",
    "date": "2026-12-23T14:27:42Z",
    "score": 8,
    "category": "Fed y tipos"
@@ -402,16 +422,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "4fade1eb607822",
-   "title": "US Treasury Yields Hold Steady as Equity Weakness Competes with Oil-Driven Inflation Fears",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRpODdhQ0lDYThlWXVBdUtuVmIxWWhqNzMxZmg3TElzR2luTy12UUkyaHZyX0dwNGxPSjJETXJZd3dMNWxTU29EQlQxUlpmRUV6WU5uY1FXUk1kVHJvVEc5cktna0ZXWkRqUjI1Wk94OWtGTGRYeVhnU2k5OFVFRnR6YlpwX2tMcHdtZXRFNndtVHBrVXdqTzJaQ2RZMzRIRTRRMy1LanFBVHZPYW5ud3ZmT1dtZmFGRUZ1RTR4dThPc3dfMHc?oc=5",
-   "source": "kalkine.ca",
-   "date": "2026-12-23T14:18:00Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "b0aaee9e0582b0",
    "title": "ClearOne, Inc. Receives Nasdaq Hearings Panel Decision Regarding Continued Listing",
    "summary": "",
@@ -420,6 +430,16 @@
    "date": "2026-12-23T14:18:00Z",
    "score": 4,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "4fade1eb607822",
+   "title": "US Treasury Yields Hold Steady as Equity Weakness Competes with Oil-Driven Inflation Fears",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWRpODdhQ0lDYThlWXVBdUtuVmIxWWhqNzMxZmg3TElzR2luTy12UUkyaHZyX0dwNGxPSjJETXJZd3dMNWxTU29EQlQxUlpmRUV6WU5uY1FXUk1kVHJvVEc5cktna0ZXWkRqUjI1Wk94OWtGTGRYeVhnU2k5OFVFRnR6YlpwX2tMcHdtZXRFNndtVHBrVXdqTzJaQ2RZMzRIRTRRMy1LanFBVHZPYW5ud3ZmT1dtZmFGRUZ1RTR4dThPc3dfMHc?oc=5",
+   "source": "kalkine.ca",
+   "date": "2026-12-23T14:18:00Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "04b8b27bd014c8",
@@ -520,16 +540,6 @@
    "date": "2026-12-23T14:10:00Z",
    "score": 6,
    "category": "Macro"
-  },
-  {
-   "id": "cb2145afcccf3d",
-   "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSElXZ2c3U29MSkd4WEtRWVBKcFV3WmRpMGZyR1VNWGpIUWNkOFFyQ2huT0xvdVc0Z0Q1c2dPRlZlWnlqX1RZNzFsdkRLLTlJRDg1TzZ3aEp0MEQtRzZtUkFQSV9OUjh1b3AyeDliOTY1dS03a3BaQWd3R0RoYkJ6QWI5aFFzQQ?oc=5",
-   "source": "Chicago Tribune",
-   "date": "2026-12-23T14:09:01Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "e0a69c08d7f2e2",
@@ -752,6 +762,16 @@
    "category": "Macro"
   },
   {
+   "id": "a168625c16729f",
+   "title": "Traders bet on further Fed rate hikes in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WMGJLWVlOaGVIWXJmREw1Z2RKOVRoUnA1OXFBSmZBbG9Ua1ZjR1h2TzBVbjdRenFWRXdlYTZKQ3RMcFdQdDBTX0k4Tzg1RXp1ckpVTVdlZzdLbTRvdGZ4ODNuSExpb0pLYmZ6UjZCVy14bzNiWmVDd0JTaEs3MDg?oc=5",
+   "source": "Bradenton Herald",
+   "date": "2026-12-23T13:51:07Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "e02fd77bde8023",
    "title": "History Says Fed Rate Hikes End Booms. Will 2027 End the AI Boom?",
    "summary": "",
@@ -822,16 +842,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "a168625c16729f",
-   "title": "Traders bet on further Fed rate hikes in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T13:43:40Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "eb750381765527",
    "title": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be “the Singular Dominant Force”",
    "summary": "",
@@ -862,12 +872,12 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "5abc6ab484f64a",
-   "title": "Fed’s preferred inflation metric held steady in November",
+   "id": "cb2145afcccf3d",
+   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRlZFSGRtd0Zkang4eHU5aHlBaEM5ODJIQ3F5Mi1BU1dvRUxKTXZ0bFU4ZURoV19ObVVoRnZVekxvNy1Wam9BcGJncS1OZEZrWUZGaWFPcFR2aGU4aVNoNVR3TkNKTnQ5MHBjSEZERTMwd9IBd0FVX3lxTE5Rc0xERHVXNVRES09BSm1lX1ByZ1ZSQkFXdm1WRE93VHBCRXAtaGFOTkNCbjhZYWFjbGdwN0hzMVZjVHVFSmpsQXo5ZDJjaS0wczVOYXhVclBqanZpeFdiTHVaZkpjc0s1eTZxR1hDNmN1OXotT0sw?oc=5",
-   "source": "The Hill",
-   "date": "2026-12-23T13:41:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
+   "source": "AP News",
+   "date": "2026-12-23T13:42:00Z",
    "score": 8,
    "category": "Fed y tipos"
   },
@@ -877,6 +887,16 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5",
    "source": "Fox Business",
+   "date": "2026-12-23T13:41:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "5abc6ab484f64a",
+   "title": "Fed’s preferred inflation metric held steady in November",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xRlZFSGRtd0Zkang4eHU5aHlBaEM5ODJIQ3F5Mi1BU1dvRUxKTXZ0bFU4ZURoV19ObVVoRnZVekxvNy1Wam9BcGJncS1OZEZrWUZGaWFPcFR2aGU4aVNoNVR3TkNKTnQ5MHBjSEZERTMwd9IBd0FVX3lxTE5Rc0xERHVXNVRES09BSm1lX1ByZ1ZSQkFXdm1WRE93VHBCRXAtaGFOTkNCbjhZYWFjbGdwN0hzMVZjVHVFSmpsQXo5ZDJjaS0wczVOYXhVclBqanZpeFdiTHVaZkpjc0s1eTZxR1hDNmN1OXotT0sw?oc=5",
+   "source": "The Hill",
    "date": "2026-12-23T13:41:00Z",
    "score": 8,
    "category": "Fed y tipos"
@@ -1179,26 +1199,6 @@
    "source": "Seeking Alpha",
    "date": "2026-12-23T12:34:04Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "d1692b96e5f8f7",
-   "title": "Dow Jones, S&P 500, Nasdaq futures hint positive open ahead of PCE inflation data; stocks trade flat in pre-market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPckw3VFNaZ1JwUHhMMzJJX0RVZGFfVmI5aXV4WVk0SGZHTXVLZXRoT2VGUkZkaWIzVkd6OTg0bThYUGthZzNod3RTNkZVUjVsOUxaeEhLRS05VDRQc3ZSR21HSENKUF9DY1RucFRRbDZiRFM0Zi1RSUtFd1NKUk5nTW1wdmVGOWZieUotUHNGMXoySFBxbUZiMFZBQ3VINWsxYnBoQjJwNGNWSUlVRFNtZVRDUjl1V2dSaDJKeGJIVGx2WDc0TTVzVzRTV01NNUtOcnpMMjFJYWk0ckdfZFA2Q2dfMUQyOEtyZENFeGVpeUlZMEs0SVE1RkR1V25oMEl6cS1mSjRnaXQ?oc=5",
-   "source": "Upstox",
-   "date": "2026-12-23T12:33:56Z",
-   "score": 10,
-   "category": "Macro"
-  },
-  {
-   "id": "4f489ac6c2c97a",
-   "title": "General Motors Just Gained 10% in a Week on Goldman Sachs and Its Nasdaq-100 Debut. Take Profits, or Buy More?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPa3FuaUw4ejFzQmstYzdNT0dqWkd1YmlpWGdmZEVmbE56QlZ5ZkZQTExnY0JSMlZScHlyQksyd1p1UGF5YS1tbVB4SURBbjhueXB0Z204dlc2R0RJaWpaQ0xTd2htSXJnOXdEd0FSVW1jR0J2R2xUMmp5T3gxaXA3TkJZREhYTi1oRHV3NE14OFJWNkRkams1TTdRUjl3MzJiTXlvYU50VUdYYmFyWmdyR2h5RWJiRUo4dGdKd3RhdTlWLTdnSFV1dnNMbl9qTVowVzZlSDI4ekl3dktvTm03TnI4YkctUkRpSDJWVm40MllrSzQzcDJyRGhiZFhiV0x4V3U0?oc=5",
-   "source": "TIKR.com",
-   "date": "2026-12-23T12:31:47Z",
-   "score": 4,
    "category": "Tecnológicas"
   }
  ]
