@@ -592,8 +592,8 @@
    "actual": "",
    "source": "Forex Factory",
    "type": "Inflación",
-   "_tries": 8,
-   "_tried_at": "2026-12-23T16:24:27Z"
+   "_tries": 9,
+   "_tried_at": "2026-12-23T16:48:15Z"
   },
   {
    "id": "2615f8cf8f1abd",
@@ -610,7 +610,7 @@
    "type": "Festivo"
   }
  ],
- "fetched_at": "2026-12-23T16:19:36Z",
+ "fetched_at": "2026-12-23T16:48:15Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
