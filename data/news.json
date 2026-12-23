@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T23:31:17Z",
+ "updated_at": "2026-12-23T23:36:05Z",
  "items": [
   {
    "id": "b44999fd2a0375",
@@ -227,9 +227,19 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTC1mLVdMZ2MzQTRuZ3d6VklMYnhUNmJZbkF2dVY1WTR2S0QzUllTemNmZXFIb2N6U09KRzI0SjVnaWxLOHczNmxPYkhoNkJ2cUNHWGdaTjJKcUliTUstckZlS19taFBoMG1WX3VzNlp6VHhYUEJDakE1WnhxZlpqVQ?oc=5",
    "source": "CBS News",
-   "date": "2026-12-23T22:02:39Z",
+   "date": "2026-12-23T22:02:00Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "ca8f5cf8585f69",
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-23T22:00:38Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "b1f8cff8f9d7b5",
@@ -642,16 +652,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "ae5f2d0b26a826",
-   "title": "Leaving Nvidia? What To Decide About Your Company Stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVZ3RTV4OUo0blJwbU1PYjlnU3dTWnZTQlVFOWtxdW5wR0RPWFplYkJ3VGl1bG5pLXcwai02MTZiLVBrVHcwdG9OSU5KZmN5WEIzS0hoTVpMbjZDeWd4a1ZvaFNnSUN4QjgzeWI5bUlhRlRrSG1XVEFRMUlQMldMbGF2dFJfZ1h2SEhFbEpZQ2JJaTRCSkVfSW03UDhlUS0yWVE?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23T20:30:03Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "1db322dacfe347",
    "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
    "summary": "",
@@ -812,22 +812,22 @@
    "category": "Macro"
   },
   {
-   "id": "f2faa974719972",
-   "title": "US Treasury yields advance as inflation data keeps hike bets intact",
+   "id": "d3ea3c50199240",
+   "title": "TREASURIES-US Treasury yields advance as inflation data keeps hike bets intact",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5",
-   "source": "Livemint",
-   "date": "2026-12-23T19:36:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcm5SM0xneHlCSWN0ZFRjYy1UYjdkdFFVbi1BR0kzWEFTc1lHbGNuUVBBU2tZbmxzLUJyQXNmLUZ1bzhaZzZXNENzRk92SEJpMmhZUjFnY080aTJ5cEhzVkV4U1hReHlHeGFKLWNWR25jSDVRcTlDV0Y0LXJWQnBKeWhvX2pqQjBtQ3VqR2ZHRXBiMm1ub0E3aWY4M092VTVYeDhXU0p0ckg0YXZRQ29sQTU5Mm9iS09MYlJSTEVmT3NQYWRTcVJpUG5DTDZ3VFFJd0lJUWFOM01TNk8yc05PWUtIYzF3SzNYVlptWTdDSzhONjA2QUVaa0FvOWZMWjhQckdFaWJUZGhYbFJXOEpHVlNGOVRib1pRUFlGQzNuOEU4RkdXdV9Ra2JVTS11MkhyUU12cExsWFlpWWxBZjdmeA?oc=5",
+   "source": "www.marketscreener.com",
+   "date": "2026-12-23T19:36:13Z",
    "score": 7,
    "category": "Fed y tipos"
   },
   {
-   "id": "d3ea3c50199240",
-   "title": "TREASURIES-US Treasury yields advance as inflation data keeps hike bets intact",
+   "id": "f2faa974719972",
+   "title": "US Treasury yields advance as inflation data keeps hike bets intact",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGVMVFJ0SlpSeFlvR2lSUnVFNHpSY1RVVXh4VHYzUmFKWU1zYl9iNjBiQVl3VDFOdEdsS1FaYTZraVVSODQwTDRIcFVkbDYzcEpQaF8xSTFEQ01pNndQYmRvV0psbUlNSTRobksxUm5BMFo2QXctZ0kyV3N1bTNCVHNtZmFEUXo4aWJhczN0XzdpbmhTN0dEcFZZcERSdzloQXp5WFc0VTEzWHFISEtzTThaX0plU3FqNHpNblh5NE01YWp1YWN6UjFraw?oc=5",
-   "source": "marketscreener.com",
-   "date": "2026-12-23T19:36:13Z",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY2x3TVBqQ3l1M1FVck0ybkMxWU9ONXNPcFpKUlBlLXJpQlJLaHV5RHlvUHc0Tmdia3ptS2FDMDJ4aWdaenZ3MDM5Y0hYa1BXeEp5RGViM0ZWaDRYOUZ6R21VLUU4SThBQzl1T3BGck9uWW1PMTNPMEw1eV81UWxmMm1VZWdHcnZzOEdJUGNpQ04yR0ttM1NKNkVLSmxxWDBkSDZIUU9nZThrYmFzODhqZXJ6ZkRCNmlLX2xFYlZTa3A3STJQR1dyQk8zVGxtclNiZXVJ?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-23T19:35:04Z",
    "score": 7,
    "category": "Fed y tipos"
   },
@@ -850,6 +850,16 @@
    "date": "2026-12-23T19:21:04Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "23a66cc8dd3e22",
+   "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG5Qa291bDE5dC1MYVZLVERsVjRuVzNNalBpRmFNMk5SejN2Q2RWb3gyUkZhT3dvdG1keG9yemwyRE9MY2s1UmZ0WHhFakxfTFl0aEd5c29ZNUZNTkNrMkhOajhULWtEM3RFTmVqcFJ5VUhlWGFwRFdabDZ1d0paWTNVS2JoSkhUSkc2Z1RrS0VCQjI4eHpyWUVlUWh2Y3BDcF9qMG81Vko1djlJSTctVW9iTDZOMVIxUmRj?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-23T19:20:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "3b231874ba103f",
@@ -940,16 +950,6 @@
    "date": "2026-12-23T19:01:41Z",
    "score": 4,
    "category": "Macro"
-  },
-  {
-   "id": "23a66cc8dd3e22",
-   "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaXBibGxJYTFIY1ZVeE1NQTNMM0tlX0hzcFdUYmZpVVFGLUlYNGJScVlOcWx3bFZpbWlJcS11bUtjbE1MNkxZUWszR1BoNEVFUkhERFZNbGNmYXFMREtTYUNmZzJ2TXpoOThZbFVwc3JkckpFVXlwWnoyUUg3c2tJUjN6Wnl2eXdvbnkxMzZRRkJSX0gxeWxSLVRBaFc3Qmd2M1Q2VG1qdmQ0bG9Xci0yUHZyZGNlR0syZG9Zc1NPODVzT1huQnR2MDhOanpOVGdHeVRoREpyM1c5OUMwN1U0bzBUNTI2aVZ0M0Z6MllB?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-23T19:00:15Z",
-   "score": 8,
-   "category": "Fed y tipos"
   },
   {
    "id": "141b8681a1b3fb",
