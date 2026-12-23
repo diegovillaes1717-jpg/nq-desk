@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T16:15:03Z",
+ "updated_at": "2026-12-23T16:19:48Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,48 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto hasta el rango de 4-4.25% en su reunión de diciembre debido a una inflación persistente. Los miembros de la Fed recalcan que bajar la inflación sigue siendo la máxima prioridad ante un crecimiento económico impulsado por la inversión.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés en un cuarto de punto hasta el rango de 4-4,25% debido a una inflación persistente y un crecimiento económico firme. Los oficiales recalcan que priorizan bajar la inflación, aunque vigilan de cerca la evolución del empleo y la inversión tecnológica.",
   "tono": "Halcón",
-  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo cual suele pesar negativamente en las tecnológicas y el Nasdaq 100.",
+  "tono_explicacion": "Tipos más altos durante más tiempo y endurecimiento adicional de la política monetaria, lo cual suele pesar negativamente en las valoraciones de las tecnológicas del NQ.",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Resumen económico regional",
-    "resumen": "Se destacó la fortaleza de la actividad económica y del mercado laboral en Arkansas, con un desempleo por debajo de la media nacional.",
+    "titulo": "Solidez económica en Arkansas",
+    "resumen": "Se destacó un mercado laboral fuerte en Arkansas con un desempleo bajo y condiciones bancarias estables.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas de política monetaria",
-    "resumen": "Se confirmó la reciente subida de tipos de 25 puntos básicos y se insistió en que la lucha contra la inflación sigue siendo la prioridad absoluta.",
+    "titulo": "Subida de tipos y enfoque en inflación",
+    "resumen": "Se confirmó la reciente subida de tipos de 1/4 de punto al 4-4,25% y se insistió en que la prioridad sigue siendo combatir la persistencia de la inflación.",
     "impacto": "Alto"
    },
    {
     "fecha": "15 dic",
     "quien": "Bowman",
-    "titulo": "Modernización regulatoria",
-    "resumen": "Intervención sobre la modernización de la supervisión financiera y el mantenimiento de la estabilidad en el sistema bancario.",
+    "titulo": "Modernización regulatoria financiera",
+    "resumen": "Intervención sobre la modernización de la supervisión y regulación financiera para preservar la estabilidad económica.",
     "impacto": "Bajo"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión y regulación",
-    "resumen": "Actualización al Senado sobre las reformas de capital de Basilea III, pruebas de estrés y apoyo a la banca comunitaria.",
+    "titulo": "Reformas de capital y supervisión bancaria",
+    "resumen": "Actualización ante el Senado sobre la finalización de reformas de capital y el apoyo normativo a la banca comunitaria.",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Declaración y proyecciones del FOMC",
-    "resumen": "La Reserva Federal decidió subir los tipos de interés en 1/4 de punto, situándolos entre el 4% y el 4-1/4%.",
+    "titulo": "Comunicado de política monetaria y proyecciones",
+    "resumen": "La Reserva Federal publicó su decisión oficial sobre tipos y las proyecciones económicas actualizadas de diciembre.",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "FOMC",
+    "titulo": "Actas de reuniones de descuento",
+    "resumen": "Publicación de las actas de las reuniones sobre la tasa de descuento de finales de octubre.",
+    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Evolución de los datos de inflación y la persistencia de las presiones de precios de cara a las próximas decisiones del FOMC.",
+  "que_vigilar": "Evolución de los datos de inflación y el impacto de la inversión tecnológica en la economía.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-22T16:18:23Z"
+  "generated_at": "2026-12-23T16:19:54Z"
  }
 }
