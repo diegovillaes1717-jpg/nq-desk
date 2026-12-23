@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando sólidas sorpresas positivas en gigantes de chips como Nvidia y Micron, aunque con fuertes tropiezos en beneficios de otras como Meta y Alphabet. El mercado ha reaccionado de forma muy selectiva, impulsando con fuerza al Nasdaq en los valores con fuerte demanda de IA y castigando los informes más débiles.",
+  "resumen": "Los últimos resultados empresariales del sector tecnológico han mostrado fuertes contrastes, con sólidos beats en gigantes como Nvidia, Broadcom y Micron que han impulsado al mercado. El Nasdaq reacciona con volatilidad, premiando los fuertes crecimientos en IA y el negocio en la nube.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "MU",
     "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 superando los 38.44 estimados, impulsado por acuerdos estratégicos, aunque el mercado reaccionó con recogida de beneficios.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco destaca en beneficios",
-    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados, mostrando gran solidez y generando fuerte interés inversor antes de fin de año.",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, apoyado por su acuerdo con Apple. La acción reaccionó con venta en el mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco destaca con fuerza",
+    "resumen": "Reportó un sólido BPA real de 5.66 superando la estimación de 4.94, generando gran interés en los inversores tras sus resultados.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
     "fecha": "9 dic",
     "empresa": "ADBE",
-    "titulo": "Adobe cumple con creces",
-    "resumen": "Superó ligeramente las previsiones con un BPA real de 6.38 frente a 6.33 estimados, manteniendo la estabilidad en la acción.",
-    "resultado": "Supera",
+    "titulo": "Adobe cumple estimaciones",
+    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 estimados, mostrando un comportamiento muy en línea con lo esperado por el mercado.",
+    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "9 dic",
     "empresa": "AVGO",
-    "titulo": "Broadcom crece con fuerza en IA",
-    "resumen": "Registró un BPA de 3.91 superando las expectativas, respaldado por un crecimiento sólido en chips de IA que elevó la guía para 2027.",
+    "titulo": "Broadcom impulsa guía",
+    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente los 3.83 estimados, impulsado por el crecimiento en chips de IA que elevó su guía para 2027.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "NVDA",
-    "titulo": "Nvidia lidera el repunte de la IA",
-    "resumen": "BPA real de 2.68 superando con solidez los 2.48 estimados, lo que desató un fuerte rebote alcista en la acción y en el mercado general.",
+    "titulo": "Nvidia lidera la IA",
+    "resumen": "Presentó un sólido BPA real de 2.68 frente a los 2.48 estimados, superando expectativas y provocando fuertes repuntes en bolsa por su negocio de IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados relevantes comenzarán el 21 de enero con Netflix, seguidos a finales de mes por gigantes como Microsoft, Meta y Apple.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda real de infraestructura de IA en las próximas presentaciones de Meta, Microsoft y Apple.",
-  "sig": "e9f03d02e947eb",
-  "generated_at": "2026-12-23T02:20:04Z"
+  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero de 2027 y ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad del crecimiento en ingresos por inteligencia artificial y las guías de los gigantes tecnológicos para el primer trimestre de 2027.",
+  "sig": "3612c605067624",
+  "generated_at": "2026-12-23T05:21:14Z"
  },
  "updated_at": "2026-12-23T02:10:28Z"
 }
