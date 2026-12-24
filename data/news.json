@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-24T09:51:52Z",
+ "updated_at": "2026-12-24T09:56:38Z",
  "items": [
+  {
+   "id": "7d3739812e90c5",
+   "title": "Greenback gains as inflation, growth data back Fed hike bets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT2dzcjAzV2dsd0JWUUJXNjA4RklIcVgzY3Z1Q1YxdmlOTF9ORVJJTEdjcjBGNEl3Q1ZhMjZpVElPbk9sSmNvYjNZTmRmeEtDQlRGZzRBcENUaGhHUnZYMkVkLVFjY2VqdGVtV2RvUF91SjJUZTJmNHFpdENvSVYtQkdMX3czUExxTUlCa2w0LW9hZ25LSFR4VzMzSFA4LWlLUWw0anJR?oc=5",
+   "source": "The Business Times",
+   "date": "2026-12-24T09:42:00Z",
+   "score": 8,
+   "category": "Fed y tipos"
+  },
   {
    "id": "57874195b15fab",
    "title": "Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars",
@@ -50,6 +60,16 @@
    "date": "2026-12-24T09:23:10Z",
    "score": 7,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "e2b647cb209365",
+   "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
+   "source": "Investing.com",
+   "date": "2026-12-24T09:17:16Z",
+   "score": 5,
+   "category": "Macro"
   },
   {
    "id": "1a68412e977c05",
@@ -220,16 +240,6 @@
    "date": "2026-12-24T07:55:42Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "792c6d2d255deb",
-   "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0pSTG1QLU5WX3loMkh1NWhMZm9DYzZaTVhPbTZRTE5tWUpMci1YLVZvVWNvVDhxcFpfZ3o1dHJnMWhVWEU3YWk5UmtqTEhKa1E1QmVwLVY1Rm90OHJaM1Y4YThoU1BGNVlqRGZXR3h5ajJFYXVzNW9ZUjhyam94R1Z4bXY?oc=5",
-   "source": "CryptoRank",
-   "date": "2026-12-24T07:54:35Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "699cd0be554877",
@@ -862,16 +872,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "e7dceca912e0e0",
-   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSTVXSUF0ZzlPU1FXZDhEQ1RwdGVvS0hDcG1iOHFCRkdSSkVkWXExNGpVUm1jUEJTUlFGdzVtU29Jb3kwMnRWNjU5SzlDRFJMYVhHMERINU5RbzM0S0swT0I2RS1sdGR2RTFfX2V5MmVodUNpa3BuYUNSdzdnTnFHMkFNaFdTRGgzX0o2UW80OUJTb0d2LVRCM2pHQ0h5Q0MtMUhtWXNIZE5UczVlMzZNck1XZGRxTDFjUkdvX0V3X2c3b184akVLZFo5eUxJTmZYV09OTlM5TzRmNXhXNGVidld0Q1lHMHl3a3FUUjRQR3JiV1RfX2FfUy1Temh5akFlaFJjYldMZUg0eGlnNUdfV2docUcwc2FNSGdjcA?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-24T03:01:49Z",
-   "score": 8,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "bc68ff6eb55f85",
    "title": "Trump lashes out at the Federal Reserve again, calling it the biggest problem in the US and labeling rate hikes as absurd.",
    "summary": "",
@@ -880,6 +880,16 @@
    "date": "2026-12-24T03:01:47Z",
    "score": 5,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "e7dceca912e0e0",
+   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQX2lZaWRPY0pvdWZGRGR6VHNHc0psNE5BZ1YwRXhvcjExVzRPMGlEbjV6QjZfejUtQmVLQzV3WjJzYnpXbVBrYlBsNVZ1QzVjUkpWQzc0ZmFaczhYSnZBOFhTUmVEd29QN2VSUXpwQW1aZHpSTkY4RUdib2FTTFZCakZrMFFERWNqMXFWVXF1Wkx0S3RhV3NHYURZQkRrdUZURjB3bXlaTEVkZEMzWUtiY2hSWnNXYmpIQVJhZmdJa2I1QTNRai1DS3BLN0ZyZnpHbkstVDVmaFd6OFZyampLeDltLXlRa1ZRbENtMW5kWG4tWVY5VGo3cnVtX0l3WlByQ3JMbk04OUpiYV9EdWJyUzA3SlZkdFZDVy1laXZ3?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-24T03:01:00Z",
+   "score": 8,
+   "category": "Tecnológicas"
   },
   {
    "id": "4c80a768d6d46c",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-24T01:36:00Z",
    "score": 8,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "45c62b96e642eb",
-   "title": "World News December 24: US and China maintain tariffs for another 6 months; United Nations selects interim leader.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLVVfbkhuVVM0UkY5R0ZmSTBhRlkzN3FLNVFCTE5JTEp2Ri1TeGZZM1RFd2VldndNejh3Y3FuWC11ajQ2cW5GX0RsZ0Jhc2JtNVR0ZXlJZkZkcUUyUW13OTRwT051Zk93X2F6dURqNlZIQ3VLZ1N4cldZcnVrZXZKVGpxVTZKY2FmUEstS0dTeWxEM2dMcGNQS0M5dHRTOHJjRExubUJDd0F5UVJFRWFVRGVxR1pHTGJleUItT29SbkZHNFh4Nnc0dA?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-24T01:35:12Z",
-   "score": 5,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
