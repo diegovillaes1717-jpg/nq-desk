@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:07:49Z",
+ "updated_at": "2026-12-24T23:12:38Z",
  "items": [
   {
    "id": "cf5656536febaa",
@@ -22,16 +22,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "bd9e22e8fb6172",
-   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzhmRVdJbExiVVFkUGRxWGhoRDBvaFBKR2FucThVclBNTVl1b1pTTjZSTXRBX09Wczh0VWE0OFhBVHJQcmNIcFpHTTVGTFdYSUtmVUd3LVZzVWFCb0ZxWWxfT094SFhHYU5zX0JoWXIzUVh1ZExQYkpZVF9CWjV4YmhUSTJtbUJpcHROQzdUSUhIbEkyRTR4aHNfcFNKdzBqMnNRMUZSb01pRmlTT0w2bGdXQzhRTFkyYVdrekZB?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-24T22:24:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "b1ffa8cf5472d4",
    "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
    "summary": "",
@@ -42,16 +32,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "8891fe27ebe6fe",
-   "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaTBCcjM3QTlQZ2FjWU1veFl5dlN5MGExdjQ2azdJU0I4di1sOTNJTG1JcF9aVDl6VUVXaER2cjVDRndMSTJ6UnRCdFVQOW01TTN2WVBYcno?oc=5",
-   "source": "Cryptonews.net",
-   "date": "2026-12-24T22:15:02Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "a42fa00d5dbe60",
    "title": "Nasdaq 100 and S&P500: Tech Stocks Rise as China Trade Truce Eases Fears",
    "summary": "",
@@ -59,6 +39,16 @@
    "source": "FXEmpire",
    "date": "2026-12-24T22:06:12Z",
    "score": 12,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "bd9e22e8fb6172",
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOFlCTDZFWUo5LVByMy11VnBmZzU1elMyQWFSdkU4c2NVZzRwSmFobG9pNnkxS0pycTNzNWNVb0cycHZ1NlBmcVg1TXRySmJJUl91U1dOWnlBSFVTeEctYlVvNE5LZTVuWVUxbl9PUXNBWlFUVndoekZOMXI3VVpyLUlGWVpVR1J0T0xRQUQ4VHRBY2NXUk5YaDEzNkpxUlRjbDlfVzZITWdfZm5fVGQtN1hXOU4teHFQYkxKZllUelhSa25UNTZvN3laVmp3WGM5bGNGZGdCN1FCR3otYm5PNnItVUREem5HNHZsS3hpMkZGWUhYVHljaFFpMW8wMmRV?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-24T22:04:47Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -180,6 +170,16 @@
    "date": "2026-12-24T21:03:00Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "8891fe27ebe6fe",
+   "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVRHcTlEempOYnJzV01mMXBoS0plcDdQYVZGUGdieWl3WHZNN0t4d010a0Mzc1hhTEFKOUVTdktzSjlzcjR2Q3NzZE95V0dCbl9QaDBnSXVyQkhpYldlX3FUTFBpNTViSlNrUHZpSHNrVEx5VWlxcm5vOG1RaGJtdnVGWWNyMWJtVWx3a2h6em9keERk?oc=5",
+   "source": "Bitcoin News",
+   "date": "2026-12-24T21:02:52Z",
+   "score": 7,
+   "category": "Fed y tipos"
   },
   {
    "id": "88830e309c472a",
@@ -802,6 +802,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "4734f1b1f066eb",
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-24T16:33:27Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "362169466d940f",
    "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
    "summary": "",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-24T15:06:10Z",
    "score": 9,
    "category": "Macro"
-  },
-  {
-   "id": "488e352540fe25",
-   "title": "SpaceX Stock (SPCX): Could It Be the Next Nvidia? A Top Sequoia Investor Thinks So.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeXp2amRQQTVKdlk4ZUM2LVhqWEtTQ3BDS2plSlZ2cEJINWRXVVBKWFRMSFVDbjZ2SllqcU9nUm8wWm5lcWkwdlhBT1Bnb0tTUGFKcDc1c3h5NHBOaG82akFnTDk5dWVYQTNYOEFfT3l5VlFhd3A1ZjZrMFhLMjZ6V28yZ3VsRW9IMU1FbDJLWm5CcTlqU2RTYlFtMVZ2Skl1SC1jZHQ2cFJKc1NfdnNBQUhlRzR6UG8yODZKY0hn?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-24T15:04:02Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
