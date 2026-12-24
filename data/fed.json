@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:17:52Z",
+ "updated_at": "2026-12-24T16:22:36Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,55 +323,55 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés en un cuarto de punto hasta el rango de 4-4,25% debido a una inflación persistente y un crecimiento económico firme. Los oficiales recalcan que priorizan bajar la inflación, aunque vigilan de cerca la evolución del empleo y la inversión tecnológica.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico fuerte. Los miembros de la Fed muestran preocupación por las presiones inflacionarias continuas y señalan que vigilarán de cerca la evolución de la economía y el gasto en inversión tecnológica.",
   "tono": "Halcón",
-  "tono_explicacion": "Tipos más altos durante más tiempo y endurecimiento adicional de la política monetaria, lo cual suele pesar negativamente en las valoraciones de las tecnológicas del NQ.",
+  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Solidez económica en Arkansas",
-    "resumen": "Se destacó un mercado laboral fuerte en Arkansas con un desempleo bajo y condiciones bancarias estables.",
+    "titulo": "Resumen condiciones económicas en Arkansas",
+    "resumen": "La vicepresidenta de supervisión repasó la solidez de la economía local, el empleo y el sector bancario comunitario.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Subida de tipos y enfoque en inflación",
-    "resumen": "Se confirmó la reciente subida de tipos de 1/4 de punto al 4-4,25% y se insistió en que la prioridad sigue siendo combatir la persistencia de la inflación.",
+    "titulo": "Perspectivas económicas y política monetaria",
+    "resumen": "Destacó que la Fed subió los tipos 1/4 de punto en la reunión de diciembre y advirtió que la inflación sigue siendo elevada y persistente.",
     "impacto": "Alto"
    },
    {
     "fecha": "15 dic",
     "quien": "Bowman",
-    "titulo": "Modernización regulatoria financiera",
-    "resumen": "Intervención sobre la modernización de la supervisión y regulación financiera para preservar la estabilidad económica.",
+    "titulo": "Observaciones sobre modernización regulatoria",
+    "resumen": "Participó en un evento virtual sobre la modernización de la supervisión y regulación financiera internacional.",
     "impacto": "Bajo"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Reformas de capital y supervisión bancaria",
-    "resumen": "Actualización ante el Senado sobre la finalización de reformas de capital y el apoyo normativo a la banca comunitaria.",
+    "titulo": "Testimonio sobre supervisión y regulación",
+    "resumen": "Actualizó al Senado sobre los avances en la reforma de capital de Basilea III, pruebas de estrés y apoyo a la banca comunitaria.",
     "impacto": "Medio"
+   },
+   {
+    "fecha": "11 dic",
+    "quien": "Cook",
+    "titulo": "Mejora continua en el análisis de estabilidad financiera",
+    "resumen": "Discurso enfocado en la evolución y mejora de las herramientas de análisis de riesgos financieros.",
+    "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado de política monetaria y proyecciones",
-    "resumen": "La Reserva Federal publicó su decisión oficial sobre tipos y las proyecciones económicas actualizadas de diciembre.",
+    "titulo": "Comunicado y proyecciones de política monetaria",
+    "resumen": "La Reserva Federal publicó su comunicado oficial y las nuevas proyecciones económicas de la reunión de diciembre.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "FOMC",
-    "titulo": "Actas de reuniones de descuento",
-    "resumen": "Publicación de las actas de las reuniones sobre la tasa de descuento de finales de octubre.",
-    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Evolución de los datos de inflación y el impacto de la inversión tecnológica en la economía.",
+  "que_vigilar": "Próximos datos de inflación y discursos de miembros del FOMC para evaluar la senda de los tipos de interés.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-23T16:19:54Z"
+  "generated_at": "2026-12-24T16:22:43Z"
  }
 }
