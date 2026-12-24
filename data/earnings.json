@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Las grandes tecnológicas han superado en su mayoría las expectativas de beneficio en sus últimas presentaciones, mostrando fortaleza fundamental. Sin embargo, el mercado ha reaccionado con volatilidad inicial y correcciones en nombres clave como Nvidia, frente a fuertes subidas en firmas de semiconductores como Broadcom o valores de consumo como Costco.",
+  "resumen": "Los resultados recientes de las grandes tecnológicas han mostrado un tono mixto con sólidos beneficios en gigantes como Nvidia y Costco, impulsando el apetito por el riesgo en el Nasdaq. Sin embargo, algunas presentaciones pasadas con fuertes caídas en beneficios han generado cautela selectiva entre los traders de futuros.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron Technology (MU)",
-    "titulo": "Supera previsiones y anuncia recompra de acciones",
-    "resumen": "Presentó un BPA real de 39.93 frente al 38.44 estimado (sorpresa del +3.9%). Los resultados fueron respaldados por atractivas recompras de acciones y acuerdos comerciales con Apple.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "Costco (COST)",
-    "titulo": "Sólido beneficio con salto del 26%",
-    "resumen": "Reportó un BPA de 5.66 frente a los 4.94 estimados, superando las previsiones en un 14.5%. El aumento del 26% en sus ganancias confirmó un buen comportamiento del consumo.",
-    "resultado": "Supera",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Broadcom (AVGO)",
-    "titulo": "Batida de estimaciones y rally posterior",
-    "resumen": "Superó previsiones con un BPA de 3.91 frente al 3.83 estimado (+2.1%). Tras el informe, la acción llegó a registrar un rally del 20%.",
+    "empresa": "MU",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Presentó un BPA real de 39.93 superando lo estimado, apoyado en recompras y optimismo en el sector.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe (ADBE)",
-    "titulo": "Cumple ajustadamente con el consenso",
-    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 proyectados (+0.8% de sorpresa). Cifras sólidas pero sin grandes sorpresas para el mercado.",
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Reportó un fuerte BPA real de 5.66 frente a los 4.94 estimados, generando gran interés en el mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe cumple con creces",
+    "resumen": "Obtuvo un BPA real de 6.38 superando ligeramente las previsiones del consenso de analistas.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom mantiene el tipo",
+    "resumen": "Registró un BPA real de 3.91 superando el estimado de 3.82, impulsando un rally posterior en sus acciones.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
     "fecha": "17 nov",
-    "empresa": "Nvidia (NVDA)",
-    "titulo": "Batió estimaciones entre fuerte volatilidad",
-    "resumen": "Reportó un BPA de 2.68 frente al 2.48 estimado (+8.3%). La acción cayó un 18.3% tras presentar, aunque posteriormente reaccionó con alzas históricas en una sola sesión.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia bate pronósticos",
+    "resumen": "Presentó un sólido BPA real de 2.68 batiendo el 2.47 esperado, aunque la acción ha experimentado volatilidad desde entonces.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados relevantes comienzan el 21 de enero con Netflix, seguidos a finales de mes por Microsoft, Meta y Tesla el 27 de enero, y Apple el 28 de enero.",
-  "que_vigilar": "Habrá que vigilar la presión de los crecientes costes en IA sobre los márgenes de Meta y la capacidad de Nvidia para sostener sus altas valoraciones tras los recientes avances.",
-  "sig": "bc3daf843aa899",
-  "generated_at": "2026-12-23T23:51:18Z"
+  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 ene y el bloque fuerte de tecnológicas a finales de enero.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos por IA y los costes operativos en las próximas presentaciones de Meta y Microsoft.",
+  "sig": "98bda9fd9d38e5",
+  "generated_at": "2026-12-24T02:52:34Z"
  },
  "updated_at": "2026-12-24T02:18:41Z"
 }
