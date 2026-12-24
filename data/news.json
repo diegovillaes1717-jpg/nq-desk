@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T12:39:18Z",
+ "updated_at": "2026-12-24T12:44:02Z",
  "items": [
   {
    "id": "5cb0975941281b",
@@ -20,16 +20,6 @@
    "date": "2026-12-24T12:33:00Z",
    "score": 7,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "5bf39b0058bce8",
-   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczJFX2dSZGs3a3dmWHp4d0NtVmMzcld0TU1sdkluMEhSOTYwblRVV1dhX2pBTXA3VHNobExzck15NlV0WEE1TVFudzU4THVnQXpWU3NWV0dxa0tMSW1oN00wYzVDY29SbXNDdnJIQmVkTXFzVnlfMzRfUFFBRFk5cF96cUNxNm8tRmlVWGFaRDZRRWM?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-24T12:20:00Z",
-   "score": 3,
-   "category": "Tecnológicas"
   },
   {
    "id": "0808a446e82357",
@@ -89,6 +79,16 @@
    "source": "TipRanks",
    "date": "2026-12-24T12:04:46Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "5bf39b0058bce8",
+   "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc3BidW9TR3ZXNk02eEptam5hUmFsaG1MTElTeHVOQjFwRHh1cjJmelF1Y3I4RmtSV0JyeWg0anRwYnZ0Mkd4aEw0QVJmcWJWMUhjY1JPa3VkYnRlYUVRV2l5dGpJUkI5YjVvdkdDVl9Xd1ZFQkhnNVk3YzNEUk55WHpvY05NZmlxUGJGVXI3TkV3REY1WnVlYkJNZnJuM0hoektaZTJkNUdtN3VMMF9YSUtKYw?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-24T12:00:02Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -375,8 +375,8 @@
    "id": "83042c6779067b",
    "title": "Trump says the Fed is a bigger problem than China in interest rates rant",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9idS16QlVJR0xTWUpUUUZPSzhWM3puWU5BeFdCbFRMWnJrMW9yYWZGcG5zazQwRmRfaDlQNi0xczl4Z3cyY2kyMzVPcEc0MnZPT3NwOWZPaXQtLUlGQTJrSlhiZ09LWkUwdllJWEYxRDVjZ0JxcmVuUU1n?oc=5",
-   "source": "Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WHF6Qk9rTkl5TlF5b1RvTGZkVEJUVWxnR2tQMm41Y3NvZjFxOTQ3aWsyTWhNQk1PdDZWeDdYUURfWWVrQnhUaF9OY092TXFOZ0Rxd0RPbDh1NjUzTFVrbTl0NWg3NFpMU3JmQ3dqQ2RLSjkwdE9lVmZR?oc=5",
+   "source": "Yahoo News Singapore",
    "date": "2026-12-24T09:52:08Z",
    "score": 7,
    "category": "Fed y tipos"
@@ -682,16 +682,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "792c6d2d255deb",
-   "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0pSTG1QLU5WX3loMkh1NWhMZm9DYzZaTVhPbTZRTE5tWUpMci1YLVZvVWNvVDhxcFpfZ3o1dHJnMWhVWEU3YWk5UmtqTEhKa1E1QmVwLVY1Rm90OHJaM1Y4YThoU1BGNVlqRGZXR3h5ajJFYXVzNW9ZUjhyam94R1Z4bXY?oc=5",
-   "source": "CryptoRank",
-   "date": "2026-12-24T07:54:35Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "699cd0be554877",
    "title": "Freedom Holding Advances Kazakhstan AI Development With $400 Mln Nvidia Equipment Order",
    "summary": "",
@@ -820,6 +810,16 @@
    "date": "2026-12-24T06:57:20Z",
    "score": 5,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "792c6d2d255deb",
+   "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94NnQtS0k3QnNXVU10UUJYSjhWdDFoQ0VRZWpaaG51ODNPOWF6bXVNclotdlpXNGpXeE5QNlFDVkxSS1ZFYXNHcjBtWWtVVDVac3JrR2RpVlJzSW9hSUIyUXhVYWhIbXRnR0tudWlmRFFpdw?oc=5",
+   "source": "BeInCrypto",
+   "date": "2026-12-24T06:42:44Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "c8b9ef21466286",
