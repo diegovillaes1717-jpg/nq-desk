@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:17:42Z",
+ "updated_at": "2026-12-24T11:22:28Z",
  "items": [
   {
    "id": "6114150b3f1057",
@@ -70,6 +70,16 @@
    "date": "2026-12-24T10:26:01Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "47fc3e87eb33b2",
+   "title": "U.S. Treasury Yields Decline Following Mixed Wholesale Price Data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3lGU1JPY1JHd3JVc2Q4dDM0RXJ1UUR5WmYxS0VkNWlJaVVscXpCUy1ZTXFQczJEZnBkTEhtUF9Yc2R4S3VaRWFocFhBcDI3ZE9OSTByVUl5TmcydVRKcXdGUUFIdU9fOXRPRUtDdlN3aEtIY3ctNjMyem1MWXhtSGFNUlRFVTdCc0JUeUhHU3VoSHA3c25MTjV1TXlJa0pwOE1tbjVvWjBDb3lYN2hiUEV6NUg?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-24T10:18:52Z",
+   "score": 3,
+   "category": "Fed y tipos"
   },
   {
    "id": "a9fd8c41c5d389",
@@ -312,6 +322,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "d73e49cbf2ed09",
+   "title": "Nasdaq 100 Forecast: NDX set for weekly fall as AI financing worries hit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEtHWk83WHRPcWhqSXdDOE10d3JpNVQ3U0trZ2tIdHRRRmUwd2gzd29OS3JoeHpTMDYzSGJKZW1xdUttclhTTWFFUUtpNkxfOGZtalRxN2ZCVVVSejY1OG1DLUhqNlN6bk1MQXVqUkpkMk9KWlE5eTN5WlAzc09aVU5PVXZ1Wk8wYWsyZDVMNDI5Uk9HR0VoTE1WWFhYdk9pZzdvangwbDA3TnhFLXcwTXU1SnJBSzVmRFE?oc=5",
+   "source": "Forex.com",
+   "date": "2026-12-24T08:57:27Z",
+   "score": 7,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "324e3af80364d5",
    "title": "U.S. Treasury yields edge lower as inflation tops forecasts",
    "summary": "",
@@ -319,6 +339,16 @@
    "source": "Traders Union",
    "date": "2026-12-24T08:54:30Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "b1a49b09ba0835",
+   "title": "Treasury Yields Fall, Eurozone Yields Steady After U.S.-China Trade Truce",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVDloMW15Q3hSZjRZSzlpUzFSTGRGLVVXYXFTQ2NPVzhmTTNoLUFGanQ3WEJndDVvTFFFUjhqV0hzM0dFU0JFWFJqZHpIOUl2ZzRrLW9vcHBxNDc4WkxNN002bzJPUlVTMnlhRmVVby1WdjlGMXNsU0l0RWg2dXM4NGJGUUgwVVRWb1c2RkFQalN5cEtCYUQzYjJxcVdMQnZvTHdtdEhKSy1xWVJRbGpuSHVtUTU4NktPajNtejB1TUlGZw?oc=5",
+   "source": "marketscreener.com",
+   "date": "2026-12-24T08:48:13Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -372,16 +402,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "d73e49cbf2ed09",
-   "title": "Nasdaq 100 Forecast: NDX set for weekly fall as AI financing worries hit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHN5a3hFUGlDaW53dFA3b0M3cnI3aWExQlkwU1ZDRlRORERaOTRGN1ZuSGc3V0xuSVYzbEZJaFhEeWhTVkN4ZWJkUlR4RG1HWlA2WWVhX2dvcG9HZG1MMXpzZGZtN0I5LThGaWdielhzTnNoS2dsUnhFVHJhQXZPX3hwdm9yU0pDaWJIQTQyR0JJbnBZSDFiVzNrcURkc2hReUwzRG5BVFpoSERWX0ZPT0s1eEN4TzYyWXc?oc=5",
-   "source": "Forex.com",
-   "date": "2026-12-24T08:32:34Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "0f2de0020d4ceb",
    "title": "Treasury yields move lower as investors weigh the state of the economy",
    "summary": "",
@@ -420,16 +440,6 @@
    "date": "2026-12-24T08:11:53Z",
    "score": 8,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "b51f734bb2a6fa",
-   "title": "U.S., China Agree to Extend Pause on Trade War For 6 Months: U.S. Officials - Malaysia-China Insight",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelJBdFdpR09LQ19IVzkzV1pjYlhRQVQwRkJGSG5lcTN5dVlSWFVuU1lyX0FoNTctSmh3U3lWM0VzX1hrbVgyU29HSktvTENNelBkdnJ2OHQtNVMwUGtaN2UxS0Rnc0VNemJGR2JzM0ZIblVhQmNzQk1Nd2Y3X0plZG5DcVl3SGJzTXZjNkNtbmpWRTdobkVOU0FGME1Qd2lldGtOZVV6Q0U?oc=5",
-   "source": "Google News",
-   "date": "2026-12-24T08:04:31Z",
-   "score": 5,
-   "category": "Geopolítica y aranceles"
   },
   {
    "id": "59ef12a7fad5ec",
@@ -580,6 +590,16 @@
    "date": "2026-12-24T06:58:15Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "b51f734bb2a6fa",
+   "title": "U.S., China agree to extend pause on trade war for 6 months: U.S. officials",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IT2ZqQWVrMU1seWthSDI0em5rSTNNd0xaekJYMjRTTG52SWtaRXJxcUNJaUVSRWFRbWhYY0JZWEItUWVwMW5SUS03ZVM5NFE5UmV2MzFrbVJCUQ?oc=5",
+   "source": "Japan Wire by Kyodo News",
+   "date": "2026-12-24T06:57:20Z",
+   "score": 5,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "c8b9ef21466286",
@@ -1180,26 +1200,6 @@
    "date": "2026-12-24T02:49:36Z",
    "score": 10,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "892798b7fc6245",
-   "title": "【TMGM Financial Recap】Gold Rebounds Despite Persistent PCE Inflation, Strong US Dollar and Treasury Yields, but Beware of a False Christmas Rally!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXpjQ2xFaW16US1nSGFFZ2xCYlVNMS1CYkFWR2ZZTlZHWnVhVWxWeXJDdFpSd1NOWXlPNnhialdCV0JhWkhlTWo5cnVMazcyN3lzZGVOZ3BwNnBfbWdGV3JxaklIWDd5WTJubVNZUWdJc25XMkFjVUxrTXg1ODluT0xuSHhzaWs2bWdia1Bidw?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-12-24T02:49:19Z",
-   "score": 10,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "0bda2da9eb490c",
-   "title": "Trump’s trade war is about to boomerang as new clash with China looms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGJGQVd2SUdUeTFSWWRZdExoQTNzc2MxWGhpUEZxcHZEbHBPU0twUWpQQXZZZExWSUFjLWNvRmVJWXlaRnVua3hMY3JlcEY0X1RtRDB5dDJUTFpyaUtvT3B4WWc3SlZicGtqZlhCME9LQU9yWmVuZlRhYTBwa19DUlZzZnoxWldyWFk2a2s0V3dvUHZrOHVEVXRyLXdaTGhWT2VPVkZuZWN6N3dMOUNUUDZCZGppM3p3cFdkOFNySGpxd1JzOC1pQWk2SVRicDA?oc=5",
-   "source": "SMH.com.au",
-   "date": "2026-12-24T02:44:43Z",
-   "score": 6,
-   "category": "Geopolítica y aranceles"
   }
  ]
 }
