@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:25:04Z",
+ "updated_at": "2026-12-25T16:35:18Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,55 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico fuerte. Los miembros de la Fed muestran preocupación por las presiones inflacionarias continuas y señalan que vigilarán de cerca la evolución de la economía y el gasto en inversión tecnológica.",
+  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto debido a que la inflación sigue elevada y persistente. Los miembros de la Fed recalcan que bajar la inflación sigue siendo la máxima prioridad ante un crecimiento económico fuerte.",
   "tono": "Halcón",
-  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
+  "tono_explicacion": "Tipos más altos durante más tiempo y subidas adicionales encarecen el endeudamiento y reducen las valoraciones de las tecnológicas, lo que suele presionar a la baja al Nasdaq 100.",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Resumen condiciones económicas en Arkansas",
-    "resumen": "La vicepresidenta de supervisión repasó la solidez de la economía local, el empleo y el sector bancario comunitario.",
+    "titulo": "Resistencia en la economía de Arkansas",
+    "resumen": "Destacó la fortaleza del mercado laboral y la baja tasa de desempleo en Arkansas frente a la media nacional.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas económicas y política monetaria",
-    "resumen": "Destacó que la Fed subió los tipos 1/4 de punto en la reunión de diciembre y advirtió que la inflación sigue siendo elevada y persistente.",
+    "titulo": "Justificación de la subida de tipos",
+    "resumen": "Explicó que apoyó la subida de un cuarto de punto en la última reunión del FOMC porque la inflación persiste y requiere atención.",
     "impacto": "Alto"
    },
    {
     "fecha": "15 dic",
     "quien": "Bowman",
-    "titulo": "Observaciones sobre modernización regulatoria",
-    "resumen": "Participó en un evento virtual sobre la modernización de la supervisión y regulación financiera internacional.",
+    "titulo": "Modernización de la supervisión financiera",
+    "resumen": "Participó en un evento sobre la modernización regulatoria y supervisión para preservar la estabilidad financiera.",
     "impacto": "Bajo"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión y regulación",
-    "resumen": "Actualizó al Senado sobre los avances en la reforma de capital de Basilea III, pruebas de estrés y apoyo a la banca comunitaria.",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "11 dic",
-    "quien": "Cook",
-    "titulo": "Mejora continua en el análisis de estabilidad financiera",
-    "resumen": "Discurso enfocado en la evolución y mejora de las herramientas de análisis de riesgos financieros.",
+    "titulo": "Reformas de capital y regulación bancaria",
+    "resumen": "Actualizó al Senado sobre las nuevas reformas de capital, pruebas de estrés y el apoyo a la banca comunitaria.",
     "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado y proyecciones de política monetaria",
-    "resumen": "La Reserva Federal publicó su comunicado oficial y las nuevas proyecciones económicas de la reunión de diciembre.",
+    "titulo": "Subida de tipos de interés",
+    "resumen": "El Comité votó a favor de elevar el rango objetivo de los fondos federales hasta el 4-4,25%.",
     "impacto": "Alto"
    }
   ],
-  "que_vigilar": "Próximos datos de inflación y discursos de miembros del FOMC para evaluar la senda de los tipos de interés.",
+  "que_vigilar": "Evolución de los próximos datos de inflación y la reacción de la Fed ante los precios energéticos y el gasto en superinteligencia.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-24T16:22:43Z"
+  "generated_at": "2026-12-25T16:35:24Z"
  }
 }
