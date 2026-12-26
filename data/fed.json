@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:35:22Z",
+ "updated_at": "2026-12-26T16:40:04Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,48 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha decidido subir los tipos de interés un cuarto de punto debido a que la inflación sigue elevada y persistente. Los miembros de la Fed recalcan que bajar la inflación sigue siendo la máxima prioridad ante un crecimiento económico fuerte.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés en un cuarto de punto en su reunión de diciembre, situándolos entre el 4% y el 4,25%, debido a que la inflación sigue siendo elevada y persistente. Los funcionarios destacan que la economía y el empleo muestran fortaleza, impulsados por la inversión tecnológica, pero mantienen un enfoque estricto en controlar las presiones de precios.",
   "tono": "Halcón",
-  "tono_explicacion": "Tipos más altos durante más tiempo y subidas adicionales encarecen el endeudamiento y reducen las valoraciones de las tecnológicas, lo que suele presionar a la baja al Nasdaq 100.",
+  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Resistencia en la economía de Arkansas",
-    "resumen": "Destacó la fortaleza del mercado laboral y la baja tasa de desempleo en Arkansas frente a la media nacional.",
+    "titulo": "Condiciones económicas en Arkansas",
+    "resumen": "La vicepresidenta de supervisión destacó la solidez de la economía local, el crecimiento del empleo y la fortaleza del sector bancario comunitario.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Justificación de la subida de tipos",
-    "resumen": "Explicó que apoyó la subida de un cuarto de punto en la última reunión del FOMC porque la inflación persiste y requiere atención.",
+    "titulo": "Perspectivas de política monetaria y subida de tipos",
+    "resumen": "Explicó que apoyó la subida de tipos de 1/4 de punto en la reunión del FOMC de diciembre debido a una inflación persistente y un mercado laboral fuerte.",
     "impacto": "Alto"
    },
    {
     "fecha": "15 dic",
     "quien": "Bowman",
-    "titulo": "Modernización de la supervisión financiera",
-    "resumen": "Participó en un evento sobre la modernización regulatoria y supervisión para preservar la estabilidad financiera.",
+    "titulo": "Modernización regulatoria y supervisión financiera",
+    "resumen": "Participó en un evento sobre la modernización de la supervisión y regulación financiera para preservar la estabilidad.",
     "impacto": "Bajo"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Reformas de capital y regulación bancaria",
-    "resumen": "Actualizó al Senado sobre las nuevas reformas de capital, pruebas de estrés y el apoyo a la banca comunitaria.",
-    "impacto": "Bajo"
+    "titulo": "Testimonio sobre supervisión bancaria y capital",
+    "resumen": "Actualizó al Senado sobre las reformas de capital de Basilea III, las pruebas de estrés y el apoyo a la banca comunitaria.",
+    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés",
-    "resumen": "El Comité votó a favor de elevar el rango objetivo de los fondos federales hasta el 4-4,25%.",
+    "titulo": "Declaración de política monetaria y proyecciones",
+    "resumen": "La Reserva Federal publicó su comunicado oficial de tipos y las proyecciones económicas actualizadas tras la reunión del FOMC.",
     "impacto": "Alto"
    }
   ],
-  "que_vigilar": "Evolución de los próximos datos de inflación y la reacción de la Fed ante los precios energéticos y el gasto en superinteligencia.",
+  "que_vigilar": "Evolución de la inflación y datos de inversión en tecnología para calibrar futuros movimientos de tipos.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-25T16:35:24Z"
+  "generated_at": "2026-12-26T16:40:07Z"
  }
 }
