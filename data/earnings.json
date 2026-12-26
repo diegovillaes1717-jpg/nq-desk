@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron un tono mixto con sólidas sorpresas alcistas en referentes como Nvidia y Micron, aunque el mercado ha reaccionado de forma selectiva ante los crecientes costes en inteligencia artificial. Esto ha generado una dinámica de negociación variable en los futuros del Nasdaq, priorizando la fortaleza en hardware frente a las dudas en márgenes de otras megacaps.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un tono mixto con sólidas sorpresas positivas en gigantes de semiconductores como Nvidia y Micron, pero notables tropiezos en beneficios de otras grandes como Meta y Alphabet. El mercado ha premiado la fortaleza en inteligencia artificial, generando alta volatilidad en los futuros del Nasdaq.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera con fuerza",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las expectativas en un 3.9% y manteniendo el impulso alcista.",
+    "empresa": "Micron",
+    "titulo": "Micron bate expectativas",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones y mostrando un impacto positivo en el sector.",
     "resultado": "Supera",
-    "impacto": "Alto"
+    "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "COST",
+    "empresa": "Costco",
     "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un BPA real de 5.66 batiendo holgadamente la estimación de 4.94, lo que supone una gran sorpresa del 14.5%.",
+    "resumen": "Reportó un BPA real de 5.66 superando ampliamente los 4.94 estimados, impulsando la confianza del mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "ADBE",
+    "fecha": "9 dic",
+    "empresa": "Adobe",
     "titulo": "Adobe cumple estimaciones",
-    "resumen": "El BPA real se situó en 6.38 superando por muy poco el 6.32 previsto, mostrando un resultado prácticamente en línea.",
-    "resultado": "En línea",
+    "resumen": "Registró un BPA real de 6.38 frente a los 6.33 esperados, manteniendo la estabilidad en la acción.",
+    "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom mantiene el tipo",
-    "resumen": "Obtuvo un BPA real de 3.91 superando levemente el estimado de 3.82, consolidando la confianza en el sector de chips.",
+    "fecha": "9 dic",
+    "empresa": "Broadcom",
+    "titulo": "Broadcom en línea con lo previsto",
+    "resumen": "Presentó un BPA real de 3.91 superando ligeramente los 3.83 estimados, con buena acogida en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "NVDA",
-    "titulo": "Nvidia bate expectativas",
-    "resumen": "Reportó un BPA real de 2.68 frente a los 2.47 previstos, logrando una sólida sorpresa del 8.3% que impulsó con fuerza al sector.",
+    "empresa": "Nvidia",
+    "titulo": "Nvidia supera con solidez",
+    "resumen": "Anotó un BPA real de 2.68 frente a los 2.48 estimados, reafirmando el liderazgo en IA y provocando fuertes compras en el Nasdaq.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 ene y se extenderán con ASML, Microsoft y Meta el 27 ene.",
-  "que_vigilar": "Vigilar de cerca cómo los crecientes costes en infraestructura de inteligencia artificial están impactando en los márgenes de beneficio de las grandes tecnológicas.",
-  "sig": "8ddcc72336d2c9",
-  "generated_at": "2026-12-26T00:25:05Z"
+  "proximos": "Los próximos resultados clave comenzarán con Netflix el 21 ene y una fuerte concentración de grandes el 27 ene con ASML, Meta, Microsoft y Tesla.",
+  "que_vigilar": "Vigilar de cerca el coste de la inteligencia artificial y su impacto real en los márgenes de beneficio de las grandes tecnológicas en la próxima temporada.",
+  "sig": "17b9fb71092209",
+  "generated_at": "2026-12-26T03:29:08Z"
  },
  "updated_at": "2026-12-26T02:41:52Z"
 }
