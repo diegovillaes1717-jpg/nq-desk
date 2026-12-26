@@ -2,34 +2,104 @@
  "edition_key": "2026-12-26-semanal",
  "edition": "semanal",
  "edition_name": "Resumen de la semana",
- "generated_at": "2026-12-26T09:00:34Z",
+ "generated_at": "2026-12-26T09:05:21Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30.",
-  "resumen": "Resumen automático sin IA: añade la clave gratuita de Gemini para recibir el periódico redactado en español.",
-  "tono": "",
-  "tono_motivo": "",
-  "claves": [],
-  "secciones": [
+  "titular": "El Nasdaq 100 cierra al alza impulsado por el repunte tecnológico a pesar de las presiones de la inflación",
+  "en_pocas_palabras": [
+   "El Nasdaq 100 subió con fuerza durante la semana pasada gracias a un rebote en las acciones tecnológicas y del sector de chips.",
+   "La inflación se mantiene alta y por encima del objetivo del banco central, lo que genera dudas sobre los tipos de interés, el precio del dinero.",
+   "El índice de precios PCE subyacente, una medida clave que vigila la Reserva Federal para ver la evolución de los precios, cumplió con lo previsto en el 0,2%.",
+   "Además, la tensión geopolítica por los controles a la exportación de chips y las dudas sobre las decisiones de la Reserva Federal marcan el rumbo del mercado."
+  ],
+  "resumen": "El NQ cerró la semana con ganancias del 3,29% apoyado por el sector tecnológico, a pesar de que la persistente inflación y las expectativas sobre los tipos de interés mantienen la tensión en los mercados.",
+  "tono": "Mixto",
+  "tono_motivo": "Fuerte subida semanal del NQ y rebote tecnológico, pero con persistentes presiones inflacionarias y dudas sobre los tipos de interés.",
+  "claves": [
    {
-    "nombre": "Macro",
-    "puntos": [
+    "titulo": "Resistencia del Nasdaq 100",
+    "detalle": "El futuro del NQ subió un 3,29% en la semana, alcanzando los 28.272,5 puntos en un entorno de rebote tecnológico.",
+    "impacto": "Alto",
+    "links": [
      {
-      "texto": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30.",
-      "links": [
-       {
-        "title": "富途牛牛",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5"
-       }
-      ]
+      "title": "TV News Check",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUG1PRE1VelhXWXZfZWNZV2ktVFVfQVdmbEZxRlhxbi13V0ZIZk1ZZmY4dFR0MUFFOGMtN1FFR29tQWNKd3BqR3RabWdhWnktR0VVRzFqZVdkRVM2cW5MdGlQMmpQbVBXOTdPZU5PWEJwVVRKQXFtODdfZFlzWC1jRHRMMHJiMjRzRTR6VmRnUmpJZVU?oc=5"
      },
      {
-      "texto": "Year-end market update highlights tax deadlines, a Nasdaq-100 reshuffle and hotter-than-forecast core PCE.",
+      "title": "Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9reS11NHBqWjh1YmNzbjlvTTNEMjBORmZ5dnBsMHoxc1BOREZKN1R0U3RuaHNYVnlMaUlpelhYWlAtam5teDdnSE0yZk1YeFJnQ3VSWlJyRFVGVnVYM3NIRDRhQ2hPVy1V?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Datos de Inflación y PCE",
+    "detalle": "El indicador de inflación PCE subyacente m/m se situó en el 0,2%, cumpliendo con lo previsto, mientras la medida anual supera el objetivo de la Reserva Federal.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Griffin Daily News",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5"
+     },
+     {
+      "title": "Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzh2SzJtLXczcUw1RzBGX0Flb0hZeGN6MC1pLUhrSm5rWVdoMU5hdVljMGVDbzk4eDhvSHVYTEstajMxNThMWGZGT2dBQmQwelNVMTNveHlzdEtzUVZscC0tNnlNNFdBeUhvX2V0WWQxVW91Sm9pYjF4NEhIRVBGWFlZV0ZNR0F5?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Restricciones a los semiconductores",
+    "detalle": "Los controles a la exportación de chips por parte de EE. UU. y la respuesta de China mantienen la incertidumbre sobre las acciones de semiconductores.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1kNmlLRi00VlpfT3RscEJGS3dPbXZ5alFkYjU0enhKeDRWVlZaUTNKdnl5dy1DbWVqWkhWQTBxa0pKNjNvRE9WaGNrUjM0WlFVbmZHNXFXbHBOMGVpTTVxdXc0Mm1JX3ZWUnBNa2VESnVHUjdfdlM2QVFscm13WmU0TF9vSlRqa1VsdHFVOEpnMnNNcE5UdGFzM0ptRFBZVlFUYzV2a1hPYV9HSnR5UExKcU1qeU9XZkI5dnBONm9xYUltdXlmVllKOEhBZHFtZUFB0gHgAUFVX3lxTE15czUwMjVGWjFKNkRzQjhmODA1dzN3cjlkTkZydGtuVDg0b2s3X3lHSU9ZMGxfT2didzdleURLVWU2QzZ4UFlfQ2lyVlJ3bU9kYllqQjBpOGwwR2pEQzNBN2tOc3czNnFBWWEzMGszRDhid0oxY1pCWUl0NnlsUE50ZG5aZGlwTHRPVzRmSzJZaUJmTFNMVl9lSi1mSGdIdWRacm1MSlNWNXZ3MUFOZm8zU1NNejdlZDEtbm45cUdGQTFLODZITWM5RTUxakp4V3MwOGpnQno2MG9NeUktaGJx?oc=5"
+     },
+     {
+      "title": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYU11eDh6S09wNlpZeVc0M0lQTmFKbG9OMGtlVmt6X29VOUtWMXdGT21LcjA1b3BsZko1eXdLS2Nna28tMjhBVUZIZHZieE1fUTg0V0szZEh2WDUwZ1dILVJQNXVrUUptZV9XcU9wRmEyY04zU3JQZ1J4TmItcU5SbVRFWEl3UnNMdnN3TElBR3h3c2dzcGM1UHQwM25ld1FMUGgzb2kxVTQ5TE91b01kSW9TaGdyUTNLVnN4em9RV1FrMHJQN2xEUHRyTG1Sb1FmeXFCaXFrWm1XbWs?oc=5"
+     },
+     {
+      "title": "NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUpVNi1Bd2Izbk9kMlBLLTQtd2d1QnA5c3RES0N5NFBQVXNOZXB5WU9pb3FzSkVwWVAxd2s3VDBwc2NTUkI5R3pSU1dERE14VUhXZ3A1aVE5QWVKSHRzLV9nUmxENnd3Q3dHcG5UNEhXT3JaTlBtbmVNR3lIcXNrZ2ctck5BZmdzRW1qX21oMjdlZjJkOUJOSkpRbXc5RWFhWVJMdFlHNUIwWTdjWHRhQk5rSU9hSTRIbWljZTk2TEEyVHVHNTVrVEFSZTh5S2FWZWpZVlNMNjhlTzVwT1hpWVhPQjPSAeoBQVVfeXFMUHlDcFBNcDhnNkNCYnQ1Rjk2WnpZSTZWYjczRGUtNkxtMGE5NHg2OUZYR01BUjdLUGdwYS1SUGNaOURiam9Ga0NQNmV4TTRTN2lvWEtTekprYXFWcnVkaUVSY2ZocmhqMUNhZzdidlF1RW1FQ1dab0owb2ZwSC0tUVVNN2NKWktzRWRVVjcxMzZlUERRUE5XdDBEV3Q3Qk1jYlpOamE3YWxNZW0zbUNOaUlpVFRINUNxOFZfVnhuWXNfbW5CQWVMQ2p6UVZaNDVkZkVIVThESGxaYjN6ZXFWQVJfcGRvVXh0ZlV3?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Rendimiento de los bonos",
+    "detalle": "El bono estadounidense a 10 años (US10Y) se mantuvo sobre el nivel del 5,028%, vigilado de cerca por los inversores debido a su presión sobre las valoraciones.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWEM4RG5BcGRjWDM5SmFhVV80WDBhX01JRXNydk4zNmpaTktDWTlDZkVtSS1rYnB5QUJWbVZPRExaTElvb3cwR0pSSk5xTXhJaG9wdEZDdm1hdFpOMHQ4Rk1hczNfQXdZNnFFV3dPS1BzaHRYS0dyNEhuVUhJcWVGcm1VcnV1NG9VSHh6WmN2b0hGUTFHcTEtUFc4Qi1STnkwZ2xVLURSWTk2bmJzTXZmUS14WE5vOU9LcFl2NnhFZm83cUVYSkpFOThXcWN1X29yTExYdF9NWVhpMkhYT0xTMTZR0gHnAUFVX3lxTE9mSUNDSkpLTXA1ZUhrTVF5UDN3UkJrNHZobjJ4WWs2dHZUbXctbm90Sl93Nmw5d3FoZE9ULU5hOXExZmM4RXZFMTJiYnRvbXFaS29aamduQVdCRUl0NlN4elFSYTZHVDdac0NSeFR2RjBPNnhMb0lVVG9mRDBOOEhoT0psV2xoOHVNcGl5NUk4R05RcXBid3VPYjZSeFVBS1RfcFRQUWFFbFZUdko2am5VTXVJZXhHam5ZdTJrZDQ1bWNnbFAwM1otczhVQkRsQUMtQ3ZBUXR4NndORmplc3YzcS1fVDdXcw?oc=5"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5"
+     }
+    ]
+   }
+  ],
+  "secciones": [
+   {
+    "nombre": "Fed y tipos",
+    "puntos": [
+     {
+      "texto": "Las minutas de la Reserva Federal y las cifras de inflación mantienen la presión sobre el banco central ante la posibilidad de futuros movimientos en los tipos.",
       "links": [
        {
-        "title": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzh2SzJtLXczcUw1RzBGX0Flb0hZeGN6MC1pLUhrSm5rWVdoMU5hdVljMGVDbzk4eDhvSHVYTEstajMxNThMWGZGT2dBQmQwelNVMTNveHlzdEtzUVZscC0tNnlNNFdBeUhvX2V0WWQxVW91Sm9pYjF4NEhIRVBGWFlZV0ZNR0F5?oc=5"
+        "title": "Newsday",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjc2Vzg4NkdVTFNCclFXSlMtZ0gtbHJzNlY1aExrR0dKZUJlSkpSVGdCRU5PNHZBd2FxbW1Dd1JWd2pHNEJvQzZONXJPVUFXVFltOTRLbW5WcWhqdTA3SGo1cXZJVlRPeVlOM2k3MW5YWUZqWjRnZnc3TXc2aTZpejVqc2FrbWFvWHNOYWx3?oc=5"
+       },
+       {
+        "title": "Forex.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUczUTBwdVR5X0M0R1R2SjJCY0hiVWRpUVJDVGdDakFJNG93S1pOLV9fMlVGR0hGSXdCSnJnWDRGdVR5UjFmYXpqRl8yMlNsdG5ia01GLXBQd3dfakJPdlBnV3Bra0ZzakNQMUZSbXlrdzZ0OVdyYWNLOVdzNUtMX2lUMEFoaHhiSkMwVU1EeVhjM3Ntb3lKb1VhLWZIWDBzb3VmR1pkV0YwR3lB?oc=5"
+       },
+       {
+        "title": "Stocks Down Under",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5"
        }
       ]
      }
@@ -39,115 +109,55 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Stanley Druckenmiller Bought $6 Billion of Tech Stocks in March 2000 and Lost $3 Billion in 6 Weeks. In 2026, He Sold Out of AMD and Alphabet Before AI Stocks Fell and Says 'I'm Not Playing'",
-      "links": [
-       {
-        "title": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNYUFZODY2OS02dHMxaGRoNVM4WjZ6ODhqM25QNzlTZXlhRmlHM2RYSHR6YTdoczZSS29wWUlHczNNM3JaLXJOaXhNcGJPZjJSbWl0Zmxxd2RWQ0kzS1dBSFRFQVQ5aFZGSW9Ja0NFWnYzZV9vc0JGYkJBQlFJN29reXJjNGYzY0FtaDlHUnA0aTVRRmVYSUlkUGZjOGphXzhIZHBoV3BUSDhETU1SV19fU0lRVmFOZ2p3TTNmMldWclU1NTd5a05PNXZyNV9JUXFwNXZfbkhXVE1yaHNkV1FURlpyMjVyY0hkUExnajJwTVFtX0FReGpnamoyeV9hZXU1NW1PQm1wMVdXQUZ1dUQycnBCcXAtS1VYbWMzVldlNjBVeWNJQ1pfYVV5QnV5UjRtTmRvZUF6RW9CMGtCX2owRlRKZEV2OHB5cG9v?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Apple's Stock Rises 27% This Year Despite Reduced AI Investment, Outpacing Big Tech Rivals",
+      "texto": "Apple destacó con una subida anual impulsada por la contención en la inversión en inteligencia artificial, mientras crecen los debates sobre el futuro de los valores de chips como Nvidia, AMD y Broadcom.",
       "links": [
        {
         "title": "Aju Press",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0MnNGR296c0xNdVNCbndzVDZhQ0NVWUJEUDZoVUVhZzhQY0xtdEJWc1Z1cTVtVnBYWURqeWV3cUxKTTIyMGFmWXVBVGVUQXZ5aUlhampyOVY5MHc?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Tariff War Paused, but Semiconductor War Continues, Uncertainty Over 'Samsung-SK hynix' Shares Remains",
-      "links": [
+       },
        {
-        "title": "뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMTAtMG9MOU1aaW5WZ3pkdE9DV1hVOFlBTkM3eWhxejJVVWxjNDU1dDRWWkk4d1ZaY2hYRWxDVmowR3R2TWF6UzA0b1ZwUVR2eV8xQQ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "'Severely undermines' bilateral ties: China vows retaliation over US chip export controls",
-      "links": [
+        "title": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5"
+       },
        {
-        "title": "The New Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1kNmlLRi00VlpfT3RscEJGS3dPbXZ5alFkYjU0enhKeDRWVlZaUTNKdnl5dy1DbWVqWkhWQTBxa0pKNjNvRE9WaGNrUjM0WlFVbmZHNXFXbHBOMGVpTTVxdXc0Mm1JX3ZWUnBNa2VESnVHUjdfdlM2QVFscm13WmU0TF9vSlRqa1VsdHFVOEpnMnNNcE5UdGFzM0ptRFBZVlFUYzV2a1hPYV9HSnR5UExKcU1qeU9XZkI5dnBONm9xYUltdXlmVllKOEhBZHFtZUFB0gHgAUFVX3lxTE15czUwMjVGWjFKNkRzQjhmODA1dzN3cjlkTkZydGtuVDg0b2s3X3lHSU9ZMGxfT2didzdleURLVWU2QzZ4UFlfQ2lyVlJ3bU9kYllqQjBpOGwwR2pEQzNBN2tOc3czNnFBWWEzMGszRDhid0oxY1pCWUl0NnlsUE50ZG5aZGlwTHRPVzRmSzJZaUJmTFNMVl9lSi1mSGdIdWRacm1MSlNWNXZ3MUFOZm8zU1NNejdlZDEtbm45cUdGQTFLODZITWM5RTUxakp4V3MwOGpnQno2MG9NeUktaGJx?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "What does Nvidia's profit margin actually mean for NASDAQ:NVDA by chanceuponatrade",
-      "links": [
-       {
-        "title": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVZlLW16Z3BSOF9qeXVVTmNHRzV3ckNvTmttcHRPc1lIZ2ZBampncFIwNk1yZ2JXSk5fUTluaTJCVEtSV0plTTEzbEtGcXg5R2F6MXNXWFd5ZXFkYkRSSFhnc2Y5cEJHYTh2UUxGb2UtdklTWnVtd3NRSmdkWk1CYnpISW8tOUt0WjJkVHR2Y3BPVUhNaEVzaDdXbw?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Apple Shares Rise 27% This Year... Thanks to \"Restraint in AI Investment\"",
-      "links": [
-       {
-        "title": "아시아경제",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUThFcV81VzlKaUNFRHJ5RUVZNTI3SkxpU0ZlRXFyajk3MUZzWG84c0FqaHFwSm5YVWt0d29JUzhHeEhKejNNbFBpYlMzOVR4S3pQMW9BRFozVlVKX3U3VHVNd1Q?oc=5"
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Zl9hM0FtWnlOUHB3cVB4M3FHSEVKM0JrYlRBbUZDNHhLUEQyTVE4bGJ5V29NR1dfMDdrUG1XaU96TGtPa3o2UEZfZXNhZUp1S3I4d2R3UjMxbm1tVnNwTmFrdDF4MjhyVWYwX0xxUHNSNTZMVGc?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Fed y tipos",
+    "nombre": "Geopolítica y aranceles",
     "puntos": [
      {
-      "texto": "Rising chip prices add to inflation and interest rate pressures",
+      "texto": "Se mantiene la incertidumbre por los controles a la exportación de semiconductores y la postura de EE. UU. frente a China en materia tecnológica.",
       "links": [
        {
-        "title": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01WXV3NWl2Vnh2dkFYNTdZVXVmTENGRzNUUDg5QTE4Z0FzdENpZ0RxZHFobGlDVkxHd1FrVC0tMzJBSXJTNVVRXzU4M1YxbjA0T0l6TXBHUXZiZ3ZveVp6OFdzYkplbUhzaVBuZW5SVm9mdnZvTkIwYlhaZHVJdXPSAZMBQVVfeXFMTUduVnFvRUZmMWpENFN0QXBJQmhIRzZqNndZQ0ZoNVJCT0haSjVtQmtTRzhPTWZVdE5TRE15eWdWdzVod050Q3J4NDlwcHVpYnhvZGttMFVkeFZxeXFyZXcwSUJ0X0plNnJwRWE3ZG42d19HTFNuWVh0WENpc3FyZHdmeWM1ekQyQTB3VGpkUmJVemtN?oc=5"
+        "title": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPak1kNmlLRi00VlpfT3RscEJGS3dPbXZ5alFkYjU0enhKeDRWVlZaUTNKdnl5dy1DbWVqWkhWQTBxa0pKNjNvRE9WaGNrUjM0WlFVbmZHNXFXbHBOMGVpTTVxdXc0Mm1JX3ZWUnBNa2VESnVHUjdfdlM2QVFscm13WmU0TF9vSlRqa1VsdHFVOEpnMnNNcE5UdGFzM0ptRFBZVlFUYzV2a1hPYV9HSnR5UExKcU1qeU9XZkI5dnBONm9xYUltdXlmVllKOEhBZHFtZUFB0gHgAUFVX3lxTE15czUwMjVGWjFKNkRzQjhmODA1dzN3cjlkTkZydGtuVDg0b2s3X3lHSU9ZMGxfT2didzdleURLVWU2QzZ4UFlfQ2lyVlJ3bU9kYllqQjBpOGwwR2pEQzNBN2tOc3czNnFBWWEzMGszRDhid0oxY1pCWUl0NnlsUE50ZG5aZGlwTHRPVzRmSzJZaUJmTFNMVl9lSi1mSGdIdWRacm1MSlNWNXZ3MUFOZm8zU1NNejdlZDEtbm45cUdGQTFLODZITWM5RTUxakp4V3MwOGpnQno2MG9NeUktaGJx?oc=5"
+       },
+       {
+        "title": "NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUpVNi1Bd2Izbk9kMlBLLTQtd2d1QnA5c3RES0N5NFBQVXNOZXB5WU9pb3FzSkVwWVAxd2s3VDBwc2NTUkI5R3pSU1dERE14VUhXZ3A1aVE5QWVKSHRzLV9nUmxENnd3Q3dHcG5UNEhXT3JaTlBtbmVNR3lIcXNrZ2ctck5BZmdzRW1qX21oMjdlZjJkOUJOSkpRbXc5RWFhWVJMdFlHNUIwWTdjWHRhQk5rSU9hSTRIbWljZTk2TEEyVHVHNTVrVEFSZTh5S2FWZWpZVlNMNjhlTzVwT1hpWVhPQjPSAeoBQVVfeXFMUHlDcFBNcDhnNkNCYnQ1Rjk2WnpZSTZWYjczRGUtNkxtMGE5NHg2OUZYR01BUjdLUGdwYS1SUGNaOURiam9Ga0NQNmV4TTRTN2lvWEtTekprYXFWcnVkaUVSY2ZocmhqMUNhZzdidlF1RW1FQ1dab0owb2ZwSC0tUVVNN2NKWktzRWRVVjcxMzZlUERRUE5XdDBEV3Q3Qk1jYlpOamE3YWxNZW0zbUNOaUlpVFRINUNxOFZfVnhuWXNfbW5CQWVMQ2p6UVZaNDVkZkVIVThESGxaYjN6ZXFWQVJfcGRvVXh0ZlV3?oc=5"
        }
       ]
-     },
+     }
+    ]
+   },
+   {
+    "nombre": "Trump",
+    "puntos": [
      {
-      "texto": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
+      "texto": "Donald Trump cuestionó la Ley CHIPS y criticó la gestión de la Reserva Federal respecto a la asequibilidad y los tipos de interés.",
       "links": [
+       {
+        "title": "富途牛牛",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5"
+       },
        {
         "title": "Washington Times",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "USD/JPY Analysis: Fed and Inflation Data Keep Pressure on the Yen",
-      "links": [
-       {
-        "title": "Forex.com",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUczUTBwdVR5X0M0R1R2SjJCY0hiVWRpUVJDVGdDakFJNG93S1pOLV9fMlVGR0hGSXdCSnJnWDRGdVR5UjFmYXpqRl8yMlNsdG5ia01GLXBQd3dfakJPdlBnV3Bra0ZzakNQMUZSbXlrdzZ0OVdyYWNLOVdzNUtMX2lUMEFoaHhiSkMwVU1EeVhjM3Ntb3lKb1VhLWZIWDBzb3VmR1pkV0YwR3lB?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-      "links": [
-       {
-        "title": "Griffin Daily News",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Federal Reserve raises interest rates, citing persistent inflation",
-      "links": [
-       {
-        "title": "Mahomet Daily",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0xQaGtXYzhOMElNSjB5YU1kSjA4ak5hcmhhdEZuNzlqWDBmNTdtYXQ5TDZYal9WVXhBSkN4WlAtR0FvY3dFbHU4bDZma1dhZDMyWFlpQ2JMRFREQ1k2NlZTMUotZlRiMU1SWENsMFhqc1k3SE1DTFhneWp2NUJXaDR3aElxd2JJODhVNThTQnhCYmpoa1E?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "US companies keep raising prices, adding to inflation pressures on Fed",
-      "links": [
-       {
-        "title": "BGNES",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlRWWEtUajZzcHpnZjg4TWNveGs5SnFHcFZVRHItZUxMSjlHbGxCanJ5WGhnOWRqT0tVOXV0RTlMVEFIUWZvZko0S2xHNC1xWE5pYzJ1dHRHS2o3NnQwdmZqZDJuSzQ2clFISllJa0pPaXRCQ3RtS3FrRTR5NGNwb3hId0EyVnk2dXZvU1dZSEcxVlFyMEtVajZKVWhUSTk5?oc=5"
        }
       ]
      }
@@ -155,7 +165,11 @@
    }
   ],
   "agenda": [],
-  "riesgos": []
+  "riesgos": [
+   "Persistencia de una inflación elevada que obligue a la Reserva Federal a mantener o subir los tipos de interés.",
+   "Escalada en las restricciones comerciales y controles a la exportación de semiconductores entre EE. UU. y China.",
+   "Volatilidad en los valores de los '7 Magníficos' y el sector de inteligencia artificial ante posibles revisiones de valoraciones."
+  ]
  },
  "archive": [
   {
