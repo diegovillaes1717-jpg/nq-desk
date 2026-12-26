@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un comportamiento dispar con fuertes sorpresas alcistas en semiconductores como Micron y Nvidia, aunque el mercado mantiene la cautela ante los elevados costes de inteligencia artificial. Esta dinámica mixta genera volatilidad selectiva en el Nasdaq 100 sin una tendencia direccional unificada.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un tono mixto, con gigantes como Nvidia superando expectativas con solidez frente a descensos en otras firmas. Estas cifras han impulsado la volatilidad en el Nasdaq 100, manteniendo alta la atención en el sector tecnológico.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron bate expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9%.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un BPA real de 5.66 superando holgadamente los 4.94 estimados, con una sólida sorpresa positiva del 14.5%.",
+    "empresa": "MU",
+    "titulo": "Micron supera con fuerza",
+    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones del mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "El BPA real se situó en 6.38 frente a los 6.32 estimados, quedando prácticamente en línea con lo previsto.",
-    "resultado": "En línea",
-    "impacto": "Alto"
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "El BPA real alcanzó 5.66 superando holgadamente los 4.94 estimados por los analistas.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom supera previsiones",
-    "resumen": "Presentó un beneficio por acción de 3.91 superando ligeramente el consenso de 3.82 en un 2.1%.",
+    "fecha": "9 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea",
+    "resumen": "Reportó un beneficio por acción de 6.38 cumpliendo casi exacto con lo estimado de 6.33.",
+    "resultado": "En línea",
+    "impacto": "Medio"
+   },
+   {
+    "fecha": "9 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Obtuvo un BPA de 3.91 superando por poco los 3.83 previstos por el consenso.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia bate estimaciones",
-    "resumen": "Reportó un BPA real de 2.68 frente a los 2.47 estimados, logrando una sólida sorpresa del 8.3% en su trimestre.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia bate previsiones",
+    "resumen": "La compañía registró un BPA real de 2.68 frente a los 2.48 estimados, impulsando fuertemente el optimismo en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados destacados comenzarán con Netflix el 21 de enero de 2027 y el grueso de las grandes tecnológicas a finales de ese mes.",
-  "que_vigilar": "Vigilar de cerca el impacto de los crecientes costes en inteligencia artificial sobre los márgenes y beneficios de las grandes tecnológicas.",
-  "sig": "ca52f3b096eb5b",
-  "generated_at": "2026-12-26T06:29:27Z"
+  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 de enero de 2027 y ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la guía de ingresos y el impacto de la inversión en IA en los márgenes de las grandes tecnológicas durante la próxima temporada de reportes.",
+  "sig": "b62917d2477197",
+  "generated_at": "2026-12-26T09:33:39Z"
  },
  "updated_at": "2026-12-26T08:46:19Z"
 }
