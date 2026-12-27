@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales de las grandes tecnológicas han mostrado un tono general positivo con sólidos beneficios en gigantes como Nvidia y Micron, aunque el mercado ha reaccionado de forma selectiva debido a decepciones puntuales en otras compañías. Esto ha mantenido al Nasdaq operando con cautela a la espera de los próximos catalizadores del sector.",
+  "resumen": "Los últimos resultados de las principales empresas del Nasdaq 100 mostraron una solidez general en semiconductores e IA, con Nvidia y Micron superando estimaciones. Aunque gigantes como Meta y Alphabet sufrieron desviaciones negativas en sus BPA trimestrales, el impulso del sector de chips mantiene el interés comprador en el índice.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones y reforzando su papel clave en la IA.",
+    "titulo": "Supera estimaciones impulsada por la IA",
+    "resumen": "Reportó un BPA real de 39.93 frente a los 38.44 estimados (sorpresa del 3.9%). Se consolida como un valor clave y a buen precio dentro del sector de chips para IA.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un beneficio por acción real de 5.66 frente a los 4.94 estimados, registrando una sólida sorpresa positiva del 14.5%.",
+    "titulo": "Sólida batida de beneficios",
+    "resumen": "Presentó un BPA real de 5.66 frente al 4.94 estimado, logrando una sorpresa positiva del 14.5%.",
     "resultado": "Supera",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Obtuvo un BPA real de 6.38 frente al 6.33 estimado, cumpliendo con las expectativas del mercado sin grandes sobresaltos.",
-    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom cumple expectativas",
-    "resumen": "Presentó un BPA real de 3.91 superando ligeramente los 3.83 estimados, impulsado por el crecimiento en la demanda de hardware de IA.",
+    "titulo": "Crecimiento firme en hardware de IA",
+    "resumen": "Registró un BPA real de 3.91 frente a 3.83 estimado (sorpresa del 2.1%). Su crecimiento espectacular sigue atrayendo compras institucionales.",
     "resultado": "Supera",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Resultados ligeramente por encima de lo esperado",
+    "resumen": "Publicó un BPA real de 6.38 frente a los 6.33 estimados, lo que supuso una sorpresa del 0.8%.",
+    "resultado": "Supera",
+    "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia supera previsiones",
-    "resumen": "Cerró el periodo con un BPA real de 2.68 frente a los 2.48 estimados, superando las expectativas y consolidando su liderazgo en el Nasdaq.",
+    "titulo": "Supera expectativas y lidera el mercado",
+    "resumen": "Alcanzó un BPA real de 2.68 frente a 2.48 estimado (sorpresa del 8.3%), reafirmando su papel como motor principal de ganancias en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero de 2027 y ASML el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar la evolución de los márgenes de beneficio en inteligencia artificial y las guías de ingresos para el primer trimestre de 2027.",
-  "sig": "8e0aa09ef2c2aa",
-  "generated_at": "2026-12-27T06:44:40Z"
+  "proximos": "Los próximos resultados relevantes comienzan con Netflix el 21 ene, seguidos por ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
+  "que_vigilar": "Habrá que vigilar si el alto gasto en capital para inteligencia artificial empieza a generar retornos claros o si reduce los recompras de acciones en las grandes tecnológicas.",
+  "sig": "83efb064e85b4e",
+  "generated_at": "2026-12-27T09:51:13Z"
  },
  "updated_at": "2026-12-27T09:03:08Z"
 }
