@@ -2,108 +2,82 @@
  "edition_key": "2026-12-27-previa",
  "edition": "previa",
  "edition_name": "Previa de la semana",
- "generated_at": "2026-12-27T17:08:29Z",
+ "generated_at": "2026-12-27T17:22:58Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-  "resumen": "Resumen automático sin IA: añade la clave gratuita de Gemini para recibir el periódico redactado en español.",
-  "tono": "",
-  "tono_motivo": "",
-  "claves": [],
-  "secciones": [
+  "titular": "Semana clave para el Nasdaq 100 con la atención en las actas de la Fed y la presión en los chips",
+  "en_pocas_palabras": [
+   "El mercado de valores llega al final del año con la atención puesta en las actas de la Reserva Federal, el banco central de EE. UU. que decide los tipos de interés.",
+   "Los inversores debaten si habrá una nueva subida de tipos en enero debido a los datos de inflación.",
+   "Las grandes tecnológicas y los fabricantes de chips sufren tensiones por posibles aranceles y controles a la exportación.",
+   "Esto importa porque el Nasdaq 100 reacciona con fuerza ante cualquier pista sobre el coste del dinero y las restricciones comerciales."
+  ],
+  "resumen": "Los futuros del Nasdaq 100 afrontan una semana reducida por festivos con la publicación de las actas del FOMC y la creciente preocupación por los aranceles y controles a la exportación de chips de inteligencia artificial.",
+  "tono": "Mixto",
+  "tono_motivo": "Las expectativas de subidas de tipos y restricciones a los chips chocan con el cierre de año y el optimismo en valores tecnológicos.",
+  "claves": [
    {
-    "nombre": "Tecnológicas",
-    "puntos": [
+    "titulo": "Actas del FOMC",
+    "detalle": "Wall Street vigila las actas del banco central para calibrar la lucha contra la inflación y las apuestas sobre tipos en enero.",
+    "impacto": "Alto",
+    "links": [
      {
-      "texto": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
-      "links": [
-       {
-        "title": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNUdmb2YyODdmQmRpbUhUTkVpaldIVVJ6YVRzN2ktRHAyeE9fMlNfUHlNZ1llNUo1M3BqbXh2VUlwSFd0NDdOcWdwY1ZxMk02OFp1eXdhZWZxemVVNDVOWHNZN1hLSzA5MXdPT2t1NkU0ZDdKcDZIWkp3NlA3V2tJRUpid0Job2Facm5GM1FSVlBRb25KY1p4NGVpeldsbGlIVkFHaEFHQndkSXZYbkVKQjgycVBLZkRWcmxLRlY5NFV5akNMaUNKWUx1aFVWcEFQUVdkNTlOa0hUU24teFo1b2c0WWNHTklFMFlTdTdWYk9XUGxfMWpQbGVoUDJncmFx0gGGAkFVX3lxTFBtbHVzTERwZV96MGdCenRxX01wSFhzTnQ4WjJ1MmJLMnBHamhFLVVKRUVRa25fMFBDaGVuSm90OXdqM2ppQTBvR3FPX2xaelN5TDZ0WE1ySGR1WHdKOFNYSEY0UFNKbUIwY1ZseVZsNG1lYm5TZG9OSW1CTl85YlpNT3hvVE9yU20tVTZ2UGR4T01TM0ZkWnFLTS1LRXdfY0FDTEpnUEgzTFd2UVl2SUJnY1daaFExaWRTdkVSRHhTTWx5NlZiU0RVZzBsOEcxQTdSWTB1OTJFb3gzM3A0V1ZTTkZ6QkJaMnJvU3pBRFVjaHh0SmthV3FScFRlYl84ZkdaY2F4Z1E?oc=5"
-       }
-      ]
+      "title": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0RSbUtmZTN4al9JdEdIYS1QakxlNVVqck41TnJEMjBkSDMyQm5kcmhPc3g0ck5jU1RyLWo5Tm1PODBwYmVFTF9BME1yQTRZb1k3ZnVlUnZlSGpsRW9IMnR5akd2TGNVVWpHMzJ3dFRjWV82LTBuM3NyOGZKcHB6cTlrVHVaQjJXdW9NQnA5cTFoVkJfbkxocFJURm5Id2p2bkdTWUppSk5wVlM4anFqRG4zSjZDdnoyNXNBVE9obmlldnc2X1NYSWFJdG1KTHozWlExQi1QQXdxa1lKNzZNRmdxY3pSdw?oc=5"
      },
      {
-      "texto": "Microsoft (NASDAQ: MSFT) Bosch Cockpit AI Deal Sharpens Valuation Debate As Stock Trades 11% Above Estimated Fair Value",
-      "links": [
-       {
-        "title": "Foreign Policy Journal",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5"
-       }
-      ]
+      "title": "Black Hills Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYTUxdG1feU9NWkVpSE9tODAyVEl6eVZ1cHBSekJTekZxYTdiYzFRVDJKSkV5U2s1Nzc1eE5HeDR0QmdfT1NHOVRmRzBPOFNoWW5QMXJsdmNKelpEX0dxNzR6STNpQ1B6Q0kxSkw1Rkp6WEV0cHlTc1NyV0RfSXFlemtYT2lOQ25kTWxkaF9QLWphbUJpc29NZmJacTl2Um9FNVA4YVFJMUVNTnBhQjNMZkkyOHlDMVJMbVYtdDg5ak52cHBySmJURHdIMHFaMWRBVE8tWjN6Mmg5S0pYSy1KNFgzVURFWXZvODlfdVNOak1PcFVBVEYtRDlrQl95Z0hRaV8xa0JFZ0twbHJJUE9iRXVGN2E?oc=5"
      },
      {
-      "texto": "Apple Weekend Roundup: Stock Gains, AI Growth Plans and iPhone Security Warning - Apple (NASDAQ:AAPL)",
-      "links": [
-       {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUpKdXgzdnEtRkNYTGNDT0Z0YzlEWkc1by00RkpUR3NpbmtpbWZHbVVQV3ZjRDRUa1dUdmhQY3BoSkR4ZlJlR0pSWXpwUnZuZnpoNDVlWG5OYnBRbF9vQjN3UnVwTmU1UHNBcm92M2xNOU11NWk5alBzMzBQZXZlRkxlbHZxeVo5YWxvU1VkVFZsUkhVS3lrYWVXRUJLcm9EX24tTkdLQjhfX1RkTnB0bmNuVQ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Apple Dominates the Magnificent Seven as Dan Ives Spots a Bigger AI Prize: This Week in Appleverse",
-      "links": [
-       {
-        "title": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2JWUkoxSG5nQnNvWlQ1QzFjSVBzNEtBZ2NianVaeDB3MENkUTdiUDZrUFlkWmJ0OGtZRWdPbVB2VURFTkJuT3VCcnhCT3oxdEFmTEQ3N0t6VGZzOVQwODNzUGJ5X2hNVnR5QjFudDBlaDZ0RzJBQnl1Q0pVa0lBREZwVFhqdm80T0F6VnNISVFjTnhIWHZ4eVV2Tll3WjdXQ3laZjl1SjhGanByQTA0YWxEREg5VGx4ajdNaVl0Q0diUXJPMEl3UnJneG11SXN0Q3RnNzNpVmN0dmlEaS1lbUJYYnlLaXN3eEFDZQ?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "William Blair names nine tech stocks to buy for a pivotal 2027 in AI",
-      "links": [
-       {
-        "title": "PrimeXBT",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFVnVUU0TmhhYXVMZnY3RVhwaWpuQkgxS2FUYlpjLU5UYjMzOWxuU1UyRV9zY01namx6TGw0Y0pQZEV3Vm9yZ0EyeWJmMmU4SERwSGM1Z0J6bDVYUWt6bHRnMGxxWXZ5VkJuc3UtYnVlWTZUVjFORDM1b2JvdnFsRGJHWkJlelNLWVptZlN4LXNDamZtUVpsSDRNOA?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "AI Chip Stocks Facing Tariffs With ASML Stock In Focus",
-      "links": [
-       {
-        "title": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5"
-       }
-      ]
+      "title": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5"
      }
     ]
    },
    {
+    "titulo": "Presión regulatoria en chips",
+    "detalle": "Los movimientos legislativos y los posibles aranceles sobre chips de IA y exportaciones a China generan volatilidad en valores clave.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5"
+     },
+     {
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xajFyQW9IOGFEd2xpVC1TZThFcGhQc2dXY2Z3R0pDaW5lTmh3LTZQYUh0MDFRa1B5dHN3LXFUd3M5SHdhNjA1NmxyOEVBd1VkU09aNWM5YlU3dWlTZy11Qk1RNmw3dktvOTd1M1R2eFcxTGsxeGc?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Valoraciones y enfoque en tecnológicas",
+    "detalle": "Se debate el sobreprecio de gigantes como Microsoft y los planes de crecimiento en inteligencia artificial de Apple.",
+    "impacto": "Medio",
+    "links": [
+     {
+      "title": "Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5"
+     },
+     {
+      "title": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUpKdXgzdnEtRkNYTGNDT0Z0YzlEWkc1by00RkpUR3NpbmtpbWZHbVVQV3ZjRDRUa1dUdmhQY3BoSkR4ZlJlR0pSWXpwUnZuZnpoNDVlWG5OYnBRbF9vQjN3UnVwTmU1UHNBcm92M2xNOU11NWk5alBzMzBQZXZlRkxlbHZxeVo5YWxvU1VkVFZsUkhVS3lrYWVXRUJLcm9EX24tTkdLQjhfX1RkTnB0bmNuVQ?oc=5"
+     }
+    ]
+   }
+  ],
+  "secciones": [
+   {
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "Sensex, Nifty Fall In Early Trade As US Inflation Data Strengthens Fed Rate Hike Bets",
-      "links": [
-       {
-        "title": "BW Businessworld",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWMtTklVcGpkQThnSW56dGZoV3c3ZmI4aENyLWFLRUtsbGctbUhuZ2puQ2NuQjJOdVJWSWZqWnF0WHRZOG42VC12R3NuNEVvTnAwamRzMWw2bG5ucEhRRWROZXJsWFB5NkY2MUJOS1hfTmhLOGpZQ3lFTGplcGgxVVBSRnVyZ05vVDROYldrXzVvSE1DR0R1VzVRM1J6Mm9IWVpZNHRETGlyRDlZTl9JXzhzRThDSjhHUW5uaE11TGRCcl9tQXNn?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "The Week Ahead: Fed December Minutes Due, Tesla Deliveries Poised for Record as US Stocks Wrap Up Year",
-      "links": [
-       {
-        "title": "TradingKey",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQT0RSbUtmZTN4al9JdEdIYS1QakxlNVVqck41TnJEMjBkSDMyQm5kcmhPc3g0ck5jU1RyLWo5Tm1PODBwYmVFTF9BME1yQTRZb1k3ZnVlUnZlSGpsRW9IMnR5akd2TGNVVWpHMzJ3dFRjWV82LTBuM3NyOGZKcHB6cTlrVHVaQjJXdW9NQnA5cTFoVkJfbkxocFJURm5Id2p2bkdTWUppSk5wVlM4anFqRG4zSjZDdnoyNXNBVE9obmlldnc2X1NYSWFJdG1KTHozWlExQi1QQXdxa1lKNzZNRmdxY3pSdw?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "texto": "Las actas del FOMC dominan la semana corta por festivos, ofreciendo pistas sobre la estrategia contra la inflación de cara a 2027.",
       "links": [
        {
         "title": "Black Hills Pioneer",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYTUxdG1feU9NWkVpSE9tODAyVEl6eVZ1cHBSekJTekZxYTdiYzFRVDJKSkV5U2s1Nzc1eE5HeDR0QmdfT1NHOVRmRzBPOFNoWW5QMXJsdmNKelpEX0dxNzR6STNpQ1B6Q0kxSkw1Rkp6WEV0cHlTc1NyV0RfSXFlemtYT2lOQ25kTWxkaF9QLWphbUJpc29NZmJacTl2Um9FNVA4YVFJMUVNTnBhQjNMZkkyOHlDMVJMbVYtdDg5ak52cHBySmJURHdIMHFaMWRBVE8tWjN6Mmg5S0pYSy1KNFgzVURFWXZvODlfdVNOak1PcFVBVEYtRDlrQl95Z0hRaV8xa0JFZ0twbHJJUE9iRXVGN2E?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "Federal Reserve takes its fight against inflation into 2027",
-      "links": [
+       },
        {
         "title": "Hürriyet Daily News",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5"
@@ -111,17 +85,12 @@
       ]
      },
      {
-      "texto": "Dollar Drive Highlights Fear Ahead as Fed Picks Bonds Over Stocks",
+      "texto": "Los inversores sopesan si los datos de inflación recientes consolidan las apuestas de una nueva subida de tipos en enero.",
       "links": [
        {
-        "title": "www.stonex.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVJlRHA4TnpGOHZoOThmdnpyRDM0c2txcm1rZXVTQzYtQ2N1NXI1TlN0dkk3UGlaSzM4SVV1dmxYcnZXZWdCbkdSMVB6ZFBFd1QyOVdpbVo4dkNGUUVjMUxONmszY1U4R08yUlF0SGRFX0hpUWQ2QzR2Slc3NXpoNGdDNzQ3UFJEZmhjbGpSLTZYYmw4NkRDS1FucDMxcU1SVThNb2tFSmNrNFY5MURzSVltYw?oc=5"
-       }
-      ]
-     },
-     {
-      "texto": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
-      "links": [
+        "title": "BW Businessworld",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWMtTklVcGpkQThnSW56dGZoV3c3ZmI4aENyLWFLRUtsbGctbUhuZ2puQ2NuQjJOdVJWSWZqWnF0WHRZOG42VC12R3NuNEVvTnAwamRzMWw2bG5ucEhRRWROZXJsWFB5NkY2MUJOS1hfTmhLOGpZQ3lFTGplcGgxVVBSRnVyZ05vVDROYldrXzVvSE1DR0R1VzVRM1J6Mm9IWVpZNHRETGlyRDlZTl9JXzhzRThDSjhHUW5uaE11TGRCcl9tQXNn?oc=5"
+       },
        {
         "title": "Livemint",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5"
@@ -129,10 +98,56 @@
       ]
      }
     ]
+   },
+   {
+    "nombre": "Tecnológicas",
+    "puntos": [
+     {
+      "texto": "Las acciones de Nvidia y otros fabricantes de semiconductores afrontan volatilidad ante restricciones a la exportación y aranceles.",
+      "links": [
+       {
+        "title": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHFTVTlDSHJrZ3pzbk5qZGYwc09jWHJUVTBDR2tmVjNPLXVvUk12Uk1iUlVvQ2Zoal9mMW4zS3ozRTVsN003LVh1OUhmWEp4bDRiMkp3Y3JuR2wyY3lCOWpHQVVaazhHZGwyY290bGNiVldpYTdESWY1UlZuUHVqbmtTeU9DRTRlVlA0M20tb1dkRi16N0VyenJYMFNkNVp6WFhoNFliU0FhMnVtYmx6b05PUFV3S3p5bjZTaUFZZjJkRWc1djBxYk5OLWFpS1AzLW5sOFNB0gHbAUFVX3lxTE1HdGVITVZmMmpPLVBXZ0FVa2o1MGR1NGxEMkY0UXFOOEdoNmJYX2RqOC1JWXprSV90MzhUdXp3WXYyNGZ5dXRqNDhMY2JvWGltb1pONHFDMDRrR2NWNzFNYy1RSGVHQ3RiTlZJekxHYjllRkZrRTZPdG9YdngxTUJYN3FDLU9oNHhWQUdiOThudXJUQkNidEVfRmJSMGRwQ2ZucVI1OGlXQ1NlX3RaOWtZQTVGZEdiZ0t5LV9ObDZlUURidzFHUURCX2RfVFRCVGlraFRMcXRSVkNZdw?oc=5"
+       },
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xajFyQW9IOGFEd2xpVC1TZThFcGhQc2dXY2Z3R0pDaW5lTmh3LTZQYUh0MDFRa1B5dHN3LXFUd3M5SHdhNjA1NmxyOEVBd1VkU09aNWM5YlU3dWlTZy11Qk1RNmw3dktvOTd1M1R2eFcxTGsxeGc?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Microsoft genera debate en su valoración tras un acuerdo de IA con Bosch, mientras Apple avanza en sus planes para el sector.",
+      "links": [
+       {
+        "title": "Foreign Policy Journal",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5"
+       },
+       {
+        "title": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUpKdXgzdnEtRkNYTGNDT0Z0YzlEWkc1by00RkpUR3NpbmtpbWZHbVVQV3ZjRDRUa1dUdmhQY3BoSkR4ZlJlR0pSWXpwUnZuZnpoNDVlWG5OYnBRbF9vQjN3UnVwTmU1UHNBcm92M2xNOU11NWk5alBzMzBQZXZlRkxlbHZxeVo5YWxvU1VkVFZsUkhVS3lrYWVXRUJLcm9EX24tTkdLQjhfX1RkTnB0bmNuVQ?oc=5"
+       }
+      ]
+     }
+    ]
    }
   ],
-  "agenda": [],
-  "riesgos": []
+  "agenda": [
+   {
+    "hora": "Mié 20:00",
+    "evento": "Actas del FOMC",
+    "por_que_importa": "Detallan las deliberaciones de la Reserva Federal sobre la inflación y la senda de los tipos de interés."
+   },
+   {
+    "hora": "Vie 14:00",
+    "evento": "Festivo bancario en EE. UU.",
+    "por_que_importa": "Reduce la liquidez y el volumen de contratación en los mercados financieros."
+   }
+  ],
+  "riesgos": [
+   "Incremento de la volatilidad por la menor liquidez debido al cierre de año y festivos bancarios.",
+   "Sorpresas en la política monetaria o en las perspectivas de tipos de interés de la Reserva Federal.",
+   "Nuevos anuncios sobre aranceles o restricciones comerciales que afecten directamente a los fabricantes de semiconductores."
+  ]
  },
  "archive": [
   {
