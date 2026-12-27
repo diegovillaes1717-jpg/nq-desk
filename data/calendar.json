@@ -608,9 +608,37 @@
    "actual": "",
    "source": "Forex Factory",
    "type": "Festivo"
+  },
+  {
+   "id": "4ac9bb2271b86c",
+   "title": "Actas del FOMC",
+   "title_en": "FOMC Meeting Minutes",
+   "date": "2026-12-30T19:00:00Z",
+   "impact": "Alto",
+   "key": true,
+   "category": "Fed",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Banco Central"
+  },
+  {
+   "id": "18508009ff3b04",
+   "title": "Festivo bancario EE. UU.",
+   "title_en": "Bank Holiday",
+   "date": "2027-01-01T13:00:00Z",
+   "impact": "Festivo",
+   "key": false,
+   "category": "Festivo",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Festivo"
   }
  ],
- "fetched_at": "2026-12-27T05:32:59Z",
+ "fetched_at": "2026-12-27T06:01:31Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
