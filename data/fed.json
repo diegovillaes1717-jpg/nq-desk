@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:39:05Z",
+ "updated_at": "2026-12-27T16:43:48Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,48 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés en un cuarto de punto en su reunión de diciembre, situándolos entre el 4% y el 4,25%, debido a que la inflación sigue siendo elevada y persistente. Los funcionarios destacan que la economía y el empleo muestran fortaleza, impulsados por la inversión tecnológica, pero mantienen un enfoque estricto en controlar las presiones de precios.",
+  "resumen": "La Fed mantiene una postura restrictiva tras haber subido los tipos 25 puntos básicos al rango de 4,00%-4,25% en su reunión de diciembre. Los miembros advierten que la inflación sigue siendo persistente y corre el riesgo de extenderse, impulsada por un sólido crecimiento económico e inversiones masivas en tecnología. Con un mercado laboral firme, la prioridad absoluta del banco central sigue siendo devolver la inflación a su objetivo.",
   "tono": "Halcón",
-  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
+  "tono_explicacion": "Un tono halcón y subidas de tipos encarecen el coste de capital, lo que suele presionar a la baja las valoraciones de las compañías tecnológicas del Nasdaq 100.",
   "puntos": [
-   {
-    "fecha": "18 dic",
-    "quien": "Bowman",
-    "titulo": "Condiciones económicas en Arkansas",
-    "resumen": "La vicepresidenta de supervisión destacó la solidez de la economía local, el crecimiento del empleo y la fortaleza del sector bancario comunitario.",
-    "impacto": "Bajo"
-   },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas de política monetaria y subida de tipos",
-    "resumen": "Explicó que apoyó la subida de tipos de 1/4 de punto en la reunión del FOMC de diciembre debido a una inflación persistente y un mercado laboral fuerte.",
+    "titulo": "Subida de tipos y alerta sobre la inflación",
+    "resumen": "Confirmó su apoyo a la subida de tipos al 4,00%-4,25% debido a presiones inflacionarias persistentes y en expansión, vigilando el impacto del gasto inversor en tecnología.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "15 dic",
-    "quien": "Bowman",
-    "titulo": "Modernización regulatoria y supervisión financiera",
-    "resumen": "Participó en un evento sobre la modernización de la supervisión y regulación financiera para preservar la estabilidad.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "14 dic",
-    "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión bancaria y capital",
-    "resumen": "Actualizó al Senado sobre las reformas de capital de Basilea III, las pruebas de estrés y el apoyo a la banca comunitaria.",
-    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Declaración de política monetaria y proyecciones",
-    "resumen": "La Reserva Federal publicó su comunicado oficial de tipos y las proyecciones económicas actualizadas tras la reunión del FOMC.",
+    "titulo": "Comunicado oficial de política monetaria",
+    "resumen": "El comité acordó formalmente elevar el rango de los fondos federales un cuarto de punto, situándolo entre el 4,00% y el 4,25%.",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "quien": "FOMC",
+    "titulo": "Actualización de proyecciones económicas",
+    "resumen": "Publicación de las nuevas estimaciones del FOMC sobre crecimiento económico, desempleo, inflación y la senda prevista para los tipos.",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Fed",
+    "titulo": "Actas sobre el tipo de descuento",
+    "resumen": "Registro de las deliberaciones de finales de octubre de la Junta sobre las solicitudes de tipos de descuento de los bancos regionales.",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "20 nov",
+    "quien": "Cook",
+    "titulo": "La economía de EE. UU. en el entorno global",
+    "resumen": "Evaluación del estado de la economía estadounidense y sus principales desafíos macroeconómicos frente al resto del mundo.",
+    "impacto": "Medio"
    }
   ],
-  "que_vigilar": "Evolución de la inflación y datos de inversión en tecnología para calibrar futuros movimientos de tipos.",
+  "que_vigilar": "Publicación de las actas de la última reunión del FOMC el miércoles 30 a las 20:00.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-26T16:40:07Z"
+  "generated_at": "2026-12-27T16:47:13Z"
  }
 }
