@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T04:40:51Z",
+ "updated_at": "2026-12-27T04:45:37Z",
  "items": [
   {
    "id": "6edf32abab4638",
@@ -50,6 +50,16 @@
    "date": "2026-12-27T04:12:12Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "4db4d96b8264c0",
+   "title": "Nasdaq‑100 Index® Performance",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPM1otVW9uQ3pSd1NtSlpBMDRTYmZkUEdLVWJwdC1zOGpCbkN2MkNBYTBtd1VHZ1NuVUt6YVpHRkNqVTdaalI1VElXLTNCV2JFMnNfc2wwZVdIMEduai10RndLTGRzLUVnQ1dXVTZ5N2Q0amxrY3BXckRmaTY0eWdReFdsWWJXalQzWWJ6d3FZcnZQaWZVWkxTaUF2OVpycjVuTG13cFRiLTB5WEdiYmxZSDBOeE5sdkloUHhsNVV0LTRkV2wzUlNKZ3Fua3AzZ3J0YUlCQ2o3Q0I5YTF0R01OVEY0TUd3bDkyd2pFcGZQd1NoZXAtZEtIM0FoMlA1MEZMVXdsb3RRa0tnakZ1SC0zNmZPWHlmNnZaaW9McFg3RHhZdkdxUmRQRkRodElFNFdrSi14aF9nMDZRZ3Uta0hEQ0ZRSTM0NUZoam1nQk05dE5nRE5aZzRUZVpDSkFDbHhyRDRLTQ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-27T03:16:37Z",
+   "score": 4,
+   "category": "Tecnológicas"
   },
   {
    "id": "7f0fcf06b2134d",
@@ -260,16 +270,6 @@
    "date": "2026-12-27T00:44:48Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "4db4d96b8264c0",
-   "title": "Nasdaq‑100 Index® Performance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPaFllT3ZnYm5DSnlZYVppV1VqNDU2SUNtVWZoa0ZZRVlHUEFSQTAzY2p6dFBudXR3RVRhWmdFQldGNGRCdkhqalVVV0NsQkd5T0gwZklBaEFFYUh4R1JjN1BLZzJiUkRMQzZCNnlENWhwWURGdGlORnVJLW4yVjk5am5QQ2k3dXhZTndJRzRKODRNdU96TXFvTXdJc3FBbk5iWHJmSW1fUWE3amZBdkZVRlFBc0lDWHZuLXllU19Jd3c2WFh3RXlYaHNQazNYYjdiWGN0dDhmdGRzblNGbTdTdzdLbGxhLS1PZkVNeXZMbTFsdFp6aXdsdVBqZXZZMFo2eklFZnFhdVNDQmFEVnpwVTBIbFRIdlZnc0NsaGNNZFhwNU1kdXV3eTFnbUM5WV9CMWozUm5KYnRubWJWT1hYREN0UU1mX19laUZzZFFuQTNsZE5NcnFNMWJfemtTczZlNjlKNVFOYUJTRnlGajZVWER1M3ZCTHRtRm4wNFI4XzZjWmt2VW40NnJtaXplSW1TZEt6aVdQU1UxNjJJMFg2WVJGX0owZVZMc04zUHZn?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-27T00:28:31Z",
-   "score": 4,
-   "category": "Tecnológicas"
   },
   {
    "id": "c8199c6e409141",
@@ -592,6 +592,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "6a88559e6d4edd",
+   "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzRUSkhMZE14Y1lKbzRybUZURmZuOFRlbmg0WTFUZGxTX1RubjZMdlFVTzBfclY4QTBRMkZoNFVmeXB5enZhOWQ0RUF3aDN6MHFudS1WNzFvNWhmLVJBQ3dyTVFGSW9wLV9uOWZEcHBYMlJmeGRaRUJSREpCVTJialdLVlphUHdSLUs3Mg?oc=5",
+   "source": "DD News",
+   "date": "2026-12-26T19:35:15Z",
+   "score": 6,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "61c6b9e59e1299",
    "title": "Gold, silver trade mixed amid hopes Fed may hold interest rates",
    "summary": "",
@@ -715,9 +725,9 @@
    "id": "f545476bb38068",
    "title": "Nvidia director sold $1.39 billion in stock before shares plunged 40%: How did Mark Stevens get the timing",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSzRxX3l5RGJoUXJqdldfRDVSVnd1WDdScnpldm14eVRwNjNqN1NEWXFvTFNncE8yVVZwWnd0OFAwdnNsa0NaNTFZeWpGSGZ3VkxqcTFPeXJsalE0S2NoSTZtSjhDMlBtRVJXYjlGN2RjX09xSE10U2pvWndrUVpFUHJpZWZ1Q0tGbFFLQk9MXzhkclZaRTFITU5ZZDhXY3RqYTJmRjFxcTN3TWxNWFZOVFJiekdzaXBjaU55cDA3djVmN1hua0FKM0Q1STdEdWJreWVqNTBRT3I2VTFqcFpSUC1GN3dhOVRYZGE5YnBqNi11eG5lOGRrUnZ3Q05DSHVxcEo4dmtCWGpDQdIBjwJBVV95cUxOaFRpaDExdjhFR3FJQ3gwZTlFYmhIeHhzOEFEVHgzUVJMVnFZazJrcVVZeDI0ZjFYZ1ctZ1VhbTVkdUJKQnRLdU41dEg1U2RxTTNLS1NYQnotZHBlY18wU1N6VnJmQnRxYXFKR3IyRmxpcFJSYXV1OUxvZGMtS1ktdXQtSHhBLS1HY3JyZFpsN29PNFh1STM4VWdsaVd6YUk3LVVuclZUV2JDTGV5UWpIMWxxallld0w2VTJuTzNQVE0zNlJVWUFtODhjNGJnQWctZ3hGNUprTlRvcThfaTNKQmxRYWZWYzBjdm40MDAybmZ3WVR3U1I1Ymxsb3puUTR6LS1YcTZQbF9zQmtFV3JV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaFRpaDExdjhFR3FJQ3gwZTlFYmhIeHhzOEFEVHgzUVJMVnFZazJrcVVZeDI0ZjFYZ1ctZ1VhbTVkdUJKQnRLdU41dEg1U2RxTTNLS1NYQnotZHBlY18wU1N6VnJmQnRxYXFKR3IyRmxpcFJSYXV1OUxvZGMtS1ktdXQtSHhBLS1HY3JyZFpsN29PNFh1STM4VWdsaVd6YUk3LVVuclZUV2JDTGV5UWpIMWxxallld0w2VTJuTzNQVE0zNlJVWUFtODhjNGJnQWctZ3hGNUprTlRvcThfaTNKQmxRYWZWYzBjdm40MDAybmZ3WVR3U1I1Ymxsb3puUTR6LS1YcTZQbF9zQmtFV3JV0gGPAkFVX3lxTE5oVGloMTF2OEVHcUlDeDBlOUViaEh4eHM4QURUeDNRUkxWcVlrMmtxVVl4MjRmMVhnVy1nVWFtNWR1QkpCdEt1TjV0SDVTZHFNM0tLU1hCei1kcGVjXzBTU3pWcmZCdHFhcUpHcjJGbGlwUlJhdXU5TG9kYy1LWS11dC1IeEEtLUdjcnJkWmw3b080WHVJMzhVZ2xpV3phSTctVW5yVlRXYkNMZXlRakgxbHFqWWV3TDZVMm5PM1BUTTM2UlVZQW04OGM0YmdBZy1neEY1SmtOVG9xOF9pM0pCbFFhZlZjMGN2bjQwMDJuZndZVHdTUjVibGxvem5RNHotLVhxNlBsX3NCa0VXclU?oc=5",
    "source": "The Economic Times",
-   "date": "2026-12-26T18:32:02Z",
+   "date": "2026-12-26T18:32:00Z",
    "score": 5,
    "category": "Tecnológicas"
   },
@@ -1189,16 +1199,6 @@
    "source": "Business Upturn",
    "date": "2026-12-26T14:47:00Z",
    "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "f04fed8f2f6f67",
-   "title": "Anthropic Enters Nasdaq 100 as CoreWeave Leaves Index",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdGJNcF9wQzFJS0RjcnAyblItQ3QxNy1RdVhOY3JheTlGdmtVOFZlVlladlZ1NEQteDBVeVg2alhnV2pzTDRSU0hxT0tJaW5EMmdtc1VYYzhZOEctTjJYQWdmX29WT1VtYjN5LUMzeE4wdHc?oc=5",
-   "source": "Limapagi",
-   "date": "2026-12-26T14:46:59Z",
-   "score": 4,
    "category": "Tecnológicas"
   }
  ]
