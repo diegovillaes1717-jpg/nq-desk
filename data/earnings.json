@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las principales empresas del Nasdaq 100 mostraron una solidez general en semiconductores e IA, con Nvidia y Micron superando estimaciones. Aunque gigantes como Meta y Alphabet sufrieron desviaciones negativas en sus BPA trimestrales, el impulso del sector de chips mantiene el interés comprador en el índice.",
+  "resumen": "Los últimos reportes de semiconductores como Nvidia, Broadcom y Micron superaron las expectativas de beneficios, sosteniendo el impulso del sector tecnológico. No obstante, las importantes decepciones recientes en BPA de Meta, Alphabet y Amazon mantienen la prudencia en el mercado de futuros del Nasdaq 100.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Supera estimaciones impulsada por la IA",
-    "resumen": "Reportó un BPA real de 39.93 frente a los 38.44 estimados (sorpresa del 3.9%). Se consolida como un valor clave y a buen precio dentro del sector de chips para IA.",
-    "resultado": "Supera",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Sólida batida de beneficios",
-    "resumen": "Presentó un BPA real de 5.66 frente al 4.94 estimado, logrando una sorpresa positiva del 14.5%.",
+    "titulo": "Micron supera proyecciones de BPA",
+    "resumen": "Micron reportó un BPA real de 39.93 frente a los 38.44 estimados, con una sorpresa positiva del 3.9%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
+    "fecha": "10 dic",
+    "empresa": "Costco",
+    "titulo": "Costco bate expectativas ampliamente",
+    "resumen": "Costco presentó un BPA de 5.66 frente al 4.94 esperado, superando estimaciones en un 14.5%.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Crecimiento firme en hardware de IA",
-    "resumen": "Registró un BPA real de 3.91 frente a 3.83 estimado (sorpresa del 2.1%). Su crecimiento espectacular sigue atrayendo compras institucionales.",
+    "titulo": "Broadcom supera estimaciones impulsada por IA",
+    "resumen": "Broadcom registró un BPA real de 3.91 frente a los 3.83 previstos, mostrando la solidez de la demanda en hardware.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Resultados ligeramente por encima de lo esperado",
-    "resumen": "Publicó un BPA real de 6.38 frente a los 6.33 estimados, lo que supuso una sorpresa del 0.8%.",
+    "titulo": "Adobe cumple holgadamente con los pronósticos",
+    "resumen": "Adobe reportó un BPA de 6.38 frente a los 6.33 estimados, registrando una ligera sorpresa positiva del 0.8%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Supera expectativas y lidera el mercado",
-    "resumen": "Alcanzó un BPA real de 2.68 frente a 2.48 estimado (sorpresa del 8.3%), reafirmando su papel como motor principal de ganancias en el mercado.",
+    "titulo": "Nvidia bate estimaciones de beneficios",
+    "resumen": "Nvidia publicó un BPA real de 2.68 frente al 2.48 estimado (sorpresa del 8.3%), reafirmando su peso en el NQ.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados relevantes comienzan con Netflix el 21 ene, seguidos por ASML, Meta, Microsoft y Tesla el 27 ene, y Apple el 28 ene.",
-  "que_vigilar": "Habrá que vigilar si el alto gasto en capital para inteligencia artificial empieza a generar retornos claros o si reduce los recompras de acciones en las grandes tecnológicas.",
-  "sig": "83efb064e85b4e",
-  "generated_at": "2026-12-27T09:51:13Z"
+  "proximos": "Los próximos resultados clave arrancan el 21 ene con Netflix, seguidos el 27 ene por ASML, Meta, Microsoft y Tesla, y el 28 ene por Apple.",
+  "que_vigilar": "En las próximas presentaciones habrá que vigilar la sostenibilidad del gasto en IA y la capacidad de las Big Tech para recuperar el crecimiento de beneficios.",
+  "sig": "92e1c114e12478",
+  "generated_at": "2026-12-27T12:55:29Z"
  },
  "updated_at": "2026-12-27T09:03:08Z"
 }
