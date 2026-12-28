@@ -1,6 +1,26 @@
 {
- "updated_at": "2026-12-28T07:09:14Z",
+ "updated_at": "2026-12-28T07:14:00Z",
  "items": [
+  {
+   "id": "39aa1828f01d66",
+   "title": "Stocks falter on chip worries; yen hits five-month low",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHlReTdBX3FKbHM4ejl6WXhrMWlxc0s5SFBBZkdaRW1iTUF0U3BlWjBLV0RDQ2FzaFFkOVdQdXAxQTdtVWczNldCNTJOZDQxLURKX09uRGVBN3lrczdhd0dxbDRWbTlGcTVQUXROekRPYllaekpPd0h4elZvcVNwZkdZZkI1TVVyclRzUzAtS1NfYWFtVWJRdV92VUlFaWEzLUtYLXZn?oc=5",
+   "source": "KLSE Screener",
+   "date": "2026-12-28T07:09:13Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "669b51f3585680",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+   "source": "BBC",
+   "date": "2026-12-28T07:07:03Z",
+   "score": 4,
+   "category": "Tecnológicas"
+  },
   {
    "id": "58a971a055b73e",
    "title": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign",
@@ -50,16 +70,6 @@
    "date": "2026-12-28T06:33:03Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "39aa1828f01d66",
-   "title": "Stocks falter on chip worries; yen hits five-month low",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-28T06:22:45Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "df933a99dc90d5",
@@ -220,16 +230,6 @@
    "date": "2026-12-28T05:31:00Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "47349c65cb6906",
-   "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVzZLelM0QlJZalprUURCblFsLTNSTERsb3Vsd3JJWmktVE9uVXlTdmFOSkhJLVQxa0pXREd3b1NrcU1ZRXZ4dGszVVFzRW5JVU5mUEJXMWdqQWRLdDR1RWdXMGlHaTZIS0Q5UjB1VlBaREYtamlDWWx6ajVxNTFJSGNJemY3bGIzTWhIS25OS3hVT1c4Zl9zeUpOeEh2R1BCRWZxWjBFUGJmZnBhVXBOcTJSRUsxa3l3MXlKOWVKZkFVcFUzWU1JZ0h5MEhRYk9HaWxJcXZDbDlsTlZNLUlrTTZQT1gwWVJfVVhXMVp2Qm5EUG9FcmVxdmlEUzJSa2FraFgxbGNkYWgxdw?oc=5",
-   "source": "Toronto Star",
-   "date": "2026-12-28T05:30:01Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "dc5dab5a9952df",
@@ -440,6 +440,16 @@
    "date": "2026-12-28T04:06:23Z",
    "score": 4,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "47349c65cb6906",
+   "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVzZLelM0QlJZalprUURCblFsLTNSTERsb3Vsd3JJWmktVE9uVXlTdmFOSkhJLVQxa0pXREd3b1NrcU1ZRXZ4dGszVVFzRW5JVU5mUEJXMWdqQWRLdDR1RWdXMGlHaTZIS0Q5UjB1VlBaREYtamlDWWx6ajVxNTFJSGNJemY3bGIzTWhIS25OS3hVT1c4Zl9zeUpOeEh2R1BCRWZxWjBFUGJmZnBhVXBOcTJSRUsxa3l3MXlKOWVKZkFVcFUzWU1JZ0h5MEhRYk9HaWxJcXZDbDlsTlZNLUlrTTZQT1gwWVJfVVhXMVp2Qm5EUG9FcmVxdmlEUzJSa2FraFgxbGNkYWgxdw?oc=5",
+   "source": "Toronto Star",
+   "date": "2026-12-28T04:05:32Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "f287a86e6856b2",
@@ -1190,16 +1200,6 @@
    "date": "2026-12-28T00:41:05Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "0390b49cae1a9f",
-   "title": "AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk1HLVN6elNhRWY2SS1PZS00NF95dUowcHJhWVI5NkhsdGMwNDNSb0NybnYxQzBsQzN1aTNQRWI2NFBmTUpYZUdKMnRFLUFLdzZRN1NERV8tLVJDaG0zdVNwWTZQU2hlNmpGcEZnOTFIWllmTFRacFJVQmxUVkZEdVN1YjVLel9xR1ZIR29RTXg1dnZLSDRNel9CNDZLazY5ZjZaRzQ0eU96cXVUdDk3RUcyN3JwT3Ay?oc=5",
-   "source": "FXEmpire",
-   "date": "2026-12-28T00:40:39Z",
-   "score": 7,
-   "category": "Tecnológicas"
   }
  ]
 }
