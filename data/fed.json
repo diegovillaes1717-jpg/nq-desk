@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:45:56Z",
+ "updated_at": "2026-12-28T16:50:45Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,48 +323,34 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed mantiene una postura restrictiva tras haber subido los tipos 25 puntos básicos al rango de 4,00%-4,25% en su reunión de diciembre. Los miembros advierten que la inflación sigue siendo persistente y corre el riesgo de extenderse, impulsada por un sólido crecimiento económico e inversiones masivas en tecnología. Con un mercado laboral firme, la prioridad absoluta del banco central sigue siendo devolver la inflación a su objetivo.",
+  "resumen": "La Reserva Federal ha optado por subir los tipos de interés un cuarto de punto debido a una inflación persistente y un crecimiento económico sólido. La gobernadora Bowman destacó que la prioridad sigue siendo combatir las presiones de precios ante un mercado laboral fuerte.",
   "tono": "Halcón",
-  "tono_explicacion": "Un tono halcón y subidas de tipos encarecen el coste de capital, lo que suele presionar a la baja las valoraciones de las compañías tecnológicas del Nasdaq 100.",
+  "tono_explicacion": "Un tono halcón significa tipos altos más tiempo, lo que suele pesar en las valoraciones de las tecnológicas del NQ.",
   "puntos": [
    {
-    "fecha": "16 dic",
+    "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Subida de tipos y alerta sobre la inflación",
-    "resumen": "Confirmó su apoyo a la subida de tipos al 4,00%-4,25% debido a presiones inflacionarias persistentes y en expansión, vigilando el impacto del gasto inversor en tecnología.",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "quien": "FOMC",
-    "titulo": "Comunicado oficial de política monetaria",
-    "resumen": "El comité acordó formalmente elevar el rango de los fondos federales un cuarto de punto, situándolo entre el 4,00% y el 4,25%.",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "09 dic",
-    "quien": "FOMC",
-    "titulo": "Actualización de proyecciones económicas",
-    "resumen": "Publicación de las nuevas estimaciones del FOMC sobre crecimiento económico, desempleo, inflación y la senda prevista para los tipos.",
-    "impacto": "Alto"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas sobre el tipo de descuento",
-    "resumen": "Registro de las deliberaciones de finales de octubre de la Junta sobre las solicitudes de tipos de descuento de los bancos regionales.",
+    "titulo": "Resumen económico en Arkansas",
+    "resumen": "Se destacó la fortaleza de las condiciones económicas locales y el buen desempeño del mercado laboral y la banca comunitaria.",
     "impacto": "Bajo"
    },
    {
-    "fecha": "20 nov",
-    "quien": "Cook",
-    "titulo": "La economía de EE. UU. en el entorno global",
-    "resumen": "Evaluación del estado de la economía estadounidense y sus principales desafíos macroeconómicos frente al resto del mundo.",
-    "impacto": "Medio"
+    "fecha": "16 dic",
+    "quien": "Bowman",
+    "titulo": "Perspectivas de política monetaria",
+    "resumen": "Se confirmó la subida de tipos de 1/4 de punto en la última reunión del FOMC para frenar una inflación persistente.",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "09 dic",
+    "quien": "FOMC",
+    "titulo": "Declaración y proyecciones del FOMC",
+    "resumen": "La Reserva Federal decidió ajustar los tipos de interés al alza y publicó sus nuevas perspectivas económicas y proyecciones.",
+    "impacto": "Alto"
    }
   ],
-  "que_vigilar": "Publicación de las actas de la última reunión del FOMC el miércoles 30 a las 20:00.",
+  "que_vigilar": "Wed 30 20:00: Actas del FOMC",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-27T16:47:13Z"
+  "generated_at": "2026-12-28T16:50:49Z"
  }
 }
