@@ -324,20 +324,27 @@
    "tries": 0
   },
   "2026-12-28": {
-   "sig": "c02eddc7e35a05",
-   "generated_at": "2026-12-27T06:01:47Z",
-   "resumen": "La semana del 28 de diciembre de 2026 al 1 de enero de 2027 es muy tranquila debido a las festividades de Año Nuevo, con un único evento clave el miércoles: las actas de la Reserva Federal. Este informe mostrará qué piensan los banqueros centrales sobre la economía, lo que podría mover al Nasdaq 100 según el tono de sus mensajes.",
+   "sig": "9b7da26bdbe1f5",
+   "generated_at": "2026-12-28T14:09:22Z",
+   "resumen": "Esta semana arranca con las declaraciones del presidente Trump y culmina con la publicación de las actas de la Reserva Federal, un documento clave que revela los debates sobre los tipos de interés. Estos eventos pueden generar alta volatilidad, es decir, movimientos bruscos en el precio del Nasdaq 100.",
    "items": [
+    {
+     "id": "63d717bd98ce09",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Si Trump hace comentarios que apoyen el crecimiento económico o bajadas de impuestos, el mercado podría subir; si genera incertidumbre política o comercial, podría caer.",
+     "efecto_nq": "Depende"
+    },
     {
      "id": "4ac9bb2271b86c",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Se publicarán los apuntes de la última reunión de la Reserva Federal (el banco central de EE. UU.) para conocer los detalles del debate sobre los tipos de interés. Si los mensajes son favorables a bajar los tipos, el Nasdaq 100 (índice de las mayores empresas tecnológicas) podría subir; si insisten en mantenerlos altos por la inflación, el NQ podría caer.",
+     "explicacion": "Si las actas muestran que la Reserva Federal (el banco central de EE. UU.) planea bajar los tipos de interés (el coste del dinero), el Nasdaq 100 reaccionaría de forma muy positiva. Si indican cautela y tipos altos por más tiempo, el índice podría sufrir caídas.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2026-12-28T14:04:38Z"
+ "updated_at": "2026-12-28T14:09:22Z"
 }

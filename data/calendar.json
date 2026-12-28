@@ -610,6 +610,20 @@
    "type": "Festivo"
   },
   {
+   "id": "63d717bd98ce09",
+   "title": "Discurso del presidente Trump",
+   "title_en": "President Trump Speaks",
+   "date": "2026-12-28T14:30:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Otros",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Discursos"
+  },
+  {
    "id": "4ac9bb2271b86c",
    "title": "Actas del FOMC",
    "title_en": "FOMC Meeting Minutes",
@@ -638,7 +652,7 @@
    "type": "Festivo"
   }
  ],
- "fetched_at": "2026-12-28T13:40:44Z",
+ "fetched_at": "2026-12-28T14:09:10Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
