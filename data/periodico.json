@@ -1,84 +1,79 @@
 {
- "edition_key": "2026-12-28-preapertura",
- "edition": "preapertura",
- "edition_name": "Previa de la apertura de Nueva York",
- "generated_at": "2026-12-28T14:04:38Z",
+ "edition_key": "2026-12-28-cierre",
+ "edition": "cierre",
+ "edition_name": "Resumen del cierre",
+ "generated_at": "2026-12-28T21:04:29Z",
  "ai": true,
- "model": "gemini-3.5-flash-lite",
+ "model": "gemini-3.6-flash",
  "content": {
-  "titular": "El NQ cae ante el ataque militar a Cuba, restricciones de chips a China y duros ataques de Trump a la Fed",
+  "titular": "El Nasdaq 100 cae un 0,48% lastrado por el ataque de EE. UU. en Cuba y las dudas en los semiconductores",
   "en_pocas_palabras": [
-   "Los futuros de la bolsa bajitan con fuerza debido a una intervención militar de EE. UU. en Cuba.",
-   "Además, las nuevas restricciones a la exportación de semiconductores hacia China golpean al sector tecnológico.",
-   "Donald Trump ha calificado a la Reserva Federal (el banco central de EE. UU.) como el enemigo más peligroso del país y exige bajar los tipos de interés (el precio del dinero).",
-   "El índice de volatilidad sube con fuerza y empaña las esperanzas de ver el habitual repunte bursátil de fin de año."
+   "Hoy Wall Street cerró en rojo tras conocerse un ataque militar de EE. UU. contra instalaciones en el puerto de La Habana (Cuba).",
+   "Esto importa porque eleva la tensión geopolítica global y empuja a los inversores a vender activos de riesgo.",
+   "Al mismo tiempo, las dudas sobre la ley de control de exportaciones de tecnología a China provocaron caídas en las acciones de chips.",
+   "Para el NQ (el futuro del Nasdaq 100), esta combinación se tradujo en un retroceso del 0,48%, acumulando caídas en gigantes como Tesla o Netflix.",
+   "Además, Donald Trump volvió a atacar a la Fed (la Reserva Federal, el banco central de EE. UU.) exigiendo bajadas de tipos antes de la publicación de las actas del FOMC (el comité que decide la política monetaria) este miércoles."
   ],
-  "resumen": "Los futuros del Nasdaq 100 caen arrastrados por las tensiones geopolíticas tras el ataque a Cuba, las restricciones a los chips de IA y la presión política sobre la Reserva Federal. El sector tecnológico lidera los descensos en la última semana de negociación de 2026.",
+  "resumen": "El futuro del Nasdaq 100 cayó un 0,48% hasta los 28.136 puntos en una jornada castigada por el rechazo al riesgo geopolítico tras el ataque con misiles en Cuba y las presiones sobre el sector de semiconductores. La rentabilidad del bono a 10 años escaló al 5,036% mientras el VIX subió un 5,4%.",
   "tono": "Negativo",
-  "tono_motivo": "Los futuros del NQ caen de forma generalizada por factores geopolíticos, restricciones tecnológicas y la incertidumbre macroeconómica.",
+  "tono_motivo": "Retrocesos en los futuros del NQ provocados por tensiones geopolíticas en Cuba, dudas en los semiconductores y un repunte de la volatilidad.",
   "claves": [
    {
-    "titulo": "Ataque militar de EE. UU. a Cuba",
-    "detalle": "El ejército estadounidense ha lanzado un ataque de precisión contra Cuba para destruir instalaciones militares y un astillero en La Habana, elevando la tensión geopolítica.",
+    "titulo": "Ataque militar en Cuba eleva la aversión al riesgo",
+    "detalle": "Las fuerzas armadas de EE. UU. ejecutaron un ataque de precisión contra el puerto de La Habana para destruir infraestructuras de drones y misiles. La noticia golpeó el apetito por el riesgo y fortaleció al dólar.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+      "title": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGtTSXZpblNqR3FINmcwRWFDSTk5eFJBYTBGeXBhZGtNRUNkaWVLZDFBMDVxVm03dnBRRGY2cU9wY19vNHN4V0ZFWDBxTlZfUUNLMFdNUGs1bmw4ZVNZSVlsWkVXQ2FZTlpUNWVvRm1VTU5RTlJZaW41UWUyNTdHSHdvNkNwd2NuLW45WGMtYVhxVmpHYlFPOUoyUzIwakRRSk0zRGx4YzR6NmdXbVpzQlpMbDNrdURRbTFVS0Iwcw?oc=5"
      },
      {
-      "title": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5"
+      "title": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5"
+     },
+     {
+      "title": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Presión en el sector de semiconductores por controles de exportación",
+    "detalle": "Valores como Nvidia, AMD y Micron encajaron caídas ante la incertidumbre sobre la ley de exportaciones de IA hacia China y la negativa de Trump a firmarla en su formato actual.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjF6OXFjbFZsMkNVZ3RLRkFiSnZuUGZ0ZWtLVm1lVDZhYm5VV0paSXRYNmhPdzNFZnN1STdIbnk2Q1lxMjBUbnZFTk1ySWJ2dzc3RHpVeldDNUdFN19uTjZxcHlQMnp4QWZlZmY4U1RMbm40NWl1WkVpNFdiZUdSeWJ5T0ZmQmtYTU03UndTSVpoaTVzZ0dHb2RUUlByMzFZTW1fUDZfZlgxRDItbS1aT2dtalpJV09CVnpQdjFvY1ZHYjdBX3gxRjBQQ1YzZw?oc=5"
      },
      {
       "title": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+     },
+     {
+      "title": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5"
      }
     ]
    },
    {
-    "titulo": "Restricciones a los chips de IA hacia China",
-    "detalle": "Las limitaciones a la exportación de semiconductores se convierten en ley y frenan las expectativas de ventas de gigantes tecnológicos como Nvidia, AMD y Micron.",
-    "impacto": "Alto",
+    "titulo": "Trump arremete contra la Fed y exige rebajar los tipos de interés",
+    "detalle": "El presidente estadounidense calificó al banco central como el 'enemigo más peligroso' del país por mantener los tipos altos frente a otros países.",
+    "impacto": "Medio",
     "links": [
      {
-      "title": "CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+      "title": "Money Talks News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWRMUnJCYmhNWExkYVh3S2F6clF5enRJTlR1RHNucGo3eFQtSDdqTjR1OU1pNzJ4YkFOWHBMSEdhSWIxNjRYeXVGUTY5Y2tUOHdEczEzT1plVkxZeUIxVlJkZlJsZHRRTGxVUk1tOFhvMGY5aUpuMWlRZDlZbzUwZUJsSENCRW5maGE2b1RlcmNBMjF0Szl1VGpwOURoQVpUaFFUMFRoXzhMX2dMY0VkcTQyUDAxZGtaaWRzdmdvMHpZSUEzblJtYTlzbHloQQ?oc=5"
      },
      {
-      "title": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5"
+      "title": "News of Bahrain",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0RqV3RQSHJoWW9wVlhORUZmNldMZ09IcWRERWJhZ3lpYklhNndVMFgtc0FXVXh1a2VVVkw2ckE4UTFnSTZrT01EYzlhR2tmNXZHNUNoY1BnTGg2TlpEMlUycG4ybjBDcU41LWZ1S2xCbEN0dXJSeTlIekVTM0hzZV9mc0ZmbV9HS1NFdVpIRGpSOThpaDV2M0RiRkxpbnFZdV8wUzVR?oc=5"
      },
      {
-      "title": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVB1cFJGYUVBS2dDSHFjajV1WGF5ekZrZFpaUWNXOHkxblcxN1FIdW1Xb1BwZUZYbjlZNUFyN0h1YThBNlZfY3NUQjVpUXZBVzc2WmJHamZqVFF4UTRsRGRvRmtFamZQczNkR29PeVlpcGJDTWlNelMtV1pjWjNwTVNoS0IzZDFnWmxIYlhnNThDdHF1Tm9rZ1cxSlNleGtrVEdqdng2MExyOVdPaW45dEdMd2d2OXNpSUh2WjZtUllCcGZmSE81XzBNUHZkbTl2UTdFa0dXVURlYTEzcnJz?oc=5"
+      "title": "Deseret News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5"
      }
     ]
-   },
-   {
-    "titulo": "Trump arremete contra la Reserva Federal",
-    "detalle": "El presidente ha calificado públicamente a la Fed como el mayor y más peligroso enemigo de EE. UU., exigiendo recortes inmediatos en los tipos de interés.",
-    "impacto": "Alto",
-    "links": [
-     {
-      "title": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-     },
-     {
-      "title": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm9WTkFESEYybjI1RS1UTU1TUW85QkVYWWh3R051U2VsaGh4NzVsVFhIc0xrd1RRcmVUTnY3a2ktR0dKbUNDLWVDNTgyUF9GaFBHaTdKbjB0VVhFSlpETE9xS3EtRUR3clhGdVhLQnZqY3R1bThVTDE1LXp2bkdlZW5VbkpoTGNfdVkzLXBFYXZ1RkVUTVc0?oc=5"
-     },
-     {
-      "title": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Repunte de la volatilidad",
-    "detalle": "El índice VIX registra una subida diaria cercana al 15%, reflejando el nerviosismo de los inversores en el arranque de la última semana bursátil del año.",
-    "impacto": "Alto",
-    "links": []
    }
   ],
   "secciones": [
@@ -86,15 +81,19 @@
     "nombre": "Geopolítica y aranceles",
     "puntos": [
      {
-      "texto": "El ataque ordenado por la administración estadounidense contra instalaciones en el puerto de La Habana sacude los mercados al inicio de la sesión.",
+      "texto": "La acción militar en el puerto de La Habana generó nerviosismo en las bolsas internacionales y empujó a la baja los futuros del Nasdaq 100.",
       "links": [
        {
-        "title": "CoinCodex",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+        "title": "FXEmpire",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaGtTSXZpblNqR3FINmcwRWFDSTk5eFJBYTBGeXBhZGtNRUNkaWVLZDFBMDVxVm03dnBRRGY2cU9wY19vNHN4V0ZFWDBxTlZfUUNLMFdNUGs1bmw4ZVNZSVlsWkVXQ2FZTlpUNWVvRm1VTU5RTlJZaW41UWUyNTdHSHdvNkNwd2NuLW45WGMtYVhxVmpHYlFPOUoyUzIwakRRSk0zRGx4YzR6NmdXbVpzQlpMbDNrdURRbTFVS0Iwcw?oc=5"
        },
        {
-        "title": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+        "title": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5"
+       },
+       {
+        "title": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
        }
       ]
      }
@@ -104,29 +103,120 @@
     "nombre": "Tecnológicas",
     "puntos": [
      {
-      "texto": "Las restricciones a los semiconductores para China provocan descensos en valores clave del sector como Nvidia, Micron, AMD e Intel en las operaciones previas a la apertura.",
+      "texto": "Las grandes tecnológicas sufrieron caídas destacadas, con Tesla cediendo un 1,95%, Netflix un 1,51% y Meta un 1,06%.",
+      "links": []
+     },
+     {
+      "texto": "El debate sobre los controles de exportación de hardware de IA amenaza con desatar retaliaciones comerciales por parte de Pekín.",
       "links": [
        {
-        "title": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5"
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
        },
        {
-        "title": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5"
+        "title": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT24zRzB2eFprN0FqWUdvUkk3OWdHekJONlEzamY2c2VKczlaX0VvdUdIZm1qTGtUbU9vc3VLVTJCcHVDdE00RWM4dTI1M1dfSjZ0akVrS3JxMmJRV1BrU3JUNUN6MV8yRk9FcnMzR2tUTnVSWS1BVnpjSXJHaXNvZTdaUDQ2a0tMejd0TDZKV3V1U2dQUHM3dVVsSHdFN1FDMlpNT3pVZw?oc=5"
        },
        {
-        "title": "TipRanks",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHZIRl9QTmg2dHVKUHpsTFdXYUFxdlBLc0hlM09xZ21qUzFxa2VyYzBpX2o5SjRFUDRiMkJfMTlPTzBxZ2g0ZG9FM2V5OVZLWTRZa1BKNWljLTVmRFkwQXJleWUxc2xOMGZMUVA1UllkY01oNUJhZmR2aEVQT3NNQmxtWnN2ZHZxMy1FajFUcDBVLVJqNGc1Q3JSWHh2VWpJZzB0bTZlTXdNalNCSlhjTk9ZTUVseVB0b1pSQXpR?oc=5"
+        "title": "Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNmpHc2tpREFvdmNGYlNDRm5oSHZMWG55R1BrUkFNcW5EUU1mVjl3U0dqMHpLS0dXLWZGZXFpTHU2TXR4SGFpN0R1SkZlLWNncWVLNDlxMFNKajItVHZZcHZ1UmowSW8tV0lUSnUzeGpFdld0ZWJYSmJPbjhIbVV2N2FvSE1vcmhhdk1NZGVjLU1DSHc0VGkwOGNQdkEwN0lUR0JPM0hqN2NBallTdUpPWURBbTRFbmFSTW15WmFtdk9uQ0ZlTXRnRGJjaHhwSHlQaFRRT2ZlaUdsSFMza0RIX3NfQzZMQy1DNTlGdzdlX013YmE5Vi1NbzdJekdaVUZ3OXhQRFdfQkZvelhMZ2ZtVmVZNA?oc=5"
        }
       ]
      }
     ]
    },
    {
-    "nombre": "Trump",
+    "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "Donald Trump intensifica sus críticas contra el banco central, exigiendo una reducción drástica de los tipos de interés frente a los costes de financiación actuales.",
+      "texto": "La Fed de Nueva York sugirió que el objetivo de inflación del 2% podría retrasarse hasta 2029, consolidando la perspectiva de tipos elevados durante más tiempo.",
+      "links": [
+       {
+        "title": "Crowdfund Insider",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTDVkT3hWOTFwV281Zjc2NHZfeFhKLUxjZnU4cjJjRmZaRngyS0lKVXIxN3B2N3lzZXIwMTdHam8xb1NnR2JSWnhGMmx0cnBleDgzSjVWZHhlbXpVcTNRWk1MTUJONHQzV0dpQURJSWE4a0FnZ2tweFR5WDFld2ItSmV1d3E5R2NueVlBVlNvX3djMmFxTnFJWUhOUDIzQ3RzcklkQzF0UzlFSnFfZDZVejM0WWRuell6eEJjVkpSYTJFdnRnZXpLTzMzUWhyTmpxZ29XY1dxU3NMaUtWdFJrVWlja21tZlF2NUp3cVRhRDlZUFYzY3Z4SVVVME1ZZGJLakM4TVlHRldoT1hRNlJxRXpWS2E3UE1m?oc=5"
+       },
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52UW94TF9zazBKZGFpNU95WFQ4RjdGN2ZaVzRHWkpIUTBxRmRHa3I3Ykg5SGFQS0dQVzhjUFE5YTl6M2NaYW5fTWwxRGFsaVlMTmd4RjRXRExsZmxmc1Nwb0ZVQTJWTm1jX3QwaXV3WjJ3SmN4V3c?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "hora": "Mié 20:00",
+    "evento": "Actas del FOMC (FOMC Meeting Minutes)",
+    "por_que_importa": "Ofrecerán detalles cruciales sobre la discusión interna de los miembros de la Fed respecto a los tipos de interés y la trayectoria de la inflación."
+   }
+  ],
+  "riesgos": [
+   "Escalada del conflicto geopolítico tras la intervención militar de EE. UU. en Cuba.",
+   "Posibles medidas de retorsión comercial de China que afecten a las exportaciones de semiconductores y tecnología de IA.",
+   "Repunte continuado en la rentabilidad de la deuda pública de EE. UU. por encima del 5%."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-28-preapertura",
+   "edition": "preapertura",
+   "edition_name": "Previa de la apertura de Nueva York",
+   "generated_at": "2026-12-28T14:04:38Z",
+   "content": {
+    "titular": "El NQ cae ante el ataque militar a Cuba, restricciones de chips a China y duros ataques de Trump a la Fed",
+    "en_pocas_palabras": [
+     "Los futuros de la bolsa bajitan con fuerza debido a una intervención militar de EE. UU. en Cuba.",
+     "Además, las nuevas restricciones a la exportación de semiconductores hacia China golpean al sector tecnológico.",
+     "Donald Trump ha calificado a la Reserva Federal (el banco central de EE. UU.) como el enemigo más peligroso del país y exige bajar los tipos de interés (el precio del dinero).",
+     "El índice de volatilidad sube con fuerza y empaña las esperanzas de ver el habitual repunte bursátil de fin de año."
+    ],
+    "resumen": "Los futuros del Nasdaq 100 caen arrastrados por las tensiones geopolíticas tras el ataque a Cuba, las restricciones a los chips de IA y la presión política sobre la Reserva Federal. El sector tecnológico lidera los descensos en la última semana de negociación de 2026.",
+    "tono": "Negativo",
+    "tono_motivo": "Los futuros del NQ caen de forma generalizada por factores geopolíticos, restricciones tecnológicas y la incertidumbre macroeconómica.",
+    "claves": [
+     {
+      "titulo": "Ataque militar de EE. UU. a Cuba",
+      "detalle": "El ejército estadounidense ha lanzado un ataque de precisión contra Cuba para destruir instalaciones militares y un astillero en La Habana, elevando la tensión geopolítica.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "CoinCodex",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+       },
+       {
+        "title": "Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5"
+       },
+       {
+        "title": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+       }
+      ]
+     },
+     {
+      "titulo": "Restricciones a los chips de IA hacia China",
+      "detalle": "Las limitaciones a la exportación de semiconductores se convierten en ley y frenan las expectativas de ventas de gigantes tecnológicos como Nvidia, AMD y Micron.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "CoinCodex",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+       },
+       {
+        "title": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5"
+       },
+       {
+        "title": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVB1cFJGYUVBS2dDSHFjajV1WGF5ekZrZFpaUWNXOHkxblcxN1FIdW1Xb1BwZUZYbjlZNUFyN0h1YThBNlZfY3NUQjVpUXZBVzc2WmJHamZqVFF4UTRsRGRvRmtFamZQczNkR29PeVlpcGJDTWlNelMtV1pjWjNwTVNoS0IzZDFnWmxIYlhnNThDdHF1Tm9rZ1cxSlNleGtrVEdqdng2MExyOVdPaW45dEdMd2d2OXNpSUh2WjZtUllCcGZmSE81XzBNUHZkbTl2UTdFa0dXVURlYTEzcnJz?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Trump arremete contra la Reserva Federal",
+      "detalle": "El presidente ha calificado públicamente a la Fed como el mayor y más peligroso enemigo de EE. UU., exigiendo recortes inmediatos en los tipos de interés.",
+      "impacto": "Alto",
       "links": [
        {
         "title": "CNBC",
@@ -135,20 +225,88 @@
        {
         "title": "Bitcoin News",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm9WTkFESEYybjI1RS1UTU1TUW85QkVYWWh3R051U2VsaGh4NzVsVFhIc0xrd1RRcmVUTnY3a2ktR0dKbUNDLWVDNTgyUF9GaFBHaTdKbjB0VVhFSlpETE9xS3EtRUR3clhGdVhLQnZqY3R1bThVTDE1LXp2bkdlZW5VbkpoTGNfdVkzLXBFYXZ1RkVUTVc0?oc=5"
+       },
+       {
+        "title": "Fortune",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Repunte de la volatilidad",
+      "detalle": "El índice VIX registra una subida diaria cercana al 15%, reflejando el nerviosismo de los inversores en el arranque de la última semana bursátil del año.",
+      "impacto": "Alto",
+      "links": []
+     }
+    ],
+    "secciones": [
+     {
+      "nombre": "Geopolítica y aranceles",
+      "puntos": [
+       {
+        "texto": "El ataque ordenado por la administración estadounidense contra instalaciones en el puerto de La Habana sacude los mercados al inicio de la sesión.",
+        "links": [
+         {
+          "title": "CoinCodex",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5"
+         },
+         {
+          "title": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Las restricciones a los semiconductores para China provocan descensos en valores clave del sector como Nvidia, Micron, AMD e Intel en las operaciones previas a la apertura.",
+        "links": [
+         {
+          "title": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5"
+         },
+         {
+          "title": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5"
+         },
+         {
+          "title": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHZIRl9QTmg2dHVKUHpsTFdXYUFxdlBLc0hlM09xZ21qUzFxa2VyYzBpX2o5SjRFUDRiMkJfMTlPTzBxZ2g0ZG9FM2V5OVZLWTRZa1BKNWljLTVmRFkwQXJleWUxc2xOMGZMUVA1UllkY01oNUJhZmR2aEVQT3NNQmxtWnN2ZHZxMy1FajFUcDBVLVJqNGc1Q3JSWHh2VWpJZzB0bTZlTXdNalNCSlhjTk9ZTUVseVB0b1pSQXpR?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "Donald Trump intensifica sus críticas contra el banco central, exigiendo una reducción drástica de los tipos de interés frente a los costes de financiación actuales.",
+        "links": [
+         {
+          "title": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+         },
+         {
+          "title": "Bitcoin News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm9WTkFESEYybjI1RS1UTU1TUW85QkVYWWh3R051U2VsaGh4NzVsVFhIc0xrd1RRcmVUTnY3a2ktR0dKbUNDLWVDNTgyUF9GaFBHaTdKbjB0VVhFSlpETE9xS3EtRUR3clhGdVhLQnZqY3R1bThVTDE1LXp2bkdlZW5VbkpoTGNfdVkzLXBFYXZ1RkVUTVc0?oc=5"
+         }
+        ]
        }
       ]
      }
+    ],
+    "agenda": [],
+    "riesgos": [
+     "Escalada imprevista en el conflicto geopolítico tras la intervención militar en Cuba.",
+     "Mayor presión vendedora en los valores de semiconductores debido al endurecimiento normativo con China.",
+     "Incertidumbre sobre la política monetaria ante los choques políticos directos contra la Reserva Federal."
     ]
    }
-  ],
-  "agenda": [],
-  "riesgos": [
-   "Escalada imprevista en el conflicto geopolítico tras la intervención militar en Cuba.",
-   "Mayor presión vendedora en los valores de semiconductores debido al endurecimiento normativo con China.",
-   "Incertidumbre sobre la política monetaria ante los choques políticos directos contra la Reserva Federal."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-28-manana",
    "edition": "manana",
@@ -1694,220 +1852,6 @@
     "riesgos": [
      "Riesgo de un 'rally de Navidad falso' ante la presión persistente de la inflación y los rendimientos de los bonos.",
      "Posibles tensiones futuras por el proyecto de ley de chips de IA y la amenaza de represalias de China con tierras raras."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-23-cierre",
-   "edition": "cierre",
-   "edition_name": "Resumen del cierre",
-   "generated_at": "2026-12-23T21:04:35Z",
-   "content": {
-    "titular": "El Nasdaq 100 sube un 1,1% impulsado por Nvidia pese a la firmeza de la inflación PCE",
-    "en_pocas_palabras": [
-     "El índice Nasdaq 100 ha cerrado la jornada con una subida del 1,1% gracias al rebote de grandes empresas tecnológicas como Nvidia.",
-     "La subida se produce a pesar de que la inflación subyacente medid por el PCE (el gasto en consumo personal, la variable favorita de la Fed) se mantiene en máximos de tres años.",
-     "Cuando la inflación continúa alta, aumenta la posibilidad de que la Reserva Federal (el banco central de EE. UU.) vuelva a subir los tipos de interés para frenar los precios.",
-     "Unos tipos de interés más altos suelen ser perjudiciales para las acciones tecnológicas porque encarecen su crédito y reducen la valoración de sus beneficios futuros.",
-     "Sin embargo, el interés comprador en los fabricantes de chips ha permitido al mercado superar las dudas macroeconómicas durante la sesión."
-    ],
-    "resumen": "El Nasdaq 100 repuntó un 1,1% apoyado en la recuperación de Nvidia y la fortaleza del sector tecnológico tras una sesión volátil. No obstante, la rentabilidad del bono del Tesoro a 10 años superó el 5% debido al dato de inflación PCE, lo que refuerza las probabilidades de una subida de tipos por parte de la Fed en enero.",
-    "tono": "Mixto",
-    "tono_motivo": "El impulso comprador en los grandes valores tecnológicos compensó la presión ejercida por el repunte de los rendimientos de los bonos y la persistente inflación.",
-    "claves": [
-     {
-      "titulo": "Recuperación de Nvidia lidera el avance",
-      "detalle": "Wall Street cerró al alza impulsado por el rebote de Nvidia, que compensó la volatilidad inicial del mercado.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5"
-       },
-       {
-        "title": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
-       },
-       {
-        "title": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "La inflación PCE alcanza máximos de tres años",
-      "detalle": "El indicador de inflación preferido de la Fed mostró persistencia en los precios, elevando la previsión de un nuevo incremento de tipos en enero.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "FXEmpire",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5"
-       },
-       {
-        "title": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG5Qa291bDE5dC1MYVZLVERsVjRuVzNNalBpRmFNMk5SejN2Q2RWb3gyUkZhT3dvdG1keG9yemwyRE9MY2s1UmZ0WHhFakxfTFl0aEd5c29ZNUZNTkNrMkhOajhULWtEM3RFTmVqcFJ5VUhlWGFwRFdabDZ1d0paWTNVS2JoSkhUSkc2Z1RrS0VCQjI4eHpyWUVlUWh2Y3BDcF9qMG81Vko1djlJSTctVW9iTDZOMVIxUmRj?oc=5"
-       },
-       {
-        "title": "International Business Times",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZnFFX1N2bmMzdWZHTnhOSG1SZnJ4LXZxaWdWRi1wclpMS0Jnemt6S0o2R2pLaHBMdXFwdDd0enFIb29iMlQzMVp1Y19SQVFtV3dDNlhTMFBDZDFSbzRobVZzTVY2djQ?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "El rendimiento del bono a 10 años escala por encima del 5%",
-      "detalle": "La rentabilidad del bono estadounidense a 10 años se situó en el 5,028% tras digerir los datos de inflación subyacente.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-       },
-       {
-        "title": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5"
-       },
-       {
-        "title": "London Insider",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW5UUVpuZnJxd01VR2tZWlhOcWU4T21FbmUzVGZ4MmpaZHYtX2R2VzZUc0pEMUo0UmVKMU1rWlpRTFJnZkx2OFNVRGM5R01UaF9LVzd6SVF0UVFTNkVuWHljcjZmUUZhUzhQTFA0SHJPUW43R3lIbWVGSjV0TTdZLUtoUWR6eUE5d1E5bjlmbHBRYVBUNE1LcG4yOTI2dw?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "China amenaza con restringir la exportación de tierras raras",
-      "detalle": "Pekín sopesa prohibir los envíos de minerales críticos a EE. UU. en respuesta a los vetos estadounidenses sobre la tecnología de chips.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "El PCE subyacente registró un 0,2% mensual, manteniéndose en niveles altos que refuerzan la opción de una subida de tipos en la reunión de enero.",
-        "links": [
-         {
-          "title": "FXEmpire",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5"
-         },
-         {
-          "title": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG5Qa291bDE5dC1MYVZLVERsVjRuVzNNalBpRmFNMk5SejN2Q2RWb3gyUkZhT3dvdG1keG9yemwyRE9MY2s1UmZ0WHhFakxfTFl0aEd5c29ZNUZNTkNrMkhOajhULWtEM3RFTmVqcFJ5VUhlWGFwRFdabDZ1d0paWTNVS2JoSkhUSkc2Z1RrS0VCQjI4eHpyWUVlUWh2Y3BDcF9qMG81Vko1djlJSTctVW9iTDZOMVIxUmRj?oc=5"
-         },
-         {
-          "title": "International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZnFFX1N2bmMzdWZHTnhOSG1SZnJ4LXZxaWdWRi1wclpMS0Jnemt6S0o2R2pLaHBMdXFwdDd0enFIb29iMlQzMVp1Y19SQVFtV3dDNlhTMFBDZDFSbzRobVZzTVY2djQ?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Las rentabilidades de la deuda soberana repuntaron y el bono a 10 años superó el 5,03% ante el endurecimiento de la perspectiva monetaria.",
-        "links": [
-         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
-         },
-         {
-          "title": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDVEZ2FZeVZyZWMtUjJtdzFBOTBTR0Y1RHhnMGRJOHdoUThJMlgtVEc2MUlORDJudkVEbE8wRVlXNEpWRjZ3a1F5emFRWnRQRF9OVlBhbkg3Z0tsazNSc2hFMWQzWFBhaHNLSVBGYlozNkI0LWVnUTZCT29PTnZqZDNtLVhxZW9TRXEtWWZEcXlWT3l3RHBZdXdyZmxBb0FNTkJSUmpOTks5Z0RCMEJfaVY2UFl1N2hFdkJR0gHAAUFVX3lxTFBoR2cybXM1dFNtYXFEZi1WbWxSeEpMUmRjOUVlT0Nib3RPSi1RekMwT2FjTjR0UHFVLS1NME1TX1hJWFEwQnpoS09pUW53b3UxVzFJQW1PdHUxMElabVU3QzFSeVREblBwWXpkTEpYbEJoa2IxVkF3SXpNQzNnWWtCRFlfSVBCUHJvcVFOeTRvaUxiMjZNaDI0a1NzZEloQlo2TVE3UGdYZktydkRPSGpDYk9qRjNaRVNSRkh1M3pRUw?oc=5"
-         },
-         {
-          "title": "London Insider",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW5UUVpuZnJxd01VR2tZWlhOcWU4T21FbmUzVGZ4MmpaZHYtX2R2VzZUc0pEMUo0UmVKMU1rWlpRTFJnZkx2OFNVRGM5R01UaF9LVzd6SVF0UVFTNkVuWHljcjZmUUZhUzhQTFA0SHJPUW43R3lIbWVGSjV0TTdZLUtoUWR6eUE5d1E5bjlmbHBRYVBUNE1LcG4yOTI2dw?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Nvidia repuntó con fuerza tras el castigo reciente, mientras que AMD cerró la sesión con caídas del 3,43%.",
-        "links": [
-         {
-          "title": "FXEmpire",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5"
-         },
-         {
-          "title": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5"
-         },
-         {
-          "title": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Analistas señalan que Apple lidera a las grandes tecnológicas y ven oportunidades significativas vinculadas al desarrollo de IA.",
-        "links": [
-         {
-          "title": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEpiMEhNM3VGRmh2Q2F0V3NEUjhkTTFCejZ6Vl9NWU5OTHpLM2N1dDNfazBOOTlhTjg1RldHbGhRSXoyZjIwVDB3ZFhCbGRvcUhaSlZaZ1hVZDVxeTB0RmxRZjdDMjFQRERLeExJUURZQlVWdFNIaUowczlXVFhfblh5anJ1Ymxta3MyVTY4ZE1NNUticmdNemdB?oc=5"
-         },
-         {
-          "title": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWS1iM21OTmZFLUQ0eTJkLUxFLXBWdTY5Wk9MNUh3d2dMdlpNX2doalFLTzJRbFJjNUtlZ0I5MUlyb3RBazlFQ0l4YW1YdUpMTmpvVFU0MFZzQzFnXzZmd2Q1WU16NzI1eGxhUFZIQjlVQ0FYU1pXWHVnWHNjQVFicXV6cFZKUVZmZlAtTHFBb1JwRmp4clZobUZLVHVSMFpzcUJoRWQ1dHZtSkxwQVB4MkJCeEZ1QzkyNUlVTno2LWlPRllGajY4T3luYWp5a1pPUEE?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Geopolítica y aranceles",
-      "puntos": [
-       {
-        "texto": "Las acciones de tierras raras subieron ante la noticia de que China planea restringir las exportaciones de estos minerales clave hacia Estados Unidos.",
-        "links": [
-         {
-          "title": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "El expresidente Trump defendió la necesidad de un recorte masivo de tipos pese a que la inflación se mantiene en sus cotas más altas desde 2023.",
-        "links": [
-         {
-          "title": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU1Mb2g1VXhnWUVxQU55SzJ1c0dIY2RESWxFNGVwMWtMZVkzNGtvb3p2TGxiei1iaTNGLUxWRjBMWTJRSW9EOExwTVFZeFhDOFhKNC00ajFHSXhoZmNvX0lBZ0dqOEhGVUxMdDF3VTR3UVFlazRQMkZGOHJPeEhOU3FoWnN4WkJhd1RPMlkyV2w3eHlKR3YzUThyaHY4WDh4LU9ZLWVKSy1fLTdGcmxDbGt0V1lHY0V5TGRRWUVSTVhEQjFt?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "Trump planteó restringir únicamente los chips de mayor gama de Nvidia en las ventas dirigidas al mercado chino.",
-        "links": [
-         {
-          "title": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUl9Tcmx3Y3dzNlFWX3RVelh5cllPdVNmVmV4T3RIZUNhZzR2Q0NVbk9GVGdKUjcyQnZobXFFb0N4LWZXWUtrWGZ6Z21EV0NuaU85ZU5fb1RfZE1HdnJlWHZ5UklFWmswSlhqMXpzdFh4YjBKcTlYOU1EbS0xdzBNZGZ5OWFmUjdudzQzZ3RrcFc2NU1NWURsRg?oc=5"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Vie 14:00",
-      "evento": "Festivo bancario en EE. UU.",
-      "por_que_importa": "El mercado estadounidense permanecerá cerrado por festividad, lo que reducirá el volumen de negociación en los futuros del NQ."
-     }
-    ],
-    "riesgos": [
-     "Incremento de las apuestas sobre una subida de tipos por parte de la Fed en enero si la inflación se mantiene persistentemente alta.",
-     "Presión sobre la valoración de los futuros del NQ si el rendimiento del bono a 10 años se consolida por encima del 5%.",
-     "Escalada en las tensiones comerciales entre EE. UU. y China si se concretan las prohibiciones a la exportación de tierras raras."
     ]
    }
   }
