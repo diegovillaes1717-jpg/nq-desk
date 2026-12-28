@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T22:34:37Z",
+ "updated_at": "2026-12-28T22:39:22Z",
  "items": [
   {
    "id": "d72335fb75b294",
@@ -40,6 +40,16 @@
    "date": "2026-12-28T22:03:00Z",
    "score": 3,
    "category": "Mercado"
+  },
+  {
+   "id": "9a9db56b4f259c",
+   "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSDZ0UUxjclhidW1leEt4cWt0dFQtSDMyWkwyeG5ONGRRdWpCY1N4LTNnTHdBbmx3OTFrUjdLb2dVRXdtMzFtZDhRaG54ZkFkdndTb3NCNkhzV3NSRk9NZU5qdW94MVBoSHA5VzNTWkxzWXhXNTBZV3NHSFZjV1FRYk1PT3U5aTdpOHJIMFg0bjJHSnItU0lGbUVFMVplR1dGallVcW45ZmprNFcyWG5DVTRnNGhGVnFlOFFaVUtlazdZY3pOd1ktZTk4MDY5eTU3OHF1dDVpbVBYbjJfMU1MVkNNZHlVREJYOEFtLWM2M0c5QVdOSkZrUFZ6ODRzR19l?oc=5",
+   "source": "Toronto Star",
+   "date": "2026-12-28T21:30:01Z",
+   "score": 6,
+   "category": "Tecnológicas"
   },
   {
    "id": "7364ad92b00526",
@@ -212,16 +222,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "0e28254f2b0014",
-   "title": "US Treasury yields rise after weak auctions revive supply worries",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelhsNGttN0Z3R09aRjYyYnJsRkRqeGt2b2xBM3ZpdzBHZWRsY21RQm9XSmxtMVg5NHRTQ0JkSlRMNmZNMEFzQzJNVWQ5Vk13NWw2dm1FUlNtX0ZMOGdYaDlJNWdHaGxMbllCQV9WakRzU3BteFpFdGpIVEhHelVhUmF1MkxaT1Z5LTlPSXlxOTUzeFJJWmpiZ1NmQ1p5YWFqSGZhMGQzNFBqQ29jT3gxZ0FSdmdxcm9V0gG-AUFVX3lxTE82dGg5WGp6RXZnV0VDNkhUNHNTVzg5SXAxSjFXOEN4R2FyWnhtUGVqTUNnUFpZaEZWTE5kN0dkeExRcFVIa3l3TmNVRGJBSGlDc211ZmlVVDlYdHd6d0l4UHEwS1dMU2JuX1pNUVR0dk5VdHA3RUJKUkRFQUhIdTZaNDByUnRoZWMyX3IzTy1va05WMkZDaDRGSS1BM29nTi1FMWphQkxtTHpCdHgwZ0theGVha0FRcWFXaUxZS1E?oc=5",
-   "source": "Livemint",
-   "date": "2026-12-28T20:05:57Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "97a1fa98a60406",
    "title": "Microsoft Stock Dips Amid SpaceX Spending Forecast: What's Going On? - Microsoft (NASDAQ:MSFT)",
    "summary": "",
@@ -230,6 +230,16 @@
    "date": "2026-12-28T20:04:31Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "0e28254f2b0014",
+   "title": "US Treasury yields rise after weak auctions revive supply worries",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUt6X05SNklSWWhsaHd2NzNjci1JNUl2SEYtdktEaDA1SC13QUprS2p5RG1XWW4yZ1pwRTVFVDJweTJHaERhaW45S0dNcm13eW50SkJ1V05oYW1QWF9jOFBoVlZkYmpkNjBaMXZ0czFpbDF3TWg1SmxFX0gwS1BqWXluQ1lnQ2p1cGJoQThPWFlNRmFfelRJSmViZVhMcWoyUTRua3lIWFR3bW5qRmR4NDl3ZU1iM2pvZnMtSTZwY3hDYkJqV2h6YmNqNENGeVoy?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-28T20:03:21Z",
+   "score": 3,
+   "category": "Fed y tipos"
   },
   {
    "id": "6c82cfd9d9dcbb",
@@ -1189,16 +1199,6 @@
    "source": "Reuters",
    "date": "2026-12-28T15:34:40Z",
    "score": 5,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "1dafe28e00ec8e",
-   "title": "U.S. goods trade deficit hits a record on AI-led imports surge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObkFXMzFGU0gxNXNZeTJnNldyMzNGU3MyR29PbUNMcVhtTEdVSGJZM0xwZTFhZk9naEFoNTFBRnptaXpRSkR0a3VCV0xVd0o3aHZXZDFqTWNEZENPZ0MxWjNUaFh0NDVpSzlOcGJnWVpsSmJTcFlTWDJqb05ZSTEySWthbVhJemlJWlY1QWVCWkRSeDBua0xaaGM5ckVSUlk4WVczMC1HU3dSU1NwdGJZSlJ6Zw?oc=5",
-   "source": "CTV News",
-   "date": "2026-12-28T15:29:28Z",
-   "score": 3,
    "category": "Tecnológicas"
   }
  ]
