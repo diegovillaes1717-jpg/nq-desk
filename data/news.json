@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T13:09:16Z",
+ "updated_at": "2026-12-29T13:13:59Z",
  "items": [
   {
    "id": "0df1e6c46b33f2",
@@ -7,7 +7,27 @@
    "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
    "source": "CNBC",
-   "date": "2026-12-29T13:08:44Z",
+   "date": "2026-12-29T13:09:44Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "8302e625da1588",
+   "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5",
+   "source": "WSJ",
+   "date": "2026-12-29T13:07:00Z",
+   "score": 3,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "9cb76e6d953a6f",
+   "title": "Weak US Treasury auctions push global bond yields higher as investors reassess interest rate outlook",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOGRFQ1VOVmZBbjBPMlV3MTBiQ3JWSGZLeUZSWHJUeXpEa3l4LWVLQXNoUm5RVVJkU2NONGNGbHItRHdyUUVZUlVFN0xfWFZ5NWx1VnBLbnhFZkROZVJRNVdiYUMySWJMWWdIVmNGX0JSLXRfeml2UC15Rl9fU3ZWUDhoSXplRXoycHZQZlhHTENNbXRhUldiR0FLRlBFVWZJLTlLUGJYeVJxMm13dEhuQ05HcnhIQUpidlZ4ZVBkYTlybUx0d1FRTldRU0ZjMTByblo2WHpUVjhWc2U1UTZrbVB3MA?oc=5",
+   "source": "Business Upturn",
+   "date": "2026-12-29T13:03:00Z",
    "score": 7,
    "category": "Fed y tipos"
   },
@@ -142,16 +162,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "e460d18e595ec0",
-   "title": "Breakfast News: Nvidia’s Road Ahead",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlhxMFVIRnJmMlFIeUZGTmloaGtIYlI3WC1XMS1jYS1JaGotRHdobkhha0tGVmYxbTJuOTZaa01GRTBFQUVob21sNENBS1ZJQkRIQTZ3ZWZUOVZKZEdaVVdVV0VGdEFILVNKV3hMRWp0U1doOGRCY01yR1NOWEpYZkFwSFVhZ2dkUFlYU3JneU5jc2ZFSnZTV1ZkN29OQQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29T12:35:01Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "0484e428cf0488",
    "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
    "summary": "",
@@ -232,6 +242,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "e460d18e595ec0",
+   "title": "Breakfast News: Nvidia’s Road Ahead",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aeGRhMGlZXzVuRVhGbE42bXM3dXpfMVZ5SmpSdFkxN0F0MWRoREtteHQwOUFaa3lOUHd6ZEl3eUtlVXE2WV9TazBORF8tNTJOdUlDdlEwN3FlWVFhQS02WTc5UWZpZlRzTWVHSHg4UWtfaU5ZRWFfVnZXcGs?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-29T12:15:01Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "0b89c7c080728f",
    "title": "3 Canadian Auto Parts Stocks Facing Tariff Risk and A Potential Supply Chain Reset",
    "summary": "",
@@ -280,6 +300,16 @@
    "date": "2026-12-29T12:05:00Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "f9a5f97dee9fdf",
+   "title": "Is Elon Musk’s Nvidia Denial Good News for NVDA Stock? The $10.48 Billion Catch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEhLQzg2UHMyWXUxekRhbVF3eFJqRG9MOUwzd05YWmlTbUdibUhVcjRXZEluQ1pzcWNab1pheTJtWFVSMFAtRzdTODZGNG12bnNNQ3VFTGgyd25LYVR5VnNKc2lvbjQtVTZLTURQZGxqa2xUdXdnZkF0YmEyOWp3alJKdkFxVVJ1UXBqLWF4TGFwMUNVdnh2Vg?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29T12:04:11Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "fa345b34b2371d",
@@ -355,8 +385,8 @@
    "id": "8908ea0a7d707d",
    "title": "What's Going On With NVIDIA Stock Tuesday?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakgtUERoNXB5Z2ZUOUoyb1V6TXNmalF4X3RpaGh3MEt6VDBtaDhXcThtZFRILV91NXAzMWFjUno4RzR3UjlaRENkdFVrREp2TGZPRzBhZlNSdXJ0WlhPNkt6VTI5d0tGLWhsMloxR2dubFJJaXdReDM3WjZQeEZkMTkzRlZtaUxKeU00dk93U180ZTdZVUxyOWxOYw?oc=5",
-   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDk2eVBSMW82WjliUklfX2NadHhiODFoR19TMGstQ0p0SmpiVlVpVHJ6WVVFSVZzWEhaekhrUkoxa2IzT3lsZ0xBWU16V1BuS2tCZkhKcDRYd0NiRVQ0VUdjV29yTlJHeEtPYk9TYnpESVlDc3ZwM052S3FPRW5DSjRQdTJwYUxDRFBDc2ZZZTgwdnNsRm0zb3RyZlo0OHI3Unc?oc=5",
+   "source": "TradingView",
    "date": "2026-12-29T11:48:05Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -472,16 +502,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "768db3abb151cd",
-   "title": "Why Lam Research (NASDAQ:LRCX) Bounced Off Its Lows on the Nasdaq-100 as Toolmakers Caught the Chip Wave",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmY0NjlPRkxOSjZUa3N2dDByLVNYVDZiWFphajh3b0YyajhOWGtMSHZDMjBKZVlxWUNnT2RvaHhCM3Nad1FtZHdJc0h4TTU2LWRJcFdDYkxES2l6dF9oV2VjS0gzR2xncWlLUHIwTGpybV9yV3BFTnNFVklGQ19qNmxRLVc0MkhIRUw5R1hPMjQtanhnZjZ4bGFhN05MZ0dJOGctUlRtdE55QVBpcEg4dE5OMXVVTkNWVUprLVRRQ3VGRi1CS2tpclpBamNyek9wNVhr?oc=5",
-   "source": "kalkine.com",
-   "date": "2026-12-29T11:25:00Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "052bbf5b89b59d",
    "title": "Why Moderna (NASDAQ:MRNA) Stood Out on the Nasdaq-100 as Profit-Taking Hit 2026's Runaway Winner",
    "summary": "",
@@ -489,6 +509,16 @@
    "source": "kalkine.com",
    "date": "2026-12-29T11:25:00Z",
    "score": 4,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "768db3abb151cd",
+   "title": "Why Lam Research (NASDAQ:LRCX) Bounced Off Its Lows on the Nasdaq-100 as Toolmakers Caught the Chip Wave",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWmY0NjlPRkxOSjZUa3N2dDByLVNYVDZiWFphajh3b0YyajhOWGtMSHZDMjBKZVlxWUNnT2RvaHhCM3Nad1FtZHdJc0h4TTU2LWRJcFdDYkxES2l6dF9oV2VjS0gzR2xncWlLUHIwTGpybV9yV3BFTnNFVklGQ19qNmxRLVc0MkhIRUw5R1hPMjQtanhnZjZ4bGFhN05MZ0dJOGctUlRtdE55QVBpcEg4dE5OMXVVTkNWVUprLVRRQ3VGRi1CS2tpclpBamNyek9wNVhr?oc=5",
+   "source": "kalkine.com",
+   "date": "2026-12-29T11:25:00Z",
+   "score": 7,
    "category": "Tecnológicas"
   },
   {
@@ -589,6 +619,16 @@
    "source": "kalkine.com",
    "date": "2026-12-29T11:00:00Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "5208f6e561aef3",
+   "title": "FTSE 100 Loses Early Oil-Led Gain as 5.04% Treasury Yield Limits Momentum",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEJ2TkQweVpQWGhLMWlSVnp1S3pXWXlndXRhVF9sZHpjRnlWcVZIRVZGNTN4Um1DWjJXQ0JPeG5vT3pTYlRtQnlycFR3dHpLQVBaMEIzTUREVTdnN1hIUVE2TmtxbGNTSTA4TVF0dVZ6cmlmZm95VFNzbUtvSi1BWXFRaDhqSGpqRHoydzl0UC1VQ0N6Q3VqcjZ6OHcwbzI1SFJQejFFaERBeXRMejZWQw?oc=5",
+   "source": "JournalArta",
+   "date": "2026-12-29T10:54:56Z",
+   "score": 3,
    "category": "Fed y tipos"
   },
   {
@@ -1159,46 +1199,6 @@
    "source": "BigGo Finance",
    "date": "2026-12-29T07:56:00Z",
    "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "a66af833bdcdf7",
-   "title": "U.S. Treasury yields rise on inflation and fiscal concerns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVlQMzAtWjVkS2lzeFhYRmFxTHNKdVBiemVCTkZWdjlpamRMaHByUEp1eWdHbVNjdlFySWU1aWFCV3ZMbm5kSExETmNnMlAyWkptd1B2OUJIOUgxQk1MaXNUbWRVQ3JRTkZoMkROT3d0Um9ESVBvWDJVRTVYUDV3aw?oc=5",
-   "source": "Traders Union",
-   "date": "2026-12-29T07:55:31Z",
-   "score": 7,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "41b61e3c691680",
-   "title": "ES: S&P 500 Futures Steady with Five Sessions Left for Santa Rally to Clock In",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQVlWT1dCX3dxemtPemNjYkV6NDBqWHh1SkRiUHZaUFg3aG5aNFhCTE9Oc1NGV05wSE9tVjBMVzk3V3ZYTGl3OU9sUmtJMGNack0wWW9vaGtEVUdpS3VlcThZMTB1Sm0wY0FxLXgwVXJpb0Mtd2xOeTItd0FEXy1wbnpXQmZvaTNKaC1Ud3dETDhJX3FHUzA5OU9maWhxUFJyVWZQWGdxbzlRWWtmU3hCZWpMQXlwU0R3NWpxN1E4bnVaeEc1d3I5V09WSGJHWUw1S3NRaDd3?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-29T07:51:00Z",
-   "score": 4,
-   "category": "Mercado"
-  },
-  {
-   "id": "b7b8396ab3f7a0",
-   "title": "As NVIDIA pulls back 40%, Jensen Huang has donated shares three times this year! Despite the shadow of congressional investigations, Wall Street still bets on a big rally in 2027.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1JfRjFnY3QyaXJLOElDV1BIV3pLZ09VZk9IRXFfNXdUOFcxS1MxWnlldkc2bG92ZXlWQWxIbXhPZW1OUG0yN0xkZkRtNFp5VGpRYWpNdkY2ZzY4emhjVF8yTHhGMjBkN0tNMkpVcWpCMEUybWtBQ1cxODVwcWxnTlhyUk1ZS0VtZXd2UkNiNjdWcHBENDJHMi1LSV8tMUE?oc=5",
-   "source": "富途牛牛",
-   "date": "2026-12-29T07:49:27Z",
-   "score": 7,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "48a40527b82ed5",
-   "title": "Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVG15WU9XRWFabHdhVk5LNVhmeUxXb2ZYZ3Z5d3lwYWRONmp0eC1maHl3UzUyZzl6TFdEbmFyc2JVN0JJY1JrbVJqWlZoTTVjMGFaWjBlMEkwZ1FlQUZUQzNfalpKSTl6NFFBc1pYS1dSVUMzNDNYYkxBMTJpVlBISk40QTBXQ2ItN2JUQ19UZHpkdlVIZUVsa3FJXzVOcU1CbU1CRG9zNU9UdDRXcENIbERBbU5VS3dkVXpfbTBuekZkb2Et?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-29T07:47:45Z",
-   "score": 4,
    "category": "Fed y tipos"
   }
  ]
