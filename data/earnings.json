@@ -305,13 +305,13 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas muestran un tono mixto con fuertes sorpresas alcistas en semiconductores como Micron y Nvidia, impulsando al Nasdaq. El mercado ha reaccionado de forma selectiva, premiando los sólidos beneficios tecnológicos y castigando las desviaciones en estimaciones.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidas sorpresas alcistas en referentes como Nvidia y Costco, impulsando selectivamente al Nasdaq. El mercado mantiene la cautela ante el crecimiento de beneficios de cara al próximo año.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Micron supera con fuerza",
-    "resumen": "Presentó un beneficio real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y reafirmando la fortaleza del sector.",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando por un 3.9% y reafirmando su fuerza.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
@@ -319,39 +319,39 @@
     "fecha": "10 dic",
     "empresa": "Costco",
     "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un BPA real de 5.66 superando los 4.94 estimados, lo que supone una gran sorpresa positiva del 14.5%.",
+    "resumen": "Registró un beneficio de 5.66 frente a los 4.94 estimados, logrando una fuerte sorpresa del 14.5% en su trimestre.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "Obtuvo un BPA real de 6.38 frente a los 6.32 estimados, quedando prácticamente en línea con lo esperado por el mercado.",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "El BPA real fue de 6.38 frente a los 6.33 estimados, cumpliendo de forma ajustada con las expectativas del mercado.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom bate previsiones",
-    "resumen": "Presentó un beneficio real de 3.91 superando levemente los 3.82 estimados, con un crecimiento sólido respaldado por la IA.",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Presentó un beneficio por acción de 3.91 superando ligeramente los 3.83 estimados, con un impacto positivo moderado.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia lidera con solidez",
-    "resumen": "Reportó un BPA real de 2.68 frente a los 2.47 previstos, superando en un 8.3% y consolidando su dominio absoluto en el sector.",
+    "titulo": "Nvidia bate previsiones",
+    "resumen": "Reportó un BPA real de 2.68 frente a los 2.48 estimados, superando en un 8.3% y consolidando su peso en el Nasdaq.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 ene, seguido por ASML, Meta y Microsoft el 27 ene.",
-  "que_vigilar": "Vigilar de cerca la guía de ingresos y la demanda de infraestructura de inteligencia artificial en los gigantes tecnológicos de cara a enero y febrero.",
-  "sig": "68cdc60cc457a6",
-  "generated_at": "2026-12-29T13:37:45Z"
+  "proximos": "Los próximos resultados destacados comenzarán el 21 de enero con Netflix y el 27 de enero con ASML, Meta, Microsoft y Tesla.",
+  "que_vigilar": "Vigilar la evolución de los márgenes y la desaceleración del crecimiento en las grandes tecnológicas durante la próxima temporada de presentación de resultados.",
+  "sig": "e44a84758f0a00",
+  "generated_at": "2026-12-29T16:44:00Z"
  },
  "updated_at": "2026-12-29T15:27:11Z"
 }
