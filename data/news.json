@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T00:39:29Z",
+ "updated_at": "2026-12-30T00:44:12Z",
  "items": [
   {
    "id": "7c1b294e949da4",
@@ -99,6 +99,16 @@
    "source": "Bloomberg",
    "date": "2026-12-29T23:32:32Z",
    "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "5110025734031b",
+   "title": "US dollar strengthens, 10-year bond yield hits near one-month high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTV8yMGh5YjVTdlRTUS1xclNnYnFDRjJoV0syeHpKYkdKdE9yOThGMzNfdjRhZXFOeGJqaGVYQlF4WDQ3el9ES2NjR25VQlc2ckJETmxmcHNaWHBMSnpaNnE1cHQwbVV5Vi12VjYtZ3o5TWxnVkFTcHNkTE02SmRqRFRfUy1hSHhqVV94aTMzVEN2Tmxfckh1LXotbUU4VG8?oc=5",
+   "source": "China Labour Bulletin",
+   "date": "2026-12-29T23:30:10Z",
+   "score": 4,
    "category": "Fed y tipos"
   },
   {
@@ -462,11 +472,21 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "7821bd61f09877",
+   "title": "Nvidia Stock May Have Bottomed, But I’m Still Not Buying It Here",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaENxeUctbmM0VC1ncDJxLXpPbFZMd21PZGZWTXNITllOV2hWV0U3VjE3YUJUVWNSc0laaWpLSVg3RmxqaF9VTlBRRXlYNWhaeXpXeEdQUmJFcDBSVDlrd2hBMExQOWppRVU0OHIydjI0Nmt5MndjRmpoNWNhVVE3QXFnb3NKU21fODhhZEY3M1g1SDFlSkdPNl9qV3Y0QmlhT3lEYW9VQUFVZw?oc=5",
+   "source": "Barchart.com",
+   "date": "2026-12-29T21:33:35Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "611f02f42b694b",
    "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0xnVlB1YlljOGRSOEhFOVgtSTZPSjhxNUpHekY5ZkdBdml4bFljVzNiZWdOMzlKS01hbGNhWHAyWTFMdzRBNFVteW5EQXR3TWs5M0xxckg3SUE1cTdIaTRsZFcxOU1JWlpBQTdMdUZ5YTdFeWVEb1UxSzc5dFRTMzQ0MmRhcWZjdEpZY0xfMGR1UnlBbUx3cUVrb1I3bGhGdElWSWR0MHllcnJpVEFhNFowNXBiRUUyT1NKZWFQQWRvakE?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbFdFRzFzcV9JeHBiS2RWVWEtNE50T19IbUpwM3N0cjZhbDV1amQtTWR3bHBzWnU1NXBKVF9lM05iazZXeXhPYVZ5eXU2ZUhqMktJVk5yWXRFSkxLSDVROEpaS3FKRi1FUnBMNUd5SVhkZGNoV0ktR1Y1TEc2eTB6aHk0dkJYUEt6QTk3eHN6Q2RWRGlGS0prWVc0dmx2S1RBNGh5VA?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-12-29T21:33:04Z",
    "score": 3,
    "category": "Tecnológicas"
@@ -732,6 +752,16 @@
    "category": "Tecnológicas"
   },
   {
+   "id": "21293da25b2f57",
+   "title": "Nvidia Is Facing More Competition, but Who Benefits?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNkVoY2J4QlpsbzRiVmpyd3NpSHozcWxMT3c0bWx2VHpxYzFJakxJcTJJLVhSbGtJazFISTRneDBDZEdrS0hMaHdNelcwYkxrY0xUeHpQQXRUZDg3VmNpMXFtaDY0LWVvSTlWbndRVUlzMDJkSTlTNXJpQWRoYm5hZnVXODUxXy1QRi1yMWl6QQ?oc=5",
+   "source": "RealMoney Pro",
+   "date": "2026-12-29T20:30:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "693b8a4b185a2b",
    "title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
    "summary": "",
@@ -859,6 +889,16 @@
    "source": "The Motley Fool",
    "date": "2026-12-29T19:39:02Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "05a0352a11c76c",
+   "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENyMGZya3p3WTBwcDVlVUdDejNIZnB0UFBOcThsWnhMakZnbFh5QXo5aDhacE9tLTg5RXVVR2NNemhNcE05N2thZ2ZqV2JjX01lS1FGRldKLVRmbmVJbi1RTl91VUhWWkFSUEp2QTBsQXM2WFNBVHhnclJMOThIZ1RyMi1LaVVfcHlTRUVNT1pCUENUM2xBWk5pR2dJdkk?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29T19:38:57Z",
+   "score": 5,
    "category": "Tecnológicas"
   },
   {
@@ -1160,46 +1200,6 @@
    "date": "2026-12-29T18:14:36Z",
    "score": 9,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "578aa9adb03cc2",
-   "title": "EXCLUSIVE: S&P 500, Dow Jones Industrial or Nasdaq 100?: Market Strategists Jay Woods and Ryan Detrick Make Their Picks for 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORFI4YkJoRERjOU00SVJMb045OWtFZWZHYk9FRms0MTk5TjcwMmtqWlVDQnJhM1NBRUpBWTB4VllVV05fYWh6VXkybzh6Y2pYaGZMMzQ2bjM4el9zR2dmODNqaWdQRWJFNkh5dndkaWxISVJGbXB4aWJGbm9pblpFaVVrVFZheUVIOEZ1SnlqekdkUGZDR2c5dlU0ejVLSzd2Qk5VN25oOTBFeW9UMHBMdEt2SWZ4dkd6NjFVQ25nZEdFVUVQUDRKWEhkdzJhVGdvbktWZ2k3Xy01X1BCUDVUQ0hQbVl3TXZfZXN5aGtYMW5wSlhPTm55TUxDa1dIMnN1WW42Nk9ReHNTaFhldGk1Ng?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-29T18:09:40Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "8d9a52ff46c678",
-   "title": "S&P 500, Dow Jones Industrial or Nasdaq 100?: Jay Woods and Ryan Detrick Make Their 2027 Picks - State St",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOS16c1lRWEZOdG1iM3UtZkhURGlzc0Y2WXRFMkE0X0QwUllFVDVjbEpRLWpENWlaNk9LV200RzRvaGR0V29xZUUwWTF3a2hwc05FYzdaZ3VIa2FIVTZpWHlRS1ZaU1RmODVSZGhFNVBwVzk1aHpKZlNYdVBEYktfdlQ5bk43WUt5ZFlYa3V6WmNGSElQZHUwdkdBbHdWelFGb1ktTEx0ODlFNzY3b214dTV6M3BMZ0laM01TY0pwYTc1aExMbTFIdWpwS0t4ekRxVnBoQjVZWVpsanliMGVEamJTdTJVS3l5RFRNUEt4ek9Sa05vZTRFa3dfdGdKcHVOWGQxY0pZVzZMQQ?oc=5",
-   "source": "Benzinga",
-   "date": "2026-12-29T18:09:40Z",
-   "score": 6,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "30367fa1a569cf",
-   "title": "Dow Jones Top Markets Headlines at 1 PM ET: Treasury and European Bond Yields Climb Due to Geopolitical Concerns | U.S. ...",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0ZqWk96VVM4YXFqVThIc0tBTnRNZy1GRVJzRlBSYjJ1WXhWSjhMa1ZOVHIzQ0J4aTQycm0zWFJHY2dJZEZscmRHejk3MDRoOFh4VkxCT3N5Y1FIekprOW5ld0x5N21vb0l5US1jV2h1OW81TFJOTG9HWVRtd0IxaHVRVUxIaWF2aHNvWEcxRU84dlBVWEJ6Y3RIMA?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-29T18:09:19Z",
-   "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "a3e62504528980",
-   "title": "Opinion: “Nvidia Is the US Economy.” Then Washington’s Chip Curbs Hit Every Portfolio",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOTNKRThFcFlzVDM3SFJsS2pBbm5RVXJQOUFNazhocDRRalU1Q294c2Y5MjlMQUI1WnlKN3RIYU1wc08tY3YwYVJTalo3eVBnT0tLaHdvS1lPeTRTNmRZOTFtcVRSeDB5NjBuSHJHUEhFMG85Q2RNZzRpQk9oek1PTXJXenUwaGpQbjdTQjNQdFNZZENxM210QnREQQ?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29T18:06:40Z",
-   "score": 5,
-   "category": "Macro"
   }
  ]
 }
