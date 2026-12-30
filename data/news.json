@@ -1,6 +1,16 @@
 {
- "updated_at": "2026-12-30T13:32:27Z",
+ "updated_at": "2026-12-30T13:37:10Z",
  "items": [
+  {
+   "id": "9aee7e3238d86b",
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+   "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC",
+   "date": "2026-12-30T13:33:31Z",
+   "score": 5,
+   "category": "Tecnológicas"
+  },
   {
    "id": "0b2e709fb5520e",
    "title": "Why this strategist favors Nvidia and Broadcom despite tech fears",
@@ -52,6 +62,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "2cffb37cd5eae6",
+   "title": "World stocks, dollar steady ahead of Fed minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-30T13:07:36Z",
+   "score": 7,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "edcea57eb7d5f3",
    "title": "Japanese Yen trims gains with Fed meeting minutes in focus",
    "summary": "",
@@ -90,6 +110,16 @@
    "date": "2026-12-30T12:47:35Z",
    "score": 13,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "833ded324679b5",
+   "title": "Nvidia Is Down 41%. Still Hold It For Heirs?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnE3RTlBMER5a2N3NncyVHZyVDZRUFRCR3BGZnp2WmRabHlHTEdyRGxQeDlMVVFPOW9IQ1RBNlBNZ1R3dmxSM241RGZUTGtRdXVwS3NGSXBUQnVVbjVydk9fcTVnWDdfcFVyZHZncXVQcTc0YTJvNDNoYXQ2NzFaOHYyWFloVEppZXlRU1NCMjdUN1hXYndVZnFONkI0eG05eml3Vg?oc=5",
+   "source": "Trefis",
+   "date": "2026-12-30T12:47:05Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "90202c2c2001bb",
@@ -452,6 +482,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "21a62bcb0febf6",
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-30T11:13:37Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "a8f9a3412d6c62",
    "title": "AM Markets: Nvidia's China channel, Naver deal blocked, and more (SPX)",
    "summary": "",
@@ -590,16 +630,6 @@
    "date": "2026-12-30T10:28:21Z",
    "score": 5,
    "category": "Tecnológicas"
-  },
-  {
-   "id": "2cffb37cd5eae6",
-   "title": "World stocks, dollar steady ahead of Fed minutes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-30T10:28:09Z",
-   "score": 7,
-   "category": "Fed y tipos"
   },
   {
    "id": "ecb085f5924938",
@@ -1170,36 +1200,6 @@
    "date": "2026-12-30T07:08:00Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "d881208380f057",
-   "title": "Could BYD (SEHK:1211) Tariffs In The UK Threaten Its European Expansion?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHpYRFd5SUlQQWR2NGZPOWo1UWRLdWZVZTExSW1DM05iOFRnVWxCOHl5TG44Rkd6U2RuVUJGZmxhd2wweHlDczc4WXRQbDBHeG94RnY3anhKbVRVdHZ0YmpoUnc2MVlWWno0WU9oNlhvQ1c3RlFLRG1CcXB6bkk1djcwUVphLVVrYXhnV0dFMzFGQlVGRGI5YTJSRDRXREhWRnhmbFREWnZJOGYxalVoZ2E5U3g5WXRkblJNUDlvQmYwMVVYd2VRNNIBzgFBVV95cUxNZG9SeXVLdkFIam0yQ20wbFZqYUN6R2FwVVB0WnpMbHhjWWdVbTJ3aTVHS2dvNmNSMFRKYkFUZWZHd1JWU2o0NEtCMmFjSFp6RUFtcXlaVmNzTklmTUhGamRjNjZTcmNPbmhNS0ZXeEZCRHp3YWRLa0JSLUpoXy1pVkFRc2h6emlCSnlyVWtyaVBndmkwMGlNZ1VSa2xfeU5oQ0dUVi1hekZLaXlLR0k0S1lRZWV3S084N2UydHRYLXhRVWxoR1lLNm5YMmdoZw?oc=5",
-   "source": "Simply Wall St",
-   "date": "2026-12-30T07:07:56Z",
-   "score": 3,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "210f9e8ef70bad",
-   "title": "Fed's 4.6% rate view: 2027 sectors with most macro risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd3M4OW4tZk5sLWxKLTRwWnpCcDZocTBwVVhrMlJiZDBNb3ZFeHdQSEZuSDQ2X2Zqc2V6Ymo3ZHdsdFgzNXU2bm5NandCZThLRExydUJNQTU4cDYwdVFOaHRKSDhGaUdsWDZBdzlyS3dTN3lMelBEOEpsR0dONWVVUDg5Y001dGlzTnZ2V0puWHRjYTFlSDNMLUJ2ZFAzaG1Tak1vWXk3SHBVTklKTXdTMzZuaUMtUnBFdFJjVmJB?oc=5",
-   "source": "JournalArta",
-   "date": "2026-12-30T07:07:53Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2b1fa05f01bf06",
-   "title": "General Motors (GM) Joins The NASDAQ 100 In A Fresh Investor Milestone",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWlxNzRpcXBPQnhkX0FLRldhaVBBWGd2MnJ3VVdoQ0RmeXJLNWJZdDBWZ1dLd1ltVnZQemxFa3ltMVp3Sk9Tbi1Kb2hHcUdXcG1PUG5wemJmSVlFMS1WUGhhOENNc2tZeEVxNVB1a1NYR2RjZHB4Qm83T2dSSlgyMDdrb2xpbXNJcFVoeldTUkwzNkRvbG9HT1A2MA?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30T07:07:00Z",
-   "score": 4,
-   "category": "Tecnológicas"
   }
  ]
 }
