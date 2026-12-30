@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:06:30Z",
+ "updated_at": "2026-12-30T17:11:16Z",
  "items": [
   {
    "id": "71c811305cb4bd",
@@ -19,6 +19,16 @@
    "source": "FXEmpire",
    "date": "2026-12-30T16:50:34Z",
    "score": 5,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "575ae7ac1cca45",
+   "title": "US stocks slide for third straight day ahead of the release of Fed minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jbGI5bjZIcVc4c1JCZmoxVTVtNm9xU2ZrTlpNZkxzUG0zNi1ROXctZkZkel9EdlhMbFhGSThZZ2k0cDBHUnJkSHdlRXQxT3hXYVNQaFdjczlGT3pWSmUwcVJiZE03M0Rfd0RpMktRaS0zNXdmQ2M2d05n?oc=5",
+   "source": "Boston Herald",
+   "date": "2026-12-30T16:41:15Z",
+   "score": 6,
    "category": "Fed y tipos"
   },
   {
@@ -82,22 +92,12 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "575ae7ac1cca45",
-   "title": "US stocks slide for third straight day ahead of the release of Fed minutes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMno1bGhDVFpISjZ0WnZtaEk4Z0t2UXhzdUN4b2RyQzJWXzVQSG0yT01uZnFvbGszVU5XVExYYzN6Z3h5dHlZclRYUzM1N1JXUzZLdzlOaGdCa25XSmhWUmxveDdoc3lMWFl0QzJxRkd4N2ZqMHFPS25hbFpJN2h2NXBka3RqVmVOSnc?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "date": "2026-12-30T16:17:08Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "587cb88bf32dc0",
    "title": "Jim Cramer Said to Dump Nvidia for SpaceX. Nvidia Is Up 14% Since, SPCX 5%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDY2ZjNkZWJqc250RDN4WGdsbWFNMUp5Z2FXVU81SDdpYUxHUmduNmllUFUyek5hREE5SzJPajJTRWNQbkJRMTFUZEhOSnF1RVdSR3psR255ZVFrbV9Ec2ZOcDJQVlgtT0JSVmtnd1ZNdEFHZFIwMnBFNHFBcEJaNjU1OHd6U1U4Vjg2cVliWGxES3AwTnEycVYtUmJwcjVGeWNlODZNa2Y2Zzh1Wnd6bVNXZUU?oc=5",
-   "source": "24/7 Wall St.",
-   "date": "2026-12-30T16:17:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjFhWFJWdmdwOTZYZ0RIU0hGeElwcTRwRHNoRHFEMmJVMkdHYXdYTlJDTS1GMmZ5Z3puYnJfZVpiUzVmUTM0Unh1d3FIOU00U2RWT0FBSnY5MU9UNTk3akdzUGh5TUNEOVZfR2Z2T0ExcGFNU1o0dXVzdTNUWXNJVHkzV0JFM2RjVkxBTmhVdV8ya1YzbTRr?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30T16:17:04Z",
    "score": 3,
    "category": "Tecnológicas"
   },
@@ -150,16 +150,6 @@
    "date": "2026-12-30T16:05:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "5aef1d48e7fae1",
-   "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdiWmRoNWtGS2h0Y3paUUplSlR2MTFpOTc4blljV25wNktZeTBtcXowUEt3WjdpaXpCVkZsaGdpRnJZMXp2WC1XVnY5YVctdXhqRjlXc1J4WDZGRWlZdVNubEU2MHc3MFZDUGdta0s0bVFTM0JORk1qUzluME92ZmwxRkVDYjNncjMyck9RVF84TzByWm15X1pLMUxoOTFoQWpfRFhfVnRmQW9tLVpmQ3I2U3BlN1M2?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-30T16:03:00Z",
-   "score": 5,
-   "category": "Tecnológicas"
   },
   {
    "id": "cb5f9deabc059c",
@@ -220,6 +210,16 @@
    "date": "2026-12-30T15:48:24Z",
    "score": 7,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "5aef1d48e7fae1",
+   "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1NNdEcxSWZfNlBrMUVESFd4aFR4Y05EZS1saW80ZTJLcmJVZnI1YVI4UHJHQkVuRnJZbk42Qm9ScTZ1LUQzeVFFdi1UdW5JSG9DNEZnYWFxNWFEdDdaOEEwQzdnV1J4cDcwcWdwemxuUmpxOWI0ZkIwT0xfY3NTZGxDWENGQ0F6SVlTWXpYN3dyQ3hsNzNoRzhuZE5LWjBTYi1icTRoYUVaZFJ6WFlCZGtYazNlY0hjWjBZTkl6TUI2Zy1xaUJYRmlEYUxLbWx5Y2xOVTZwckhDNkQtZWM0QnJCZzB1cEE?oc=5",
+   "source": "The Motley Fool",
+   "date": "2026-12-30T15:43:02Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "da322d124d9ae3",
@@ -302,6 +302,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "b23bd39aadc838",
+   "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MblQ1eHE3N3lNZTRGVjdCMTFGQU5UV2YxeWo3OTlsaVJ4SC1hU3l1c2E4NllYRWNRVUVSV0NDUHJLNWVEbHdjbXpRY1phWnl2X0s4cWVERGNlRk5UZDgyLVlTMFZ4R2ZoTmtEdDhCMngzRzZQYjB1SnQtVkF2Rk0?oc=5",
+   "source": "Pottsville Republican Herald",
+   "date": "2026-12-30T15:32:26Z",
+   "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "27aebaa554511c",
    "title": "Dow Jones, S&P 500, Nasdaq futures indicate positive open on Dec 30; US Fed minutes in focus",
    "summary": "",
@@ -352,16 +362,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "b23bd39aadc838",
-   "title": "US stocks and Treasurys mixed ahead of the release of Fed minutes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeFBSRk95OHFOZTFTTVFPb0JsM3NIZWlOYzlzSjRVc2U1ckYwUUpCcFRwOXRWRXRPYWUzWXFvb2FkSHFKeHVqODQyS19qNGJabU1pR0ZqMFkyazVGdEhWcnRNY2tJVEhRdGttOU1CTUxKcEFkTHMxMjBlTGhsLXBuOFNNcW9NdHpmdlVVUjktd3NXUE1sS2FDb0V5dkVnRWNzUVM4XzQtX095NTFQX1h6SVQ4ay11XzIzSjR1ME54VmZvdk5jWDZfaV9FTzQzNVcwOGZGeU1OVEx5MWhta3F6aWRlQVROSDM3NlhvQ3dzaE13R2tlUXNSNA?oc=5",
-   "source": "Toronto Star",
-   "date": "2026-12-30T15:25:01Z",
-   "score": 6,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "ce10216185c994",
    "title": "Nvidia Stock Slips Below $139 as China Chip Law Nears and Investors Question Its Grip on the AI Market",
    "summary": "",
@@ -375,8 +375,8 @@
    "id": "42ee83f775129e",
    "title": "Dollar gains before Fed meeting minutes",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdkdwZVRJWVVLWFRZVl9lMXFaYlA4d3NoSlp1SXVoRklqcU9INkJ2ZUI1SHFabDREaThpM2tHVkNXdUZKRUM5QktKcGZ6RHVuU1BSYlNYMk1QcHJXS3BDSlByUWpCNHhObVpMa29R?oc=5",
-   "source": "Sun Herald",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zZE55WHgxNDFVR1ExN1E5RTVsV2twQ01rYzhPdWZReVVjQUtWZ185eVprUWswTnVlV2hvS0pycEV1UHdqM3Noak5yOU5NajNzQnd3Qm43aVcwNHJRaHd5T1o4VWZfX0FCY29NTW1VVFNtZURqM2QyZQ?oc=5",
+   "source": "Charlotte Observer",
    "date": "2026-12-30T15:14:00Z",
    "score": 5,
    "category": "Fed y tipos"
@@ -712,6 +712,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "9939184f1e376c",
+   "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFNodS01X1B5WU5QN3c0QkVUVzlZU3BiY1RZV1B5WnE0dlZRQndPZEtKeU1DSzZHWElUUWd4Y2Z3YXBGTjFvN0NaMF96WHNwM3hKTjREQjFENTRKUmVXWTdBOEpUMzYzY0NnejF3TDBBeWtabVlGZENEQjdXYkpoSThLRHNqTUs2dFFUeFRPSjNmNWhvOXUxaEFjRm13OV85OVE?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-30T14:20:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "733d8b3e2c9fc7",
    "title": "'You Can't Put the Genie Back in the Bottle,' Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
    "summary": "",
@@ -778,16 +788,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFBUakU2TF9lWHpRM1dnZWhnVExVWUpYSGpvc204U1Etb1k2UGlhZWtrVGFMUW1SM2pYa240Z25QYUJ5Vy1ocUZqbDNPWjhWZldnenFTTnNXeDl4Slc2MWVVcTBRa0VJXy1fdFh2QnBaRHpUc2cyclZTeVNyU1l5RVBxVk44UHFNeUlIVXpLOTdwRnVhXzdZU1JQZ09qdVZnd2xfQzlzYU9CN1JNejFyMGt3?oc=5",
    "source": "Benzinga",
    "date": "2026-12-30T14:00:08Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "9939184f1e376c",
-   "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNODUwekx5b0pralJjSDZDUnNBaldaSTZDWGJRVElGcjFtbHJjTGRadVZHaWFydF9UV1hFdlMtMWh6Zkg2ZG50TDRyQXlrSGhkNGp5cWJsXzJHVWlPMU00bERpVnNaMVp4Tmw2R2Y4TXdqZ2drY2RWNkFRZkVQSHZWTVFKVS1PVV80aDhBR2FvM0dfNTZrakExdkMtWUp4NExiT0U1dlNPcXBlTEhPeThIQ0t5cw?oc=5",
-   "source": "The Motley Fool",
-   "date": "2026-12-30T14:00:02Z",
    "score": 3,
    "category": "Tecnológicas"
   },
