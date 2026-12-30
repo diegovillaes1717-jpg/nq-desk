@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en semiconductores como Nvidia y Micron, pero notables tropiezos en beneficios de gigantes como Meta y Google. El mercado ha reaccionado con volatilidad selectiva, premiando el crecimiento en IA y castigando las desviaciones en ganancias.",
+  "resumen": "Los últimos resultados presentados por las grandes tecnológicas han mostrado una tónica general de superación de beneficios por acción, especialmente en semiconductores y minoristas como Micron y Costco. El mercado ha reaccionado de forma dispar, premiando las sorpresas positivas en IA y manteniendo la cautela ante valoraciones exigentes en el Nasdaq.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron supera con fuerza",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando expectativas por un 3.9% y reforzando su poder en 2027.",
+    "empresa": "MU",
+    "titulo": "Micron supera expectativas",
+    "resumen": "Micron presentó un BPA real de 39.93 frente a los 38.44 estimados, superando por un 3.9% y reforzando su poder de ganancias para 2027.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "10 dic",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Costco registró un sólido BPA real de 5.66 superando el estimado de 4.94 en un 14.5%, consolidando su fortaleza previa al cierre de año.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un sólido BPA real de 5.66 frente al 4.94 esperado, logrando una notable sorpresa del 14.5% en sus resultados.",
-    "resultado": "Supera",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "Registró un BPA real de 6.38 superando ligeramente el estimado de 6.32, mostrando estabilidad en su negocio.",
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "Adobe cumplió con las expectativas al reportar un BPA real de 6.38 frente a los 6.32 estimados, con una ligera sorpresa positiva del 0.8%.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom mantiene el tipo",
-    "resumen": "Presentó un BPA real de 3.91 superando por poco la estimación de 3.82, impulsada por el optimismo en ingresos por IA.",
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Broadcom presentó un BPA real de 3.91 superando levemente el estimado de 3.82 en un 2.1%, manteniendo su atractivo en ingresos por IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia bate previsiones",
-    "resumen": "Obtuvo un BPA real de 2.68 frente a los 2.47 estimados, superando previsiones en un 8.3% y calmando dudas sobre la demanda de IA.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia bate estimaciones con fuerza",
+    "resumen": "Nvidia reportó un BPA real de 2.68 frente al 2.47 estimado, superando en un 8.3% y manteniendo el foco en el impulso de los centros de datos.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes arrancan con Netflix el 21 de enero, seguidos por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad del crecimiento de los ingresos por inteligencia artificial y las guías de beneficio para el primer trimestre de 2027.",
-  "sig": "d6adcafc502080",
-  "generated_at": "2026-12-29T22:45:18Z"
+  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero, seguido por ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca el crecimiento de los contratos de inteligencia artificial y la sostenibilidad de los márgenes en los gigantes tecnológicos ante las elevadas expectativas del mercado.",
+  "sig": "0eb1e7a3978360",
+  "generated_at": "2026-12-30T01:45:51Z"
  },
  "updated_at": "2026-12-29T21:29:30Z"
 }
