@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T04:07:52Z",
+ "updated_at": "2026-12-30T04:12:36Z",
  "items": [
   {
    "id": "ec860a55db25fe",
@@ -9,6 +9,16 @@
    "source": "Yahoo Finance",
    "date": "2026-12-30T03:58:41Z",
    "score": 10,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "2a623c6d1e509a",
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-30T03:49:00Z",
+   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -140,6 +150,16 @@
    "date": "2026-12-30T02:09:46Z",
    "score": 3,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "446992d7c3a573",
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30T02:05:00Z",
+   "score": 3,
+   "category": "Tecnológicas"
   },
   {
    "id": "1d6929c43d11ef",
@@ -579,16 +599,6 @@
    "source": "BigGo Finance",
    "date": "2026-12-29T23:35:00Z",
    "score": 8,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "2a623c6d1e509a",
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-12-29T23:32:32Z",
-   "score": 7,
    "category": "Fed y tipos"
   },
   {
@@ -1190,16 +1200,6 @@
    "date": "2026-12-29T21:10:26Z",
    "score": 5,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "a22ea2d762e81b",
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "source": "CNBC",
-   "date": "2026-12-29T21:08:46Z",
-   "score": 5,
-   "category": "Tecnológicas"
   }
  ]
 }
