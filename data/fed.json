@@ -1,6 +1,14 @@
 {
- "updated_at": "2026-12-30T18:55:57Z",
+ "updated_at": "2026-12-30T19:00:42Z",
  "items": [
+  {
+   "id": "b6f845f88f95fb",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "source": "Fed · Política monetaria",
+   "date": "2026-12-30T19:00:00Z"
+  },
   {
    "id": "53651bec0867c7",
    "title": "Bowman, Opening Remarks",
@@ -258,14 +266,6 @@
    "date": "2026-07-14T12:30:00Z"
   },
   {
-   "id": "1655948d46c25c",
-   "title": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-   "summary": "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260709a.htm",
-   "source": "Fed · Política monetaria",
-   "date": "2026-07-09T19:00:00Z"
-  },
-  {
    "id": "fc0bb2b1a0ac3e",
    "title": "Bowman, Supervision and Regulation",
    "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
@@ -323,48 +323,41 @@
   }
  ],
  "summary": {
-  "resumen": "La Fed decidió subir los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico sólido, aunque vigila de cerca los riesgos. Los funcionarios señalan que la prioridad sigue siendo controlar las presiones de los precios ante un mercado laboral fuerte.",
+  "resumen": "La Reserva Federal decidió subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a una inflación persistente. Los miembros de la Fed advierten que la prioridad sigue siendo contener las presiones de precios ante una economía y un mercado laboral sólidos.",
   "tono": "Halcón",
-  "tono_explicacion": "Halcón = tipos altos más tiempo, suele pesar en tecnológicas; paloma = recortes, suele ayudar",
+  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
   "puntos": [
    {
-    "fecha": "18 dic",
-    "quien": "Bowman",
-    "titulo": "Fortaleza económica y supervisión",
-    "resumen": "Se destacó la solidez de las condiciones económicas regionales y la implementación de cambios en la regulación para apoyar a la banca.",
+    "fecha": "30 dic",
+    "quien": "FOMC",
+    "titulo": "Publicación de actas de diciembre",
+    "resumen": "Se publicaron las actas de la reunión del 8-9 de diciembre de 2026 sin cambios adicionales en la política monetaria.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Subida de tipos y enfoque en inflación",
-    "resumen": "Se confirmó la subida de tipos de 1/4 de punto en la última reunión del FOMC ante una inflación elevada y persistente.",
+    "titulo": "Discurso sobre política monetaria y economía",
+    "resumen": "Confirmó su apoyo a la subida de tipos de 1/4 de punto en la reunión de diciembre y destacó que la inflación sigue elevada y persistente.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "15 dic",
-    "quien": "Bowman",
-    "titulo": "Modernización regulatoria",
-    "resumen": "Participación en eventos internacionales sobre la modernización de los marcos regulatorios y de supervisión financiera.",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "14 dic",
-    "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión bancaria",
-    "resumen": "Actualización al Senado sobre reformas de capital y el progreso en la regulación y supervisión de entidades financieras.",
-    "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado y proyecciones del FOMC",
-    "resumen": "La Reserva Federal publicó su declaración oficial de política monetaria y las proyecciones económicas actualizadas de la reunión.",
+    "titulo": "Subida de tipos de interés",
+    "resumen": "El Comité Federal de Mercado Abierto votó por subir el tipo de interés de referencia en 1/4 de punto, situándolo entre el 4 y el 4-1/4 por ciento.",
     "impacto": "Alto"
+   },
+   {
+    "fecha": "24 nov",
+    "quien": "Board",
+    "titulo": "Actas de reuniones de tasa de descuento",
+    "resumen": "Se publicaron las actas de las reuniones sobre la tasa de descuento de octubre de 2026.",
+    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Próxima cita: Wed 30 20:00 con la publicación de las actas del FOMC.",
-  "sig": "92660b355c5647",
-  "generated_at": "2026-12-30T16:56:32Z"
+  "que_vigilar": "No hay próximos eventos o datos programados en el calendario de la Fed.",
+  "sig": "2b94cd17551457",
+  "generated_at": "2026-12-30T19:00:44Z"
  }
 }
