@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:51:42Z",
+ "updated_at": "2026-12-30T16:56:26Z",
  "items": [
   {
    "id": "53651bec0867c7",
@@ -323,55 +323,48 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal ha subido los tipos de interés en un cuarto de punto debido a que la inflación sigue elevada y persistente, a pesar de que el crecimiento económico y el empleo se mantengan sólidos. La Fed advierte que seguirá muy de cerca la evolución de los precios y el gasto en inversión para futuras decisiones.",
+  "resumen": "La Fed decidió subir los tipos de interés un cuarto de punto en su reunión de diciembre debido a una inflación persistente y un crecimiento económico sólido, aunque vigila de cerca los riesgos. Los funcionarios señalan que la prioridad sigue siendo controlar las presiones de los precios ante un mercado laboral fuerte.",
   "tono": "Halcón",
-  "tono_explicacion": "Halcón significa tipos altos más tiempo, lo que suele pesar en tecnológicas y presionar a la baja el NQ.",
+  "tono_explicacion": "Halcón = tipos altos más tiempo, suele pesar en tecnológicas; paloma = recortes, suele ayudar",
   "puntos": [
    {
     "fecha": "18 dic",
     "quien": "Bowman",
-    "titulo": "Resumen de condiciones económicas en Arkansas",
-    "resumen": "Se destacó la solidez del mercado laboral local y el crecimiento del sector bancario comunitario, aunque sin anuncios directos de política monetaria.",
+    "titulo": "Fortaleza económica y supervisión",
+    "resumen": "Se destacó la solidez de las condiciones económicas regionales y la implementación de cambios en la regulación para apoyar a la banca.",
     "impacto": "Bajo"
    },
    {
     "fecha": "16 dic",
     "quien": "Bowman",
-    "titulo": "Perspectivas económicas y subida de tipos",
-    "resumen": "Se confirmó el apoyo a la reciente subida de tipos de 1/4 de punto en el FOMC debido a una inflación persistente, señalando que se vigilarán de cerca los precios de la energía y las inversiones tecnológicas.",
+    "titulo": "Subida de tipos y enfoque en inflación",
+    "resumen": "Se confirmó la subida de tipos de 1/4 de punto en la última reunión del FOMC ante una inflación elevada y persistente.",
     "impacto": "Alto"
    },
    {
     "fecha": "15 dic",
     "quien": "Bowman",
-    "titulo": "Modernización de la supervisión financiera",
-    "resumen": "Intervención en un evento virtual del Consejo de Estabilidad Financiera centrada en la actualización de los marcos regulatorios y de supervisión.",
+    "titulo": "Modernización regulatoria",
+    "resumen": "Participación en eventos internacionales sobre la modernización de los marcos regulatorios y de supervisión financiera.",
     "impacto": "Bajo"
    },
    {
     "fecha": "14 dic",
     "quien": "Bowman",
-    "titulo": "Testimonio sobre supervisión y regulación bancaria",
-    "resumen": "Actualización ante el Senado sobre la finalización de reformas de capital de Basilea III, pruebas de estrés y apoyo continuo a la banca comunitaria.",
+    "titulo": "Testimonio sobre supervisión bancaria",
+    "resumen": "Actualización al Senado sobre reformas de capital y el progreso en la regulación y supervisión de entidades financieras.",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Comunicado de política monetaria y proyecciones",
-    "resumen": "La Reserva Federal decidió subir el tipo de interés oficial en un cuarto de punto, situándolo entre el 4% y el 4-1/4%, y publicó sus últimas perspectivas económicas.",
+    "titulo": "Comunicado y proyecciones del FOMC",
+    "resumen": "La Reserva Federal publicó su declaración oficial de política monetaria y las proyecciones económicas actualizadas de la reunión.",
     "impacto": "Alto"
-   },
-   {
-    "fecha": "24 nov",
-    "quien": "Fed",
-    "titulo": "Actas de reuniones de la tasa de descuento",
-    "resumen": "Publicación de las actas relativas a las reuniones del tipo de descuento de octubre de 2026.",
-    "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "Próxima cita a vigilar: la publicación de las actas del FOMC el miércoles 30 a las 20:00.",
+  "que_vigilar": "Próxima cita: Wed 30 20:00 con la publicación de las actas del FOMC.",
   "sig": "92660b355c5647",
-  "generated_at": "2026-12-29T16:53:30Z"
+  "generated_at": "2026-12-30T16:56:32Z"
  }
 }
