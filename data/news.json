@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T06:40:04Z",
+ "updated_at": "2026-12-30T06:44:50Z",
  "items": [
   {
    "id": "6ce82a6f55986a",
@@ -109,6 +109,16 @@
    "source": "Nasdaq",
    "date": "2026-12-30T05:42:00Z",
    "score": 6,
+   "category": "Fed y tipos"
+  },
+  {
+   "id": "4e6dba93742d75",
+   "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-30T05:39:11Z",
+   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -499,16 +509,6 @@
    "source": "NAI500",
    "date": "2026-12-30T02:09:46Z",
    "score": 3,
-   "category": "Fed y tipos"
-  },
-  {
-   "id": "4e6dba93742d75",
-   "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFFMaW05eHFwUk9VaEdCMUpzem9tWHEwZnZPcVQyU1VwVmNMVlYwRkxKRmlkUWlvUGx0Qk5yY0lXdkthNkFtUDVqVXZyWVlMbjVKb2trYUQ3TExiVHNVUVlaRmYxM1NpdC01MGF5RjhGVW1xLXJNWnBtZGdkaTQ0YzBOMA?oc=5",
-   "source": "Rock Hill Herald",
-   "date": "2026-12-30T02:05:00Z",
-   "score": 5,
    "category": "Fed y tipos"
   },
   {
@@ -982,16 +982,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "5110025734031b",
-   "title": "US dollar strengthens, 10-year bond yield hits near one-month high",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTV8yMGh5YjVTdlRTUS1xclNnYnFDRjJoV0syeHpKYkdKdE9yOThGMzNfdjRhZXFOeGJqaGVYQlF4WDQ3el9ES2NjR25VQlc2ckJETmxmcHNaWHBMSnpaNnE1cHQwbVV5Vi12VjYtZ3o5TWxnVkFTcHNkTE02SmRqRFRfUy1hSHhqVV94aTMzVEN2Tmxfckh1LXotbUU4VG8?oc=5",
-   "source": "China Labour Bulletin",
-   "date": "2026-12-29T23:30:10Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "74e29618f11f08",
    "title": "[Good Morning Stock Market] KOSPI to Open Lower as U.S. Treasury Yields Rise and Semiconductor Stocks Falter",
    "summary": "",
@@ -1200,6 +1190,16 @@
    "date": "2026-12-29T22:16:15Z",
    "score": 7,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "5110025734031b",
+   "title": "US dollar strengthens, 10-year bond yield hits near one-month high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTV8yMGh5YjVTdlRTUS1xclNnYnFDRjJoV0syeHpKYkdKdE9yOThGMzNfdjRhZXFOeGJqaGVYQlF4WDQ3el9ES2NjR25VQlc2ckJETmxmcHNaWHBMSnpaNnE1cHQwbVV5Vi12VjYtZ3o5TWxnVkFTcHNkTE02SmRqRFRfUy1hSHhqVV94aTMzVEN2Tmxfckh1LXotbUU4VG8?oc=5",
+   "source": "China Labour Bulletin",
+   "date": "2026-12-29T22:14:32Z",
+   "score": 4,
+   "category": "Fed y tipos"
   }
  ]
 }
