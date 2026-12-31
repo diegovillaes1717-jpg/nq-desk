@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T18:57:42Z",
+ "updated_at": "2026-12-31T19:02:26Z",
  "items": [
   {
    "id": "b6f845f88f95fb",
@@ -323,41 +323,41 @@
   }
  ],
  "summary": {
-  "resumen": "La Reserva Federal decidió subir los tipos de interés un cuarto de punto hasta el rango del 4-4,25% debido a una inflación persistente. Los miembros de la Fed advierten que la prioridad sigue siendo contener las presiones de precios ante una economía y un mercado laboral sólidos.",
+  "resumen": "La Reserva Federal ha subido los tipos de interés un cuarto de punto hasta el rango de 4-4,25% debido a una inflación persistente y un crecimiento económico fuerte. Los miembros de la Fed muestran preocupación por las presiones de precios y vigilan de cerca la evolución de la energía y las inversiones tecnológicas.",
   "tono": "Halcón",
-  "tono_explicacion": "tipos altos más tiempo, suele pesar en tecnológicas",
+  "tono_explicacion": "Tipos altos más tiempo, suele pesar en tecnológicas; paloma = recortes, suele ayudar",
   "puntos": [
    {
     "fecha": "30 dic",
     "quien": "FOMC",
-    "titulo": "Publicación de actas de diciembre",
-    "resumen": "Se publicaron las actas de la reunión del 8-9 de diciembre de 2026 sin cambios adicionales en la política monetaria.",
-    "impacto": "Bajo"
+    "titulo": "Actas de la reunión de diciembre",
+    "resumen": "Se publicaron las actas de la reunión de principios de mes donde se detalló la discusión sobre la situación económica y la decisión de política monetaria.",
+    "impacto": "Medio"
    },
    {
     "fecha": "16 dic",
-    "quien": "Bowman",
-    "titulo": "Discurso sobre política monetaria y economía",
-    "resumen": "Confirmó su apoyo a la subida de tipos de 1/4 de punto en la reunión de diciembre y destacó que la inflación sigue elevada y persistente.",
+    "quien": "Michelle W. Bowman",
+    "titulo": "Perspectiva de política monetaria",
+    "resumen": "Bowman defendió la subida de tipos de un cuarto de punto debido a una inflación persistente y adelantó que vigilará los precios de la energía y el gasto en inversión tecnológica.",
     "impacto": "Alto"
    },
    {
     "fecha": "09 dic",
     "quien": "FOMC",
-    "titulo": "Subida de tipos de interés",
-    "resumen": "El Comité Federal de Mercado Abierto votó por subir el tipo de interés de referencia en 1/4 de punto, situándolo entre el 4 y el 4-1/4 por ciento.",
+    "titulo": "Comunicado de tipos de interés",
+    "resumen": "La Fed decidió subir el tipo de interés de referencia en 1/4 de punto porcentual hasta situarlo entre el 4% y el 4-1/4%.",
     "impacto": "Alto"
    },
    {
     "fecha": "24 nov",
-    "quien": "Board",
+    "quien": "Junta de Gobernadores",
     "titulo": "Actas de reuniones de tasa de descuento",
-    "resumen": "Se publicaron las actas de las reuniones sobre la tasa de descuento de octubre de 2026.",
+    "resumen": "Se publicaron las actas de las reuniones sobre la tasa de descuento celebradas en octubre.",
     "impacto": "Bajo"
    }
   ],
-  "que_vigilar": "No hay próximos eventos o datos programados en el calendario de la Fed.",
+  "que_vigilar": "No hay próximos eventos o datos oficiales de la Fed programados en el calendario actual.",
   "sig": "2b94cd17551457",
-  "generated_at": "2026-12-30T19:00:44Z"
+  "generated_at": "2026-12-31T19:02:28Z"
  }
 }
