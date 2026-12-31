@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:29:54Z",
+ "updated_at": "2026-12-31T23:34:40Z",
  "items": [
   {
    "id": "f101ddbfb6db4f",
@@ -72,16 +72,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "c5d7127e4c1e41",
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVZlUVFuUEh1S3ZXYTY2UW5sTFVRaEE0QXFXRFFNOWU3REExZ2VuTlkwWXZSV1lDbXVnN0ZIRE02Z2Fld2Vzb2ZSc3Fsb2p3ZXNzNWRTTUxpel82NHBRRXJfb21TcU5YMEJjVUJCd2p3QndfU0YxYUNzTU12V1c2X3RhamlBMlBGN1pXVFlaZG03YlJhYjEwdFR5UFowMTMzUnVGYjNxR0V1Zw?oc=5",
-   "source": "WBFF",
-   "date": "2026-12-31T22:46:06Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
-  },
-  {
    "id": "ad63c134b7ac08",
    "title": "Stock Market Ends Year On A Downer; Sellers Hit Anthropic As Nasdaq Slips Below 21-Day Line",
    "summary": "",
@@ -90,6 +80,16 @@
    "date": "2026-12-31T22:46:00Z",
    "score": 6,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "c5d7127e4c1e41",
+   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUxSUDdWel85Nk9uSUJBVjQ5UWRPVmxXMUw1Q19NWG1QSjdGSi1EMU8zeE9Gam81S3M4QnBZTnE1M3hHM2NtN3RfTjdmZFlzdk85U2lzMDVnM1NRZEIzSm5NREROS0Job3dPTUZwcUFzQlZFZjRhd0UzU3lyNDNHWTVuekpKMk40eVBKUENNZXZGZXdWNFZOUzJKMFlKODg?oc=5",
+   "source": "WCYB",
+   "date": "2026-12-31T22:40:55Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
   },
   {
    "id": "0786ce1d136564",
@@ -352,6 +352,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "7bd4d66bf079de",
+   "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdnhxZFBBbk9vdEUwZno2TWQwV1dkY3gxT01Tb3ZDdmNiNjA1S0w3UnAwN2JuLTUxZDh0TWxFVW9vWnZUNWpnWEhIU292ajBoWEFsdGtfRy1PS25LQk56MHEwVDh3M2s1TV9oczU4QlZsZjgtRHgxWmhkbkt5RUN1cHhEajhqVThq?oc=5",
+   "source": "WHTC",
+   "date": "2026-12-31T21:12:12Z",
+   "score": 4,
+   "category": "Fed y tipos"
+  },
+  {
    "id": "4fb8406d1a826a",
    "title": "Microsoft AI Chief Outlines Key Predictions For AI In 2027",
    "summary": "",
@@ -542,16 +552,6 @@
    "category": "Geopolítica y aranceles"
   },
   {
-   "id": "7bd4d66bf079de",
-   "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-31T20:06:49Z",
-   "score": 4,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "ad7dce540de35b",
    "title": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%",
    "summary": "",
@@ -669,6 +669,16 @@
    "source": "CNBC",
    "date": "2026-12-31T19:21:31Z",
    "score": 5.0,
+   "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "ffdb26fc6372de",
+   "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3lOeDdBZWx2N1NLTjlSZ0R6VEFIcHdjWlAtZzVKRW9vZDltQnQtY3ZBWHN6bDE0WUhMWDI5bzVLMUkxaHhGckRLQ25OWEFyWFZOR2JBdFNmVGp2NVJzcjg0QlVaMUp5b1EwbENXdTU0d1hHR0UxcU5sX1cySHMtMl9laC1IbTBvQkJvWU5IUkF3MmpRd0EzMVFocFVNYlN3WElHcElhRVVKV3poeXFDeXNVR2hQVW9GVEFFbEQ0UzdvajQ?oc=5",
+   "source": "BNN Bloomberg",
+   "date": "2026-12-31T19:17:11Z",
+   "score": 4,
    "category": "Geopolítica y aranceles"
   },
   {
@@ -1080,16 +1090,6 @@
    "date": "2026-12-31T17:57:00Z",
    "score": 3,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "ffdb26fc6372de",
-   "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3lOeDdBZWx2N1NLTjlSZ0R6VEFIcHdjWlAtZzVKRW9vZDltQnQtY3ZBWHN6bDE0WUhMWDI5bzVLMUkxaHhGckRLQ25OWEFyWFZOR2JBdFNmVGp2NVJzcjg0QlVaMUp5b1EwbENXdTU0d1hHR0UxcU5sX1cySHMtMl9laC1IbTBvQkJvWU5IUkF3MmpRd0EzMVFocFVNYlN3WElHcElhRVVKV3poeXFDeXNVR2hQVW9GVEFFbEQ0UzdvajQ?oc=5",
-   "source": "BNN Bloomberg",
-   "date": "2026-12-31T17:56:05Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
   },
   {
    "id": "68079ee6fc3044",
