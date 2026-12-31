@@ -1,67 +1,75 @@
 {
- "edition_key": "2026-12-31-preapertura",
- "edition": "preapertura",
- "edition_name": "Previa de la apertura de Nueva York",
- "generated_at": "2026-12-31T14:02:12Z",
+ "edition_key": "2026-12-31-cierre",
+ "edition": "cierre",
+ "edition_name": "Resumen del cierre",
+ "generated_at": "2026-12-31T21:06:48Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "Los futuros del NQ caen ante el giro restrictivo de la Fed, aranceles al cobre y alza del crudo",
+  "titular": "El Nasdaq 100 rompe soportes en el cierre anual por el temor a subidas de tipos de la Fed",
   "en_pocas_palabras": [
-   "Las actas de la Reserva Federal, el banco central de Estados Unidos, muestran que planean subir más los tipos de interés (el precio del dinero) en 2027 porque la inflación no baja al ritmo deseado.",
-   "Donald Trump ha impuesto aranceles (impuestos a la importación) del 15% al cobre refinado, lo que encarece materias primas y reaviva el miedo a la inflación.",
-   "El precio del petróleo sube con fuerza y la rentabilidad de los bonos a 10 años supera el 5%, encareciendo la financiación y presionando a las tecnológicas.",
-   "Todo esto frena el apetito por el riesgo y provoca caídas en los futuros del Nasdaq 100 en la sesión de hoy."
+   "Las bolsas estadounidenses han cerrado el año con caídas generalizadas y el futuro del Nasdaq 100 ha roto sus niveles de soporte.",
+   "La subida del petróleo y el nuevo arancel del cobre impuesto por Trump han disparado de nuevo el miedo a la inflación, que es el aumento generalizado de los precios.",
+   "Debido a esto, los mercados ya descuentan que la Reserva Federal (el banco central de EE. UU.) podría subir los tipos de interés (el precio del dinero) hasta tres veces en la primera mitad del año.",
+   "Además, la rentabilidad del bono a 10 años ha superado el 5,2%, lo que presiona a la baja a las acciones tecnológicas."
   ],
-  "resumen": "Los futuros del Nasdaq 100 retroceden presionados por las actas de una Reserva Federal más restrictiva, el encarecimiento del crudo, los nuevos aranceles de Trump al cobre y el bono a 10 años por encima del 5%.",
+  "resumen": "El futuro del NQ cierra cayendo un 1,32% hasta los 27451,75 puntos en una sesión marcada por la ruptura de soportes, el repunte de los rendimientos de los bonos y el temor a que la Fed suba tipos por la inflación del petróleo y el cobre.",
   "tono": "Negativo",
-  "tono_motivo": "La combinación de tipos más altos de la Fed, tensiones inflacionistas por materias primas y la subida de los bonos castiga a los futuros.",
+  "tono_motivo": "Caídas importantes en los índices, ruptura de soportes en el NQ, repunte severo de los bonos y temores inflacionistas de subidas de tipos por parte de la Fed.",
   "claves": [
    {
-    "titulo": "Actas de la Reserva Federal más duras",
-    "detalle": "Las minutas del banco central apuntan a nuevas subidas de tipos en 2027 ante el estancamiento en la lucha contra la inflación.",
+    "titulo": "Ruptura de soportes en el NQ",
+    "detalle": "Los futuros del Nasdaq 100 rompieron soportes y cayeron un 1,32% en la última sesión del año lastrados por la presión vendedora.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "Crowdfund Insider",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5"
+      "title": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTZWcnlOelBRQnEyYmNYZzZHaFEzYXRIYWlmb0VJajhlMXJTQjQxanRwZHdPc3h1djVidjdzR0txSDk5dDJCZV9VOFBzbUswYWtMcUZERXYxNnQ5TGFyRF9BczV0ck1maUJsYmRCd3E1eGsyX3FXUGJ3TmpTelM4ZlVEX1Z4VEtXVWlrcS1TY3JQcndLU00wcERVdnNMTWpLNHNxZkxHbU8yNV9hOXhxYXdkaXl6SjJ5Nlhfc0M4OE9TWDQ?oc=5"
      }
     ]
    },
    {
-    "titulo": "Disparada de rendimientos en la deuda",
-    "detalle": "El bono estadounidense a 10 años alcanza el 5,14%, consolidando niveles altos no vistos en veinticinco años.",
+    "titulo": "Aumento del temor a subidas de tipos de la Fed",
+    "detalle": "Los operadores ya valoran hasta tres subidas de tipos de interés por parte de la Reserva Federal para el primer semestre de 2027 ante el repunte de la inflación.",
     "impacto": "Alto",
     "links": [
      {
       "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWlRBM3NjRDhIX1VtVHNKZ0ppNTRubGFNZF92WFA3ZVdDdjJTeW1CbWVGa0ZjZXpoY091UUlYTTJHS3dDdXZ1VTFRa0xpa3ZxRkxWek1ZdTZ1aWtqUlBYV1lhN2RYY0N3TDhnYnBOb1NBeEFiY2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sS25IWVF5cEZVSFBxV0dhaXFQRld0NmtNLVEtVVBzNTZQazdKbC1iV3dNb1FZd0RqS01tbFpDd0kxTFY1U3l4UmxPNnY0N05NZGJsV1hvSmFsMUpwMWJtcUVnMmtnMEtFUkhSSERlVHZReFpmSFE?oc=5"
      },
      {
-      "title": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdExGVnFCVUl2cGtJdWFudVp3Z1JkeVlPcU5jX0FMVk1ucHc1eXFaM0RPb2Nsbm0wamVSY3RIVkpTc2c0ZXZFX0cyNXpMWDZWUHBZN1NNVXE2Y2xfcjdSZWd3bkE1QWZYUUNjeVVQWGR5TVI5amZsSkFYdmp0aWE4eFVwVFhZQi1IbHlCUk11VHZ6dw?oc=5"
+      "title": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qRDhPbDV2UGZ6NGpSYzFqeUx1Vi1JZzlhOXpLa2dNZWZ0QlRXQVU1WG41Z29DR0J1Y0lYaHBVTFlZb0ZlVFBCUS1pcnBiMjJGbmZTUW56a1Z4NHhiNjhMQmVVSFhsVDRBZ1A5XzF3QWNDOGdvaWc?oc=5"
      }
     ]
    },
    {
-    "titulo": "Aranceles al cobre de Trump",
-    "detalle": "La imposición de un arancel del 15% al cobre refinado eleva los precios y reaviva los temores inflacionistas en los mercados.",
+    "titulo": "Disparo en la rentabilidad de los bonos",
+    "detalle": "El bono estadounidense a 10 años (US10Y) subió con fuerza hasta el 5,2%, alcanzando máximos no vistos desde 2001.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRG5ELTZZT09RTThVdzNNR2FRLWRmN0t1M25aYkhDRmhBSGFIQXdZQmFCdE9tS2VKa0VMc0Foa2dtU3FQaWR3V2RsYTRCNnZiRGJvUGRKaGIwZHQwS2EzbzNvemdsWDltXzR1Qm5HSEt0NUtMbUNYSDJxYnhXZzFzanQxcVlIOHF6U0laS0M1RlhiQnJLbFZwTmxXc2g1enRfNkxQM0FtbHRYRXBrZ01pWUZJQlJvYmM1Sy1VRm0wWEF5Rk1CYlJNZEpHNA?oc=5"
+     },
+     {
+      "title": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0pDZHBkcGQ5Y2kzUWV2OWFIeElYMTJtQ0k3cDF3dDhnOW1SdF9ncEpwbWpxSFlTVHZRTy0wUWQzZ2I3S1A4UXRmbHFVYkZhZ0E0aktzSlhNN2VGS2gxNUgwT0p0ejJJV2FkcE5KZE0zbld4el9RWndNYUlNaGtoRER1MXhqWUJTYzJXaWhucWF5ZXo4c05XcGZIaS1Nc0h0eWc?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Impacto de materias primas por aranceles y tensiones",
+    "detalle": "El petróleo WTI subió un 5,68% y Trump impuso un arancel del 15% al cobre refinado, avivando los riesgos inflacionistas.",
     "impacto": "Medio",
     "links": [
      {
-      "title": "marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcG55T1pONFBWX1ByV2hLTkxtUVV2ajJmUzFaYTMtX2xvN3ZGTE5tS0dsQm1FQ3dUXzhhREZYTTNuTzdMajNMbWVGVGVuNHF6U083WmhpTi1xd2RCR0RFdXd5NmlvUjlNMGFuNXBBQWhhQnNsMUpvSWp4WFRVbmprckw2VW1IS3JGN0dTOVltajFZY0VwczFjajdkMndKdjIxNjdnTjQtQjc5V05hTmlYcHJCdWt3WUp0WVpmV0ZQRnRGbm84elNVMjVhNDFmV1BackE?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Repunte del crudo WTI",
-    "detalle": "El petróleo sube con fuerza un 5,7% en la jornada, alimentando la preocupación por la inflación y presionando las valoraciones de las bolsas.",
-    "impacto": "Alto",
-    "links": [
+      "title": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+     },
      {
-      "title": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWlRBM3NjRDhIX1VtVHNKZ0ppNTRubGFNZF92WFA3ZVdDdjJTeW1CbWVGa0ZjZXpoY091UUlYTTJHS3dDdXZ1VTFRa0xpa3ZxRkxWek1ZdTZ1aWtqUlBYV1lhN2RYY0N3TDhnYnBOb1NBeEFiY2c?oc=5"
+      "title": "CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5"
      }
     ]
    }
@@ -71,11 +79,20 @@
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "Las últimas actas del Comité Federal de Mercado Abierto confirman que la Fed podría endurecer aún más la política monetaria el próximo año.",
+      "texto": "Las actas de la Fed señalaron nuevos riesgos de inflación procedentes de costes en centros de datos, ciberataques y pérdidas de empleo por la inteligencia artificial.",
       "links": [
        {
-        "title": "Crowdfund Insider",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5"
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zckVoRXB1dExUazVQNnc5eU5VbW1adXRVdmt1Z3R6RUlWVTIzbzNrS25nOUZxejZ6U2MxS3NrOWVzWGtjeHpyOGZiSm1PU196VW12c1EtaE9SQV9jTTFuUUMtX3BnbFF6dFNjaV9WR2wyMndFcGc?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Los futuros de tipos de interés descuentan tres alzas de tipos para junio debido al empuje de la energía y las presiones de precios.",
+      "links": [
+       {
+        "title": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sS25IWVF5cEZVSFBxV0dhaXFQRld0NmtNLVEtVVBzNTZQazdKbC1iV3dNb1FZd0RqS01tbFpDd0kxTFY1U3l4UmxPNnY0N05NZGJsV1hvSmFsMUpwMWJtcUVnMmtnMEtFUkhSSERlVHZReFpmSFE?oc=5"
        }
       ]
      }
@@ -85,7 +102,106 @@
     "nombre": "Macro",
     "puntos": [
      {
-      "texto": "El rendimiento del bono a 10 años se sitúa en el 5,14% en medio de señales de que los tipos elevados han llegado para quedarse.",
+      "texto": "El rendimiento del bono a 10 años de EE. UU. repuntó con fuerza de 14,4 puntos básicos hasta situarse en el 5,2%.",
+      "links": []
+     },
+     {
+      "texto": "La volatilidad medida por el VIX repuntó un 7,19% hasta los 18,03 puntos en plena corrección bursátil de fin de año.",
+      "links": []
+     }
+    ]
+   },
+   {
+    "nombre": "Geopolítica y aranceles",
+    "puntos": [
+     {
+      "texto": "El presidente Trump impuso un arancel del 15% sobre las importaciones de cobre refinado, disparando a las acciones mineras.",
+      "links": [
+       {
+        "title": "CEO Economy",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5"
+       },
+       {
+        "title": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYThVdXhMRmFtWVpyWW9OcjRaYllRNzZPdHRHQ1Q5T1pnS2Y5a3YxdXpwbjlUMVRLOWFpS2Rvc29pRnhWQ3lWbTdGS2ZvMDVpNzl0S1U0Y19mNm1nUXMxMWw0YjVpNTg5Q0RDSW1Kb0FfR0JsR3M3VC12dVlDUkJsMnYya21yQjZidS13dFdjMUEyak41LW4yWW85elhMbS0yZ0xtMzNOaUszb1ZDY2ZfaEQwSEhmN1RSNUxEUkt3UzlnaG1fS2lwX21iMjRLYkpMVmZ4dVpB?oc=5"
+       }
+      ]
+     },
+     {
+      "texto": "Los informes sobre tensiones e impactos relacionados con Irán contribuyeron a impulsar el precio del petróleo y de los rendimientos de los bonos.",
+      "links": [
+       {
+        "title": "Quartz",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96blNnQ1BpelRYbTdzcm1NMTVhVVJEYmhNYXRsV2xwVzBDRkE0M1RveEgtLXFnUHJ3U2N4X0s4RTdIOG5VOWNyaUVYMlVmWDRCQjE3QU8ydjhadjRPMWZsYVBrOS1SeDlzYXluVjdTQV9KQzBzQUE?oc=5"
+       },
+       {
+        "title": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcUFQMWFOU0wzYldPdzZxNjFLTmRtSUVhWDRVWlE5ZzltU2JoQnlmSWM1aDZjOVJtOEM4Tl9aUE0yZ2gtNWVXUGEyY3kyUjNGXy1EcmlOX2F4UTFKNXNGay12TUZjVUU4M2czUmJjVU40RnNuVFAzd1VuZEcwSGdDclJmdlh6VjZWWlJOSGdlTF9VSWZKUWRfSlVRZDRnWGdpNkJidXk4Y0gtX01icWtUV3lNeEg?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Energía y dólar",
+    "puntos": [
+     {
+      "texto": "El petróleo WTI experimentó un fuerte repunte diario del 5,68% hasta los 80,7 dólares por barril.",
+      "links": []
+     },
+     {
+      "texto": "El índice del dólar (DXY) avanzó un 0,45% hasta los 107,48 puntos en la última sesión del año.",
+      "links": []
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "hora": "Vie 14:00",
+    "evento": "Festivo bancario en EE. UU.",
+    "por_que_importa": "Jornada festiva en Estados Unidos que afectará a la liquidez de los mercados de futuros."
+   }
+  ],
+  "riesgos": [
+   "Una continuación de la subida en los rendimientos de los bonos por encima del 5,2% que siga presionando a la baja las valoraciones del Nasdaq.",
+   "Que se materialicen las expectativas de tres subidas de tipos de la Fed en el primer semestre de 2027.",
+   "La persistencia de tensiones geopolíticas y arancelarias que mantengan tensionados los precios del petróleo y las materias primas."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2026-12-31-preapertura",
+   "edition": "preapertura",
+   "edition_name": "Previa de la apertura de Nueva York",
+   "generated_at": "2026-12-31T14:02:12Z",
+   "content": {
+    "titular": "Los futuros del NQ caen ante el giro restrictivo de la Fed, aranceles al cobre y alza del crudo",
+    "en_pocas_palabras": [
+     "Las actas de la Reserva Federal, el banco central de Estados Unidos, muestran que planean subir más los tipos de interés (el precio del dinero) en 2027 porque la inflación no baja al ritmo deseado.",
+     "Donald Trump ha impuesto aranceles (impuestos a la importación) del 15% al cobre refinado, lo que encarece materias primas y reaviva el miedo a la inflación.",
+     "El precio del petróleo sube con fuerza y la rentabilidad de los bonos a 10 años supera el 5%, encareciendo la financiación y presionando a las tecnológicas.",
+     "Todo esto frena el apetito por el riesgo y provoca caídas en los futuros del Nasdaq 100 en la sesión de hoy."
+    ],
+    "resumen": "Los futuros del Nasdaq 100 retroceden presionados por las actas de una Reserva Federal más restrictiva, el encarecimiento del crudo, los nuevos aranceles de Trump al cobre y el bono a 10 años por encima del 5%.",
+    "tono": "Negativo",
+    "tono_motivo": "La combinación de tipos más altos de la Fed, tensiones inflacionistas por materias primas y la subida de los bonos castiga a los futuros.",
+    "claves": [
+     {
+      "titulo": "Actas de la Reserva Federal más duras",
+      "detalle": "Las minutas del banco central apuntan a nuevas subidas de tipos en 2027 ante el estancamiento en la lucha contra la inflación.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Crowdfund Insider",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Disparada de rendimientos en la deuda",
+      "detalle": "El bono estadounidense a 10 años alcanza el 5,14%, consolidando niveles altos no vistos en veinticinco años.",
+      "impacto": "Alto",
       "links": [
        {
         "title": "BigGo Finance",
@@ -96,31 +212,22 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdExGVnFCVUl2cGtJdWFudVp3Z1JkeVlPcU5jX0FMVk1ucHc1eXFaM0RPb2Nsbm0wamVSY3RIVkpTc2c0ZXZFX0cyNXpMWDZWUHBZN1NNVXE2Y2xfcjdSZWd3bkE1QWZYUUNjeVVQWGR5TVI5amZsSkFYdmp0aWE4eFVwVFhZQi1IbHlCUk11VHZ6dw?oc=5"
        }
       ]
-     }
-    ]
-   },
-   {
-    "nombre": "Trump",
-    "puntos": [
+     },
      {
-      "texto": "La orden de aranceles del 15% sobre el cobre refinado firmada por Donald Trump ha impulsado el precio de los metales y alterado a los inversores.",
-      "fonte": [
-       34
-      ],
+      "titulo": "Aranceles al cobre de Trump",
+      "detalle": "La imposición de un arancel del 15% al cobre refinado eleva los precios y reaviva los temores inflacionistas en los mercados.",
+      "impacto": "Medio",
       "links": [
        {
         "title": "marketscreener.com",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcG55T1pONFBWX1ByV2hLTkxtUVV2ajJmUzFaYTMtX2xvN3ZGTE5tS0dsQm1FQ3dUXzhhREZYTTNuTzdMajNMbWVGVGVuNHF6U083WmhpTi1xd2RCR0RFdXd5NmlvUjlNMGFuNXBBQWhhQnNsMUpvSWp4WFRVbmprckw2VW1IS3JGN0dTOVltajFZY0VwczFjajdkMndKdjIxNjdnTjQtQjc5V05hTmlYcHJCdWt3WUp0WVpmV0ZQRnRGbm84elNVMjVhNDFmV1BackE?oc=5"
        }
       ]
-     }
-    ]
-   },
-   {
-    "nombre": "Energía y dólar",
-    "puntos": [
+     },
      {
-      "texto": "El crudo WTI registra un fuerte repunte diario del 5,7%, mientras el índice DXY del dólar se mantiene firme en 107,19.",
+      "titulo": "Repunte del crudo WTI",
+      "detalle": "El petróleo sube con fuerza un 5,7% en la jornada, alimentando la preocupación por la inflación y presionando las valoraciones de las bolsas.",
+      "impacto": "Alto",
       "links": [
        {
         "title": "BigGo Finance",
@@ -128,32 +235,95 @@
        }
       ]
      }
-    ]
-   },
-   {
-    "nombre": "Tecnológicas",
-    "puntos": [
+    ],
+    "secciones": [
      {
-      "texto": "Los pesos pesados del sector sufren descensos previos a la apertura, destacando los retrocesos de NVIDIA y META.",
-      "links": []
+      "nombre": "Fed y tipos",
+      "puntos": [
+       {
+        "texto": "Las últimas actas del Comité Federal de Mercado Abierto confirman que la Fed podría endurecer aún más la política monetaria el próximo año.",
+        "links": [
+         {
+          "title": "Crowdfund Insider",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaWZoSFhsMjhINDIzSUJqSl9kYk9peXJGM0lmTmZpYWJEdlpLNTA1dWxuZ0txVW1aQ2ZYcml2eUZISk5RZnNINDVuZi1rYmRqd3ZUcl9la0czZEtvemszYXNoZmR4dkg2ZDlLM2trTHRCekdLNUhyNF9VY1g4LTBNaWhoWlpETXMzZ1h3cHlyZkRoY1hJVklESm90R1d5amlhaHRxYllCd0JEU3VJR0wta1VKTzF1OGpQRWRlWTFHRkIwa1BjeldFa0VVUTF0SWFoS19NaDdXbWVSUXpK?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Macro",
+      "puntos": [
+       {
+        "texto": "El rendimiento del bono a 10 años se sitúa en el 5,14% en medio de señales de que los tipos elevados han llegado para quedarse.",
+        "links": [
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWlRBM3NjRDhIX1VtVHNKZ0ppNTRubGFNZF92WFA3ZVdDdjJTeW1CbWVGa0ZjZXpoY091UUlYTTJHS3dDdXZ1VTFRa0xpa3ZxRkxWek1ZdTZ1aWtqUlBYV1lhN2RYY0N3TDhnYnBOb1NBeEFiY2c?oc=5"
+         },
+         {
+          "title": "富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdExGVnFCVUl2cGtJdWFudVp3Z1JkeVlPcU5jX0FMVk1ucHc1eXFaM0RPb2Nsbm0wamVSY3RIVkpTc2c0ZXZFX0cyNXpMWDZWUHBZN1NNVXE2Y2xfcjdSZWd3bkE1QWZYUUNjeVVQWGR5TVI5amZsSkFYdmp0aWE4eFVwVFhZQi1IbHlCUk11VHZ6dw?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Trump",
+      "puntos": [
+       {
+        "texto": "La orden de aranceles del 15% sobre el cobre refinado firmada por Donald Trump ha impulsado el precio de los metales y alterado a los inversores.",
+        "fonte": [
+         34
+        ],
+        "links": [
+         {
+          "title": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcG55T1pONFBWX1ByV2hLTkxtUVV2ajJmUzFaYTMtX2xvN3ZGTE5tS0dsQm1FQ3dUXzhhREZYTTNuTzdMajNMbWVGVGVuNHF6U083WmhpTi1xd2RCR0RFdXd5NmlvUjlNMGFuNXBBQWhhQnNsMUpvSWp4WFRVbmprckw2VW1IS3JGN0dTOVltajFZY0VwczFjajdkMndKdjIxNjdnTjQtQjc5V05hTmlYcHJCdWt3WUp0WVpmV0ZQRnRGbm84elNVMjVhNDFmV1BackE?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Energía y dólar",
+      "puntos": [
+       {
+        "texto": "El crudo WTI registra un fuerte repunte diario del 5,7%, mientras el índice DXY del dólar se mantiene firme en 107,19.",
+        "links": [
+         {
+          "title": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWlRBM3NjRDhIX1VtVHNKZ0ppNTRubGFNZF92WFA3ZVdDdjJTeW1CbWVGa0ZjZXpoY091UUlYTTJHS3dDdXZ1VTFRa0xpa3ZxRkxWek1ZdTZ1aWtqUlBYV1lhN2RYY0N3TDhnYnBOb1NBeEFiY2c?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Los pesos pesados del sector sufren descensos previos a la apertura, destacando los retrocesos de NVIDIA y META.",
+        "links": []
+       }
+      ]
      }
+    ],
+    "agenda": [
+     {
+      "hora": "Vie 14:00",
+      "evento": "Festivo bancario en EE. UU.",
+      "por_que_importa": "Los mercados tradicionales estadounidenses permanecen cerrados por festivo, reduciendo la liquidez."
+     }
+    ],
+    "riesgos": [
+     "Un entorno de tipos de interés más altos y prolongados por parte de la Reserva Federal.",
+     "La presión alcista sobre la inflación derivada del encarecimiento del petróleo y los aranceles comerciales.",
+     "La alta rentabilidad de los bonos soberanos restando atractivo al sector tecnológico."
     ]
    }
-  ],
-  "agenda": [
-   {
-    "hora": "Vie 14:00",
-    "evento": "Festivo bancario en EE. UU.",
-    "por_que_importa": "Los mercados tradicionales estadounidenses permanecen cerrados por festivo, reduciendo la liquidez."
-   }
-  ],
-  "riesgos": [
-   "Un entorno de tipos de interés más altos y prolongados por parte de la Reserva Federal.",
-   "La presión alcista sobre la inflación derivada del encarecimiento del petróleo y los aranceles comerciales.",
-   "La alta rentabilidad de los bonos soberanos restando atractivo al sector tecnológico."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2026-12-31-manana",
    "edition": "manana",
@@ -1531,138 +1701,6 @@
      "Escalada imprevista en el conflicto geopolítico tras la intervención militar en Cuba.",
      "Mayor presión vendedora en los valores de semiconductores debido al endurecimiento normativo con China.",
      "Incertidumbre sobre la política monetaria ante los choques políticos directos contra la Reserva Federal."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-28-manana",
-   "edition": "manana",
-   "edition_name": "Edición de mañana",
-   "generated_at": "2026-12-28T06:03:14Z",
-   "content": {
-    "titular": "El NQ cede posiciones lastrado por las restricciones a los chips de China y los ataques de Trump a la Fed",
-    "en_pocas_palabras": [
-     "Los futuros del Nasdaq bajan porque Donald Trump ha permitido que sigan adelante unas normas más estrictas para exportar chips de inteligencia artificial a China sin su firma.",
-     "Esto preocupa al sector tecnológico y genera tensión en las relaciones comerciales, afectando a valores clave como Nvidia o AMD.",
-     "Además, Trump ha calificado a la Reserva Federal (el banco central de EE. UU., conocido como la Fed) como su mayor enemigo por los tipos de interés.",
-     "Esta semana también se esperan las actas de la Fed, un documento oficial que detalla las discusiones sobre la inflación y el futuro del precio del dinero."
-    ],
-    "resumen": "Los futuros del Nasdaq 100 caen un 0.79% ante las nuevas restricciones a la exportación de chips de IA a China y las críticas de Trump hacia la Reserva Federal. Los inversores vigilan este escenario y la proximidad de las actas de la Fed en una semana corta por festivos.",
-    "tono": "Negativo",
-    "tono_motivo": "Los futuros del NQ caen lastrados por el conflicto de chips con China y la presión a la Reserva Federal.",
-    "claves": [
-     {
-      "titulo": "Restricciones de chips a China",
-      "detalle": "Trump ha permitido que la ley para frenar la exportación de semiconductores avance sin su firma, generando caídas en gigantes tecnológicos.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Asianet Newsable",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRGpQZlhRcV9aY0d5X3h3Um9Id0JxckdhSUtuVVU5Y0liSTNESEhSVTBBMTRHRElVeTQ4MDNsQVhYTElzOTlyQnQ2ZWxHbkRUR1RzWGV3OElwaEgwOXNJUFhMcUhPb09EYkVUOTRFMjZkM21OY0hIendvSWkySFNFVXd3MzR4UHVRTU03aXZKR0VyMFRuZm9Wbll4ZmJBSGJxendEam9iUnBnVy13VkxxUnQ5RW1HNVhOcGU1STZyOFU5WG8wLTNESEEtWmZSZ2xaUm5Nb3pONGk4NWJ4UHNFM251RDhFT2lYTU0wOENkWDFqTHJoOGtMS200Y04zTVVSWVRlNWs1dEJOVFBnZ3Y3Q09Ib2IwekFvT1E5NXREMGt2ODhSR1ZaSnp6eElYdjM5N2FjQ2VEWmtSYXE1VEJr0gHEAkFVX3lxTE1fdW53TFk2aDVfTUJvNTFmbEhLc0VieW9nQTdlV1Z2aGlHMEZjUE9wQjJuVFc4WnVvei1JZUJ2R3lwaG92UmhHMzExYTNBWDFUOGQxbXQ3Nk5odTFfMmdDQl9HczdzdG9PSDJ1Q1c2UE84RFJoRnppRll1aEFaV2RBYjNRNmNISlJpV2lKMGFleUhHZTJEVDdZZWRRb29NLTA0eGFOU3ZjUVR4ZmVwVHU2QkNlR0NLcWJ5Yy1LSUhUNzRzTExuTTBTV0p2cHhSRm5lRUU1Qkh2VEMyeHk3bWZYWHVpeVpja3YzcnBJV3hlMkVpWXI0dVhNS2FwaTFsdGpGRWhBd2N1cUFpZ0hDRVVHTHFlaHlNOWNwaTQyalRfbVJ5T29fZzRLX0dud0Q3U2ItcjVpQmMzSExRVE1HNzVyZzAwRw?oc=5"
-       },
-       {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Ataques directos a la Reserva Federal",
-      "detalle": "Trump ha tachado a la Fed de ser el enemigo más peligroso de EE. UU. y ha reclamado los tipos de interés más bajos del mundo.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5"
-       },
-       {
-        "title": "파이낸셜뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRFZCMDc0bnphU0FUcDZkUjBELUM5RmtudXUzbXdkdUJNa3ZTenpMMTREY2JOTXFGT05JVEpnTExtSl9yVGZCRmN2c2E4UjM3UUhEdFRPVU0?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Expectación ante las actas de la Fed",
-      "detalle": "Los mercados afrontan una semana corta por festivos con la atención puesta en las actas de política monetaria para calibrar la lucha contra la inflación.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlhVSElCZS1vc3VDUlBJTXF0Qnc5MUFGSTN5RGpTTDUwTWpOSDdwTEdmTzNabEpxRkFmc0Z3aU9GTFZoXzBOeDU5a3ltQk5nbWY4WFo2b0tqdEl6cW1uQTE2SzgwOGtnUXZ3N3FnLU13R3lVaUo3MjRGTUN0RVJoWmlXZHFJY2gxcnZRRU5LZnRBVjhwa1BlaXBoU2JKS2xXcHJxSEc3MzA0UFEtVEQxZFlRWXY?oc=5"
-       },
-       {
-        "title": "GreenevilleSun.com",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVlFWUEJ3cHNCOXB5dEZ2WnFER0ExSkQxMjhUVVhkR2diM0lwNkNfLXc5YmhOVDYtQTFmSktvV1JEWWcxWVFSNmp6b1N4d2wxbkFPZjhBVEU5X2N0UXFaMkg2UGFubmpsVXBMVkhOTUQtRGlIS2hjUzRNV05Wa3kzZTlBbGxPSUtPZGlkTnNZSE1lTTlSeUFJTHJrODk5cjhLYS1yWHRQLW1XQk1pa2hLNi1FWkxGWC01Y0pRNmE2VHVYTm92LXNSZFNWNDQ1VF9nS3JhQnU5Qjg2VDBldVplVmtGdXQ0ZDBJVWZDa2hPbDF2X3BqaXNkcldNNUZLaGd3OFhaTm8td2dodzVSeUJUaHNIX1VON055Ny1feHdXRGxsYUF0?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Valores como NVDA, AMD e INTC registran descensos en preapertura tras la normativa sobre exportación de chips.",
-        "links": [
-         {
-          "title": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN2tpNTZDM1FicXJpMkd4bTlqTU5JZFp1bFhLMEJkZ2htV2RWeGhpVlFpV2w3UFRqZkNNeWV4UkZUYTlZUWF4WVd3OS1MZHFjd0U3VEhkalliQXZqbnN4X0RGeFlRQ2J4enVKVzFnUjVvVURtT0ZObTdVekliNzY2ZWJCME1JVUUteV9kbzA0N0U5TURnWnJ5TFI3ZUd4ZWhHQVlxM0JKN1RuYzVjck1lVnVfX19pb0YzYnNvSU5pbUYzMVAxUTc5c0ZGclhqSkVKdEE?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "Donald Trump criticó duramente al banco central y exigió unos costes de endeudamiento equiparados a los más bajos del mundo.",
-        "links": [
-         {
-          "title": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRFZCMDc0bnphU0FUcDZkUjBELUM5RmtudXUzbXdkdUJNa3ZTenpMMTREY2JOTXFGT05JVEpnTExtSl9yVGZCRmN2c2E4UjM3UUhEdFRPVU0?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "El bono estadounidense a 10 años se sitúa en el 5.028% mientras el mercado vigila las próximas actas sobre la inflación.",
-        "links": [
-         {
-          "title": "GreenevilleSun.com",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVlFWUEJ3cHNCOXB5dEZ2WnFER0ExSkQxMjhUVVhkR2diM0lwNkNfLXc5YmhOVDYtQTFmSktvV1JEWWcxWVFSNmp6b1N4d2wxbkFPZjhBVEU5X2N0UXFaMkg2UGFubmpsVXBMVkhOTUQtRGlIS2hjUzRNV05Wa3kzZTlBbGxPSUtPZGlkTnNZSE1lTTlSeUFJTHJrODk5cjhLYS1yWHRQLW1XQk1pa2hLNi1FWkxGWC01Y0pRNmE2VHVYTm92LXNSZFNWNDQ1VF9nS3JhQnU5Qjg2VDBldVplVmtGdXQ0ZDBJVWZDa2hPbDF2X3BqaXNkcldNNUZLaGd3OFhaTm8td2dodzVSeUJUaHNIX1VON055Ny1feHdXRGxsYUF0?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Trump",
-      "puntos": [
-       {
-        "texto": "El presidente aseguró que no firmará la ley de controles a la exportación porque daña las relaciones con China, aunque la medida sigue su curso.",
-        "links": [
-         {
-          "title": "Asianet Newsable",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNRGpQZlhRcV9aY0d5X3h3Um9Id0JxckdhSUtuVVU5Y0liSTNESEhSVTBBMTRHRElVeTQ4MDNsQVhYTElzOTlyQnQ2ZWxHbkRUR1RzWGV3OElwaEgwOXNJUFhMcUhPb09EYkVUOTRFMjZkM21OY0hIendvSWkySFNFVXd3MzR4UHVRTU03aXZKR0VyMFRuZm9Wbll4ZmJBSGJxendEam9iUnBnVy13VkxxUnQ5RW1HNVhOcGU1STZyOFU5WG8wLTNESEEtWmZSZ2xaUm5Nb3pONGk4NWJ4UHNFM251RDhFT2lYTU0wOENkWDFqTHJoOGtMS200Y04zTVVSWVRlNWs1dEJOVFBnZ3Y3Q09Ib2IwekFvT1E5NXREMGt2ODhSR1ZaSnp6eElYdjM5N2FjQ2VEWmtSYXE1VEJr0gHEAkFVX3lxTE1fdW53TFk2aDVfTUJvNTFmbEhLc0VieW9nQTdlV1Z2aGlHMEZjUE9wQjJuVFc4WnVvei1JZUJ2R3lwaG92UmhHMzExYTNBWDFUOGQxbXQ3Nk5odTFfMmdDQl9HczdzdG9PSDJ1Q1c2UE84RFJoRnppRll1aEFaV2RBYjNRNmNISlJpV2lKMGFleUhHZTJEVDdZZWRRb29NLTA0eGFOU3ZjUVR4ZmVwVHU2QkNlR0NLcWJ5Yy1LSUhUNzRzTExuTTBTV0p2cHhSRm5lRUU1Qkh2VEMyeHk3bWZYWHVpeVpja3YzcnBJV3hlMkVpWXI0dVhNS2FwaTFsdGpGRWhBd2N1cUFpZ0hDRVVHTHFlaHlNOWNwaTQyalRfbVJ5T29fZzRLX0dud0Q3U2ItcjVpQmMzSExRVE1HNzVyZzAwRw?oc=5"
-         },
-         {
-          "title": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlJOUmhfVWhxdWhyd1liZjZybzRKekpnSnBKVktUeUdoQW9rZzAzckQ3LTZtbl9wT3VhRERPckhicHZGWDI1X09mcnZOd0VyQlEzSUhxT3NtcWV0djhicFBMbDI5WXlsQWw0U0lVcmJ3VXlVaWhUNXR2RGcyUE95UUVXdmxPZmdxZDZaZ0VuTUJ2dEEtTVVxeURXY3Z6RVpINlVjbFZyZDktX0NmZmt0R21VWUktLTQ0SzBLQ2VZb3dFZUk0UWRHOV82TWM?oc=5"
-         }
-        ]
-       },
-       {
-        "texto": "También advirtió sobre la actividad nuclear en Irán tras declarar que esta es más fuerte que antes.",
-        "links": []
-       }
-      ]
-     }
-    ],
-    "agenda": [],
-    "riesgos": [
-     "Posibles represalias o escalada de tensiones comerciales con China por la normativa de chips.",
-     "Mayor inestabilidad en los mercados ante los enfrentamientos políticos abiertos contra la Reserva Federal.",
-     "Reacciones imprevistas en los valores de inteligencia artificial ante los test regulatorios y de ciberataques."
     ]
    }
   }
