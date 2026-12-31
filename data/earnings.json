@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados trimestrales de las grandes tecnológicas mostraron un comportamiento mixto, destacando el fuerte rendimiento de los gigantes de semiconductores como Nvidia y Micron frente a la debilidad puntual en beneficios de Meta y Google. El mercado ha reaccionado de forma selectiva, premiando a los valores con sorpresas positivas en beneficios y manteniendo la cautela de cara al impacto de la inteligencia artificial.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en gigantes como Nvidia y Costco, aunque con caídas notables en empresas como Meta y Google. El mercado reacciona de forma selectiva, priorizando la solidez en beneficios por encima de las estimaciones generales en el Nasdaq.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones del mercado.",
+    "empresa": "MU",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9%.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco bate estimaciones",
-    "resumen": "Registró un BPA de 5.66 superando el 4.94 previsto, impulsado por una sólida demanda de los consumidores.",
+    "empresa": "COST",
+    "titulo": "Costco sorprende al alza",
+    "resumen": "Registró un sólido BPA real de 5.66 superando el estimado de 4.94, con una gran sorpresa del 14.5%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Reportó un BPA de 6.38 frente a los 6.33 estimados, cumpliendo holgadamente con las expectativas del mercado.",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.32 estimados, cumpliendo holgadamente las expectativas.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom supera por la mínima",
-    "resumen": "El BPA real se situó en 3.91 superando ligeramente los 3.83 estimados por los analistas.",
+    "empresa": "AVGO",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Obtuvo un BPA real de 3.91 superando levemente el estimado de 3.82, logrando un crecimiento positivo del 2.1%.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia bate expectativas con fuerza",
-    "resumen": "Presentó un beneficio por acción de 2.68 frente a los 2.48 estimados, consolidando su liderazgo en el sector tecnológico.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia bate previsiones",
+    "resumen": "Presentó un BPA real de 2.68 frente a los 2.47 estimados, superando las expectativas con una sorpresa del 8.3% y manteniendo el impulso alcista.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comenzarán con Netflix el 21 de enero de 2027 y el grueso de las grandes tecnológicas como Microsoft, Meta y Apple a finales de ese mes.",
-  "que_vigilar": "Vigilar de cerca la guía sobre inteligencia artificial y las previsiones de crecimiento de las grandes tecnológicas para evitar sorpresas negativas en el Nasdaq.",
-  "sig": "35143b8682b4e9",
-  "generated_at": "2026-12-31T05:56:36Z"
+  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero y la ronda principal con Microsoft, Meta y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar las previsiones (guidance) de inteligencia artificial y la contención de costes en la próxima temporada para anticipar movimientos en los futuros del NQ.",
+  "sig": "b2ba1def27e9e1",
+  "generated_at": "2026-12-31T08:57:55Z"
  },
  "updated_at": "2026-12-31T03:33:16Z"
 }
