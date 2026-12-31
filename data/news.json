@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T15:41:53Z",
+ "updated_at": "2026-12-31T15:46:37Z",
  "items": [
   {
    "id": "5ab7ac24b95e2f",
@@ -20,6 +20,16 @@
    "date": "2026-12-31T15:34:00Z",
    "score": 6,
    "category": "Fed y tipos"
+  },
+  {
+   "id": "5ed51dce2c4f66",
+   "title": "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0tsRHVBQ3ZuRVZxSjE2VUI1Y3Ffdmszam5maDh4emZVdkdYUmZ1S2tGM1h4ZmYwQzhtR1E3QmNxeXdOZ2xuTjFFNDRIbkVGdnJKaFRzWHJMNEVrbHJMT2hkdGpNcXB2YjQtckN0NVlUMGRGcUtmNFZ0bTZJOXMtbTRuX2VDSmQ3ajdHbTRpYWstalNRbGljcE5VNGVPWU9SR2xKRVVMYjkyY2ViYmpTT1lDYlhnaTB4em9ZaHB3?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-31T15:33:36Z",
+   "score": 5,
+   "category": "Tecnológicas"
   },
   {
    "id": "7d95a5e9b016fb",
@@ -362,16 +372,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "93b182ca17a5da",
-   "title": "10-year Treasury yield holds above 5.1% as US futures slip on last day",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSldjWnRGOEh0NHQxNXJCRU5DUkVKelJUNzVoaXMzMVlkZXYtOTBIWGlRNWI1dDRtcHRkWEpXUFdTWjlnSTJLY3RpbE5mT2FKTldMV3RFX3lyUFVJdUk0a0hOckV0T2c3WHk2UlFXdG9zUmE4ckxGdDUxN0stS0ZlQV9PQVRfU3FtMFQ2TE9OSVFrUnc?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-31T14:03:45Z",
-   "score": 5,
-   "category": "Fed y tipos"
-  },
-  {
    "id": "debc47f7bd85f2",
    "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
    "summary": "",
@@ -410,6 +410,16 @@
    "date": "2026-12-31T14:00:00Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "93b182ca17a5da",
+   "title": "10-year Treasury yield holds above 5.1% as US futures slip on last day",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSldjWnRGOEh0NHQxNXJCRU5DUkVKelJUNzVoaXMzMVlkZXYtOTBIWGlRNWI1dDRtcHRkWEpXUFdTWjlnSTJLY3RpbE5mT2FKTldMV3RFX3lyUFVJdUk0a0hOckV0T2c3WHk2UlFXdG9zUmE4ckxGdDUxN0stS0ZlQV9PQVRfU3FtMFQ2TE9OSVFrUnc?oc=5",
+   "source": "MLQ.ai",
+   "date": "2026-12-31T13:56:30Z",
+   "score": 5,
+   "category": "Fed y tipos"
   },
   {
    "id": "76a9ee49dc8443",
@@ -579,6 +589,16 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-31T13:22:00Z",
    "score": 3,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "257c50e8e82318",
+   "title": "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
+   "source": "EnergyNow.com",
+   "date": "2026-12-31T13:21:42Z",
+   "score": 8,
    "category": "Tecnológicas"
   },
   {
@@ -779,16 +799,6 @@
    "source": "24/7 Wall St.",
    "date": "2026-12-31T12:47:00Z",
    "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "257c50e8e82318",
-   "title": "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
-   "source": "EnergyNow.com",
-   "date": "2026-12-31T12:46:46Z",
-   "score": 8,
    "category": "Tecnológicas"
   },
   {
@@ -1189,16 +1199,6 @@
    "source": "TipRanks",
    "date": "2026-12-31T11:16:53Z",
    "score": 4,
-   "category": "Tecnológicas"
-  },
-  {
-   "id": "147190ba9264e5",
-   "title": "Shifting from the AI spending spree to AI monetization! A prominent Wall Street tech bull bets on five major technology stocks for 2027, with Microsoft (MSFT.US) poised for potential gains exceeding 50%.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTFNLU40U21TaTRYc1IzbmRqNFJpbDBlbFdoYk5OaTJvMDQtRnAybjh3R2JaVXhRbmJ6TDZwYk85UTZpdVRnM0Z5OEdyMzdWRFE2MUdMX1BrbzhYVFlmQ1RDenZnY3RlN24wUGZzLW03WDNrTVpyeDJUb1FfeEhrcHpMMVZxcm1zZzdVRkk4eHFqUmp0cVRqNUNXbUYxVUd5T0E?oc=5",
-   "source": "Moomoo",
-   "date": "2026-12-31T11:16:24Z",
-   "score": 11,
    "category": "Tecnológicas"
   }
  ]
