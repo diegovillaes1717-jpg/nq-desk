@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:16:37Z",
+ "updated_at": "2027-01-01T18:21:25Z",
  "items": [
   {
    "id": "359bff1d393c68",
@@ -22,16 +22,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "3d250ec27eecc8",
-   "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNRHlOV2ZOS1BkLVpzUGZXQkRUcXFPM2QxbjgteXptRWpEaXFxTFFNa19pc3ZXOUNLckxZdDNOQXJkSVZsMFF2ZE1vWllWa3JUcS01bFdjOTJjeGhhUTJCZWRCMmhBeEFxYkpGUWV2Ml9wR1ZTUmRXMmFJb0ZlYnI3NlFPeGlmUjRyeUJ2bW93dFBRc3V2NklnaHBIZmE1WWllbENzYVBLcWtNZ2RmYzZSQ1pSTjdkYVJTMnVBWVVoTGZpTUdTTTdwMER1eXh1LVBGczJvdHBRUVhFMm51Ym5uWHh4dXZTLW9oU2xyNFp2Y1c3RWR5Uzg3eGx3SlJmWmw0ZHl1TnNDelM5TVE4TGFzSnVDdU4tMmhVT0xuNWZ6UlZ5anRyc1l4Y3l2VGp0MkxaZjFQTVdmOFBjOVlOUG1RWTVoVE1KUQ?oc=5",
-   "source": "The Globe and Mail",
-   "date": "2027-01-01T17:23:15Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "c7e16e405c1ef1",
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
@@ -39,6 +29,16 @@
    "source": "CNBC",
    "date": "2027-01-01T17:22:10Z",
    "score": 5,
+   "category": "Tecnológicas"
+  },
+  {
+   "id": "3d250ec27eecc8",
+   "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk. NVDA Sank 27% in 2026. Here's What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQa2MySUhHc1g4V1VYUGpvV0JDVGtDbVZ5SU5KdGExMHlHWW04UndMV3EzRHBUZzVVRjFSYTFPZldEbEduYVhFM1E3X2wwZnFMcXBCR2I1Q0x0aEZpWF9RU2d6YnZUZENNT3lYVl9HdGdJVWFMSVk5d1VEOW43cUVkRUtubE5SU2Jhc05JVFJfMDBZUXNIX3R1aFM5R0VEQVRoRGg0NEw2Q1VfbDlFOXRmVGdZVVZ0TVJ5bTAzVUFhV0cwZG90cVFlZUlfZ3lxc3BlZWVWSWpyLTZoZ1F3eE1IZGhWNWcwa21lUUJzQ1lBWTkxc1NCQm9PTVlXTmpDbzFGUEJFTUhBY202cHVjUzk1azY5Z0Z2M1ExSUtMRFhHUUMyRmpJaXlhWUlTR3FkOV9KQUVrelhhOWhMRV9ublFn?oc=5",
+   "source": "24/7 Wall St.",
+   "date": "2027-01-01T17:05:00Z",
+   "score": 3,
    "category": "Tecnológicas"
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "id": "3e08ff5275daf8",
-   "title": "Nvidia CEO Jensen Huang Faces Tougher 2027 as U.S. China Chip Curbs Take Effect",
+   "title": "Nvidia CEO Jensen Huang Faces Tougher 2027 as U.S.-China Chip Curbs Take Effect",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHlpRDE3WnF2VVdmWXItQndnZTJ4c2NjMjUzWHFlS2lybHYwNWJ1UVFucWM3N1NiVEZYNlp1M3pNcHFyTk5DQVpNRVlocFk4VVY0QXpZaHhDU1hjaElzUmZyYjdxLWdLbjJpWDRUc0JpY3AwOTJYQmFxS3lscVRJeEowc0xOSjdSeG1ua21DRW5YQ1BKazE5R1lZeUJJbEpsR0ozbEFZR3BRa1Vr?oc=5",
    "source": "TipRanks",
@@ -490,6 +490,16 @@
    "date": "2027-01-01T13:27:43Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "c0c398559f2a6c",
+   "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVDU2OFQzLWZIVXBxUmhaRFZCVjJhUmx3THhfMEpOZ3ZNT0k1Q1J2em9ORjlLUWpVVzMwaEpWRG5zUjBCaHhFTmRLRUNGeUNhTDRpOWtRWGl1S0dJLUJ2aWxiYWxEcXc4clpJQWJ6TFhoekE2cklkbUVsQVJvUHRlRURYbVU4QkFLY19KdnpqSHhCUU02WmJBOTdIM05TMTNXUndIOGpTaXJhck1NQmJFeFlxTzE5WjNKQUtfaXRSMGhCWmt0ZDVpNFhXQkFOQQ?oc=5",
+   "source": "Gold Eagle",
+   "date": "2027-01-01T13:15:02Z",
+   "score": 8,
+   "category": "Fed y tipos"
   },
   {
    "id": "cb414765e4e3a6",
@@ -1190,16 +1200,6 @@
    "date": "2027-01-01T09:15:16Z",
    "score": 6,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "b44381a6afdfde",
-   "title": "Motley Fool recommends Nvidia as top AI stock despite 40% drop",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYnRscHVad1FFQXpSX3V5UldkTzc0Q0dpMmFiYTU5R1VFZzQtUTNOOHhIeVQwczZhOGgtR2RJemZmM0h6N3NkQ2xvSVl4QUVxSVNxUEkyUHBvenoxeG81OGF0VnY1TDZDMWNLcGZ6ZjEzSXNjWjlQVGRtWm1nRkNnZUp2TUEtOXBvXzV4OU1FenpTZEU?oc=5",
-   "source": "Crypto Briefing",
-   "date": "2027-01-01T09:15:07Z",
-   "score": 3,
-   "category": "Tecnológicas"
   }
  ]
 }
