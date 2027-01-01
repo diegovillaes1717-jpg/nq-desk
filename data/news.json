@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:36:33Z",
+ "updated_at": "2027-01-01T00:41:18Z",
  "items": [
   {
    "id": "9035c72a96a2a9",
@@ -9,6 +9,16 @@
    "source": "Al Jazeera",
    "date": "2027-01-01T00:20:56Z",
    "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "ef0b1097e4d60a",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "source": "The New York Times",
+   "date": "2027-01-01T00:08:35Z",
+   "score": 4,
    "category": "Geopolítica y aranceles"
   },
   {
@@ -29,6 +39,16 @@
    "source": "Investing.com",
    "date": "2026-12-31T23:54:47Z",
    "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "c2d02a819d880e",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "source": "BBC",
+   "date": "2026-12-31T23:49:15Z",
+   "score": 4,
    "category": "Geopolítica y aranceles"
   },
   {
@@ -108,16 +128,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
    "source": "The Guardian",
    "date": "2026-12-31T23:20:00Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "c2d02a819d880e",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Zmh1RUdRRkd1czRjTUNyZ0F1OG9YN1IzYkRMSjYxSzAyVURCcFdtdXBhVnpUTG8tNlNlTnl3Z3RVVnVYbnl0eDNTUlVwSlN3MWhObm91dDVJZVpnb3c?oc=5",
-   "source": "BBC",
-   "date": "2026-12-31T23:17:10Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
   },
@@ -215,8 +225,8 @@
    "id": "0786ce1d136564",
    "title": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WeFJLQVY5eWlMNUx4YzYzaUtKa2VRZy1jUzRHNGNHYktnU3VuU3lvZVRMQW5ldjRhTzhVQWhXOUNqYV91WjFWa2gyQ3FOT3k2UlBrN09kaUJIQnNvcWNrbjk5Z1ZFVTRBcEs5SHZRUFh2d0E?oc=5",
-   "source": "Yahoo News New Zealand",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFdWcFl1WjNXMUc2TFRoNFNvSlNDWlE5cjk2WmRZTUdOaVNyX1VibE9VWTRnQUpKa0pmanR1U3Q0UDF1THpQR2t2YXZQTHV6UFRUNGFuVmFtYmxOcVdnVm1sTXptN1ZyRk05VDZwNkV0NFVSaGI4eERmYllmelZ0VUdPNWJHWGFrbF83RmZZX3hxaFdMSDlKWUNlX2JKUFR5d3pTTkR4aG9OMlB3SmJUalNQREdMNEwzWU5HYVNVV3HSAcABQVVfeXFMUExXVnBZdVozVzFHNkxUaDRTb0pTQ1pROXI5NlpkWU1HTmlTcl9VYmxPVVk0Z0FKSmtKZmp0dVN0NFAxdUx6UEdrdmF2UEx1elBUVDRhblZhbWJsTnFXZ1ZtbE16bTdWckZNOVQ2cDZFdDRVUmhiOHhEZmJZZnpWdFVHTzViR1hha2xfN0ZmWV94cWhXTEg5SllDZV9iSlBUeXd6U05EeGhvTjJQd0piVGpTUERHTDRMM1lOR2FTVVdx?oc=5",
+   "source": "HuffPost",
    "date": "2026-12-31T22:39:27Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
@@ -370,16 +380,6 @@
    "date": "2026-12-31T21:50:00Z",
    "score": 4,
    "category": "Fed y tipos"
-  },
-  {
-   "id": "ef0b1097e4d60a",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "source": "The New York Times",
-   "date": "2026-12-31T21:46:51Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
   },
   {
    "id": "d755bb77a9f211",
