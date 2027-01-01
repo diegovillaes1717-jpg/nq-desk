@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T05:07:49Z",
+ "updated_at": "2027-01-01T05:12:33Z",
  "items": [
   {
    "id": "e59b61231a37c7",
@@ -50,6 +50,16 @@
    "date": "2027-01-01T04:30:36Z",
    "score": 3,
    "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "ad7dce540de35b",
+   "title": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWdYdUdpeVJDNWowWDZSeHBLLTFyRVhSN2x5N2dPZGtUbmJscldzcExqT3J1Q1dMaGxPdDIxdFRHb25zS2FLYll3M3ZoWlBVSXRrZ1dhLWEyWWZFZG0wcVJ6Y2RvZWdkSG9wYXdMeWgxUlc3RDdkY3hOcVlLWWt3QVFvbnMxU0VldmdHZFhpelg4WF9mMlB4U0VLdkNiZU53dml3YmZOVEJlb3Y5clRNSDlPMUd3eHp1LUh5OQ?oc=5",
+   "source": "FXEmpire",
+   "date": "2027-01-01T03:45:00Z",
+   "score": 6,
+   "category": "Fed y tipos"
   },
   {
    "id": "5f702a73793d72",
@@ -132,16 +142,6 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "ef0b1097e4d60a",
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "source": "The New York Times",
-   "date": "2027-01-01T02:39:53Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
-  },
-  {
    "id": "3c35867e657f5f",
    "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
    "summary": "",
@@ -220,16 +220,6 @@
    "date": "2027-01-01T01:59:42Z",
    "score": 3,
    "category": "Energía y dólar"
-  },
-  {
-   "id": "ad7dce540de35b",
-   "title": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWdYdUdpeVJDNWowWDZSeHBLLTFyRVhSN2x5N2dPZGtUbmJscldzcExqT3J1Q1dMaGxPdDIxdFRHb25zS2FLYll3M3ZoWlBVSXRrZ1dhLWEyWWZFZG0wcVJ6Y2RvZWdkSG9wYXdMeWgxUlc3RDdkY3hOcVlLWWt3QVFvbnMxU0VldmdHZFhpelg4WF9mMlB4U0VLdkNiZU53dml3YmZOVEJlb3Y5clRNSDlPMUd3eHp1LUh5OQ?oc=5",
-   "source": "FXEmpire",
-   "date": "2027-01-01T01:52:35Z",
-   "score": 6,
-   "category": "Fed y tipos"
   },
   {
    "id": "40c249b1a1f2a3",
@@ -882,6 +872,16 @@
    "category": "Fed y tipos"
   },
   {
+   "id": "ef0b1097e4d60a",
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "source": "The New York Times",
+   "date": "2026-12-31T21:46:51Z",
+   "score": 4,
+   "category": "Geopolítica y aranceles"
+  },
+  {
    "id": "d755bb77a9f211",
    "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War",
    "summary": "",
@@ -1102,16 +1102,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "7d3d1bda91a64c",
-   "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1YV3BCMmxoZjA2a243eG41MDcyckVPZ1RJQmRFd0RucTFSMzBxRWp5WXRZZ3dNVVJuYVpCWUhjRmxZS1lmM0dvQ0tzZW1yLVFHMWlEb1J0QW9DUUdaQlRuaWN2bVlOVnhRdnNZNFRkZm5rMHVlRC0zYnFPd0VuQmZtMFVJNi1raERCTnFISVlGRXN3Q0gzRnJR?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-31T21:00:40Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "e55fe937745396",
    "title": "Fed Seen Raising Rates Three Times in First Half of 2027 as 7% Oil Surge Revives Inflation Fears",
    "summary": "",
@@ -1200,6 +1190,16 @@
    "date": "2026-12-31T20:24:02Z",
    "score": 3,
    "category": "Tecnológicas"
+  },
+  {
+   "id": "06ef3cf35bc620",
+   "title": "Treasury Yields Snapshot: December 31, 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMV9nc0lvcDd0QUNuUmg1OFRxUC1zbmdDX193cHV2R09YMG1xSm9LTWQ4dENEV3hhTk9DWEVzX1Y3eUdfeDBmNnNOdjg2WkozUXpBaUg3dTh2ZmduVjFqN3FTNjlJcHlUTTBtQ0JXRFY3T1JZSjJqWmZKdW1NNWJYZFJoMFR0bE1QdWJ0RXRlT3pNeDkxSkhNd0pHNVVQdjM0dkJpOHpiUFpLQmh3U0pOcWJ0d0pUX2c?oc=5",
+   "source": "Advisor Perspectives",
+   "date": "2026-12-31T20:11:53Z",
+   "score": 3,
+   "category": "Fed y tipos"
   }
  ]
 }
