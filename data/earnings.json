@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un tono mixto con sólidas sorpresas positivas en gigantes como Nvidia y Costco, impulsando el optimismo en el índice. El mercado reacciona con volatilidad, muy pendiente de la sostenibilidad de la inversión en inteligencia artificial y las valoraciones del sector.",
+  "resumen": "Los últimos resultados empresariales del sector tecnológico han mostrado un tono mixto con sólidas sorpresas positivas en gigantes como Nvidia y Micron, aunque el mercado ha reaccionado con cautela ante valoraciones exigentes y dudas sobre el gasto en IA. Para el Nasdaq 100, estas cifras exigen selectividad, ya que los inversores vigilan de cerca la sostenibilidad de los márgenes y el ritmo de crecimiento de los líderes tecnológicos.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones del mercado.",
+    "empresa": "Micron",
+    "titulo": "Micron supera con fuerza",
+    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y generando una acogida sólida en el mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "COST",
+    "empresa": "Costco",
     "titulo": "Costco sorprende al alza",
-    "resumen": "Registró un sólido BPA real de 5.66 frente a los 4.94 estimados, mostrando una fuerte solidez financiera.",
+    "resumen": "Reportó un BPA real de 5.66 superando el 4.94 estimado, registrando una gran sorpresa positiva del 14.5% que impulsó el optimismo en el valor.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, cumpliendo holgadamente con lo esperado.",
+    "empresa": "Adobe",
+    "titulo": "Adobe cumple expectativas",
+    "resumen": "Registró un BPA real de 6.38 frente a los 6.32 previstos, quedando prácticamente en línea con lo esperado por el consenso de analistas.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom cumple expectativas",
-    "resumen": "Presentó un BPA real de 3.91 superando ligeramente la estimación de 3.82, manteniendo la confianza inversora.",
+    "empresa": "Broadcom",
+    "titulo": "Broadcom bate estimaciones",
+    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el 3.82 estimado, mostrando un crecimiento operativo sólido que gustó a los inversores.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia bate estimaciones con fuerza",
-    "resumen": "Obtuvo un BPA real de 2.68 frente al 2.47 esperado, consolidando el motor del sector tecnológico aunque con posterior cautela en bolsa.",
+    "titulo": "Nvidia supera las previsiones",
+    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 estimado, superando en un 8.3% las expectativas aunque la acción ha experimentado presión posterior en el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero, seguido por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la guía de gasto en inteligencia artificial y la reacción del Nasdaq ante las valoraciones exigentes de las grandes tecnológicas.",
-  "sig": "301a100e70693e",
-  "generated_at": "2027-01-01T15:10:10Z"
+  "proximos": "Los próximos resultados importantes incluirán a Netflix el 21 de enero, seguido por ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad de las valoraciones de las grandes tecnológicas y cualquier indicio de contención en el gasto corporativo en inteligencia artificial.",
+  "sig": "920d0ac4ddb228",
+  "generated_at": "2027-01-01T18:11:53Z"
  },
  "updated_at": "2027-01-01T15:43:36Z"
 }
