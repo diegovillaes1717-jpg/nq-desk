@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T05:36:19Z",
+ "updated_at": "2027-01-01T05:41:03Z",
  "items": [
   {
    "id": "7f0e0bfa3b05c8",
@@ -79,6 +79,16 @@
    "source": "Google News",
    "date": "2027-01-01T04:30:36Z",
    "score": 3,
+   "category": "Geopolítica y aranceles"
+  },
+  {
+   "id": "c2d02a819d880e",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "source": "BBC",
+   "date": "2027-01-01T04:10:27Z",
+   "score": 4,
    "category": "Geopolítica y aranceles"
   },
   {
@@ -472,6 +482,16 @@
    "category": "Geopolítica y aranceles"
   },
   {
+   "id": "a42bbe02db946f",
+   "title": "S&P 500, Nasdaq Drop As Capex Concerns Grip Tech Investors, Outweighing US-Iran Diplomacy Hope — ORCL, META, PLTR, AAPL In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUU5Rekc4OHdmX3p3RHBtS2N0Wm1mbnJNU2haSWgyVUpGLXhfUlVtdDNPS2R4ZS1PRTV1X2RFWnBNdzJCZ1dYYUgxRjRyVlY3eTJLRzkwb1p1WGRhalFaR19sS3o4bkJ0azdyLWRWTzR6RjQ3dGNvRU1wUEJMWkl2OG1ybmgtRkF5RUJENUtxd3U4MldtSlpOb042bzhocm9xQXNXbUVpLWtMeW14bmxxQThBUDNGSnh0Qi1zakRTcEdUZk5WaDV4aVdSWmpqeGFvcDRvVWNiN0lhdlJvdlRZcklISHZnNnlLOVhNdWx1bV9iQQ?oc=5",
+   "source": "Stocktwits",
+   "date": "2027-01-01T00:08:01Z",
+   "score": 8,
+   "category": "Tecnológicas"
+  },
+  {
    "id": "c66b6d3f9ab3b1",
    "title": "US Raises Canadian Auto Tariffs to 35 Percent",
    "summary": "",
@@ -568,16 +588,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMxeE4tdkp6WTExMGR5aWU4b3JrSUxfMzhhUXJyZExwR0pxZWpKWUMzeE5Bck9iTDdUUFo2MC0xbnhIVHFScGl4b2JZb3dWUWJWOWpRMjNQYklkSWZCbl9halVELTh0UmdZV3N4TmlxWVBjWUNLTEZLN2FEY2gzU2pHeTZMWDgtSjllczNxRkY5eDlhTW5aVEltanJ3am0tdEJ3VFg4dUlTemp5cHNNMEJNNk1DbGM?oc=5",
    "source": "Google News",
    "date": "2026-12-31T23:51:18Z",
-   "score": 4,
-   "category": "Geopolítica y aranceles"
-  },
-  {
-   "id": "c2d02a819d880e",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-   "source": "BBC",
-   "date": "2026-12-31T23:49:15Z",
    "score": 4,
    "category": "Geopolítica y aranceles"
   },
@@ -1162,16 +1172,6 @@
    "category": "Fed y tipos"
   },
   {
-   "id": "7d3d1bda91a64c",
-   "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOby1YV3BCMmxoZjA2a243eG41MDcyckVPZ1RJQmRFd0RucTFSMzBxRWp5WXRZZ3dNVVJuYVpCWUhjRmxZS1lmM0dvQ0tzZW1yLVFHMWlEb1J0QW9DUUdaQlRuaWN2bVlOVnhRdnNZNFRkZm5rMHVlRC0zYnFPd0VuQmZtMFVJNi1raERCTnFISVlGRXN3Q0gzRnJR?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-12-31T21:00:40Z",
-   "score": 3,
-   "category": "Tecnológicas"
-  },
-  {
    "id": "e55fe937745396",
    "title": "Fed Seen Raising Rates Three Times in First Half of 2027 as 7% Oil Surge Revives Inflation Fears",
    "summary": "",
@@ -1192,14 +1192,14 @@
    "category": "Tecnológicas"
   },
   {
-   "id": "e4f8063c550203",
-   "title": "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni",
+   "id": "3ad87e09765670",
+   "title": "How Are Nasdaq, Dow, S&P 500 Futures Reacting As US Launches Fresh Strike On Iran?",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGJEbDY1dWdXWE1VNnFZUGZaSGJxTUdBYjI4dnFJcUFOQ2VBamFEN1gwZWhsRU1BVGN2anZvWlpHazV6VEFPUzhldktENENZRGJudXNPRlpLTVU3cWxieWtzVmtKWlFwWlktNDB0dW9IQ2E3WGtxdHNXR0U3S1ZvR3U0bVpyZmJuc1dRekNIVHcwQ2NkT1hTZ1hwQURvMzZTVGdPeHpZdURnZ2VXSzFsZ2hZUkxrWlJ4RmJfMUhSUTFpT0MzSlE?oc=5",
-   "source": "CNBC",
-   "date": "2026-12-31T20:46:29Z",
-   "score": 8,
-   "category": "Fed y tipos"
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1hCTFVfMXNVMFJqNHVqXzUyQkpYQzExTjBobHBWbWpfUWppZ2ZMeGVaNkF6YjQwakU1ZzBxTjZveld5TGtIR2RxczBlZERBY0lyRjJrcFlZLWhrb2JUcmdzUHVLN05YYnM2OG5nbEhVajNrV1hkdGtTVy0wZjlLWmZYYkNlN3FwcjNtOTFLeFpNS25ycUZ5VFZVRy1pOXZtZ2U4UGZSX2RzalJsMnd5LWtpQWUzVW1ENGdzSDZiNjZSSm1XdVB0ZDhZc2NQOXlvMURHVURTc21jRnVNS1ROOQ?oc=5",
+   "source": "Stocktwits",
+   "date": "2026-12-31T20:47:46Z",
+   "score": 6,
+   "category": "Tecnológicas"
   }
  ]
 }
