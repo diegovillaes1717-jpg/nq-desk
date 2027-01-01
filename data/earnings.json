@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales de las grandes tecnológicas han mostrado un tono mixto con fuertes sorpresas positivas en semiconductores como Nvidia y Micron, compensadas por decepciones puntuales. El mercado ha reaccionado con volatilidad selectiva, manteniendo la atención en el impacto del gasto en inteligencia artificial sobre los futuros del Nasdaq.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado una tendencia mixta con sólidas sorpresas en empresas clave de chips y consumo, destacando el buen comportamiento de Micron y Costco. El mercado ha reaccionado de forma dispar, condicionado por debates sobre las valoraciones de la inteligencia artificial y posibles recortes en el gasto del sector.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "MU",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 superando el estimado de 38.44, impulsando positivamente al sector tecnológico.",
+    "empresa": "Micron",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y apoyando el impulso del sector de semiconductores.",
+    "resultado": "Supera",
+    "impacto": "Alto"
+   },
+   {
+    "fecha": "10 dic",
+    "empresa": "Costco",
+    "titulo": "Costco bate expectativas con fuerza",
+    "resumen": "Registró un BPA real de 5.66 superando con solidez el 4.94 estimado, con una sorpresa positiva del 14.5% que gustó al mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "10 dic",
-    "empresa": "COST",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un BPA real de 5.66 frente a los 4.94 estimados, registrando una sólida sorpresa positiva del 14.5%.",
-    "resultado": "Supera",
-    "impacto": "Bajo"
-   },
-   {
-    "fecha": "09 dic",
-    "empresa": "ADBE",
-    "titulo": "Adobe en línea con lo previsto",
-    "resumen": "Obtuvo un BPA real de 6.38 cumpliendo casi exacto con el estimado de 6.32, con una reacción neutral en el mercado.",
+    "fecha": "9 dic",
+    "empresa": "Adobe",
+    "titulo": "Adobe cumple con cautela",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con lo previsto por el consenso.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "09 dic",
-    "empresa": "AVGO",
-    "titulo": "Broadcom cumple expectativas",
-    "resumen": "Presentó un beneficio por acción de 3.91 superando ligeramente el 3.82 estimado, mostrando estabilidad en la demanda.",
+    "fecha": "9 dic",
+    "empresa": "Broadcom",
+    "titulo": "Broadcom mantiene el tipo",
+    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el 3.83 esperado, mostrando estabilidad en su negocio.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "NVDA",
-    "titulo": "Nvidia bate con fuerza",
-    "resumen": "El gigante de los chips reportó un BPA real de 2.68 frente a 2.47 estimados, reafirmando el liderazgo del sector en los índices.",
+    "empresa": "Nvidia",
+    "titulo": "Nvidia supera previsiones pero lidia con dudas",
+    "resumen": "Presentó un sólido BPA real de 2.68 frente al 2.48 estimado, aunque la acción ha sufrido presión en el mercado ante temores de una posible moderación en el gasto de IA.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 ene y una tanda fuerte liderada por Microsoft, Meta y ASML el 27 ene.",
-  "que_vigilar": "Vigilar la guía de ingresos y los comentarios sobre la sostenibilidad del gasto en IA ante posibles recortes sectoriales.",
-  "sig": "3cbead282cb83f",
-  "generated_at": "2026-12-31T21:01:56Z"
+  "proximos": "Los próximos resultados destacados incluirán a Netflix el 21 ene y a ASML, Meta, Microsoft y Tesla el 27 ene.",
+  "que_vigilar": "Vigilar de cerca las guías de gasto en inteligencia artificial y la posible moderación en las previsiones de beneficios de las grandes tecnológicas.",
+  "sig": "43206317f5739c",
+  "generated_at": "2027-01-01T00:03:14Z"
  },
  "updated_at": "2026-12-31T21:40:30Z"
 }
