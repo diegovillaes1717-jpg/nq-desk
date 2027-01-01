@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado una tendencia mixta con sólidas sorpresas en empresas clave de chips y consumo, destacando el buen comportamiento de Micron y Costco. El mercado ha reaccionado de forma dispar, condicionado por debates sobre las valoraciones de la inteligencia artificial y posibles recortes en el gasto del sector.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron un tono mixto con sólidas sorpresas alcistas en referentes como Nvidia, Micron y Costco. El mercado ha reaccionado de forma selectiva, premiando a los líderes de IA y consumo pero manteniendo la cautela ante valoraciones exigentes y riesgos regulatorios.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron supera estimaciones",
-    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y apoyando el impulso del sector de semiconductores.",
+    "empresa": "MU",
+    "titulo": "Micron supera con fuerza",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las expectativas del mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco bate expectativas con fuerza",
-    "resumen": "Registró un BPA real de 5.66 superando con solidez el 4.94 estimado, con una sorpresa positiva del 14.5% que gustó al mercado.",
+    "empresa": "COST",
+    "titulo": "Costco destaca en beneficios",
+    "resumen": "Reportó un sólido BPA real de 5.66 superando holgadamente el estimado de 4.94.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple con cautela",
-    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 estimados, quedando prácticamente en línea con lo previsto por el consenso.",
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea",
+    "resumen": "Obtuvo un BPA real de 6.38, cumpliendo prácticamente con los 6.32 estimados por el mercado.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom mantiene el tipo",
-    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el 3.83 esperado, mostrando estabilidad en su negocio.",
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Presentó un BPA real de 3.91 superando ligeramente el pronóstico de 3.82.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia supera previsiones pero lidia con dudas",
-    "resumen": "Presentó un sólido BPA real de 2.68 frente al 2.48 estimado, aunque la acción ha sufrido presión en el mercado ante temores de una posible moderación en el gasto de IA.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia brilla con fuerza",
+    "resumen": "El gigante de los chips registró un BPA real de 2.68 batiendo la estimación de 2.47 y moviendo con decisión al NQ.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados destacados incluirán a Netflix el 21 ene y a ASML, Meta, Microsoft y Tesla el 27 ene.",
-  "que_vigilar": "Vigilar de cerca las guías de gasto en inteligencia artificial y la posible moderación en las previsiones de beneficios de las grandes tecnológicas.",
-  "sig": "43206317f5739c",
-  "generated_at": "2027-01-01T00:03:14Z"
+  "proximos": "Los próximos resultados destacados comenzarán el 21 de enero con Netflix y continuarán a finales de mes con gigantes como Microsoft, Meta y Apple.",
+  "que_vigilar": "Vigilar de cerca las guías de gasto en inteligencia artificial y la sostenibilidad de los márgenes en las grandes tecnológicas de cara al nuevo trimestre.",
+  "sig": "54234360ca8f3d",
+  "generated_at": "2027-01-01T03:04:11Z"
  },
  "updated_at": "2026-12-31T21:40:30Z"
 }
