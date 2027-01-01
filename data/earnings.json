@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales han mostrado un comportamiento mixto en las grandes tecnológicas, destacando las sólidas sorpresas positivas en gigantes de semiconductores y consumo como Nvidia y Costco. El mercado ha reaccionado con selectividad ante valoraciones exigentes y riesgos regulatorios o de gasto en IA, manteniendo la volatilidad en el índice.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas han mostrado un comportamiento mixto, destacando sorpresas positivas en gigantes como Nvidia y Costco, frente a descensos en empresas como Meta y Google. Esta disparidad ha provocado movimientos de volatilidad selectiva en el Nasdaq 100.",
   "puntos": [
    {
     "fecha": "17 dic",
-    "empresa": "Micron",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones del mercado.",
+    "empresa": "MU",
+    "titulo": "Micron supera estimaciones",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
-    "empresa": "Costco",
-    "titulo": "Costco bate con fuerza",
-    "resumen": "La compañía reportó un BPA real de 5.66 superando holgadamente los 4.94 estimados por el consenso.",
+    "empresa": "COST",
+    "titulo": "Costco brilla con fuerza",
+    "resumen": "Registró un sólido BPA real de 5.66 superando con claridad el 4.94 estimado, con una sorpresa positiva del 14.5%.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple estimaciones",
-    "resumen": "Registró un beneficio por acción de 6.38 frente a los 6.32 previstos, mostrando estabilidad en sus resultados.",
-    "resultado": "Supera",
+    "fecha": "09 dic",
+    "empresa": "ADBE",
+    "titulo": "Adobe en línea con lo previsto",
+    "resumen": "Aportó un BPA real de 6.38 frente a los 6.33 esperados, cumpliendo de forma ajustada con el consenso.",
+    "resultado": "En línea",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Broadcom",
-    "titulo": "Broadcom en línea",
-    "resumen": "Presentó un BPA de 3.91 superando ligeramente el 3.82 estimado, manteniendo el interés en el sector de chips.",
+    "fecha": "09 dic",
+    "empresa": "AVGO",
+    "titulo": "Broadcom cumple expectativas",
+    "resumen": "Cerró el trimestre con un BPA real de 3.91 superando ligeramente el 3.83 estimado por el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
-    "empresa": "Nvidia",
-    "titulo": "Nvidia supera previsiones",
-    "resumen": "El gigante de chips reportó un BPA de 2.68 frente a los 2.48 estimados, aunque la acción ha enfrentado presiones recientes.",
+    "empresa": "NVDA",
+    "titulo": "Nvidia mantiene el pulso",
+    "resumen": "La compañía clave de IA presentó un BPA real de 2.68 batiendo los 2.48 estimados, con una sorpresa del 8.3%.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados clave comenzarán con Netflix el 21 de enero, seguidos por ASML, Meta y Microsoft el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca las guías de gasto en inteligencia artificial y la sostenibilidad de los múltiplos de valoración ante posibles recortes en las previsiones.",
-  "sig": "262d7a174d7e29",
-  "generated_at": "2027-01-01T06:04:58Z"
+  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero de 2027 y el bloque tecnológico de peso el 27 de enero con ASML, Meta, Microsoft y Tesla.",
+  "que_vigilar": "Vigilar de cerca la guía de gasto en inteligencia artificial y las valoraciones exigentes ante posibles recortes de expectativas en la temporada de enero.",
+  "sig": "04a30039242fa4",
+  "generated_at": "2027-01-01T09:05:10Z"
  },
  "updated_at": "2027-01-01T03:42:35Z"
 }
