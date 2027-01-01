@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:07:54Z",
+ "updated_at": "2027-01-01T08:12:37Z",
  "main": [
   {
    "sym": "NQ",
@@ -274,13 +274,13 @@
   {
    "sym": "DXY",
    "name": "Índice dólar (DXY)",
-   "price": 107.447,
-   "prev_close": 107.0,
-   "d": 0.42,
-   "w": 1.31,
-   "m": 2.93,
+   "price": 107.44,
+   "prev_close": 106.81,
+   "d": 0.59,
+   "w": 1.3,
+   "m": 2.92,
    "mode": "pct",
-   "market_time": "2026-12-31T23:00:03Z",
+   "market_time": "2026-12-31T04:59:00Z",
    "spark": [
     103.86,
     103.9,
