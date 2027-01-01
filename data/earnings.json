@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados empresariales del sector tecnológico han mostrado un tono mixto con sólidas sorpresas positivas en gigantes como Nvidia y Micron, aunque el mercado ha reaccionado con cautela ante valoraciones exigentes y dudas sobre el gasto en IA. Para el Nasdaq 100, estas cifras exigen selectividad, ya que los inversores vigilan de cerca la sostenibilidad de los márgenes y el ritmo de crecimiento de los líderes tecnológicos.",
+  "resumen": "Los últimos resultados de las grandes tecnológicas mostraron un comportamiento mixto con fuertes sorpresas positivas en semiconductores como Nvidia y Micron, pero notables tropiezos en beneficios de gigantes como Meta y Google. Esto ha generado una alta volatilidad en el Nasdaq 100, con el mercado muy pendiente de la evolución del gasto en IA.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
     "titulo": "Micron supera con fuerza",
-    "resumen": "Presentó un beneficio por acción real de 39.93 frente a los 38.44 estimados, superando las previsiones en un 3.9% y generando una acogida sólida en el mercado.",
+    "resumen": "Presentó un BPA real de 39.93 frente a los 38.44 estimados, superando las expectativas y mostrando gran solidez en el sector de chips.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un BPA real de 5.66 superando el 4.94 estimado, registrando una gran sorpresa positiva del 14.5% que impulsó el optimismo en el valor.",
+    "titulo": "Costco bate previsiones",
+    "resumen": "Obtuvo un BPA real de 5.66 superando holgadamente los 4.94 estimados, impulsando la confianza en el consumo minorista.",
     "resultado": "Supera",
-    "impacto": "Medio"
+    "impacto": "Bajo"
    },
    {
     "fecha": "09 dic",
     "empresa": "Adobe",
-    "titulo": "Adobe cumple expectativas",
-    "resumen": "Registró un BPA real de 6.38 frente a los 6.32 previstos, quedando prácticamente en línea con lo esperado por el consenso de analistas.",
+    "titulo": "Adobe en línea",
+    "resumen": "Reportó un BPA real de 6.38 frente a los 6.33 esperados, cumpliendo con las expectativas del mercado sin grandes sobresaltos.",
     "resultado": "En línea",
     "impacto": "Medio"
    },
    {
     "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom bate estimaciones",
-    "resumen": "Obtuvo un BPA real de 3.91 superando ligeramente el 3.82 estimado, mostrando un crecimiento operativo sólido que gustó a los inversores.",
+    "titulo": "Broadcom cumple previsiones",
+    "resumen": "Registró un BPA real de 3.91 superando ligeramente los 3.83 estimados, manteniendo el tono positivo en el sector tecnológico.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia supera las previsiones",
-    "resumen": "Presentó un BPA real de 2.68 frente al 2.47 estimado, superando en un 8.3% las expectativas aunque la acción ha experimentado presión posterior en el mercado.",
+    "titulo": "Nvidia supera por la mínima",
+    "resumen": "Presentó un BPA real de 2.68 frente a 2.48 estimados, superando previsiones aunque con menor margen del esperado por el mercado.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes incluirán a Netflix el 21 de enero, seguido por ASML, Meta, Microsoft y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad de las valoraciones de las grandes tecnológicas y cualquier indicio de contención en el gasto corporativo en inteligencia artificial.",
-  "sig": "920d0ac4ddb228",
-  "generated_at": "2027-01-01T18:11:53Z"
+  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 ene y una fuerte concentración de grandes tecnológicas como Meta, Microsoft y Tesla el 27 ene.",
+  "que_vigilar": "Vigilar de cerca la sostenibilidad del gasto en Inteligencia Artificial y las proyecciones de beneficios ante posibles recortes de inversión.",
+  "sig": "2f69e0db476fd7",
+  "generated_at": "2027-01-01T21:41:42Z"
  },
  "updated_at": "2027-01-01T15:43:36Z"
 }
