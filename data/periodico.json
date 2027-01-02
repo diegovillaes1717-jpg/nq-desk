@@ -1,26 +1,40 @@
 {
- "edition_key": "2027-01-01-cierre",
- "edition": "cierre",
- "edition_name": "Resumen del cierre",
- "generated_at": "2027-01-01T21:03:50Z",
+ "edition_key": "2027-01-02-semanal",
+ "edition": "semanal",
+ "edition_name": "Resumen de la semana",
+ "generated_at": "2027-01-02T09:01:21Z",
  "ai": true,
  "model": "gemini-3.5-flash-lite",
  "content": {
-  "titular": "El Nasdaq 100 cae un 1,25% presionado por la subida de tipos y la tensión en el sector tecnológico",
+  "titular": "El NQ cede terreno presionado por la tensión geopolítica en Irán y el temor a tipos altos de la Fed",
   "en_pocas_palabras": [
-   "El futuro del Nasdaq 100 ha bajado un 1,25% en la sesión de hoy arrastrado por la debilidad en tecnológicas y la presión de los tipos de interés.",
-   "Las actas de la Reserva Federal (el banco central de EE. UU.) muestran preocupación por la inflación y apuntan a posibles nuevas subidas de tipos.",
-   "Los inversores también han reaccionado a noticias de ciberseguridad que han afectado a gigantes tecnológicos como Google.",
-   "La rentabilidad de los bonos del Estado a 10 años ha subido con fuerza, lo que encarece la financiación y resta atractivo a las acciones de crecimiento.",
-   "Para el NQ, esto significa un entorno de mayor cautela y volatilidad mientras el mercado digiere la postura dura de la Reserva Federal."
+   "La tensión geopolítica se disparó tras un ataque militar de Estados Unidos e Israel contra Irán, encendiendo las alarmas en los mercados.",
+   "Las actas de la Reserva Federal (el banco central de EE. UU.) mostraron que se inclinaron fuertemente por seguir subiendo los tipos de interés para frenar la inflación.",
+   "Los inversores sufrieron presión adicional debido al repunte en la rentabilidad de los bonos y del petróleo.",
+   "Todo esto provocó caídas semanales generalizadas en los futuros del Nasdaq 100 (NQ), que cerró en 27.471 puntos."
   ],
-  "resumen": "El NQ cede un 1,25% en una sesión marcada por la preocupación sobre la inflación en las actas de la Fed y la subida de los rendimientos de los bonos. La debilidad en grandes valores tecnológicos presiona al índice a la baja.",
+  "resumen": "El futuro del Nasdaq 100 bajó un 2,83% semanal lastrado por el endurecimiento de la Fed frente a la inflación y el estallido del conflicto militar con Irán. La subida en los rendimientos de los bonos y los costes energéticos redujeron el apetito por el riesgo en Wall Street.",
   "tono": "Negativo",
-  "tono_motivo": "Caídas generalizadas en el NQ y los principales índices acompañadas de un fuerte repunte en los rendimientos de los bonos y mayor aversión al riesgo.",
+  "tono_motivo": "Los futuros del Nasdaq cayeron con fuerza afectados por las preocupaciones inflacionarias de la Fed, el repunte de los bonos y los ataques militares en Oriente Medio.",
   "claves": [
    {
-    "titulo": "Preocupación por la inflación en la Fed",
-    "detalle": "Las actas de la reunión de diciembre muestran un fuerte sesgo hacia más subidas de tipos de interés y una preocupación persistente por la inflación.",
+    "titulo": "Ataques en Irán y tensión geopolítica",
+    "detalle": "Estados Unidos e Israel realizaron ataques militares contra Irán, lo que generó movimientos bruscos y caídas en los futuros del Nasdaq.",
+    "impacto": "Alto",
+    "links": [
+     {
+      "title": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVJPWjVnQy1kUU84UGNvREQ4QkY5LUdlaUZUQnBBaGs2OGF3ZC1CWTFPbU1rcUMtZlpUTE5LbTMzMzZqeDZ4TmQwcnZNQXNBY1ZQZkhWZkx3WEZaMDVvVUlrZ2t5U1dmSzVyMnFxVC1XTDNSMHNVbVJoUXFTUXphNGk5OEZTcy0zYUh2Tmdn?oc=5"
+     },
+     {
+      "title": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2hhWWpheEcwQ2IxeXJ0U3JRS3dVZVVlOUdxQ3NmMGpDZEpvOXZNRzY1SW9NN0dnUjU1anI0Z3lqdU1PTWdkRWEwR1ZvdnBpdEdqcl9DVkt0X0FHaXdQNjhtUGhfRVAtb0QzUHhnc1ZQWTdzb0NxZlNpcUw5bFBSYWVxcjkwcnJWYVJPeWVjV3ctb0U?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "Actas de la Fed restrictivas",
+    "detalle": "Las actas del FOMC reflejaron una marcada preocupación por la inflación y una fuerte inclinación a realizar más subidas de tipos de interés.",
     "impacto": "Alto",
     "links": [
      {
@@ -30,36 +44,17 @@
     ]
    },
    {
-    "titulo": "Repunte de los rendimientos de los bonos",
-    "detalle": "El bono de EE. UU. a 10 años subió 14,4 puntos básicos hasta el 5,2%, encareciendo los costes de financiación.",
+    "titulo": "Presión en la renta fija y el crudo",
+    "detalle": "El bono estadounidense a 10 años escaló hasta la zona del 5,2% de rendimiento, mientras el petróleo WTI y el dólar registraron volatilidad.",
     "impacto": "Alto",
     "links": [
      {
-      "title": "BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1Uzd2xpRlN3bmc5U2ZaQnFGdFFIOFJydTlaMU0tUlNqLV81OGJTVlEwUG11dDFDWTFMWEhTUnJGM0ZaS2laN0VHNTg5NEJ4UUc4UGZRMmZoT0oyRVFxakxKSW9qVFJnaEFBU3RUc0tXTDdNS1hGT1NzUGRYVXJwV0NWY1B5dnFzelhtdDhuRzhINDk0djFFNk5aOUo2S2hGQjBKeVNkVy1qQmphbjhwZmcyOVlRMzNkcl9iU0JveGFpZncySkp4SWhTX3hhU3ZXZlFFcUxmdHdiQnM?oc=5"
-     },
-     {
-      "title": "Taipei Times",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmJJbmFFb2FUeUtWZHN6V2lqSW1oYTM3RENidk0ybjd5SHpadG9ib01aWXNlcVQ4MGVFa1JFaWVYam1xV0NxV1MtcWdlZ3h2REhyZzRidFRZX21ZZTRIMWxQb3JKY3NsUGlNdkRWY2FsNl9ZM3c?oc=5"
-     }
-    ]
-   },
-   {
-    "titulo": "Incidencias y debilidad en tecnológicas",
-    "detalle": "El sector tecnológico sufre descensos tras un ciberataque dirigido a la IA de Google y la cautela general de los inversores.",
-    "impacto": "Medio",
-    "links": [
-     {
       "title": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZnI2SmZoOWlEVVdJNzRHOTUwSFpVcEctNFFMNjZleDllTndEZEdEWEZoSkUzQV9YUzI4RGNiVzlHTy1EQnRRUjYwcU54ejN1MTloZFBadmFSd3RoNnBSZjQtRnpLai1qcnVocE1XUTBpVVB6d0pyTXIzclk2Q1pfZ09YOGFaUXJWQ0NvcEdET0JTd0NaNXF6dlVhQjdVUUpMYzV3X3RsYmc2V05tQVVrVTc2MjFpYUFickgxQkppUDZudUZ5ZThFUDFpMjlRZEp0RWxmaENqMjVGVVdYaG40ZE5LVF81ZkZDZWg3MHZuN3JDVU9HTkF3YWpmWjBLOXdMcUczX3BnR0JYUHlhckg4LUZzOHdjS01Nc1picU1HYWlHbHo3dWxQWTFCTkRGcFFIclotbQ?oc=5"
-     },
-     {
-      "title": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDhqYll0NWQ0YTRvbGN1UVV5S2M1Z29UME9leXBZekNaTUdGSDhlUGlUSTBKSTU4bnB2WmQxaTgwR3Z1LWRzV2tiZGdzZmpHY3QxZWhNVDZQY2FsVldQV1lhVjc2Rmh0cUpJcU14aVIxaFRzWjR1SmxDcEwyTUJzbzhqZ2ZBbGhJTmlIZnR5SUdUNVVUWW5HVmgxdWk4cmh5Uk1NazhvVUEyUUhYV2dWYmxXYnJqdFR6RE5HWWdqRVZVYU5lZHFYNzhBTVp5enJWY1pJS2NjSFhES2ZlSWRNSzYtR1RjWWVIUU9uY2tCd1I1bHJHVXNfN1gzVXF3QndJcGIxblEycWhtZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVZPb3ZzUnZxNUQwZ1puTFBTXzdlWkRsSXlmTTNCQnZOS3JETHpNcUwta3ZiQUJDSUQ4VW0ySy1wZGhZUHEzaUpxVnFrcXJaVUx0YWFtWkZWSGJjeW5lY1RwQktKc1RfVTVjY3k5UWpwOGZ4dDV5WFY4SE9xWFprazE0Rll0eWVMcUsxTUllaUxDY1MyMnAyR2VQWUZ3WFdLeHdRNlQwMFJmbzQ5dGFyZ3hndlZRR3I5NDNvdHVuYmFuSDZ2ZnlQaDA3WjNRRFkyU3lwaGVhTV9CaUR2b0hTTUZwQQ?oc=5"
      },
      {
       "title": "BBN Times",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYXFieFVEWXF4Q0ROb1pPVGZXWWpxMkN4UkZLTW9HaE0tTWMxU0htWWJQbGgyemdhSmttdENBQjhaZG5zQUo5aGtDR2dKdDd1aTNlbngtTFRIb1JQd0dVNGtfNVpBYmx3NVRzVEwxM0NrMGtoVXpHM2hKd3NvenV0ZnZUSDI2OHF2QWdCb2J3ajdjbjB4NEJ1ZVEyTTc0a2tSbWprWklWODlXQXNrenhSY1VWQXNrOVBMVURDMFV1a3c0MHUxbFM2OXl6Y0JXQnc3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1Uzd2xpRlN3bmc5U2ZaQnFGdFFIOFJydTlaMU0tUlNqLV81OGJTVlEwUG11dDFDWTFMWEhTUnJGM0ZaS2laN0VHNTg5NEJ4UUc4UGZRMmZoT0oyRVFxakxKSW9qVFJnaEFBU3RUc0tXTDdNS1hGT1NzUGRYVXJwV0NWY1B5dnFzelhtdDhuRzhINDk0djFFNk5aOUo2S2hGQjBKeVNkVy1qQmphbjhwZmcyOVlRMzNkcl9iU0JveGFpZncySkp4SWhTX3hhU3ZXZlFFcUxmdHdiQnM?oc=5"
      }
     ]
    }
@@ -69,7 +64,7 @@
     "nombre": "Fed y tipos",
     "puntos": [
      {
-      "texto": "Las actas del Comité Federal de Mercado Abierto revelan un fuerte respaldo a mantener la presión contra la inflación mediante posibles nuevas subidas.",
+      "texto": "Las actas del encuentro de diciembre mostraron que el banco central mantiene una postura muy firme contra la inflación, enfriando el optimismo sobre recortes de tipos a corto plazo.",
       "links": [
        {
         "title": "Jamaica Gleaner",
@@ -80,20 +75,99 @@
     ]
    },
    {
-    "nombre": "Tecnológicas",
+    "nombre": "Geopolítica y aranceles",
     "puntos": [
      {
-      "texto": "Los pesos pesados del Nasdaq sufren recortes generalizados en la sesión, incluyendo descensos en AVGO, AMD, NVDA, MSFT y AAPL.",
+      "texto": "Los ataques aéreos y con misiles de EE. UU. e Israel contra Irán desataron turbulencias financieras globales de cara al fin de semana.",
       "links": [
        {
-        "title": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZnI2SmZoOWlEVVdJNzRHOTUwSFpVcEctNFFMNjZleDllTndEZEdEWEZoSkUzQV9YUzI4RGNiVzlHTy1EQnRRUjYwcU54ejN1MTloZFBadmFSd3RoNnBSZjQtRnpLai1qcnVocE1XUTBpVVB6d0pyTXIzclk2Q1pfZ09YOGFaUXJWQ0NvcEdET0JTd0NaNXF6dlVhQjdVUUpMYzV3X3RsYmc2V05tQVVrVTc2MjFpYUFickgxQkppUDZudUZ5ZThFUDFpMjlRZEp0RWxmaENqMjVGVVdYaG40ZE5LVF81ZkZDZWg3MHZuN3JDVU9HTkF3YWpmWjBLOXdMcUczX3BnR0JYUHlhckg4LUZzOHdjS01Nc1picU1HYWlHbHo3dWxQWTFCTkRGcFFIclotbQ?oc=5"
+        "title": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVJPWjVnQy1kUU84UGNvREQ4QkY5LUdlaUZUQnBBaGs2OGF3ZC1CWTFPbU1rcUMtZlpUTE5LbTMzMzZqeDZ4TmQwcnZNQXNBY1ZQZkhWZkx3WEZaMDVvVUlrZ2t5U1dmSzVyMnFxVC1XTDNSMHNVbVJoUXFTUXphNGk5OEZTcy0zYUh2Tmdn?oc=5"
+       },
+       {
+        "title": "cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nombre": "Trump",
+    "puntos": [
+     {
+      "texto": "El presidente Donald Trump confirmó una conferencia de prensa en Mar-a-Lago junto a altos mandos militares para detallar la ofensiva en Irán.",
+      "links": []
+     }
+    ]
+   }
+  ],
+  "agenda": [
+   {
+    "hora": "Sáb 15:00",
+    "evento": "Discurso del presidente Trump",
+    "por_que_importa": "Valorará la operación militar en curso contra Irán y sus posibles repercusiones geopolíticas y económicas."
+   }
+  ],
+  "riesgos": [
+   "Una escalada mayor del conflicto bélico en Oriente Medio que dispare con fuerza los precios del crudo.",
+   "Que la Reserva Federal cumpla con las expectativas de endurecer aún más los tipos de interés ante la persistencia inflacionaria."
+  ]
+ },
+ "archive": [
+  {
+   "edition_key": "2027-01-01-cierre",
+   "edition": "cierre",
+   "edition_name": "Resumen del cierre",
+   "generated_at": "2027-01-01T21:03:50Z",
+   "content": {
+    "titular": "El Nasdaq 100 cae un 1,25% presionado por la subida de tipos y la tensión en el sector tecnológico",
+    "en_pocas_palabras": [
+     "El futuro del Nasdaq 100 ha bajado un 1,25% en la sesión de hoy arrastrado por la debilidad en tecnológicas y la presión de los tipos de interés.",
+     "Las actas de la Reserva Federal (el banco central de EE. UU.) muestran preocupación por la inflación y apuntan a posibles nuevas subidas de tipos.",
+     "Los inversores también han reaccionado a noticias de ciberseguridad que han afectado a gigantes tecnológicos como Google.",
+     "La rentabilidad de los bonos del Estado a 10 años ha subido con fuerza, lo que encarece la financiación y resta atractivo a las acciones de crecimiento.",
+     "Para el NQ, esto significa un entorno de mayor cautela y volatilidad mientras el mercado digiere la postura dura de la Reserva Federal."
+    ],
+    "resumen": "El NQ cede un 1,25% en una sesión marcada por la preocupación sobre la inflación en las actas de la Fed y la subida de los rendimientos de los bonos. La debilidad en grandes valores tecnológicos presiona al índice a la baja.",
+    "tono": "Negativo",
+    "tono_motivo": "Caídas generalizadas en el NQ y los principales índices acompañadas de un fuerte repunte en los rendimientos de los bonos y mayor aversión al riesgo.",
+    "claves": [
+     {
+      "titulo": "Preocupación por la inflación en la Fed",
+      "detalle": "Las actas de la reunión de diciembre muestran un fuerte sesgo hacia más subidas de tipos de interés y una preocupación persistente por la inflación.",
+      "impacto": "Alto",
+      "links": [
+       {
+        "title": "Jamaica Gleaner",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5"
        }
       ]
      },
      {
-      "texto": "Google experimentó un ciberataque que afectó a su herramienta Gemini, sumando presión al sentimiento del sector.",
+      "titulo": "Repunte de los rendimientos de los bonos",
+      "detalle": "El bono de EE. UU. a 10 años subió 14,4 puntos básicos hasta el 5,2%, encareciendo los costes de financiación.",
+      "impacto": "Alto",
       "links": [
+       {
+        "title": "BBN Times",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1Uzd2xpRlN3bmc5U2ZaQnFGdFFIOFJydTlaMU0tUlNqLV81OGJTVlEwUG11dDFDWTFMWEhTUnJGM0ZaS2laN0VHNTg5NEJ4UUc4UGZRMmZoT0oyRVFxakxKSW9qVFJnaEFBU3RUc0tXTDdNS1hGT1NzUGRYVXJwV0NWY1B5dnFzelhtdDhuRzhINDk0djFFNk5aOUo2S2hGQjBKeVNkVy1qQmphbjhwZmcyOVlRMzNkcl9iU0JveGFpZncySkp4SWhTX3hhU3ZXZlFFcUxmdHdiQnM?oc=5"
+       },
+       {
+        "title": "Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdmJJbmFFb2FUeUtWZHN6V2lqSW1oYTM3RENidk0ybjd5SHpadG9ib01aWXNlcVQ4MGVFa1JFaWVYam1xV0NxV1MtcWdlZ3h2REhyZzRidFRZX21ZZTRIMWxQb3JKY3NsUGlNdkRWY2FsNl9ZM3c?oc=5"
+       }
+      ]
+     },
+     {
+      "titulo": "Incidencias y debilidad en tecnológicas",
+      "detalle": "El sector tecnológico sufre descensos tras un ciberataque dirigido a la IA de Google y la cautela general de los inversores.",
+      "impacto": "Medio",
+      "links": [
+       {
+        "title": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZnI2SmZoOWlEVVdJNzRHOTUwSFpVcEctNFFMNjZleDllTndEZEdEWEZoSkUzQV9YUzI4RGNiVzlHTy1EQnRRUjYwcU54ejN1MTloZFBadmFSd3RoNnBSZjQtRnpLai1qcnVocE1XUTBpVVB6d0pyTXIzclk2Q1pfZ09YOGFaUXJWQ0NvcEdET0JTd0NaNXF6dlVhQjdVUUpMYzV3X3RsYmc2V05tQVVrVTc2MjFpYUFickgxQkppUDZudUZ5ZThFUDFpMjlRZEp0RWxmaENqMjVGVVdYaG40ZE5LVF81ZkZDZWg3MHZuN3JDVU9HTkF3YWpmWjBLOXdMcUczX3BnR0JYUHlhckg4LUZzOHdjS01Nc1picU1HYWlHbHo3dWxQWTFCTkRGcFFIclotbQ?oc=5"
+       },
        {
         "title": "Stocktwits",
         "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDhqYll0NWQ0YTRvbGN1UVV5S2M1Z29UME9leXBZekNaTUdGSDhlUGlUSTBKSTU4bnB2WmQxaTgwR3Z1LWRzV2tiZGdzZmpHY3QxZWhNVDZQY2FsVldQV1lhVjc2Rmh0cUpJcU14aVIxaFRzWjR1SmxDcEwyTUJzbzhqZ2ZBbGhJTmlIZnR5SUdUNVVUWW5HVmgxdWk4cmh5Uk1NazhvVUEyUUhYV2dWYmxXYnJqdFR6RE5HWWdqRVZVYU5lZHFYNzhBTVp5enJWY1pJS2NjSFhES2ZlSWRNSzYtR1RjWWVIUU9uY2tCd1I1bHJHVXNfN1gzVXF3QndJcGIxblEycWhtZw?oc=5"
@@ -104,17 +178,58 @@
        }
       ]
      }
+    ],
+    "secciones": [
+     {
+      "nombre": "Fed y tipos",
+      "puntos": [
+       {
+        "texto": "Las actas del Comité Federal de Mercado Abierto revelan un fuerte respaldo a mantener la presión contra la inflación mediante posibles nuevas subidas.",
+        "links": [
+         {
+          "title": "Jamaica Gleaner",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "nombre": "Tecnológicas",
+      "puntos": [
+       {
+        "texto": "Los pesos pesados del Nasdaq sufren recortes generalizados en la sesión, incluyendo descensos en AVGO, AMD, NVDA, MSFT y AAPL.",
+        "links": [
+         {
+          "title": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZnI2SmZoOWlEVVdJNzRHOTUwSFpVcEctNFFMNjZleDllTndEZEdEWEZoSkUzQV9YUzI4RGNiVzlHTy1EQnRRUjYwcU54ejN1MTloZFBadmFSd3RoNnBSZjQtRnpLai1qcnVocE1XUTBpVVB6d0pyTXIzclk2Q1pfZ09YOGFaUXJWQ0NvcEdET0JTd0NaNXF6dlVhQjdVUUpMYzV3X3RsYmc2V05tQVVrVTc2MjFpYUFickgxQkppUDZudUZ5ZThFUDFpMjlRZEp0RWxmaENqMjVGVVdYaG40ZE5LVF81ZkZDZWg3MHZuN3JDVU9HTkF3YWpmWjBLOXdMcUczX3BnR0JYUHlhckg4LUZzOHdjS01Nc1picU1HYWlHbHo3dWxQWTFCTkRGcFFIclotbQ?oc=5"
+         }
+        ]
+       },
+       {
+        "texto": "Google experimentó un ciberataque que afectó a su herramienta Gemini, sumando presión al sentimiento del sector.",
+        "links": [
+         {
+          "title": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSDhqYll0NWQ0YTRvbGN1UVV5S2M1Z29UME9leXBZekNaTUdGSDhlUGlUSTBKSTU4bnB2WmQxaTgwR3Z1LWRzV2tiZGdzZmpHY3QxZWhNVDZQY2FsVldQV1lhVjc2Rmh0cUpJcU14aVIxaFRzWjR1SmxDcEwyTUJzbzhqZ2ZBbGhJTmlIZnR5SUdUNVVUWW5HVmgxdWk4cmh5Uk1NazhvVUEyUUhYV2dWYmxXYnJqdFR6RE5HWWdqRVZVYU5lZHFYNzhBTVp5enJWY1pJS2NjSFhES2ZlSWRNSzYtR1RjWWVIUU9uY2tCd1I1bHJHVXNfN1gzVXF3QndJcGIxblEycWhtZw?oc=5"
+         },
+         {
+          "title": "BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYXFieFVEWXF4Q0ROb1pPVGZXWWpxMkN4UkZLTW9HaE0tTWMxU0htWWJQbGgyemdhSmttdENBQjhaZG5zQUo5aGtDR2dKdDd1aTNlbngtTFRIb1JQd0dVNGtfNVpBYmx3NVRzVEwxM0NrMGtoVXpHM2hKd3NvenV0ZnZUSDI2OHF2QWdCb2J3ajdjbjB4NEJ1ZVEyTTc0a2tSbWprWklWODlXQXNrenhSY1VWQXNrOVBMVURDMFV1a3c0MHUxbFM2OXl6Y0JXQnc3?oc=5"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "agenda": [],
+    "riesgos": [
+     "Un mantenimiento de los tipos de interés elevados o nuevas subidas por parte de la Reserva Federal.",
+     "Repuntes adicionales en la rentabilidad del bono de EE. UU. a 10 años por encima del nivel actual del 5,2%.",
+     "Mayor escrutinio regulatorio o problemas de seguridad en las principales empresas de inteligencia artificial."
     ]
    }
-  ],
-  "agenda": [],
-  "riesgos": [
-   "Un mantenimiento de los tipos de interés elevados o nuevas subidas por parte de la Reserva Federal.",
-   "Repuntes adicionales en la rentabilidad del bono de EE. UU. a 10 años por encima del nivel actual del 5,2%.",
-   "Mayor escrutinio regulatorio o problemas de seguridad en las principales empresas de inteligencia artificial."
-  ]
- },
- "archive": [
+  },
   {
    "edition_key": "2027-01-01-preapertura",
    "edition": "preapertura",
@@ -1521,158 +1636,6 @@
     "riesgos": [
      "Consolidación del rendimiento del bono a 10 años por encima del nivel del 5%.",
      "Continuidad de las ventas institucionales en el sector de semiconductores y megacapitalizadas."
-    ]
-   }
-  },
-  {
-   "edition_key": "2026-12-29-preapertura",
-   "edition": "preapertura",
-   "edition_name": "Previa de la apertura de Nueva York",
-   "generated_at": "2026-12-29T14:01:37Z",
-   "content": {
-    "titular": "El Nasdaq 100 cede presionado por el rendimiento de los bonos y las dudas sobre la inteligencia artificial",
-    "en_pocas_palabras": [
-     "Los futuros del Nasdaq 100 bajan porque los intereses de los bonos de Estados Unidos a 10 años superan el 5%.",
-     "Este nivel tan alto en los bonos encarece el dinero y afecta negativamente a las empresas de tecnología y semiconductores.",
-     "Además, existen preocupaciones sobre la financiación de la inteligencia artificial y las restricciones a los chips.",
-     "Los inversores mantienen la cautela y esperan la publicación de las actas de la Reserva Federal, el banco central estadounidense."
-    ],
-    "resumen": "Los futuros del Nasdaq bajan en la preapertura debido al ascenso de los rendimientos de los bonos y a la cautela en el sector tecnológico. El mercado vigila de cerca la rentabilidad de la deuda soberana y se prepara para las actas del FOMC.",
-    "tono": "Negativo",
-    "tono_motivo": "Los futuros bajan lastrados por el repunte de los rendimientos de los bonos por encima del 5% y las presiones sobre el sector tecnológico.",
-    "claves": [
-     {
-      "titulo": "Rendimiento de los bonos al alza",
-      "detalle": "El bono estadounidense a 10 años supera el 5% de rendimiento, lo que presiona a la baja a los activos de riesgo y a las acciones tecnológicas.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "BBN Times",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3lodHVZUDdpSEFEQ2x5ek9SOXNIZDhINHlYOVhpOEVqMVFGcTZJSzlWWDJwU0pnV3pERVlwY0hnYUhYaHRoRmVlcUFwYlg2QlNtbldrWEQwZzFfOXRSb2xyT2ttdmZMTVJrTndJbDdLZVZNNWpRcWpVQ1JXbm9WOWMyWEdTYk5WV1ZRRU5wa1Q0NU9ET1Y2bmwyWHRjYmo1ZXhxcmFvRFlIU2ZlRmhuYm11R0RCUGRzQ0xlekNRTHFGVE5iQk50RkM4WFVudFZfSHpsQXFvWERzQQ?oc=5"
-       },
-       {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-       }
-      ]
-     },
-     {
-      "titulo": "Preocupaciones en el sector tecnológico y de chips",
-      "detalle": "Los futuros del Nasdaq caen lastrados por las restricciones a los semiconductores, las dudas sobre la financiación de la IA y el retroceso de varios valores pesados.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ1h6X0NfMmMwc2NQR3VMRTNWRkp4VWRfYXVqUVpKY2lCcTJUS2o0UFZDTUpoOVlVV0s0RGp2N1hua2lOS3IzcDFMTVpVYTN4V0Z6ZXloWDFhOUZPVUx5X0hGYWJuTDV6NUh2Q3AxdldfWFlpQVhhWEltUE14UFZxZTMtZThySkwyWHpJcWVhQTlMWUxnWUhYbW1IN1R6WWhURV9EbGt5b0I4aG5TbGVfaWRaMzgzVWhranBvMUJVak0xODRTS1JJdzZOZXY1YVUweG1CMEtfUHl4RU8tOUxCSDhYcTcwaTgwZDd0SlJKWkllNzM1SWgtbHBKUUcwT29WVXg5SU9DWXJzWFZDY1JldWY5dEFPZ9IBmwJBVV95cUxNU3RpWVVzUFh2V2cwUGhvWmlfcllGYk9RRnpNdVRRNVR2U0pjZlg0UERyM1hEMUVSMTl0TmdYUFEzdjlCWV91UGpWYldYV1N3OTNOT21mSlFfRkR1UmpmVGRUSDdFcGwweU04TnBkMmJmN1lCT21iMzhvSkFNYW1OX2Nlb2loeGFhWHk4NEVIZFo3bXdUaU4tcXZ5THJvSFhrd2hvQUI1Q2Q0UEt0Zm90LURqY0N2aHFwRTdIMWtoLWtmTFFCOHJpNEZSYlFzSjBnQ3JLVHpsYWZQUTVyN21fRk5FTmd2M0g3bUthbTdHUTlBODM2TnA5QUcwTFM3MER1QmpmbG1MZmVfQlJ3cmQ0V1NXNWRhcjJ1OFFz?oc=5"
-       },
-       {
-        "title": "Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlJXVXVPS2Y0TmtpM2p2MTVvWFFqLWNGODFVT0l3MDFHRG0wT1EzOEs5SklQZ0JXWU5SZGUtLVV6bnViMlExQWpEdExvR0lkTVNlQkhSUE1kbFBGaTloUW5wSzVmbFZVOFF1OHVrZnhvNDJZWDNZSE11VmVWSFVkM0FSY2NUX3ZfNHgwb09NMUNPZFdRYmZZYnNZaEhJVXVWU280TGpzQ2lMUQ?oc=5"
-       },
-       {
-        "title": "Forex.com",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGxSVW80LWUtb2RhZzJLUktYdUx6ZVhLSVd0aTM0dUdqNnZnV2ZIOGFsWkdOZUtwdW9RSmY5WmNqQ3p0RENUdlI0WGY4dUhqYmZVQ2YyZkFDV0NxR1RrQ08yOTRmY052NlQ3c2dNWWJFQmdKeEVsOEZvVGNjU3hDaE56ZHFxQlBCbGJWVDVIaWZCOGtVZ1JyeHJtOURwYy1Pel9JbGJUTUZwNS1jQXRHUDZlSW1sTmZ1b3c?oc=5"
-       }
-      ]
-     },
-     {
-      "titulo": "Expectación ante las actas de la Fed",
-      "detalle": "El mercado de futuros se mantiene cauto a la espera de conocer las actas de la reunión de diciembre del banco central.",
-      "impacto": "Alto",
-      "links": [
-       {
-        "title": "BBN Times",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3lodHVZUDdpSEFEQ2x5ek9SOXNIZDhINHlYOVhpOEVqMVFGcTZJSzlWWDJwU0pnV3pERVlwY0hnYUhYaHRoRmVlcUFwYlg2QlNtbldrWEQwZzFfOXRSb2xyT2ttdmZMTVJrTndJbDdLZVZNNWpRcWpVQ1JXbm9WOWMyWEdTYk5WV1ZRRU5wa1Q0NU9ET1Y2bmwyWHRjYmo1ZXhxcmFvRFlIU2ZlRmhuYm11R0RCUGRzQ0xlekNRTHFGVE5iQk50RkM4WFVudFZfSHpsQXFvWERzQQ?oc=5"
-       },
-       {
-        "title": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-       }
-      ]
-     },
-     {
-      "titulo": "Tensiones geopolíticas",
-      "detalle": "Los inversores asimilan los recientes acontecimientos en torno a Cuba y las críticas internacionales, aunque el mercado principal de renta variable apenas muestra impacto directo por este flanco.",
-      "impacto": "Medio",
-      "links": [
-       {
-        "title": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTVU5RHlzcmpSTEFlNzV5Mzgta1BzOWR4NGFUcFNEeUg2b1FtMXM3a2dySEZFSGdoZ3RYbDVwWGIwNXVrZWpFWV9DQnJsUG40OFFmUENlZnpxNGd4VG5sWjdXdmgzVk5iUS1FejhMdHJWNi1ETFdGS1VTRVVaMDhkTGVRbUJjcHgzRk5PRUtBYmg0TS1DNHV4ZmVZXzBfbEJBVUpUV3g5aGpwZE95ekhMNmljdDM5VWNEaEltVkJrOFhsZXJRa3N4SjRpQkNiUURLb3NPRUhTUUVyMTh3dmswYVp6eWxZbVJna1hQeXY1aTA0XzNyTndnM2Z6RHg?oc=5"
-       },
-       {
-        "title": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNams5OTVESUstNFFiR3pGU3RyYkx4aTd3c2hEbDBxYjhuZ1BFX0RhZjRzdkFxak1FMXctNVJMaWIxbkdteTJKLVJxOG1ET0FJSzQtdmsyU3dqbHBIOFowc0h4UjA0V1BxaTh4WkM1blI5WmFHMFVrWkVQdlZEdnI5cGlRbjJCeUU?oc=5"
-       }
-      ]
-     }
-    ],
-    "secciones": [
-     {
-      "nombre": "Fed y tipos",
-      "puntos": [
-       {
-        "texto": "El rendimiento del bono a 10 años supera el 5% mientras los inversores asimilan la perspectiva de tipos de interés y aguardan las subastas de deuda.",
-        "links": [
-         {
-          "title": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
-         },
-         {
-          "title": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1RfNS1vT3VxZFp2Nk9xWDM5VDROSjBKbmZyMVJmSnZtYVpVa2hSMzMyTzR1WmxjSEVzMlZ3UXN4OUtoVGlZbms1RW9DMWF6dkNYaHZiaS1Qa1VlN2NfbGdXM0JaVmJwM3gzOEJQWl80NTlCdG9iNHNWQlNTcjVXZjN0cmpGTlpvNjJsOUZzTEZacHBvRjkxY0pZSWM3bHZL?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Tecnológicas",
-      "puntos": [
-       {
-        "texto": "Las acciones de semiconductores y los valores ligados a la inteligencia artificial sufren descensos por restricciones comerciales y dudas sobre su financiación.",
-        "links": [
-         {
-          "title": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlJXVXVPS2Y0TmtpM2p2MTVvWFFqLWNGODFVT0l3MDFHRG0wT1EzOEs5SklQZ0JXWU5SZGUtLVV6bnViMlExQWpEdExvR0lkTVNlQkhSUE1kbFBGaTloUW5wSzVmbFZVOFF1OHVrZnhvNDJZWDNZSE11VmVWSFVkM0FSY2NUX3ZfNHgwb09NMUNPZFdRYmZZYnNZaEhJVXVWU280TGpzQ2lMUQ?oc=5"
-         },
-         {
-          "title": "Forex.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGxSVW80LWUtb2RhZzJLUktYdUx6ZVhLSVd0aTM0dUdqNnZnV2ZIOGFsWkdOZUtwdW9RSmY5WmNqQ3p0RENUdlI0WGY4dUhqYmZVQ2YyZkFDV0NxR1RrQ08yOTRmY052NlQ3c2dNWWJFQmdKeEVsOEZvVGNjU3hDaE56ZHFxQlBCbGJWVDVIaWZCOGtVZ1JyeHJtOURwYy1Pel9JbGJUTUZwNS1jQXRHUDZlSW1sTmZ1b3c?oc=5"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "nombre": "Geopolítica y aranceles",
-      "puntos": [
-       {
-        "texto": "El mercado vigila las repercusiones políticas tras los ataques en Cuba y la reacción internacional, conviviendo con advertencias sobre posibles guerras comerciales.",
-        "links": [
-         {
-          "title": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTVU5RHlzcmpSTEFlNzV5Mzgta1BzOWR4NGFUcFNEeUg2b1FtMXM3a2dySEZFSGdoZ3RYbDVwWGIwNXVrZWpFWV9DQnJsUG40OFFmUENlZnpxNGd4VG5sWjdXdmgzVk5iUS1FejhMdHJWNi1ETFdGS1VTRVVaMDhkTGVRbUJjcHgzRk5PRUtBYmg0TS1DNHV4ZmVZXzBfbEJBVUpUV3g5aGpwZE95ekhMNmljdDM5VWNEaEltVkJrOFhsZXJRa3N4SjRpQkNiUURLb3NPRUhTUUVyMTh3dmswYVp6eWxZbVJna1hQeXY1aTA0XzNyTndnM2Z6RHg?oc=5"
-         },
-         {
-          "title": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWV1WVNua0RqSkdHdDgtTlg2RS1HMHZWLUVKZnhMT0VnN0hxcXp2NHFRR3lhX0JNb0Z4clowem4yVF9oTW5mRHRrTzNMYUlwZ1NlN0k5UlhoVnAzTXVDU1FfRDd6N2dsaFFtWUJvSWdEZXI3dGdzV1hZMHB0cVVKd2JBS09McnNNZW5udllxODIyUU15eURXbA?oc=5"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    "agenda": [
-     {
-      "hora": "Mié 20:00",
-      "evento": "Actas del FOMC (FOMC Meeting Minutes)",
-      "por_que_importa": "Ofrecerá pistas sobre la perspectiva de los tipos de interés de la Reserva Federal y su impacto en la economía."
-     }
-    ],
-    "riesgos": [
-     "Que el rendimiento de los bonos continúe escalando y rebase umbrales que sigan castigando a las valoraciones tecnológicas.",
-     "Nuevas restricciones regulatorias o comerciales en la industria de semiconductores y tecnología.",
-     "Aparición de sorpresas de inflación persistente que modifiquen las expectativas sobre la política monetaria de la Reserva Federal."
     ]
    }
   }
