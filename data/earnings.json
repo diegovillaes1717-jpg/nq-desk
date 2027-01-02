@@ -305,53 +305,53 @@
   }
  ],
  "summary": {
-  "resumen": "Los últimos resultados de las grandes tecnológicas han sido mixtos, destacando gratamente empresas como Micron y Costco mientras otras como Meta y Google decepcionaron en beneficios. El mercado ha reaccionado de forma selectiva, penalizando las valoraciones más ajustadas y manteniendo la atención en el sector de semiconductores.",
+  "resumen": "La última temporada de resultados tecnológicos ha mostrado un balance mixto con fuertes sorpresas positivas en gigantes como Nvidia y Micron, pero notables tropiezos en beneficios para Meta y Google. El mercado reacciona con selectividad, impulsando los valores con fuerte momento en IA y castigando la incertidumbre sobre los costes futuros.",
   "puntos": [
    {
     "fecha": "17 dic",
     "empresa": "Micron",
-    "titulo": "Micron supera expectativas",
-    "resumen": "Presentó un beneficio por acción real de 39.93 superando los 38.44 estimados, lo que impulsó positivamente a la acción.",
+    "titulo": "Micron bate expectativas",
+    "resumen": "Presentó un BPA real de 39.93 superando los 38.44 estimados, impulsando la confianza en el sector de semiconductores.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
     "fecha": "10 dic",
     "empresa": "Costco",
-    "titulo": "Costco sorprende al alza",
-    "resumen": "Reportó un beneficio por acción de 5.66 frente a los 4.94 estimados, mostrando una fuerte solidez y reacción favorable del mercado.",
+    "titulo": "Costco supera con fuerza",
+    "resumen": "Registró un BPA real de 5.66 frente a los 4.94 estimados, mostrando una sólida demanda de los consumidores.",
+    "resultado": "Supera",
+    "impacto": "Bajo"
+   },
+   {
+    "fecha": "09 dic",
+    "empresa": "Adobe",
+    "titulo": "Adobe en línea",
+    "resumen": "Reportó un BPA real de 6.38 superando ligeramente los 6.33 estimados, con una reacción estable del mercado.",
     "resultado": "Supera",
     "impacto": "Medio"
    },
    {
-    "fecha": "9 dic",
-    "empresa": "Adobe",
-    "titulo": "Adobe cumple previsiones",
-    "resumen": "Obtuvo un beneficio por acción de 6.38 superando por poco los 6.32 estimados, manteniendo la estabilidad en su cotización.",
-    "resultado": "En línea",
-    "impacto": "Medio"
-   },
-   {
-    "fecha": "9 dic",
+    "fecha": "09 dic",
     "empresa": "Broadcom",
-    "titulo": "Broadcom bate estimaciones",
-    "resumen": "Presentó un beneficio por acción de 3.91 superando los 3.83 estimados, impulsada por el optimismo en chips y tecnología.",
+    "titulo": "Broadcom cumple previsiones",
+    "resumen": "Obtuvo un BPA real de 3.91 superando el estimado de 3.83, apoyado por el buen momento en ingresos por inteligencia artificial.",
     "resultado": "Supera",
     "impacto": "Alto"
    },
    {
     "fecha": "17 nov",
     "empresa": "Nvidia",
-    "titulo": "Nvidia supera previsiones",
-    "resumen": "Reportó un beneficio por acción de 2.68 frente a los 2.47 estimados, superando en un 8.3% y consolidando su liderazgo en IA aunque con alta volatilidad posterior.",
+    "titulo": "Nvidia supera con solidez",
+    "resumen": "Presentó un BPA real de 2.68 frente a los 2.48 estimados, manteniendo el entusiasmo alcista en el sector de IA a pesar de la volatilidad bursátil reciente.",
     "resultado": "Supera",
     "impacto": "Alto"
    }
   ],
-  "proximos": "Los próximos resultados importantes comienzan con Netflix el 21 de enero y la oleada clave con ASML, Microsoft, Meta y Tesla el 27 de enero de 2027.",
-  "que_vigilar": "Vigilar de cerca la sostenibilidad del gasto en inteligencia artificial y las guías de ingresos futuros para evitar sorpresas bajistas en los índices.",
-  "sig": "ebae49b01a2f1a",
-  "generated_at": "2027-01-02T06:43:36Z"
+  "proximos": "Los próximos resultados clave llegarán con Netflix el 21 ene, seguido por ASML, Meta, Microsoft y Tesla el 27 ene.",
+  "que_vigilar": "Vigilar la sostenibilidad del gasto en inteligencia artificial y las previsiones de ingresos futuros de los gigantes tecnológicos para evitar correcciones en el NQ.",
+  "sig": "55742083a729f9",
+  "generated_at": "2027-01-02T10:26:20Z"
  },
  "updated_at": "2027-01-02T09:48:37Z"
 }
