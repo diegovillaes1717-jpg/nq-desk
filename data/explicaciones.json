@@ -324,27 +324,34 @@
    "tries": 0
   },
   "2026-12-28": {
-   "sig": "9b7da26bdbe1f5",
-   "generated_at": "2026-12-28T14:09:22Z",
-   "resumen": "Esta semana arranca con las declaraciones del presidente Trump y culmina con la publicación de las actas de la Reserva Federal, un documento clave que revela los debates sobre los tipos de interés. Estos eventos pueden generar alta volatilidad, es decir, movimientos bruscos en el precio del Nasdaq 100.",
+   "sig": "4c2da936955eb2",
+   "generated_at": "2027-01-02T04:06:41Z",
+   "resumen": "La última semana de diciembre y principios de enero viene marcada por varios discursos políticos y la publicación de las actas de la Reserva Federal (el banco central de EE. UU.), que mostrarán las pistas sobre los futuros tipos de interés. Al tratarse de un periodo festivo y con pocos datos económicos duros, los mercados podrían estar más tranquilos de lo habitual, aunque cualquier titular inesperado podría generar movimientos bruscos en el Nasdaq 100.",
    "items": [
     {
      "id": "63d717bd98ce09",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si Trump hace comentarios que apoyen el crecimiento económico o bajadas de impuestos, el mercado podría subir; si genera incertidumbre política o comercial, podría caer.",
+     "explicacion": "Si el presidente Trump hace comentarios favorables para las empresas y los impuestos, el Nasdaq 100 (índice de las grandes tecnológicas) podría subir; si anuncia medidas que generen incertidumbre económica o comercial, el índice tendería a bajar.",
      "efecto_nq": "Depende"
     },
     {
      "id": "4ac9bb2271b86c",
      "estado": "Pendiente",
      "resultado": "Pendiente",
-     "explicacion": "Si las actas muestran que la Reserva Federal (el banco central de EE. UU.) planea bajar los tipos de interés (el coste del dinero), el Nasdaq 100 reaccionaría de forma muy positiva. Si indican cautela y tipos altos por más tiempo, el índice podría sufrir caídas.",
+     "explicacion": "Se publican los detalles de la última reunión de la Reserva Federal sobre los tipos de interés (el precio del dinero). Si los mensajes son más relajados de lo esperado respecto a bajar los tipos, el Nasdaq 100 reaccionaría positivamente; si se muestran muy estrictos, afectaría de forma negativa.",
+     "efecto_nq": "Depende"
+    },
+    {
+     "id": "a9507a7e3d6ffa",
+     "estado": "Pendiente",
+     "resultado": "Pendiente",
+     "explicacion": "Un nuevo discurso del presidente Trump durante el fin de semana en Madrid. Si sus palabras apoyan el crecimiento económico y tecnológico, impulsaría al Nasdaq 100 al abrir la siguiente sesión; si generan tensiones, podría castigar al índice.",
      "efecto_nq": "Depende"
     }
    ],
    "tries": 0
   }
  },
- "updated_at": "2027-01-02T04:01:55Z"
+ "updated_at": "2027-01-02T04:06:41Z"
 }

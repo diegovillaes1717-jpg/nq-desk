@@ -650,9 +650,23 @@
    "actual": "",
    "source": "Forex Factory",
    "type": "Festivo"
+  },
+  {
+   "id": "a9507a7e3d6ffa",
+   "title": "Discurso del presidente Trump",
+   "title_en": "President Trump Speaks",
+   "date": "2027-01-02T14:00:00Z",
+   "impact": "Medio",
+   "key": false,
+   "category": "Otros",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "source": "Forex Factory",
+   "type": "Discursos"
   }
  ],
- "fetched_at": "2027-01-02T03:37:41Z",
+ "fetched_at": "2027-01-02T04:06:27Z",
  "backfilled": {
   "2026-11-02": {
    "v": 3,
